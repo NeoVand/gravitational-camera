@@ -1,0 +1,20 @@
+(1) steel ball, a tonne at 1 m from its edge
+   V = 44 km/s: edge kick 3.034e-12 m/s; speed lost 4.548e-33; internal part 2.062e-34 (4.53%); (b/V)/(R/v_s) = 0.218; omega b / V with omega = 2.64 v_s / R: 0.576
+   V = 440 km/s: edge kick 3.034e-13 m/s; speed lost 4.548e-37; internal part 2.062e-38 (4.53%); (b/V)/(R/v_s) = 0.022; omega b / V with omega = 2.64 v_s / R: 0.058
+(2) two impulses a time dt apart: cross gain in one order minus the other, and 2 eps_g eps_h dt <{dQ_h/dt, dQ_g/dt}>
+   eps = 0.01, dt = 0.001: +5.491260e-07   +5.155067e-07   ratio 1.065216
+   eps = 0.01, dt = 0.0001: +5.490801e-08   +5.155067e-08   ratio 1.065127
+   eps = 0.001, dt = 0.001: +5.189160e-09   +5.155067e-09   ratio 1.006613
+   eps = 0.0001, dt = 0.001: +5.158918e-11   +5.155067e-11   ratio 1.000747
+(3) brackets on one relativistic particle (each should vanish)
+   {Q_f, Q_g} - P[g grad f - f grad g] / c^2: -7.17e-43
+   {P[v], P[w]} + P[[v, w]]: 0.0
+   {P[v], Q_f} + Q_(v.grad f) - S: 8.61e-42
+   c^2 {Q_x1, Q_(x1^2 - x2^2)} - P[v_q]: 1.72e-41
+   v_q . grad x1^n + n (x1^(n+1) + x1^(n-1) x2^2): -2.87e-42
+   [x1 e1, grad g] - grad(x1 f) + 2 f e1 (largest component): 5.74e-42
+(4) ground-state chance after the push g = (x-1)^2 - y^2: ln P_0 over -eps^2 Var Q / hbar^2
+   eps = 0.3: hbar=1.0: 0.9356  hbar=0.5: 0.9161  hbar=0.25: 0.9005  hbar=0.125: 0.8902
+   eps = 0.03: hbar=1.0: 0.9993  hbar=0.5: 0.9991  hbar=0.25: 0.9989  hbar=0.125: 0.9988
+(5) Kubo: <[A, B]> and + i hbar beta K(dA/dt, B)
+   -0.0000000000-1.0492850587j   0.0000000000-1.0492850587j

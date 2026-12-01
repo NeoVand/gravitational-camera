@@ -1,0 +1,18 @@
+R^3: degree of the field, generated, one-step, all with zero divergence  (largest divergence met: 1.3e-11)
+   0:   3   3   3
+   1:   8   8   8
+   2:  15  15  15
+   3:  24  24  24
+   4:  35  35  35
+   5:  48  48  48
+R^2: degree of the field, generated, one-step, all with zero divergence  (largest divergence met: 9.3e-15)
+   0:   2   2   2
+   1:   3   3   3
+   2:   4   4   4
+   3:   5   5   5
+   4:   6   6   6
+   5:   7   7   7
+   6:   8   8   8
+   7:   9   9   9
+In the plane a field of degree k with zero divergence has a Hamiltonian of degree k + 1: k + 2 of them,
+the monomials z^a zbar^b with a + b = k + 1, which are the generators w^p_m with p = (k + 3)/2, |m| <= p - 1.

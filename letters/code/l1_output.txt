@@ -1,0 +1,31 @@
+(a) the push: energy gained, and eps <dQ/dt> + (eps^2/2) int rho |grad g|^2
+   hbar=1.0  g=x2-y2    eps=0.02  gained +0.00001502  formula +0.00001502  diff -5.9e-16
+   hbar=1.0  g=x2-y2    eps=0.05  gained +0.00454631  formula +0.00454631  diff +6.6e-16
+   hbar=1.0  g=x3-3xy2  eps=0.02  gained +0.00508492  formula +0.00508492  diff -7.5e-16
+   hbar=1.0  g=x3-3xy2  eps=0.05  gained +0.03304497  formula +0.03304497  diff +2.2e-16
+   hbar=0.5  g=x2-y2    eps=0.02  gained +0.00235700  formula +0.00235700  diff -4.7e-16
+   hbar=0.5  g=x2-y2    eps=0.05  gained +0.00743991  formula +0.00743991  diff +1.5e-16
+   hbar=0.5  g=x3-3xy2  eps=0.02  gained -0.00132287  formula -0.00132287  diff +3.6e-16
+   hbar=0.5  g=x3-3xy2  eps=0.05  gained -0.00033265  formula -0.00033265  diff -1.0e-16
+(b), (c) sum rules without a push
+   ground  h=x2-y2    g=x2-y2    lhs +1.825681  rhs +1.825681  rel 1.7e-14
+   kT=0.3  h=x2-y2    g=x2-y2    lhs +1.150026  rhs +1.150026  rel 1.5e-14   ordinary correlation / target = 3.8669
+   kT=1.0  h=x2-y2    g=x2-y2    lhs +6.526929  rhs +6.526929  rel 1.4e-16   ordinary correlation / target = 1.4748
+   kT=3.0  h=x2-y2    g=x2-y2    lhs +41.776570  rhs +41.776573  rel 6.3e-08   ordinary correlation / target = 1.0780
+   ground  h=x2-y2    g=x3-3xy2  lhs -0.478964  rhs -0.478964  rel 9.0e-15
+   kT=0.3  h=x2-y2    g=x3-3xy2  lhs -0.317932  rhs -0.317932  rel 6.1e-15   ordinary correlation / target = 3.4416
+   kT=1.0  h=x2-y2    g=x3-3xy2  lhs -2.494772  rhs -2.494772  rel 5.0e-15   ordinary correlation / target = 1.4132
+   kT=3.0  h=x2-y2    g=x3-3xy2  lhs -20.429491  rhs -20.429492  rel 6.2e-08   ordinary correlation / target = 1.0747
+   ground  h=2xy      g=2xy      lhs +1.825681  rhs +1.825681  rel 9.4e-15
+   kT=0.3  h=2xy      g=2xy      lhs +1.150026  rhs +1.150026  rel 9.5e-15   ordinary correlation / target = 3.7127
+   kT=1.0  h=2xy      g=2xy      lhs +6.526929  rhs +6.526929  rel 3.5e-15   ordinary correlation / target = 1.4251
+   kT=3.0  h=2xy      g=2xy      lhs +41.776570  rhs +41.776573  rel 5.9e-08   ordinary correlation / target = 1.0657
+   ground  h=x3-3xy2  g=x3-3xy2  lhs +5.692195  rhs +5.692195  rel 7.6e-15
+   kT=0.3  h=x3-3xy2  g=x3-3xy2  lhs +3.756454  rhs +3.756454  rel 6.3e-15   ordinary correlation / target = 5.6791
+   kT=1.0  h=x3-3xy2  g=x3-3xy2  lhs +34.682122  rhs +34.682122  rel 2.5e-15   ordinary correlation / target = 1.8201
+   kT=3.0  h=x3-3xy2  g=x3-3xy2  lhs +447.608441  rhs +447.608464  rel 5.2e-08   ordinary correlation / target = 1.1361
+(e) after the same push (eps = 0.3, g = (x-1)^2 - y^2): chance of the ground state, and the mean energy gained
+   hbar=1.0    P(ground) 7.260e-01  exp(-eps^2 Var Q / hbar^2) 7.102e-01   gained 0.434310  (eps^2/2) int rho |grad g|^2 0.434310
+   hbar=0.5    P(ground) 5.613e-01  exp(-eps^2 Var Q / hbar^2) 5.324e-01   gained 0.343017  (eps^2/2) int rho |grad g|^2 0.343017
+   hbar=0.25   P(ground) 3.440e-01  exp(-eps^2 Var Q / hbar^2) 3.057e-01   gained 0.291582  (eps^2/2) int rho |grad g|^2 0.291582
+   hbar=0.125  P(ground) 1.321e-01  exp(-eps^2 Var Q / hbar^2) 1.029e-01   gained 0.263731  (eps^2/2) int rho |grad g|^2 0.263731

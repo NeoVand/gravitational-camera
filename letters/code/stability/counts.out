@@ -1,0 +1,44 @@
+== main table (Lam = ln 3) ==
+SNR | N1 | single: pivot exact | pairs on sphere: pivot exact | ratio exact/(L/Lam)^3 | d/a | N2/N1 | single exact ratio, d/a, N2/N1 | pairs: volume-spread exact, harmonic-tide exact | N2pair/N2single
+1e3 | 49 | 40 40 | 46 46 | 0.1850 | 0.4499 | 0.94 | 0.1609 0.4713 0.82 | 29 93 | 1.15
+1e6 | 169 | 203 203 | 271 271 | 0.1363 | 0.2491 | 1.60 | 0.1021 0.2743 1.20 | 190 444 | 1.33
+1e10 | 441 | 763 764 | 1035 1035 | 0.1124 | 0.1594 | 2.35 | 0.0830 0.1763 1.73 | 777 1506 | 1.35
+1e12 | 676 | 1191 1233 | 1649 1682 | 0.1057 | 0.1355 | 2.49 | 0.0775 0.1503 1.82 | 1280 2384 | 1.36
+1e30 | 3969 | 14020 14210 | 21675 21675 | 0.0872 | 0.0578 | 5.46 | 0.0572 0.0666 3.58 | 18734 26760 | 1.53
+1e70 | 21609 | 155761 158797 | 250818 251536 | 0.0797 | 0.0255 | 11.64 | 0.0503 0.0298 7.35 | 232313 283898 | 1.58
+1e120 | 63504 | 748824 757235 | 1225502 1227687 | 0.0772 | 0.0151 | 19.33 | 0.0476 0.0177 11.92 | 1166401 1334830 | 1.62
+
+== kappa ==
+integral: single 0.04338  pairs 0.07332
+pivot ratio at L = 400: single 0.0460  pairs 0.0760
+pivot ratio at L = 800: single 0.0448  pairs 0.0747
+pivot ratio at L = 1600: single 0.0441  pairs 0.0741
+cell-size coefficient (4pi/3kappa)^(1/3): single 4.588, pairs 3.851
+
+== R/d = 100 ==
+d = 0.03 a (1.551e+05 cells), single (exact): ln SNR = 159.81, SNR = 10^69.4
+d = 0.03 a (1.551e+05 cells), pair (exact): ln SNR = 136.77, SNR = 10^59.4
+d = 0.01 a (4.189e+06 cells), single (pivot): ln SNR = 495.81, SNR = 10^215.3
+d = 0.01 a (4.189e+06 cells), pair (pivot): ln SNR = 418.39, SNR = 10^181.7
+
+== sparseness: region radius l, stone l/3 read from 3 radii ==
+one metre  S_BH 1.20e+70 S/2pi ln  159.5 | N1 21316 | single pivot 1.510e+05 exact 1.545e+05 (N2/N1 7.2) | pairs exact 2.431e+05 (N2/N1 11.4, d/a 0.0258) | pair/single 1.57
+one metre  S_BH 1.20e+70 S/6pi ln  158.4 | N1 21025 | single pivot 1.482e+05 exact 1.513e+05 (N2/N1 7.2) | pairs exact 2.384e+05 (N2/N1 11.3, d/a 0.0260) | pair/single 1.58
+Earth      S_BH 4.88e+83 S/2pi ln  190.9 | N1 30276 | single pivot 2.541e+05 exact 2.584e+05 (N2/N1 8.5) | pairs exact 4.123e+05 (N2/N1 13.6, d/a 0.0217) | pair/single 1.60
+Earth      S_BH 4.88e+83 S/6pi ln  189.8 | N1 29929 | single pivot 2.498e+05 exact 2.549e+05 (N2/N1 8.5) | pairs exact 4.053e+05 (N2/N1 13.5, d/a 0.0218) | pair/single 1.59
+Sun        S_BH 5.82e+87 S/2pi ln  200.2 | N1 33489 | single pivot 2.926e+05 exact 2.974e+05 (N2/N1 8.9) | pairs exact 4.751e+05 (N2/N1 14.2, d/a 0.0207) | pair/single 1.60
+Sun        S_BH 5.82e+87 S/6pi ln  199.1 | N1 33124 | single pivot 2.875e+05 exact 2.926e+05 (N2/N1 8.8) | pairs exact 4.673e+05 (N2/N1 14.1, d/a 0.0208) | pair/single 1.60
+Milky Way  S_BH 3.01e+111 S/2pi ln  254.8 | N1 53824 | single pivot 5.913e+05 exact 5.985e+05 (N2/N1 11.1) | pairs exact 9.677e+05 (N2/N1 18.0, d/a 0.0163) | pair/single 1.62
+Milky Way  S_BH 3.01e+111 S/6pi ln  253.8 | N1 53361 | single pivot 5.831e+05 exact 5.909e+05 (N2/N1 11.1) | pairs exact 9.551e+05 (N2/N1 17.9, d/a 0.0164) | pair/single 1.62
+Hubble     S_BH 2.26e+122 S/2pi ln  279.9 | N1 65025 | single pivot 7.777e+05 exact 7.867e+05 (N2/N1 12.1) | pairs exact 1.276e+06 (N2/N1 19.6, d/a 0.0149) | pair/single 1.62
+Hubble     S_BH 2.26e+122 S/6pi ln  278.8 | N1 64516 | single pivot 7.687e+05 exact 7.785e+05 (N2/N1 12.1) | pairs exact 1.261e+06 (N2/N1 19.5, d/a 0.0149) | pair/single 1.62
+
+== Stretch: the Earth read from 3 radii ==
+region ceiling l^2/2lP^2: SNR 6.99e+83, ln 193.1, L/Lam 175.7
+   single pivot: N2 = 2.628e+05, ratio 0.0484, d = 0.0252 R_E = 160 km
+   single exact: N2 = 2.675e+05, ratio 0.0493, d = 0.0250 R_E = 159 km
+   pairs exact: N2 = 4.264e+05, ratio 0.0786, d = 0.0214 R_E = 136 km
+Earth's own mass M c l/hbar: SNR 3.24e+74, ln 171.6, L/Lam 156.2
+   single pivot: N2 = 1.867e+05, ratio 0.0490, d = 0.0282 R_E = 180 km
+   single exact: N2 = 1.903e+05, ratio 0.0500, d = 0.0280 R_E = 179 km
+   pairs exact: N2 = 3.016e+05, ratio 0.0792, d = 0.0240 R_E = 153 km

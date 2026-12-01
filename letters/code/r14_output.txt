@@ -1,0 +1,6 @@
+v/c = 0.20: energy left / naive = 1.04166667;  1 / (1 - v^2/c^2) = 1.04166667
+v/c = 0.60: energy left / naive = 1.56250000;  1 / (1 - v^2/c^2) = 1.56250000
+v/c = 0.95: energy left / naive = 10.25641026;  1 / (1 - v^2/c^2) = 10.25641026
+v/c = 1.05: energy left / naive = 2.79600960;  1 / (1 - v^2/c^2) = none (null energy negative)
+v/c = 1.50: energy left / naive = 0.14495985;  1 / (1 - v^2/c^2) = none (null energy negative)
+v/c = 3.00: energy left / naive = 0.01314994;  1 / (1 - v^2/c^2) = none (null energy negative)

@@ -49,3 +49,6 @@ design/PLAN_SPIN2.md
 design/TEN_NUMBERS.md
 research_notes/
 reports/
+
+# the letters' figure scripts write their PDFs beside themselves
+letters/code/*.pdf

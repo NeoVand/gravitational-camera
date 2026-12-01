@@ -1,0 +1,11 @@
+lowest toroidal modes, w R / vs, degree 2: [ 2.5011  7.1361 10.5152] (textbook 2.501, 7.136, 10.515)
+front of degree 2: the sum over channels, in units of its value for slow sound
+   vp/c = 0.3: first channel alone 0.98309; through degree 4: 0.99976; 7: 0.99999; 13: 1.00002; last term 9.4e-07
+   vp/c = 0.6: first channel alone 0.94436; through degree 4: 0.99758; 7: 0.99973; 13: 0.99998; last term 1.2e-05
+   vp/c = 0.8: first channel alone 0.91371; through degree 4: 0.99418; 7: 0.99921; 13: 0.99991; last term 3.1e-05
+   vp/c = 1.0: first channel alone 0.88096; through degree 4: 0.98960; 7: 0.99837; 13: 0.99977; last term 7.0e-05
+front of degree 3: the sum over channels, in units of its value for slow sound
+   vp/c = 0.3: first channel alone 0.95223; through degree 5: 0.99894; 8: 0.99996; 13: 1.00008; last term 7.0e-06
+   vp/c = 0.6: first channel alone 0.85348; through degree 5: 0.98939; 8: 0.99867; 13: 0.99983; last term 8.2e-05
+   vp/c = 0.8: first channel alone 0.78315; through degree 5: 0.97569; 8: 0.99612; 13: 0.99937; last term 2.3e-04
+   vp/c = 1.0: first channel alone 0.71259; through degree 5: 0.95828; 8: 0.99230; 13: 0.99842; last term 4.8e-04

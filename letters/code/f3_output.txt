@@ -1,0 +1,5 @@
+Int sigma dw over (8 pi^2 G / c^3) mu V, uniform elastic sphere, v_p = sqrt(3) v_s, all modes kept, channels l' <= l'_max
+   v_p/c = 0.001: l' = 2 alone 0.9918; through 4: 0.9918; 7: 0.9918; 10: 0.9918; 13: 0.9918; last term 6.6e-36
+   v_p/c = 0.3: l' = 2 alone 0.8762; through 4: 0.9611; 7: 0.9784; 10: 0.9848; 13: 0.9881; last term 9.2e-04
+   v_p/c = 0.6: l' = 2 alone 0.7504; through 4: 0.9154; 7: 0.9549; 10: 0.9683; 13: 0.9755; last term 2.0e-03
+   v_p/c = 1.0: l' = 2 alone 0.6134; through 4: 0.8365; 7: 0.9091; 10: 0.9367; 13: 0.9515; last term 4.1e-03

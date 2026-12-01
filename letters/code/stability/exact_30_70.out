@@ -1,0 +1,4 @@
+single SNR 1e30: exact N2 = 14210  ratio 0.0572  d/a 0.0666  top in sector 0  rungs L=0: 15  (0s)
+single SNR 1e70: exact N2 = 158797  ratio 0.0503  d/a 0.0298  top in sector 0  rungs L=0: 34  (2s)
+pair SNR 1e30: exact N2 = 21675  ratio 0.0872  d/a 0.0578  top in sector 0  rungs L=0: 20  (1s)
+pair SNR 1e70: exact N2 = 251536  ratio 0.0797  d/a 0.0255  top in sector 0  rungs L=0: 46  (4s)

@@ -1,0 +1,4 @@
+4 levels, tides at several times: rank 16 of 16; a random mixed state from 300 mean energies, error 3.8e-15; 22nd singular value / 1st = 0.0e+00
+4 levels, tides at one instant  : rank 16 of 16; a random mixed state from 300 mean energies, error 3.9e-11; 22nd singular value / 1st = 0.0e+00
+8 levels, tides at several times: rank 64 of 64; a random mixed state from 300 mean energies, error 9.9e-14; 22nd singular value / 1st = 4.7e-03
+8 levels, tides at one instant  : rank 18 of 64; a random mixed state from 300 mean energies, error 2.8e-01; 22nd singular value / 1st = 2.5e-11
