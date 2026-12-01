@@ -130,6 +130,7 @@ The figures are drawn from the same code (`paper/figures/`, `figures3d/`), and `
 | `figures3d/`     | The figures modelled in 3D: three.js for the geometry, a small renderer of our own that writes vector SVG, labels set in TeX by MathJax. |
 | `reference/`     | An independent Python implementation of the physics, with its tests. It exports the fixtures the engine is checked against.              |
 | `scenes/`        | Scene files shared by the engine and the reference; the format is in `scenes/README.md`.                                                 |
+| `letters/`      | The programs behind two Letters drawn from the paper, with the outputs of the runs used; `letters/README.md` maps each result to its program. |
 | `design/`        | How figures are made (`FIGURE_WORKFLOW.md`, `FIGURE_PLAN.md`) and the image-model tools used for style references and illustrations.     |
 
 ## Building it
