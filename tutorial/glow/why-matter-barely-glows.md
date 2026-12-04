@@ -811,8 +811,17 @@ $$\int\sin^2\theta\,\dd\sigma = 8\pi b_0^2\int_{s_{\min}}^1\frac{1 - s^2}{s}\,\d
 
 The logarithm is cut off at small angles: to give up $\hbar\omega$ the electron must change its momentum $p$ by at
 least $\hbar\omega/v$, while a turn through $\theta$ changes it by $2ps$, so $s_{\min} = \hbar\omega/2pv =
-\hbar\omega/4E$. Averaged over $0 < \hbar\omega < E$, $g = \ln(4E/\hbar\omega) - \tfrac12$ gives $\bar g = \ln4 + \tfrac12
-= 1.89$.
+\hbar\omega/4E$ and $g \approx \ln(4E/\hbar\omega) - \tfrac12$. This sharp cut-off gets the logarithm right but not
+the constant beside it, because where the momentum changes least, the ion's force on the electron radiates as much as
+the change of the electron's motion. Born's quantum treatment of the collision, stated here without proof, gives for
+gravitons
+
+$$g = \frac53\,\frac{p'}{p} + \frac{p^2 + p'^2}{2p^2}\ln\frac{p + p'}{p - p'} , \qquad p' = \sqrt{p^2 -
+2m\hbar\omega} ,$$
+
+with $p'$ the electron's momentum after the collision [@Steane2024]. For $\hbar\omega \ll E$ it is
+$\ln(4E/\hbar\omega) + \tfrac53$: the same logarithm, with $\tfrac53$ in place of $-\tfrac12$. Averaged over
+$0 < \hbar\omega < E$ it gives $\bar g = 25/9 = 2.78$, where the sharp cut-off would give $\ln4 + \tfrac12 = 1.89$.
 
 **The emissivity.** A nucleus meets $\matter n_ev$ electrons per square metre each second, so with $\matter n_i$ nuclei
 of charge $Z$ per cubic metre, and $b_0 \propto Z$, the core sends, per cubic metre,
@@ -833,15 +842,15 @@ share of hydrogen by mass, and collisions between nuclei add almost nothing.
 K, $\matter\rho = 1.5\times10^5\unit{kg\,m^{-3}}$ and $X = 0.34$. Hydrogen and helium both have $Z^2/A = 1$, so $\sum
 Z^2\matter n_i = \matter\rho/m_p = 9.0\times10^{31}\unit{m^{-3}}$, and $\matter n_e = \matter\rho(1 + X)/2m_p =
 6.0\times10^{31}\unit{m^{-3}}$, with $m_p$ the proton's mass. With $\kB T = 1.35$ keV the formula gives
-$1.9\times10^{-17}\unit{W\,m^{-3}}$ from the nuclei and 0.47 times that from the electrons' own collisions,
-$2.8\times10^{-17}\unit{W\,m^{-3}}$ in all. Weighted by $\matter n_e\matter\rho T^{3/2}$ over the model, the core glows
+$2.8\times10^{-17}\unit{W\,m^{-3}}$ from the nuclei and 0.47 times that from the electrons' own collisions,
+$4.2\times10^{-17}\unit{W\,m^{-3}}$ in all. Weighted by $\matter n_e\matter\rho T^{3/2}$ over the model, the core glows
 as if this central value filled a sphere of $0.12R_\odot$, $2.2\times10^{24}\unit{m^3}$, so
 
-$$P_\odot \approx 2.8\times10^{-17}\unit{W\,m^{-3}}\times2.2\times10^{24}\unit{m^3} = 6\times10^7\unit{W} .$$
+$$P_\odot \approx 4.2\times10^{-17}\unit{W\,m^{-3}}\times2.2\times10^{24}\unit{m^3} = 9\times10^7\unit{W} .$$
 
-Steane, who computed the factor $g$ properly from the classical and the quantum limits, found
-$76 \pm 20$ MW [@Steane2024], and García-Cely and Ringwald, with the plasma's other processes as well, found a total of
-the same order [@GarciaCelyRingwald2025]. **The Sun radiates about $10^8$ W in gravitational waves**, $3\times10^{-19}$ of its
+Steane, who computed the factor $g$ from the classical and the quantum limits, found $76 \pm 20$ MW [@Steane2024], and
+García-Cely and Ringwald, with the plasma's other processes as well, found $1.3\times10^8$ W
+[@GarciaCelyRingwald2025]. **The Sun radiates about $10^8$ W in gravitational waves**, $3\times10^{-19}$ of its
 light, in gravitons of about a kiloelectronvolt. Spread over a sphere through the Earth,
 $10^8$ W is $3.6\times10^{-16}\unit{W\,m^{-2}}$, roughly one graviton per square metre each second.
 

@@ -487,11 +487,25 @@ gyroscopes must be held below about two parts in $10^{13}$ of the Earth's.
 
 The electric part comes from the potential of the mass as an electric field comes from the potential of charge, and the
 magnetic part from the curl of the potential of the flow as a magnetic field comes from the curl of the vector potential
-of a current. This kinship is called **gravitomagnetism**. The factors differ: $\field h_{0i}$ carries a 4, and parallel
-flows of mass repel where parallel currents attract. So the analogy guides and does not prove. For readers of section
+of a current. This kinship is called **gravitomagnetism**. Figure [](#fig:stretch-and-twist) sets the two parts side by
+side at one place beside one mass: the electric part makes free balls accelerate relative to one another, as an electric
+field pushes charges, and the magnetic part makes gyroscopes turn relative to one another, as a magnetic field turns
+compass needles. The factors differ: $\field h_{0i}$ carries a 4, and parallel flows of mass repel where parallel
+currents attract. So the analogy guides and does not prove. For readers of section
 [6.6](/tutorial/relativity/maxwell-complex/#a-moving-sensor-reads-the-field-turned-by-an-imaginary-angle),
 $\curv{\mathcal W} = \curv\tE + i\curv\tB$ is gravity's counterpart of $\mathbf E + ic\mathbf B$, which section 9.3
 makes exact.
+
+![Look first at the two rings, which stand at the same place beside the same mass $\matter M$. In (a) the mass is at
+rest, and twelve free balls round a central one accelerate relative to it by $\ddot{\vect\xi} = -\curv\tE\vect\xi$ (the
+arrows), with $\vect\xi$ a ball's separation from the centre: the ring is stretched along the line to the mass (orange)
+and squeezed across it (blue), and the dashed circle is the ring at first. In (b) the mass moves across the line of
+sight with velocity $\vect v$, and twelve gyroscopes round a central one, their axles parallel at first, turn relative to
+it at $\delta\vect\Omega = \curv\tB\vect\xi/c$ about the axis out of the page. Each dashed purple line is a gyroscope's
+axle a moment later: the turning is largest on the near and far sides, in opposite senses, and zero at the top and
+bottom. The patterns are exact. The stretch and the turning are exaggerated, the turning far more; the sizes and
+distances are schematic, and the stretch that also moves the gyroscopes is left out of
+(b).](tut-stretch-and-twist){#fig:stretch-and-twist}
 
 Field lines help with gravity's two tables as they do with a magnetic field. At each place $\curv\tE$ has three
 perpendicular eigenvectors, and the curves that run along them are **tendex lines**, each labelled by its eigenvalue:

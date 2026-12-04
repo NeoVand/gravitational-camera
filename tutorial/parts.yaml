@@ -152,6 +152,7 @@ parts:
       - { id: '10.3', slug: glow/why-matter-barely-glows, title: 'Why matter barely glows: phonons, electrons, Raman lines, and the bound on every glow', short: Why matter barely glows, size: L, status: published }
       - { id: R10, slug: glow/reading-section-vi, title: 'The glow of matter', short: The glow of matter, size: M, status: published, reads: [sec:thermal] }
       - { id: R10b, slug: glow/reading-section-ix, title: 'A first image: the Earth at midnight', short: The Earth at midnight, size: M, status: published, reads: [sec:first-image] }
+      - { id: '10.4', slug: glow/gas-and-plasma, title: 'What gas and plasma do to a pixel: their pull, their touch and their glow', short: Gas and plasma, size: M, status: published }
 
   - id: '11'
     slug: black-holes

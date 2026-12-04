@@ -96,6 +96,7 @@ import PushAndWeigh from './live/PushAndWeigh.svelte';
 import TidesInTurn from './live/TidesInTurn.svelte';
 import MarolfTop from './live/MarolfTop.svelte';
 import ReadableCells from './live/ReadableCells.svelte';
+import GasNoise from './live/GasNoise.svelte';
 
 /**
  * The interactive figures a chapter can mount with `::: try {#id}`, by id. A chapter that names an id not listed
@@ -514,5 +515,10 @@ export const tutorialLive: Record<string, { label: string; component: Component 
 		label:
 			'A stone cut into the cells that paired tides resolve, against the numbers looking reads, as SNR and R_c/a change',
 		component: ReadableCells
+	},
+	'gas-noise': {
+		label:
+			'A pixel of two grams in a gas: the person’s tide against the gas’s pull, its kicks and the instrument’s floors',
+		component: GasNoise
 	}
 };

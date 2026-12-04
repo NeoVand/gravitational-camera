@@ -4111,3 +4111,67 @@ symbols:
     meaning: 'The gravitational self-energy of the difference of two arrangements of mass, $E_G = (1/8\pi G)\int|\vect g_1 - \vect g_2|^2\,\mathrm dV$, which sets Diósi and Penrose''s time $\hbar/E_G$. For a ball and a shell, $GM^2/10R$: $5.7\times10^{-34}$ J and 0.19 s for a glass bead of a micrometre.'
     chapter: '13.8'
     anchor: gravity-cannot-decohere-a-ball-and-a-shell
+  - key: gap-radius
+    title: Radius of the gap around a pixel
+    tex: 'a'
+    role: none
+    kind: A length; in metres
+    meaning: 'The radius of the space around a pixel''s centre that the instrument keeps free of gas. The gas beyond a radius $R$ holds the fraction $(a/R)^3$ of the variance of the tide its molecules make, so the gas within a few gap-widths sets the jitter. When the test masses sit in the gas, $a = 1$ cm is the representative case. (Not Kerr''s $a$ or a lattice constant.)'
+    chapter: '10.4'
+    anchor: a-gas-pulls-on-a-pixel-and-the-gas-nearest-the-pixel-sets-the-jitter
+  - key: molecule-mass
+    title: Mass of one molecule
+    tex: '\matter{m_0}'
+    role: matter
+    kind: A mass; in kilograms
+    meaning: 'The mass of one molecule of a gas, or of one proton for a plasma of hydrogen: $4.81\times10^{-26}$ kg for a mean molecule of air, 28.97 atomic mass units. At a given density a gas of heavier molecules is lumpier, so its tide jitters more.'
+    chapter: '10.4'
+    anchor: a-gas-pulls-on-a-pixel-and-the-gas-nearest-the-pixel-sets-the-jitter
+  - key: molecule-density
+    title: Number of molecules per volume
+    tex: '\matter{n}'
+    role: matter
+    kind: A number per volume; in m⁻³
+    meaning: 'The number of molecules of a gas in each cubic metre, $p/k_BT$ for an ideal gas: $2.50\times10^{25}\ \mathrm{m^{-3}}$ for air at 20 °C and one atmosphere, $5\times10^6\ \mathrm{m^{-3}}$ (protons) in the solar wind at the Earth. (A bare $n$ in Part 10 is a number per volume, never an occupation.)'
+    chapter: '10.4'
+    anchor: a-gas-pulls-on-a-pixel-and-the-gas-nearest-the-pixel-sets-the-jitter
+  - key: gas-jitter
+    title: Gravitational jitter of a gas
+    tex: '\sigma_{\mathcal{E}}'
+    role: none
+    kind: A standard deviation of a tide; in s⁻²
+    meaning: 'The standard deviation of one diagonal entry of the tide that the randomly placed molecules of an ideal gas make at a pixel with an empty gap of radius $a$ around it, $\sigma_{\mathcal E} = Gm_0\sqrt{16\pi n/15a^3}$: $2.9\times10^{-20}\ \mathrm{s^{-2}}$ in room air for a 1 cm gap, eleven orders of magnitude below a person a metre away.'
+    chapter: '10.4'
+    anchor: a-gas-pulls-on-a-pixel-and-the-gas-nearest-the-pixel-sets-the-jitter
+  - key: drag-coefficient
+    title: Drag coefficient
+    tex: '\beta'
+    role: none
+    kind: A number; in kg s⁻¹
+    meaning: 'The force with which a medium slows a body per unit of its speed, the drag being $-\beta v$; chapter 4.6 writes it $m\Gamma$. The medium then kicks the body with a random force of two-sided spectrum $S_F = 2\beta k_BT$. For a ball of radius $R_{\rm b}$ it is Stokes''s $6\pi\eta R_{\rm b}$ in a dense gas and Epstein''s law, in proportion to the pressure, in a thin one. (Not a velocity over $c$.)'
+    chapter: '10.4'
+    anchor: the-gas-that-slows-a-test-mass-also-kicks-it
+  - key: mean-free-path
+    title: Mean free path
+    tex: '\ell'
+    role: none
+    kind: A length; in metres
+    meaning: 'The mean distance a molecule of a gas travels between collisions, $\ell = k_BT/\sqrt2\pi d_{\rm m}^2p$ with $d_{\rm m}$ the diameter of a molecule: 66 nm in air at one atmosphere, 6.7 m at $10^{-3}$ Pa. When it is much smaller than a body the gas flows round it as a fluid; when much larger, each molecule strikes on its own. (Not a degree $\ell$.)'
+    chapter: '10.4'
+    anchor: the-gas-that-slows-a-test-mass-also-kicks-it
+  - key: plasma-frequency
+    title: Plasma frequency
+    tex: '\omega_p'
+    role: none
+    kind: An angular frequency; in s⁻¹
+    meaning: 'The angular frequency at which the electrons of a plasma, displaced together, swing against the ions, $\omega_p = \sqrt{n_ee^2/\varepsilon_0m_e}$: $\omega_p/2\pi$ is 20 kHz in the solar wind and 2.8 kHz in the warm plasma between the stars. Langmuir waves lie between $\omega_p$ and $2\omega_p$.'
+    chapter: '10.4'
+    anchor: plasma-waves-add-almost-nothing-to-the-glow
+  - key: debye-length
+    title: Debye length
+    tex: '\lambda_D'
+    role: none
+    kind: A length; in metres
+    meaning: 'The distance $\sqrt{\varepsilon_0k_BT/n_ee^2}$ that an electron of a plasma travels at its thermal speed in $1/\omega_p$. A plasma wave of wavenumber $k$ is damped within a few swings once $k\lambda_D$ exceeds about one. (Not a wavelength.)'
+    chapter: '10.4'
+    anchor: plasma-waves-add-almost-nothing-to-the-glow

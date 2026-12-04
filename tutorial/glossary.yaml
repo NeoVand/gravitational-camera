@@ -5042,3 +5042,52 @@ terms:
     definition: 'The gravitational self-energy of the difference of two arrangements of mass, $E_G = (1/8\pi G)\int|\vect g_1 - \vect g_2|^2\,\mathrm dV$, proposed by Diósi and Penrose to set the time $\hbar/E_G$ in which gravity ends their superposition. For a ball and a shell of mass $M$ and radius $R$ it is $GM^2/10R$.'
     chapter: '13.8'
     anchor: gravity-cannot-decohere-a-ball-and-a-shell
+  - term: "Campbell's theorem"
+    definition: 'The variance of a sum over points scattered independently at random, with density $n$, each adding $f$, is $n\int f^2\,\mathrm dV$. It gives the jitter of the tide that the molecules of an ideal gas make at a pixel.'
+    chapter: '10.4'
+    anchor: a-gas-pulls-on-a-pixel-and-the-gas-nearest-the-pixel-sets-the-jitter
+  - term: thermal diffusivity
+    definition: 'The rate $D_T$, in m² s⁻¹, at which heat spreads in a material: a difference of temperature across a distance $a$ fades in about $a^2/D_T$. For air it is $2.2\times10^{-5}$ m² s⁻¹, so 4.5 s across a centimetre.'
+    chapter: '10.4'
+    anchor: most-of-the-jitter-is-sound-and-the-rest-is-slow-changes-of-temperature
+  - term: Landau–Placzek ratio
+    definition: 'The ratio $\gamma - 1$ of the slow part of a gas''s density fluctuations, from changes of temperature, to the part carried by sound, with $\gamma$ the ratio of the heat capacities. The slow part holds the fraction $(\gamma - 1)/\gamma$ of their variance and sound $1/\gamma$: 29 and 71 per cent for air.'
+    chapter: '10.4'
+    anchor: most-of-the-jitter-is-sound-and-the-rest-is-slow-changes-of-temperature
+  - term: mean free path
+    definition: 'The mean distance a molecule of a gas travels between collisions: 66 nm in air at one atmosphere, 6.7 m at $10^{-3}$ Pa.'
+    chapter: '10.4'
+    anchor: the-gas-that-slows-a-test-mass-also-kicks-it
+  - term: "Epstein's law"
+    definition: 'The drag on a sphere in a gas whose mean free path is much longer than the sphere: each molecule strikes on its own, so the drag grows in proportion to the pressure, $\beta = (4\pi/3)R^2p\sqrt{8m_0/\pi k_BT}\,(1 + \pi/8)$ for molecules that leave the surface in random directions at the gas''s temperature, from a sphere that conducts heat (Epstein, 1924).'
+    chapter: '10.4'
+    anchor: the-gas-that-slows-a-test-mass-also-kicks-it
+  - term: ion
+    definition: 'An atom that has lost one or more electrons, or gained some, and so carries an electric charge. A plasma is a gas of free electrons and ions.'
+    role: matter
+    chapter: '10.4'
+    anchor: ''
+  - term: cross-section
+    definition: 'The effective area that a target presents for a given outcome of a collision: the rate of that outcome is the cross-section times the number of particles crossing each square metre each second. Rutherford''s cross-section gives how often an ion turns an electron through each angle.'
+    chapter: '10.4'
+    anchor: a-plasma-glows-by-its-collisions
+  - term: gravitational bremsstrahlung
+    definition: 'The gravitational waves that charged particles send out when they turn one another in collisions. A plasma glows this way in proportion to the square of its density; the Sun''s core sends about $10^8$ W.'
+    chapter: '10.4'
+    anchor: a-plasma-glows-by-its-collisions
+  - term: Coulomb logarithm
+    definition: 'The logarithm that counts an electron''s turns by an ion over the whole range of distances, from sharp turns to slight ones. In the glow of collisions it is the factor $g$, which Born''s quantum treatment gives for gravitons as $\tfrac53x + \tfrac12(1 + x^2)\ln[(1 + x)/(1 - x)]$, with $x = \sqrt{1 - \hbar\omega/E}$; its mean over the frequencies a collision can emit is $25/9$.'
+    chapter: '10.4'
+    anchor: a-plasma-glows-by-its-collisions
+  - term: plasma frequency
+    definition: 'The angular frequency $\omega_p = \sqrt{n_ee^2/\varepsilon_0m_e}$ at which the electrons of a plasma, displaced together, swing against the ions: 20 kHz (divided by $2\pi$) in the solar wind.'
+    chapter: '10.4'
+    anchor: plasma-waves-add-almost-nothing-to-the-glow
+  - term: Langmuir waves
+    definition: 'The waves of a plasma in which the electrons swing against the ions, at angular frequencies between $\omega_p$ and $2\omega_p$. In the plasmas of space their gravitational glow is at most $3\times10^{-11}$ of the glow of collisions.'
+    chapter: '10.4'
+    anchor: plasma-waves-add-almost-nothing-to-the-glow
+  - term: Debye length
+    definition: 'The distance $\lambda_D = \sqrt{\varepsilon_0k_BT/n_ee^2}$ that an electron of a plasma travels at its thermal speed in $1/\omega_p$, beyond which the charges screen one another. A plasma wave of wavenumber $k$ is damped within a few swings once $k\lambda_D$ exceeds about one.'
+    chapter: '10.4'
+    anchor: plasma-waves-add-almost-nothing-to-the-glow
