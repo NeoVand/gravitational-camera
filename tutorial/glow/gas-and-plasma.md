@@ -23,8 +23,8 @@ the stars. A plasma also glows, because its colliding particles send out gravita
 around a pixel set a floor on the tides it can read, and could the glow of the plasma between the stars drown out a
 star?
 
-The paper assumes that a pixel can read any tide, so such a floor would be a limit that it does not name. The results
-here are the tutorial's own estimates.[^own]
+So far the camera's pixels have been assumed to read any tide, so such a floor would be a new limit. The estimates
+here are new.[^own]
 
 ::: plain
 Air is made of molecules scattered at random. At each moment a little more air lies on one side of a pixel than on
@@ -311,8 +311,8 @@ ions more often and reach higher frequencies.
 $4.2\times10^{-17}\unit{W\,m^{-3}}$ with the electrons' own collisions, as 10.3 finds. 10.3 showed that the whole Sun
 glows as if this central value filled a sphere of 0.12 solar radii, $2.2\times10^{24}\unit{m^3}$, which gives
 $9\times10^7$ W. Eddington's model of the Sun, with $X = 0.7$ throughout, gives $8.0\times10^7$ W.[^eddington] Steane
-found $76 \pm 20$ MW [@Steane2024], García-Cely and Ringwald found $1.3\times10^8$ W [@GarciaCelyRingwald2025], and the
-paper uses $10^8$ W.
+found $76 \pm 20$ MW [@Steane2024] and García-Cely and Ringwald $1.3\times10^8$ W [@GarciaCelyRingwald2025]; we take
+$10^8$ W.
 
 **The plasmas of space**, in pure hydrogen with the electrons' own collisions included, glow:[^classical]
 
@@ -365,7 +365,7 @@ weight is its pressure $\matter n\kB T$ against the energy $\tfrac32\matter n\kB
 a crystal, with $2\matter n\kB T$ against $3\matter n\kB T$. The waves glow singly near $\omega_p$, or in pairs
 running in opposite directions between $2\omega_p$ and $4\omega_p$, so their glow lies below $4\omega_p$. A weight
 $\Delta\matter\mu$ placed at one angular frequency $\omega_0$ glows $8G\hbar\Delta\matter\mu\,\omega_0^3\bar n/c^5$,
-by the integral behind the paper's equation [](/paper/#eq:glow-bound), the bound on every glow. Here
+by the integral behind the bound on every glow (section 10.3). Here
 $\bar n = 1/(e^{\hbar\omega_0/\kB T} - 1)$ is the mean number of quanta in a wave of that frequency. At kilohertz
 $\bar n \approx \kB T/\hbar\omega_0$, so the glow of a fixed weight grows as $\omega_0^2$, and placing all of
 $\mathcal U_{\rm L}$ at $4\omega_p$ bounds the waves' glow:
@@ -453,8 +453,7 @@ $2/\sqrt3$ of the box.
 
 ### The camera
 
-The paper's [*What the premise asks*](/paper/#par:what-the-premise-asks) takes the gradiometer's
-$0.02\unit{E\,Hz^{-1/2}}$ as 0.02 E for one second. Check that this reads the person at a signal-to-noise ratio of
+Read the gradiometer's $0.02\unit{E\,Hz^{-1/2}}$ as 0.02 E for one second. Check that this reads the person at a signal-to-noise ratio of
 about 500, and find the ratio that two otherwise perfect 1 g spheres of gold 1 cm apart would reach in air at one
 atmosphere and at $10^{-6}$ Pa.
 

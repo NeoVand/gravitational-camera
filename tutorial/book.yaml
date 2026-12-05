@@ -176,6 +176,7 @@ parts:
         sections:
           - { id: 'R10', words: 4444, target: 2400 }
           - { id: 'R10b', words: 4541, target: 2500 }
+          - { id: '10.4', words: 4798, target: 4798 }
       - title: "Black holes"
         sections:
           - { id: '11.1', words: 5469, target: 4100 }
