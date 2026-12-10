@@ -8,6 +8,9 @@ with the outputs they printed:
 
 Both draw on the paper in `paper/` and on the reference implementation in `reference/`.
 
+The null-front Letter has since grown into a full paper of the same title. It rests on the same programs, and
+one of them, marked below, was added for it.
+
 ## Running them
 
 Install the reference implementation and its dependencies from the root of the repository, then run any
@@ -37,6 +40,7 @@ probabilities that the slower programs save, so that the tables can be printed a
 | The unweighted integral of the cross-section | `f3_unweighted_sum.py` |
 | Table II, the Schwarzschild hole | `r22_hole_refined.py` (with `r21_transmission_refined.py`) |
 | Table III, absorbing and reflecting surfaces, and the sphere of fixed impedance in flat space | `f1_absorbing_surface.py`, `f1b_reflecting_surface.py`, `f1c_flat_impedance.py`; second computations in `r25_eco_compactness.py`, `r27_flat_impedance_and_eikonal.py`; the sign convention of the reflecting surface in `f1d_surface_convention.py` |
+| The reflecting surfaces carried to k = 6 (full paper only, Table 7) | `f1e_reflecting_high_k.py` |
 | The absorber of ray optics, Eq. (C1) | `f4_ray_absorber.py` |
 | Table IV, the Kerr hole struck along its axis | `f2_kerr_axis_front.py`, `f2_report.py` |
 | The fast passer, Eqs. (15) to (21) and Fig. 2 | `r23_crossover_refined.py` |
