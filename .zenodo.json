@@ -1,7 +1,7 @@
 {
   "title": "Gravitational Camera: A Thought Experiment (paper, reference implementation and site)",
   "upload_type": "software",
-  "description": "<p>The source of the paper \"Gravitational Camera: A Thought Experiment\", the Python reference implementation that produces and tests every number in it (<code>reference/gravcam</code>; the paper's Appendix B lists the module and the test for each result), the code that draws its figures, and the interactive site. The folder <code>letters</code> holds the programs behind two Letters drawn from the paper, on the absorption of impulsive gravitational fronts and on Newton's shell theorem at second order, with the outputs of the runs used.</p><p>The site also carries a tutorial and a book; their text is not part of this archive, so the site's tutorial pages do not build from it, while the paper, its figures and the reference implementation do.</p><p>The code is under the MIT licence. The paper's text and figures are the author's, with all rights reserved while the paper is under review.</p>",
+  "description": "<p>The source of the paper \"Gravitational Camera: A Thought Experiment\" (arXiv:2612.01537), the Python reference implementation that produces and tests every number in it (<code>reference/gravcam</code>; the paper's Appendix B lists the module and the test for each result), the code that draws its figures, and the interactive site. The folder <code>letters</code> holds the programs behind two Letters drawn from the paper, on the absorption of impulsive gravitational fronts and on Newton's shell theorem at second order, with the outputs of the runs used. The first has since become a full paper of the same title, arXiv:2612.16383, which rests on the same programs.</p><p>The site also carries a tutorial and a book; their text is not part of this archive, so the site's tutorial pages do not build from it, while the paper, its figures and the reference implementation do.</p><p>The code is under the MIT licence. The paper's text and figures are the author's, with all rights reserved while the paper is under review.</p>",
   "creators": [
     {
       "name": "Mohsenvand, Mostafa",
@@ -22,6 +22,16 @@
       "identifier": "https://github.com/NeoVand/gravitational-camera",
       "relation": "isSupplementTo",
       "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2612.01537",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.16383",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
     }
   ]
 }
