@@ -1,0 +1,33 @@
+==============================================================================
+A. Per wave vector
+  spacelike p (p.p = +1.63): rank of the readings = 5 of 10
+    largest reading of p v + v p and of eta: 1.2e-15;  these five are independent: rank 5
+  conserved T: 6 components at this p, rank of the readings = 5
+    the one hidden direction against p p - p^2 eta: cosine 1.000000000000;  its trace -4.890 (= -3 p.p)
+  timelike p (p.p = -1.31): induced metric on its complement has eigenvalues [0.633 1.    1.   ]: no null ray, nothing read
+  null p: induced metric eigenvalues [-0.  1.  1.]: the only null ray is p itself, one number read
+
+==============================================================================
+B. Static body, wave vector along z: readings T00 + 2 n_a T0a + n_a n_b Tab over unit n in the x-y plane
+  rank 5 of 6;  hidden direction (T00, T01, T02, T11, T12, T22) = [ 1. -0.  0. -1. -0. -1.]
+  so the readings are T00 + (T11+T22)/2, T01, T02, T11 - T22, T12
+
+==============================================================================
+C. An explicit hidden change: dT = (d d - eta Box) Omega, Omega = (1 - r^2)^4 (1 + 0.3 x + 0.2 y z - 0.25 z^2)
+  conservation, largest coefficient of d_j dT_ij: 5.7e-14   (dT00 = Lap Omega, dT_ij = d_i d_j Omega - delta_ij Lap Omega)
+  null energy of dT along 300 random rays: largest |value| = 1.3e-14;  of its density alone: up to 14.918
+  first moment along the ray: largest |value| = 7.2e-15;  second moment minus 2 int Omega ds: 1.1e-14  (so only the second moment, which is no conserved charge, would show it)
+  exterior field: harmonic moments of dT00 up to 8.3e-14, of dT00 + dT_kk up to 8.3e-14 (both potentials stay inside)
+  what changed: the trace -dT00 + dT_kk = -3 Lap Omega, e.g. at the origin +73.500; and e = dT00 + dT_kk/2 = 0 identically: 2.8e-14
+
+==============================================================================
+D. A round body in equilibrium: p_r = 0.3 (1 - r^2)^3 (1 + r^2), p_t = p_r + (r/2) p_r'
+  equilibrium, largest coefficient of d_j T_ij: 7.1e-15
+  along 300 random rays, int (T_ss - p_r/2 - p_t) ds: largest |value| = 1.9e-16   (Letter B, Eq. (e))
+  T_ij - (d_i d_j - delta_ij Lap) Omega with Omega = (1/2) int_r^1 r' p_r dr': largest coefficient 3.6e-15;  Omega(1) = 0.0e+00
+
+==============================================================================
+E. Two dimensions, ds^2 = -f dt^2 + dr^2/f, trace = a R with R = -f''. Conservation gives f T^r_r = -(a/4) f'^2 + C.
+   No flux coming in at infinity and regularity on the future horizon give the flux K = a kappa^2 / 2.
+  f = 1 - 2/r: kappa = 0.2500;  T_uu/f^2 near the horizon: [0.002454 0.002483 0.002486];  T_vv at 1e6: -1.3e-20;  flux T_uu at 1e6: 4.144660e-04 = (pi/12) T^2 with T = kappa/2pi: 4.144660e-04
+  f = (1 - 2/r)(1 - 0.6/r): kappa = 0.1750;  T_uu/f^2 near the horizon: [0.000376 0.000357 0.000355];  T_vv at 1e6: -1.7e-20;  flux T_uu at 1e6: 2.030883e-04 = (pi/12) T^2 with T = kappa/2pi: 2.030883e-04

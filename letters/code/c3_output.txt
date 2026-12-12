@@ -1,0 +1,27 @@
+A. The hidden function of a round body
+  r = 0.2: Lap Omega + T_kk/2 = +0.0e+00;  U[T_kk] - 8 pi Omega = +4.4e-16  (8 pi Omega = 0.4931)
+  r = 0.5: Lap Omega + T_kk/2 = -2.8e-17;  U[T_kk] - 8 pi Omega = +4.2e-16  (8 pi Omega = 0.2087)
+  r = 0.8: Lap Omega + T_kk/2 = -8.3e-17;  U[T_kk] - 8 pi Omega = +8.7e-17  (8 pi Omega = 0.0136)
+  int T_kk d^3x = +4.4e-16 (virial);  Omega(1) = +0.0e+00
+
+B. Its volume integral and the D term
+  int Omega = 0.012051664126;  (1/6) int r^2 p_r = 0.012051664126;  -(1/4) int r^2 p = 0.012051664126
+
+C. Volume of space inside a sphere of given area (Rs = 1.5), minus the flat value
+  stress part of the metric at the sphere: quadrature 0.007141726889; multipole formula 0.007141726889
+  directly from the metric            13.3303747755
+  2 pi (M R^2 - int rho r^2)          13.3303747755
+  2 pi (M R^2 - int e r^2) - 12 pi int Omega   13.3303747755
+  the two parts of the last line: 13.784712 and -0.454337
+
+D. The D term against gravitons and against another body (signature - + + +)
+  on-shell graviton, plus: eps_mu_nu (Delta Delta - eta Delta^2)^mu^nu = +0.0e+00
+  on-shell graviton, cross: eps_mu_nu (Delta Delta - eta Delta^2)^mu^nu = +0.0e+00
+  conservation of the source: |q.T2| = 4.4e-16
+  T1.T2 - (1/2) T1 T2 = 1.935202751791;  (1/4) q^2 D T2 = 1.935202751791  (no pole in q^2)
+
+E. Numbers
+  Omega_0 = c^4/8 pi G = 4.8155e+42 N;  l_P^2 = 2.6123e-70 m^2;  proton hbar/mc = 2.1031e-16 m
+  D = -1.0: 3 pi D l_P^2 hbar/mc = -5.178e-85 m^3 = -1.23e+20 Planck volumes;  -(3/2) D (hbar/mc)^2 = 0.0663 fm^2
+  D = -3.87: 3 pi D l_P^2 hbar/mc = -2.004e-84 m^3 = -4.75e+20 Planck volumes;  -(3/2) D (hbar/mc)^2 = 0.2568 fm^2
+  uniform ball: Omega_c = (3/64 pi) G M^2/R^2, Omega_c/Omega_0 = (3/8)(GM/Rc^2)^2; Earth 8.75e+23 N, ratio 1.8e-19;  C = 0.2: 0.015

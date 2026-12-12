@@ -58,3 +58,21 @@ probabilities that the slower programs save, so that the tables can be printed a
 | Appendix A, the algebra of boundary charges | `l3_algebra.py`, `r1_dirac_closure.py`; the brackets on a relativistic particle in `a1_letter_a_checks.py` |
 | Appendix C and Table I, stability | `stability/core.py`, `stability/counts.py`, `stability/exact.py` (output `stability/counts.out`), with `pivots.py`, `delta.py`, `rates.py` |
 | Figures | `make_letter_a_fig1.py`, `make_letter_a_figures.py` |
+
+## The paper on null energies and the stress tensor
+
+**"How much of a stress tensor its null energies determine"** asks what the energies absorbed from impulsive
+fronts, taken over all fronts, fix of a conserved stress tensor. These programs are the numerical checks of its
+Appendix C. Each prints what it tests; the outputs are beside them (`c1_output.txt` to `c5_output.txt`). They
+were written while the work was a Letter, and some of their comments still use its words: "read" for
+"determine", "hidden" for "undetermined", "Letter B" for the paper on the absorption of fronts.
+
+| Result in the paper | Program |
+|---|---|
+| The rank of the data at a wave vector, with and without conservation; two bodies that differ by an improvement term on 300 random rays | `c1_light_ray_kernel.py` |
+| The improvement term on the Schwarzschild and Kerr backgrounds: conservation, the Killing current, rays that escape and rays that enter, the flux through the horizon | `c2_horizon.py` |
+| A static spherical body: the two potentials, the volume inside a sphere of given area, the form factor D | `c3_static_body_volume.py` |
+| The stressed shell, the black hole in its cavity, the mass formula, a shell of scalar charge | `c4_cavity_horizon.py` |
+| The moments of the null energy from the shocks of massless particles; the finite conformal rescaling | `c5_shock_moments_exact_rescaling.py` |
+| Figures | `make_paper_c_fig2.py` (figure 2), `make_paper_c_figures.py` (figures 1 and 3) |
+

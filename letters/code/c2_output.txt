@@ -1,0 +1,51 @@
+A. Local identities for a generic Om(v, r, th, ph) on Schwarzschild (M = 1)
+  r = 3.1: Christoffels 1.97e-31;  max|I| 1.91;  |div I| 4.93e-32;  |I.xi - div B| 4.93e-32  (|I.xi| 0.153)
+  r = 2.0: Christoffels 4.93e-32;  max|I| 0.852;  |div I| 3.08e-32;  |I.xi - div B| 1.23e-32  (|I.xi| 0.114)
+  r = 7.5: Christoffels 0.0;  max|I| 2.58;  |div I| 8.28e-33;  |I.xi - div B| 1.54e-33  (|I.xi| 0.0553)
+  r = 2.4: Christoffels 4.93e-32;  max|I| 2.31;  |div I| 2.47e-32;  |I.xi - div B| 4.93e-32  (|I.xi| 0.31)
+
+B. Null rays that escape (critical impact parameter 5.196): Om = A(v) exp(-(r-6)^2/2) C(ph)
+  b = 5.3, v0 = 0.0: r_min 3.403; int I_kk +6.29e-15; first moment -5.08e-13; int |I_kk| 4.811; first moment of |I_kk| about 208.3
+  b = 5.3, v0 = 7.0: r_min 3.404; int I_kk -3.56e-14; first moment -1.38e-12; int |I_kk| 5.724; first moment of |I_kk| about 247.9
+  b = 6.0, v0 = 0.0: r_min 4.453; int I_kk +4.84e-14; first moment +2.04e-12; int |I_kk| 2.608; first moment of |I_kk| about 108.8
+  b = 6.0, v0 = 7.0: r_min 4.453; int I_kk +4.49e-14; first moment +1.78e-12; int |I_kk| 2.994; first moment of |I_kk| about 124.9
+  b = 8.0, v0 = 0.0: r_min 6.701; int I_kk -2.33e-14; first moment -9.35e-13; int |I_kk| 1.117; first moment of |I_kk| about 45.5
+  b = 8.0, v0 = 7.0: r_min 6.701; int I_kk -1.23e-14; first moment -4.23e-13; int |I_kk| 0.863; first moment of |I_kk| about 35.2
+
+C. Null rays that enter: Om = A(v) exp(-(r-3)^2/4.5) C(ph), which is 0.80 A C on the horizon
+  b = 0.0: ends at r = 2.000000; int I_kk -0.5493425729; k.grad Om there -0.5493425729; difference -3.6e-15
+  b = 3.0: ends at r = 2.000000; int I_kk -0.7365581849; k.grad Om there -0.7365581849; difference +1.5e-13
+  b = 5.0: ends at r = 2.000000; int I_kk -0.0584765511; k.grad Om there -0.0584765511; difference -1.2e-12
+
+D. The horizon (r = 2M, kappa = 1/4)
+  I(xi, xi) from the tensor -0.0564485634220491;  Om_vv - kappa Om_v -0.0564485634220491;  difference 0.0
+  switch-on, generator at (1.1, 0.7): int I(xi,xi) dv = -0.254715655617;  -kappa * Om = -0.254715655619;  difference 1.34e-12
+  switch-on, generator at (2.0, 4.0): int I(xi,xi) dv = -0.151396352934;  -kappa * Om = -0.151396352935;  difference 7.96e-13
+  energy into the hole over the whole horizon: -10.0623629698;  -kappa * (horizon integral of Om) = -10.0623629698
+  Killing energy of the static Om outside the hole: 10.0623629698;  +kappa * (horizon integral) = 10.0623629698;  sum with the energy into the hole: 5.28e-11
+  static Om: radial energy flux I_vv + f I_rv = 0.0  (|I_vv| 0.109)
+
+E. Einstein tensor of e^{2 sigma} g against  -2 Hess sigma + 2 g Box sigma + 2 d sigma d sigma + g (d sigma)^2
+  r = 3.3: |Ricci of Schwarzschild| 4.24e-22;  max|G~| 0.194;  |G~ - identity| 2.65e-22;  nonlinear part 0.0548
+  r = 2.0: |Ricci of Schwarzschild| 1.69e-21;  max|G~| 0.258;  |G~ - identity| 1.69e-21;  nonlinear part 0.025
+
+F. Om = a (v - r - 2M ln(r/2M)) = a (t + 2M ln f): harmonic, regular on the future horizon
+  r = 2.0: Box Om 0.0; L / 4 pi a M = 1.0; T_uu / (a M f^2 / 2 r^2) = O(f^2); T_vv / (-(a M / 2 r^2)(1 + 4M/r - 4M^2/r^2)) = 1.0
+  r = 2.5: Box Om -3.85e-34; L / 4 pi a M = 1.0; T_uu / (a M f^2 / 2 r^2) = 1.0; T_vv / (-(a M / 2 r^2)(1 + 4M/r - 4M^2/r^2)) = 1.0
+  r = 4.0: Box Om -4.81e-34; L / 4 pi a M = 1.0; T_uu / (a M f^2 / 2 r^2) = 1.0; T_vv / (-(a M / 2 r^2)(1 + 4M/r - 4M^2/r^2)) = 1.0
+  r = 10.0: Box Om 4.81e-35; L / 4 pi a M = 1.0; T_uu / (a M f^2 / 2 r^2) = 1.0; T_vv / (-(a M / 2 r^2)(1 + 4M/r - 4M^2/r^2)) = 1.0
+  r = 100.0: Box Om -2.51e-35; L / 4 pi a M = 1.0; T_uu / (a M f^2 / 2 r^2) = 1.0; T_vv / (-(a M / 2 r^2)(1 + 4M/r - 4M^2/r^2)) = 1.0
+  on the horizon: I_vv = -0.0025 (-kappa a = -0.0025); |div I| 0.0; every component finite: True
+  r = 3.0: d/dv of the Misner-Sharp mass of (1 - 8 pi Om) g, over (-4 pi a M): 0.999999905615
+  r = 30.0: d/dv of the Misner-Sharp mass of (1 - 8 pi Om) g, over (-4 pi a M): 0.999999508446
+  static frame, Om = a t + W(r) with W = 2 a M ln f + 0.3 a r exp(-r/10):
+    r = 6.0: energy density - [f W'' + (f'/2 + 2f/r) W'] = 1.87e-34; flux - a f'/2f = 0.0; radial pressure + (f'/2 + 2f/r) W' = 0.0  (sizes -3.53e-5, 0.000417, -0.000581)
+    r = 30.0: energy density - [f W'' + (f'/2 + 2f/r) W'] = 7.37e-35; flux - a f'/2f = 0.0; radial pressure + (f'/2 + 2f/r) W' = -6.92e-35  (sizes -5.03e-6, 1.19e-5, 1.59e-5)
+
+G. Flat space: generator x = t = lambda of a Rindler horizon, Om = exp(-((x-0.3)^2 + (t-0.1)^2 + y^2 + z^2))
+  int_0^inf lambda Om'' d lambda = 0.90483741803596;  Om on the cut = 0.90483741803596;  difference -9.86e-32
+  int_0^inf Om'' d lambda = -0.723869934428768;  -Om' on the cut = -0.723869934428768
+
+H. Kerr, a = 0.6 M, ingoing coordinates (v, r, th, ph~); chi = d/dv + Omega_H d/dph~
+  r = 2.7: |Ricci| 1.27e-21;  max|I| 0.63;  |div I| 9.0e-22
+  horizon r+ = 1.8, kappa = 0.222222, Omega_H = 0.166667: g(chi, chi) = -3.18e-22;  I(chi, chi) = -0.0430040914836193;  chi chi Om - kappa chi Om = -0.0430040914836193;  difference 1.06e-22

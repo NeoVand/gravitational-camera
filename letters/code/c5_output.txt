@@ -1,0 +1,11 @@
+A. moments of the null energy from the shocks of massless particles
+   F(b) against the moment series, four positions: largest relative difference 5.6e-16
+   moments with m+n <= 3 recovered from F alone (360 positions): largest error 7.5e-06   (M_00 = 1.086467)
+B1. flat background: averaged null energy of e^{2 sigma} eta against -2 int ((e^-sigma)')^2
+   line 1: lhs = -0.253760958   rhs = -0.253760897   difference 6.1e-08
+   line 2: lhs = -0.257984170   rhs = -0.257984044   difference 1.3e-07
+   line 3: lhs = -0.353509854   rhs = -0.353509682   difference 1.7e-07
+B2. Schwarzschild background, sigma = 0.2 inside r = 10 M, zero outside r = 20 M, radial null ray
+   int G~(k~,k~) dlam~ = -0.0094018180184015   -2 int ((e^-sigma)')^2 dr = -0.0094018180184015   difference 1.21e-26
+B3. the same metric: area of the horizon / area without rescaling = 1.49182469764 = e^(2 sigma_H);  kappa = 0.25 (1/(4M) = 0.25)
+   Einstein tensor in the cavity (r = 5 M) and outside (r = 30 M): 8.08e-28, 0.0

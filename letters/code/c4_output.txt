@@ -1,0 +1,27 @@
+A. A stressed shell in flat space: a = 1, b = 2, P = 0.1 rho_0.
+   Omega in the cavity: 0.028125   (3/32) P (b^2 - a^2) = 0.028125
+   r = 0.3: Psi - Phi = 0.706858347058   8 pi Omega = 0.706858347058   Psi = -9.424778
+   r = 1.2: Psi - Phi = 0.699297919046   8 pi Omega = 0.699297919046   Psi = -9.4101495
+   r = 1.5: Psi - Phi = 0.380503047165   8 pi Omega = 0.380503047165   Psi = -9.0261193
+   r = 1.8: Psi - Phi = 0.0119079028842   8 pi Omega = 0.0119079028842   Psi = -7.9516327
+   r = 2.5: Psi - Phi = 0.0   8 pi Omega = 0.0   Psi = -5.7369823
+   energy conditions in the wall, minima over 399 points: rho - |p_r| = 6.168e-5, rho - |p_t| = 6.108e-5, rho + p_r + 2 p_t = 6.047e-5
+   von Laue: int (p_r + 2 p_t) r^2 dr = -6.39e-38
+   size: 8 pi Omega_cav / (2 |Psi(0)|) = 0.0375
+
+B. The same function on a Schwarzschild hole, M = 1, wall from r = 10 to 20, P = 1.
+   closed form against quadrature at r = 5, 13, 17: 0.0, 0.0, 4.73e-30
+   Omega in the cavity: 28.125
+   eps = 0.0001: largest |G - 8 pi eps I| / |8 pi eps I| at five radii in the wall: 0.1732
+   eps = 5.0e-5: largest |G - 8 pi eps I| / |8 pi eps I| at five radii in the wall: 0.08349
+   energy of I[Omega] over the exterior: 353.429173528852   4 pi M Omega_cav = 353.429173528852   kappa * area * Omega_cav = 353.429173528852
+   inside the wall, eps = 1e-6: mass parameter / M - 1 = -0.00035349165   -4 pi eps Omega_cav = -0.00035342917
+   area / (16 pi M^2) - 1 = -0.00070685835   -8 pi eps Omega_cav = -0.00070685835
+   surface gravity per unit time at infinity, times 4M, minus 1: 0.0
+
+C. A scalar with xi = 1/6 and a shell of scalar charge at r_0 = 6 M, phi_H = 1.
+   box phi outside the shell at r = 8, 20: 0.0, 0.0
+   scalar charge of the shell: q = 61.98496671;  M -> 0 form 4 pi r_0 phi_H = 75.39822369
+   energy of I[Omega]: beyond the shell -22.7560506729, on the shell 20.6616555705, sum -2.09439510239
+   4 pi M Omega_H = -2.09439510239
+   change of area at fixed mass: - Omega_H / Omega_0 = 8 pi xi phi_H^2 = 4.188790205 (in units where it is small for small phi_H)
