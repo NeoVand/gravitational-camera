@@ -1,0 +1,159 @@
+\section{Why the scalar waves have one cone}\label{app:gccone}
+
+We prove the converse used in Section~\ref{sec:wave-camera} for
+three coordinates and eight fields. The field values are held fixed.
+Suppose $L$ is $C^2$ on a connected open set of gradients containing
+zero. Require Eq.~\eqref{gccone:one} at every gradient, with
+$P_0(X)=-(X^\top\eta X)\mathbf 1_8$, and local invariance under
+the connected proper Lorentz group acting on the row index. We
+show that the only freedom beyond Eq.~\eqref{gccone:dbi} is an
+additive constant and a linear combination of three-row minors.
+
+\paragraph{The compatibility equations.}
+Write $Xu$ for $Xu^\top$, a rank-one gradient variation. For a
+symmetric $j$-linear form $T$ on matrices, let $\pi_j T$ record
+all values $T(Xu,Xv,Z_3,\ldots,Z_j)$. Thus $P=\pi_2 D^2 L$
+and $D^iP=\pi_{i+2}D^{i+2}L$. Regard $P$ as a matrix with
+six rows for the quadratic coefficients in $X$ and 36 columns
+for the symmetric field pairs. Denote its two-by-two minors by
+$\mathcal F(P)$. The common cone requires $\mathcal F(P)=0$.
+
+At $P=G\otimes M$, with the sign absorbed into the Lorentzian
+form $G$, the kernel of $D\mathcal F(P)$ consists of variations
+$\dot G\otimes M+G\otimes\dot M$. In bases where only the top
+left entry of $P$ is nonzero, the differentiated minors kill all
+entries off its first row and column. In particular, at a null
+$X$ any such variation is proportional to $M$.
+
+\paragraph{What the null directions imply.}
+Temporarily take $L$ smooth. We need an algebraic fact for $j=4,5$.
+Suppose that at every nonzero null $X$,
+\begin{equation}\label{gccone:nullapp}
+ T(Xu,Xv,Z_3,\ldots)=M(u,v)B_X(Z_3,\ldots).
+\end{equation}
+For each $w$, take a unit $u$ perpendicular to $w$ in $M$.
+Interchanging the second and third arguments in
+$T(Xu,Xu,Xw,\ldots)$ shows that $B_X(Xw,\ldots)=0$.
+Thus a triple with the same null direction vanishes for any
+field vectors. Differentiate the identity
+$T(Xu,Xu,Xu,\ldots)=0$ along the cone in a direction $Y$
+with $G(X,Y)=0$. We obtain $3M(u,u)B_X(Yu,\ldots)=0$.
+By symmetry and multilinearity,
+\begin{equation}
+ B_X(Y_3 w_3,\ldots,Y_j w_j)
+ = b_X(w_3,\ldots,w_j)\prod_{i=3}^j G(X,Y_i).
+\end{equation}
+Take every $Y_i$ equal to a second null direction $Y$ with
+$G(X,Y)\ne0$. At order five there are now three copies of $Y$,
+so $b_X=0$. At order four, exchanging the two pairs gives
+\begin{equation}
+ M(u,v)b_X(w,s)=M(w,s)b_Y(u,v).
+\end{equation}
+It follows that $b_X=\beta M$ with a common coefficient.
+Parallel null vectors can be compared through a third direction.
+
+If $b_X=0$ on the cone, then $\pi_j T=0$ everywhere. Indeed the
+quadratic in $X$ must have the form $G(X,X)H(u,v\,|\,Z_3,\ldots)$.
+Fix the arguments after the third and put $a(Y)=H(u,u\,|\,Yu,\ldots)$.
+Polarizing $G(X,X)a(X)$ in its three row slots and comparing the
+$(X,X,Y)$ term with $G(X,X)a(Y)$ gives
+$G(X,X)a(Y)=G(X,Y)a(X)$. For each non-null $Y$ take a non-null
+$X$ orthogonal to it. Thus $a=0$ by continuity. At fixed non-null
+$X$ polarize the three field slots in $T(Xu,Xu,Xu,\ldots)=0$.
+This gives $H(u,v\,|\,Xw,\ldots)=0$. Such $Xw$ span all the
+gradients.
+
+\paragraph{Matching the first derivatives at zero.}
+Lorentz invariance gives $DP(0)=0$. Indeed for fixed field vectors
+the cubic derivative of $L$ is an invariant trilinear form in the row
+vectors. Its value on $(X,X,Y)$ must vanish. For timelike $X$,
+rotations fixing $X$ leave only the component of $Y$ along $X$.
+The diagonal value at $(X,X,X)$ would be a constant times
+$(-X^\top\eta X)^{3/2}$ on the future cone. A cubic polynomial
+can equal this there only if the constant vanishes, as one sees
+by squaring. Polynomial continuation gives the assertion for all $X$.
+
+Two derivatives of $\mathcal F(P)=0$ now put $D^4L(0)$ under
+Eq.~\eqref{gccone:nullapp}. At zero use $G=-\eta$ and
+$M=\mathbf 1_8$. The quartic term of Eq.~\eqref{gccone:dbi}
+is $\gamma Q$ with
+\begin{equation}
+ S=p^\top\eta p,\qquad
+ Q=\tfrac18\big[2\,\mathrm{tr}(S^2)-(\mathrm{tr}\,S)^2\big].
+\end{equation}
+On null $X$, its fourth derivative before multiplication by $\gamma$
+is $2(u\cdot v)(w\cdot s)\eta(X,Y)\eta(X,Z)$ on
+$(Xu,Xv,Yw,Zs)$. Choosing $\gamma=\beta/2$ therefore matches
+$P,DP,D^2P$ at zero, by the order-four result.
+
+\paragraph{Why the match persists.}
+Differentiate $\mathcal F(P)=0$ three times. The terms other than
+$D\mathcal F(P)D^3P$ are sums of products of first and second
+derivatives of $P$. The linear map $J$ applying $D\mathcal F(P)$
+to the symbol slots on the fixed space $\mathrm{im}\,\pi_5$ is
+injective. A kernel element would satisfy Eq.~\eqref{gccone:nullapp}
+by tangency and would vanish by the order-five result. In fixed
+Euclidean bases $(J^\top J)^{-1}J^\top$ gives a smooth local left
+inverse. Hence $D^3P$ is a smooth function of the matched list.
+Along any smooth path this gives an ordinary differential equation
+for the list, with unique solution.
+
+In particular the symbols agree along a path from zero as long as
+$g=\eta+\gamma pp^\top$ is regular. On this part of the path each
+diagonal field entry $P_{ii}$, viewed as a three-by-three form,
+satisfies $gP_{ii}\propto\mathbf 1_3$. At a first singular point
+the product would be zero by continuity. Since $P_{ii}$ stays
+invertible by the assumed cone and definite kinetic term, this
+would require $g=0$, impossible since $pp^\top$ is positive
+semidefinite and $\eta$ indefinite. This proves agreement throughout.
+
+The difference of the two densities is affine on every rank-one line,
+in particular separately in each entry. Interpolating on an open box
+gives a polynomial. Overlapping boxes give the same polynomial.
+For a homogeneous term of degree $j\ge2$ its derivative tensor has
+$\pi_jT=0$. Polarizing in $X$ makes its row indices alternating,
+and symmetry of the paired slots makes its field indices alternating
+as well. These are precisely the minors, as in the theory of null
+Lagrangians~\cite{GCNumBall,GCNumOlver}. Lorentz invariance excludes
+the one- and two-row terms, since a covector and its dual two-form
+have no nonzero invariant. This proves the claim for smooth $L$.
+
+\paragraph{Why two continuous derivatives suffice.}
+The equation for the function of the 24 gradient entries is
+elliptic in the following sense. Write
+$\Phi(H)=\mathcal F(\pi_2 H)$ and freeze $J_*=D\Phi(D^2L(p_*))$.
+For every nonzero matrix covector $\xi$,
+$J_*(\xi\otimes\xi)\ne0$. Otherwise on every null $X$ the matrix
+$(\xi^\top X)(\xi^\top X)^\top$ would be proportional to the
+invertible $M$. Its rank is at most one, forcing $\xi^\top X=0$.
+The null vectors span the row space.
+
+For $1<q<\infty$ and compactly supported smooth $f$ it follows that
+\begin{equation}
+ \|D^2 f\|_{L^q}\le C_q\|J_*D^2 f\|_{L^q}.
+\end{equation}
+Indeed with $b(\xi)=J_*(\xi\otimes\xi)$, each second derivative
+is recovered by the multiplier $\xi_i\xi_j b(\xi)^\top/|b(\xi)|^2$,
+smooth away from zero and homogeneous of degree zero. Use the
+Mihlin theorem~\cite{GCNumRindler} and density. Absorption keeps
+the estimate with constant $2C_q$ for variable coefficients within
+$1/(2C_q)$ of $J_*$ in uniform operator norm.
+
+For a coordinate difference quotient $\delta_h L$ the coefficient is
+the average of $D\Phi$ along the segment between the two Hessians.
+Continuity puts it in this range on a small ball for small $h$.
+Apply the estimate to a cutoff times $\delta_h L$. The terms with
+derivatives on the cutoff are bounded by the local $C^2$ norm.
+The uniform bound gives $L\in W^{3,q}_{\rm loc}$ for every such $q$.
+
+Suppose $L\in W^{s,q}_{\rm loc}$ for all these $q$, with $s\ge3$.
+Differentiating the quadratic equation $s-2$ times gives
+$A(p)D^2 v=f$, where $A=D\Phi(D^2L)$ and $v$ is any derivative
+of order $s-2$ of $L$. The products in $f$ have factors of order
+at most $s-1$, so $f\in W^{1,q}_{\rm loc}$ by H\"older at $2q$.
+The difference equation has right side
+$\delta_h f-(\delta_h A)D^2v$ and coefficient $A(p+h)$.
+Both factors of the product are locally bounded in $L^{2q}$
+uniformly in $h$. Applying the cutoff estimate once more gives
+$L\in W^{s+1,q}_{\rm loc}$. Induction and Sobolev embedding justify
+the smooth argument above.

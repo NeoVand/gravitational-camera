@@ -59,8 +59,25 @@ describe('the production map', () => {
 		expect(readFileSync(GENERATED, 'utf8')).toBe(await paperLinksSource());
 	}, 180_000);
 
-	it('gives every section, paragraph, equation, figure and table one note, but the checks and the AI statement', () => {
+	it('gives each anchor in the tutorial’s scope one note', () => {
+		// The checks and the new research sections and appendices have no companion chapters yet.
+		const paperOnly = new Set([
+			'sec:front-camera',
+			'sec:null-camera',
+			'sec:work-camera',
+			'sec:camera-record',
+			'sec:camera-thermal',
+			'sec:wave-camera',
+			'sec:camera-limits',
+			'sec:camera-stability',
+			'app:checks',
+			'app:gcrecord',
+			'app:gcthermal',
+			'app:gccone',
+			'app:gcradial'
+		]);
 		const places = orderedAnchors()
+			.filter((a) => !paperOnly.has(a.section))
 			.map((a) => a.id)
 			.filter((id) => !SKIP.has(id));
 		expect(paperLinks.map((l) => l.anchor)).toEqual(places);

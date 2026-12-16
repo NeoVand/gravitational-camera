@@ -200,7 +200,7 @@ export interface EquationTile {
 }
 
 /**
- * The paper's numbered equations in order, each with its chapter. `equations` maps each label to the number it
+ * The tutorial's equations in order, each with its chapter. `equations` maps each label to the number it
  * prints (several labels may share one number); an equation's chapter is its first label's in the margin map.
  * Throws if an equation has no chapter, so that a new equation cannot go missing from the wall.
  */
@@ -211,12 +211,15 @@ export function equationWall(
 	const byAnchor = new Map(links.map((l) => [l.anchor, l]));
 	const byNumber = new Map<string, string[]>();
 	for (const [label, { number }] of equations) {
+		// The tutorial and derivations.yaml cover the eq: series. The later
+		// research sections also contain paper-only displays.
+		if (!label.startsWith('eq:')) continue;
 		const list = byNumber.get(number) ?? [];
 		list.push(label);
 		byNumber.set(number, list);
 	}
 	return [...byNumber]
-		.sort(([a], [b]) => Number(a) - Number(b))
+		.sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }))
 		.map(([number, labels]) => {
 			const link =
 				labels.map((l) => byAnchor.get(l)).find((l) => l?.label === 'Derivation') ??

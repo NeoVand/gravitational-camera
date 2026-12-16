@@ -1,0 +1,149 @@
+\section{What will the next pulse cost?}\label{sec:camera-record}
+
+\begin{quote}
+\textbf{In plain words.} We need a way to check the camera
+without knowing how large the black hole is. There is one. Give
+the camera two results, the least work for a short push and for
+a long one. Pick a duration in between. The camera can now write
+down a number which no push at that duration should beat.
+
+This is easy to check in one direction. Find just one way of
+moving the edge of the square with less work, to the same final
+position. If the first two results and the calibration are accurate,
+something about the assumed gravity, matter or wave is wrong.
+At a duration longer than both, the prediction changes sides.
+It tells us how little work a well chosen push can manage.
+\end{quote}
+
+In the last experiment we compared the largest possible horizon
+with the one used to make the example. An observer would rarely
+have the answer to compare with. Let us keep several trials out
+of the calculation and try to predict them.
+
+\paragraph{The third pulse.}
+Use just the two optimized measurements satisfying the strict
+conditions of Section~\ref{sec:work-camera}. Compute the corner
+$Z$ of Eq.~\eqref{gcwork:corner}. For a new half-duration $T$,
+invert $\tau_Z(x)=m^{1/3}T$ and put
+\begin{equation}\label{gcrecord:prediction}
+ W_Z(T)=\frac{3m\mathcal C}{-2\log(1-x)} .
+\end{equation}
+The predictions are
+\begin{equation}\label{gcrecord:sides}
+\begin{aligned}
+ W[q]\ge W_*(T)&\ge W_Z(T) && (T_1<T<T_2),\\
+ W_*(T)&\le W_Z(T) && (T<T_1\text{ or }T>T_2).
+\end{aligned}
+\end{equation}
+The opposite signs have a simple origin. For a smooth competitor
+$Y$, the difference $Y-Z$ is nonnegative to the bend. From there
+on it is convex. It has to take both signs in each of the two
+intervals to fit the two times. Its negative region is therefore
+one interval containing $x_1$. The derivative of $\tau_Y-\tau_Z$
+has the opposite sign. The difference itself starts at zero,
+is nonpositive up to $x_1$, positive between the two observations,
+and negative after $x_2$. To return to the work, invert the
+increasing time function and use that work decreases with $x$.
+This gives Eq.~\eqref{gcrecord:sides}.
+
+For the example in Fig.~\ref{fig:gcwork}, the two half-times are
+$0.72495$ and $1.52225$ with $m=1$. We set $T=1$. The lower limit on the cost of any allowed pulse is
+approximately $1.59895\mathcal C$. A parabolic rate proportional to $1-t^2$
+on $[-1,1]$ costs about $1.69143\mathcal C$ in a separate wave
+calculation. The actual minimum is $1.69087\mathcal C$. At $T=2$
+the predicted upper limit on the minimum is about $0.33607\mathcal C$,
+and the minimum is $0.31910\mathcal C$. A very short push padded
+with zeros can cost much more than this upper limit. These are
+synthetic tests. Use the unrounded limits to test an inequality.
+Appendix~\ref{app:checks} describes the numerical checks.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/work-record.pdf}
+\caption{A test without knowing the answer. (a) Fractional difference
+$W_*/W_Z-1$ in percent for the example of Fig.~\ref{fig:gcwork}.
+The dots on the axis are the two readings. Between them $W_Z$ is a
+lower bound on $W_*$, and outside them it is an upper bound. Only in the middle can an
+arbitrary trial falsify the prediction by costing too little.
+(b) Width of the allowed range of horizon area fractions for the
+successive readings specified below, on a logarithmic scale. With
+shear alone there is no positive lower limit. The second curve also
+uses the horizon curvature bound $Q=6.12$ in the neutral scalar model.
+The readings in both panels are synthetic.}\label{fig:gcrecord}
+\end{figure*}
+
+\paragraph{A longer record.}
+The same pattern continues. Write $x_0=0$ and let
+$x_1<\cdots<x_n$ be the work coordinates from $n$ optima.
+We first ask for data realizable by $Y''=x h(x)$ with $h$ smooth
+and positive on $[0,1]$, $Y(0)=0$ and $Y'(0)=1$. For such data
+there is one fit of the form
+\begin{equation}\label{gcrecord:spline}
+ Z_n(x)=(1+a)x+\sum_i b_i\max(0,x-d_i),
+\end{equation}
+with $b_i>0$ and $x_{\max(0,i-2)}<d_i<x_i$. At even $n$ use $a=0$
+and $i=1,3,\ldots,n-1$. At odd $n$ use $a>0$ and $i=2,4,\ldots,n-1$.
+The change of slope at zero then stands for a thin layer near the
+boundary. The fit has one free parameter per measurement. Put
+$Z_0=x$. The test for membership in this class is to require,
+at each new point,
+\begin{equation}\label{gcrecord:next}
+ \tau_{j-1}<\tau_j<\tau_{Z_{j-1}}(x_j),
+ \qquad \tau_0=0 .
+\end{equation}
+Fit again after each success. The sharp area ceiling is
+$Z_n(1)^{-2/3}$. The upper bound on minimum work after the
+last measurement changes sides each time we cross a measured
+duration going backwards. Every lower bound on the minimum
+applies to an arbitrary trial.
+
+To understand the count, $Y-Z_n$ has to change sign in each
+interval of integration. After every bend a strictly convex graph
+can cross a straight line at most twice. Before the first bend
+there can be at most one positive crossing for odd $n$ and none
+for even $n$. All the crossings are needed. The last one is
+upwards. The ceiling and the predictions also apply as weak
+inequalities to merely convex competitors matching those data.
+The existence and uniqueness proof, and a construction matching
+all the readings exactly as the limit is approached, are given in
+Appendix~\ref{app:gcrecord}. Related alternating bounds occur for higher
+convex interpolation and for moments of log-concave functions
+\cite{GCPinkus,GCENT}. Here it is the integrals of an inverse
+power over successive intervals that have to agree.
+
+\paragraph{What supplies the other side?}
+Add readings at $x=0.95,0.97,0.98,0.988$ to the original two.
+The upper limit falls from $0.77557$ to $0.67603$, close to the
+simulated $0.67580$. The observer still has no guarantee that this
+is close. A layer beyond the last point can reduce the area by
+any factor.
+
+To see exactly what would suffice, supply an additional upper
+bound $Q$ on the negative of the Ricci scalar at the horizon
+divided by twelve. We restrict here to the regular neutral
+scalar models of Section~\ref{sec:work-camera}, allowing the
+potential to vary and keeping a strict record of $n\ge1$ readings.
+In AdS units the trace of Einstein's equation
+at the horizon gives
+\begin{equation}\label{gcrecord:trace}
+ -\mathrm{Scal}_h/12=-V_h/6=H Y'(1),\qquad H=Y(1).
+\end{equation}
+Try $H>Z_n(1)$ and use the fit for $n+1$ measurements, with the
+last time replaced by the value $Z_{n+1}(1)=H$ at $x_{n+1}=1$.
+No integral to infinite time is required.
+Write $M(H)$ for its final slope. The last crossing now ends at
+the endpoint, forcing the actual slope to exceed $M(H)$. The
+function $HM(H)$ increases from $Z_n(1)Z_n'(1)$ to infinity.
+An admissible $Q$ must exceed the starting value. Solve
+$H_+M(H_+)=Q$. The sharp interval is
+\begin{equation}\label{gcrecord:interval}
+ H_+^{-2/3}<\mathcal R<Z_n(1)^{-2/3}.
+\end{equation}
+The same interval results if the curvature is given exactly at
+$Q$. A narrow layer near the horizon can add a prescribed slope
+at arbitrarily small cost in height (Appendix~\ref{app:gcrecord}). For example,
+supplying $Q=6.12$ in the simulation gives endpoints $0.67566$
+and $0.67603$ after six readings, rounded for display. This
+extra information was put in by hand. In
+Section~\ref{sec:camera-limits} we ask when a bound can instead
+come from the assumed law of matter.

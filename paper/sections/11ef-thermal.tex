@@ -1,0 +1,332 @@
+\section{A test in imaginary time}\label{sec:camera-thermal}
+
+\begin{quote}
+\textbf{In plain words.} Suppose someone gives us a quantum system
+and claims that a black hole would give the same answers to our
+experiments. Where should we look for a discrepancy? A gas of free
+particles can come surprisingly close on one test. If we use its
+entropy to infer a horizon area, we get a value within two parts in
+ten thousand of the largest area allowed at that mass. To tell the
+two systems apart we can listen to fluctuations of the shear in the
+gas. Three numbers suffice. We can leave out the number that is
+hardest to interpret. In one class of geometries we can even
+set aside the entropy. We plot three dots and ask which side of
+a straight line the middle one lies on.
+\end{quote}
+
+A calculation of a quantum system in thermal equilibrium often
+returns correlations in imaginary time. This time is periodic,
+with period $1/\Theta$ at temperature $\Theta$. We can use the
+numbers on the periodic circle directly. The camera need never
+reconstruct a real-time movie from them.
+
+\paragraph{Which three numbers?}
+At zero spatial momentum let $G_j$ be the cosine coefficients of
+the connected shear correlation, with the normalization
+\begin{equation}\label{gcthermal:G}
+\begin{aligned}
+ G_j&=\int_0^{1/\Theta}\dd t_E\cos(j\kappa t_E)\int\dd^2{\bf x}\\
+    &\qquad{}\times\langle T_{XY}(t_E,{\bf x})T_{XY}(0,{\bf0})\rangle_c ,
+ \qquad\kappa=2\pi\Theta .
+\end{aligned}
+\end{equation}
+Here $Y$ in the subscript denotes the second boundary coordinate.
+For the gravity comparison take thermal equilibrium with
+$\kappa=e^{-\chi_h}F_R(R_h)/2$ and use the shear action of
+Eq.~\eqref{gcwork:action}. With
+positive integers $i<j$ put $\ell=i\kappa$, $k=j\kappa$ and form
+\begin{equation}\label{gcthermal:obs}
+ \mathcal E_{ij}=\frac{1}{\mathcal C}
+ \left(\frac{G_0-G_i}{\ell^2}-\frac{G_0-G_j}{k^2}\right).
+\end{equation}
+We combine the terms under a common regulator. A constant and a
+term proportional to frequency squared drop out. These account
+for local contact terms in the example below. Higher local powers
+would need to be specified. For $i=1,j=2$ the weight multiplying
+the correlation in $3G_0-4G_1+G_2$ is $8\sin^4(\pi\Theta t_E)$.
+It vanishes to fourth order at coincidence.
+
+\paragraph{A comparison without a movie.}
+Use the integrated depth $I$ of Eq.~\eqref{gcwork:depth} as the
+radial coordinate. Set $A=u^{-4}$. A mode of positive Euclidean
+frequency $v$ has profile
+\begin{equation}\label{gcthermal:string}
+ h_{v,II}=v^2 A h_v,\qquad h_v(0)=1,\quad h_v(\infty)=0.
+\end{equation}
+The regular static solution is constant. Write $D_v=-h_{v,I}$.
+Varying the on-shell Euclidean action gives the nonlocal part
+$-\mathcal C D_v$ of the correlation at a boundary cutoff. Thus
+the model predicts
+\begin{equation}\label{gcthermal:flux}
+ \mathcal E_A(\ell,k)=\lim_{I\to0}
+ \left(\frac{D_\ell}{\ell^2}-\frac{D_k}{k^2}\right)
+\end{equation}
+for Eq.~\eqref{gcthermal:obs}. A separate static variance can
+increase $G_0$ through transitions between equal energies. Then
+the lower bound below still applies to the observation. The upper
+one requires removing this variance first.
+
+Write $\mathcal E_{\rm S}$ for the calculation on the planar
+Schwarzschild metric with the same $m$. Evaluate it at the
+indicated positive frequencies even if they are off its thermal
+grid. The area fraction $\mathcal R=R_h^2/m^{2/3}$ satisfies
+\begin{equation}\label{gcthermal:bounds}
+ \mathcal R^2\mathcal E_{\rm S}(\mathcal R\ell,\mathcal R k)
+ \le\mathcal E_A(\ell,k)\le\mathcal E_{\rm S}(\ell,k).
+\end{equation}
+Indeed, convexity in Eq.~\eqref{gcwork:convex} places $Y$ between
+$x$ and $xY(1)$. Consequently
+$\mathcal R^2 A_{\rm S}\le A\le A_{\rm S}$ with
+$A_{\rm S}=(m/x)^{4/3}$. For a second coefficient $B$ with
+solutions $g_v$, integrate the two Wronskians to get
+\begin{equation}\label{gcthermal:wronskian}
+ \mathcal E_A-\mathcal E_B=
+ \int_0^\infty(A-B)(h_\ell g_\ell-h_k g_k)\,\dd I .
+\end{equation}
+The subtracted integrand is $O(I^{-2/3})$ at zero.
+The second factor is positive by comparison of the decaying
+solutions. This gives the ordering. Scaling $A$ by $\mathcal R^2$
+rescales frequencies by $\mathcal R$ in the mode equation.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/thermal-test.pdf}
+\caption{Two uses of three thermal shear coefficients.
+(a) In a charged example the dark points show the same simulated
+area fraction in each row. The second row adds harmonics $0,1,2$.
+The last row also uses a constant lapse exponent and the surface
+gravity. Here there is no separate static variance. Open circles
+denote excluded endpoints. Values are rounded for display.
+(b) The free Dirac field at unit temperature. The arrows point
+into the allowed ranges of $\mathcal E_{23}$ from two separate
+bounds, each rounded outwards. The gap is between the cutoffs.
+The dark point comes from numerical integration. The proof of
+separation uses inequalities alone (Appendix~\ref{app:gcthermal}).}\label{fig:gcthermal}
+\end{figure*}
+
+\paragraph{What if we know the entropy?}
+Even without a mass measurement we have $A\ge R_h^4$. The
+constant comparison has $h_v=\exp(-vR_h^2 I)$ and gives
+$\mathcal E_A\ge R_h^2(1/\ell-1/k)$. If the entropy density
+is $s=4\pi\mathcal C R_h^2$, then
+\begin{equation}\label{gcthermal:s}
+ \Theta s\le 3G_0-4G_1+G_2 .
+\end{equation}
+We have used the area law as an assumption here. We can test it
+jointly with the shear law if a second calculation gives us $s$.
+For a real-time version, convolve the rates $v e^{-vt}$ for
+$t\ge0$, zero before, for $v=\kappa,2\kappa$. The work of this
+unit-integral pulse obeys $\Theta s\le6W$ by the same comparison.
+The proof and finite-duration truncation are in Appendix~\ref{app:gcthermal}.
+
+\paragraph{How much does the test miss?}
+Take the charged solution with $m=1$, $\chi=0$ and
+$a=1-u^3+0.4u^4$. Its outer horizon has $\mathcal R=0.62491$
+and $\kappa=0.78091$ to five places. The response
+$\mathcal E_A(\kappa,2\kappa)\simeq1.127372$ lowers the ceiling
+from one to about $0.93701$. If we require $\chi=0$ and fix
+$\kappa$, the range shrinks again. In that class $a$ as a
+function of $u^3$ is convex with both endpoint slopes known
+once we propose an area. Comparing with its chord and the larger
+of its two endpoint tangents yields Fig.~\ref{fig:gcthermal}(a).
+Smooth geometries with area fractions $0.53$ and $0.70$ reproduce
+the same mass, temperature and one response combination.
+The supporting matter may differ.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/sign-test.pdf}
+\caption{Which side of the line? Take three thermal shear readings
+and subtract their vacuum values. The horizontal spacing matters.
+The dashed chord joins the outer points at squared harmonics
+$1$ and $9$. The arrow at $4$ runs from the observed point to
+the chord. The signed gap times eight is
+$\mathfrak B/(\mathcal C\kappa^3)$. Both vertical axes cover
+an interval of length $0.04$. The absolute heights depend on
+local terms. The sign distinguishes these two examples without
+using the entropy law.}\label{fig:gcsign}
+\end{figure*}
+
+\paragraph{A close call.}
+Now start at the other end, with a known quantum theory. Compare
+a free massless two-component Dirac field in two space dimensions
+with the proposed black hole at zero chemical potential. The
+near agreement of normalized thermal quantities is familiar
+\cite{GCKR,GCHS}. At $\Theta=1$ the pressure is
+$P_{\rm th}=3\zeta(3)/(4\pi)$. The vacuum shear coefficient is
+$\mathcal C=1/256$. The identifications $P_{\rm th}=\mathcal C m$
+and $s=3P_{\rm th}=4\pi\mathcal C R_h^2$ give
+\begin{equation}\label{gcthermal:ratio}
+ \mathcal R=\left(\frac{81\zeta(3)}{\pi^4}\right)^{1/3}
+ \simeq0.99985461 .
+\end{equation}
+It passes the mass bound. Its shear response can be calculated
+from the two bands. To the collisionless response~\cite{GCLink}
+we must add the static occupation variance, using the multiplicity
+of a single two-component field throughout.
+At harmonics $0,2,3$ this gives $\mathcal E_{23}\simeq6.43050$.
+The lower comparison at the proposed area requires a value above
+$6.459$ by a rational error bound.
+
+We can remove the static value entirely. At this temperature
+\begin{equation}\label{gcthermal:dynamic}
+ \mathcal E_{12}-\frac{27}{5}\mathcal E_{23}
+ =\frac{-5G_1+8G_2-3G_3}{20\pi^2\mathcal C}.
+\end{equation}
+Use the upper comparison for the first pair and the lower for
+the second before adding any static variance. The result has to
+be below $-27.642$. Direct integration with bounds puts the free
+field above $-27.637$. Thus even three nonzero
+frequencies distinguish the proposals. This rules out the joint
+pressure, entropy and shear assumptions for that field. It leaves
+open descriptions with different bulk dynamics.
+
+\paragraph{Can we leave out the entropy?}
+For each of the first three positive harmonics also measure the
+vacuum response at the same frequency. The comparison assumes
+the pure AdS vacuum shear law $G_{\rm vac}(v)=\mathcal C v^3$
+for $v>0$, up to a constant and a term proportional to $v^2$.
+Away from the thermal grid we use the continuation specified by the
+decaying mode of Eq.~\eqref{gcthermal:string}.
+Call the differences $\Delta_j=G_j-G_{\rm vac}(j\kappa)$.
+Plot them at $1,4,9$, the \emph{squares} of the harmonic numbers.
+For the class of metrics in Eq.~\eqref{gcwork:metric} with
+$\chi=0$ and the same focusing and shear assumptions, the middle
+point must lie strictly below the line joining the other two,
+\begin{equation}\label{gcthermal:sign}
+ \mathfrak B=5\Delta_1-8\Delta_2+3\Delta_3>0.
+\end{equation}
+The left side is eight times the vertical gap. Any extra constant
+and any term proportional to $j^2$ change the two ends of the
+line and move the middle point by just the right amount to keep
+the gap fixed. This test uses neither pressure nor area.
+
+To see the reason, set $\psi=h_v/u$ in
+Eq.~\eqref{gcthermal:string}. Then
+\begin{equation}\label{gcthermal:potential}
+ \psi_{zz}=(v^2+V)\psi,\qquad
+ V=2(u_z/u)^2-u_{zz}/u .
+\end{equation}
+For $\chi=0$, convexity of $u_z$ as a function of $u^3$
+places $V$ below the vacuum value $2/z^2$.
+In fact the tangent line $b-py$ at $y=u^3$ gives
+\begin{equation}
+\begin{aligned}
+ z&\le\int_0^u\frac{\dd t}{b-pt^3}
+ <\frac{u}{\sqrt{(b-pu^3)(b+pu^3/2)}},\\
+ u^2V&=(b-pu^3)(2b+pu^3).
+\end{aligned}
+\end{equation}
+The strict inequality follows by differentiating the upper
+expression at fixed $b,p$. Pairing the mode with its vacuum
+counterpart $\psi_0=(1+vz)e^{-vz}/z$ gives, up to local terms,
+\begin{equation}\label{gcthermal:positive}
+ \frac{\Delta(v)}{\mathcal C}+\frac{3m}{4}
+ =\int_0^\infty(2/z^2-V)\psi\psi_0\,\dd z .
+\end{equation}
+The two factors $\psi,\psi_0$ are positive, decreasing and convex
+in $v^2$. For example, subtract the mode equations at two
+frequencies and apply the maximum principle. Repeat on their
+first divided differences to get convexity.
+The integrand gives strict convexity of the result. For a free
+Dirac field at unit temperature, subtracting the vacuum occupation
+at each momentum $q$ gives, up to the same contact terms,
+\begin{equation}\label{gcthermal:dirac}
+ \frac{\Delta(v)}{\mathcal C}=-\frac{128}{\pi}
+ \int_0^\infty\frac{q^4\,\dd q}{(e^q+1)(4q^2+v^2)},\quad v>0 .
+\end{equation}
+The integrand including the minus sign is strictly concave in $v^2$
+for $q>0$. This proves the reversed sign in Fig.~\ref{fig:gcsign}
+without having to resolve a small numerical difference.
+
+\paragraph{Back to the camera.}
+There is a way of making the test with two finite pushes.
+For $j=1,2,3$, start with the exponential rate
+$j\kappa e^{-j\kappa t}$ for $t\ge0$, zero before.
+Cut it off at $12/(j\kappa)$ and divide by $1-e^{-12}$
+to restore its integral to one. Convolve rates 1 and 2 for the
+first push, then 2 and 3 for the second. Their full durations
+are $18/\kappa$ and $10/\kappa$. Write $W^L_{12},W^L_{23}$ for
+the two works. The $\chi=0$ class requires
+\begin{equation}\label{gcthermal:finite}
+ \frac{W^L_{23}-W^L_{12}/\rho}{\mathcal C\kappa^3}>
+ \frac{44}{15},\qquad
+ \rho=\left(\frac{1+e^{-12}}{1-e^{-12}}\right)^4 .
+\end{equation}
+For uncut factors the difference in works in excess of the
+vacuum difference is exactly $2\mathfrak B/15$. Cutting the
+factors multiplies each work by a number between one and $\rho$
+by the triangle inequality on translated pulses.
+Even with this allowance the free Dirac calculation gives about
+$2.92429$ against a required value above $2.93333$. Neither
+pulse requires searching for the optimum.
+
+\paragraph{A limit on the test.}
+The condition on the lapse matters. With $m=1$, $a=1-x$ and
+$e^\chi=Y'$, take
+\begin{equation}
+ Y=x+\frac{(1+\epsilon)^2x^3}{(x+\epsilon)^2}.
+\end{equation}
+At $\epsilon=0.01$ this smooth scalar geometry gives a normalized
+contrast about $-2.507$. Both null inequalities still hold.
+For variable lapse with $\chi=o(u^3)$ at the boundary, a different test
+uses the high-frequency limit. Remove the quadratic contact
+and retain just $\mathfrak S(v)=\Delta(v)-\Delta(\infty)$.
+If $s_1$ denotes $\mathfrak S/\mathcal C$ at unit mass for the
+Schwarzschild solution, then
+\begin{equation}
+ \frac{\mathfrak S(v)}{\mathcal C}
+ \ge m\,s_1(v/m^{1/3})>0 .
+\end{equation}
+The right side increases with mass. Setting it equal to the
+reading gives the supremum of the mass parameter when matter
+can vary and only this difference and the temperature are retained (Appendix~\ref{app:gcthermal}). The subtraction
+requires extra information beyond three finite harmonics.
+
+\paragraph{Turning up the interaction.}
+Consider the massless quartic $O(N)$ vector model at leading
+order for large $N$, with $\mathcal C=1/512$ per real component. Take this
+limit before sending the harmonic numbers to infinity.
+Its thermal mass in temperature units increases from zero
+to $2\log[(1+\sqrt5)/2]$ with the coupling~\cite{GCRom}.
+Call this ratio $\mu$. In the same units, form the difference
+between the thermal weight and its vacuum value,
+\begin{equation}
+ L_\mu(E)=\max(0,E^2-\mu^2)^2\coth(E/2)-E^4 .
+\end{equation}
+Let $\mathfrak B_n$ use the same coefficients as
+Eq.~\eqref{gcthermal:sign} at harmonics $n,2n,3n$. Combining
+the three denominators before integration gives, at unit
+temperature with $v=2\pi n$,
+\begin{equation}\label{gcthermal:vector}
+ \frac{\mathfrak B_n}{\mathcal C}=\frac{64}{\pi}
+ \int_0^\infty \frac{120v^4 L_\mu(E)\,\dd E}
+ {\prod_{j=1}^3(4E^2+j^2v^2)} .
+\end{equation}
+The kernel multiplying $L_\mu$ is positive.
+As $\mu$ increases, the weight falls. It is positive at zero mass and negative at the
+strong-coupling endpoint for every $E>0$. Thus the test changes
+sign once per triple. For $n=1$, $\mathfrak B_1/(\mathcal C\kappa^3)$
+falls from about $+0.080$ to $-0.303$, crossing zero at
+$\mu\simeq0.43068$. This gives no evidence of a phase transition.
+At any nonzero coupling, sufficiently high triples fail the
+$\chi=0$ test even if the first triple passes.
+
+\paragraph{A stronger test with stability.}
+Suppose the only matter consists of the neutral radial scalars
+of Section~\ref{sec:camera-stability}, with the vacuum and
+boundary conditions stated there. As we show there, linear
+stability leaves only the planar Schwarzschild geometry. Its
+surface gravity is $3m^{1/3}/2$, so the normalized contrast
+in Fig.~\ref{fig:gcsign}(a) is independent of the mass. Rational
+bounds give
+\begin{equation}
+ 0.120<\frac{\mathfrak B}{\mathcal C\kappa^3}<0.124 .
+\end{equation}
+The vector family reaches its largest value at the free scalar
+end. Even an upper estimate there is below $0.102$.
+Thus the first three harmonics exclude this stable description
+for the entire leading large-$N$ family, including the part that
+passes the sign test. The conclusion is about the proposed
+gravitational description. It makes no claim of an instability
+in the quantum field theory.

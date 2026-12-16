@@ -7,6 +7,8 @@
 % plain-language aside), itemize/enumerate, \cite, \ref, \eqref, \emph,
 % \textbf, \footnote. No TikZ, no custom environments.
 \documentclass[aps,prd,twocolumn,nofootinbib,floatfix]{revtex4-2}
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=-1\relax\fi
+\ifdefined\pdftrailerid\pdftrailerid{\pdfmdfivesum file {\jobname.tex}}\fi
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype}
 \usepackage{amsmath,amssymb,graphicx,placeins}
@@ -22,35 +24,37 @@
 \author{Mostafa ‘Neo’ Mohsenvand}
 \email{mmv@mit.edu}
 \affiliation{MIT Media Lab, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139, USA}
-\date{28 November 2026}
+\date{14 December 2026}
 
 \begin{abstract}
-We analyze an idealized gravitational camera, an array of point sensors that
-each measure the electric and magnetic parts of the tidal tensor,
-$\mathcal{E}_{ij}$ and $\mathcal{B}_{ij}$, with arbitrarily small noise, and
-derive within linearized gravity what it can learn of ordinary matter. Our
-central result is that, to first order in the mass of a probe, the field
-outside a body fixes only the harmonic moments of its density, which is
-Newton's shell theorem, whereas at second order it fixes the whole density. The energy that a
-passing mass leaves in the body is read from the mass's own loss of speed, and
-its values on the paths that miss the body determine the density. The mechanism is the commutator
-$[Q_h,\dot Q_g] = i\hbar\int\rho\,\nabla h\cdot\nabla g\,\mathrm{d}V$ of the
-mass moments, realized classically by thermal fluctuations
-or by the energy a tide adds; to leading order, tides of degree up to $m$ reach exactly
-the polynomials $P$ with $\nabla^{2m}P = 0$. This is what remains in classical
-physics of the holography of information argued for quantum gravity; a black
-hole, by contrast, returns only its mass, spin and Hawking temperature. We also show
-that near-zone imaging has
-an angular resolution $\Delta\theta = 4.43/q_c$ with
-$q_c\,e^{-q_c} = 1/\pi\,\mathrm{SNR}$, improving only as the logarithm of
-the sensitivity; that the thermal glow of matter follows from Hawking's
-absorption coefficient $\alpha = 16\pi G\eta/c^3$, with $\eta$ the shear
-viscosity at terahertz frequencies, and is bounded for any material by a sum
-rule; and that a single reading, $\mathcal{W} = \mathcal{E} + i\mathcal{B}$,
-consists of four invariants, an orientation and the velocity of its rest frame,
-which gives a sensor's own velocity and separates up to four crossing waves.
-We apply these results to the Earth, compact binaries, the
-Galaxy and a primordial graviton background at $0.905\,\mathrm{K}$.
+What can an array of ideal tidal sensors learn about a body from outside it?
+For slow matter in weak gravity, an instantaneous exterior field fixes only
+the harmonic moments of the mass density. At second order in the mass of a
+passing probe, its energy loss on paths that miss the body determines the
+whole density. At leading order, applied tides through degree $m$ probe
+exactly the polynomials $P$ satisfying $\nabla^{2m}P=0$. We also derive
+limits on angular resolution and study thermal gravitational radiation
+and the information in a single local reading.
+
+An impulsive gravitational wave measures a projection of null energy in
+test matter. Three fronts suffice to exclude a common non-negative image
+for a Schwarzschild hole and for an absorbing surface in flat space.
+For conserved sources confined in space and tempered in time, even
+integrals along every null line leave a scalar ambiguity. Two hollow
+bodies can agree on all these readings and on the tides on both sides
+of the wall while their central clocks run at different rates.
+
+For static planar black holes in four-dimensional anti-de Sitter gravity,
+the least work needed for a boundary shear of given duration measures
+integrated inverse area density to a finite optical depth. Under null
+convergence and a minimally coupled shear law, two such optima give a
+sharp area ceiling at fixed mass parameter and a lower bound on the cost
+of every intermediate pulse of the same net strain. Three thermal shear
+coefficients test the area law jointly with the shear and pressure laws.
+A free Dirac field passes the mass bound but fails this shear test.
+We give conditions for deciding when the area is known to a prescribed
+precision. In one fixed scalar theory no algorithm can do this uniformly
+from finite-precision shear readings. The examples admit a growing radial mode.
 \end{abstract}
 
 \maketitle
@@ -67,11 +71,24 @@ Galaxy and a primordial graviton background at $0.905\,\mathrm{K}$.
 \input{sections/10-affordances}
 \input{sections/11-vistas}
 \input{sections/11a-hair}
+\input{sections/11c-fronts}
+\input{sections/11d-null}
+\input{sections/11e-work}
+\input{sections/11ee-record}
+\input{sections/11ef-thermal}
+\input{sections/11f-waves}
+\input{sections/11g-limits}
+\input{sections/11h-stability}
 \input{sections/11b-conclusion}
 \input{sections/12-status}
 \input{sections/13-ai-use}
 \appendix
 \input{sections/14-appendix}
+\input{sections/15-records}
+\input{sections/16-thermal}
+\input{sections/17-cone}
+\input{sections/18-radial}
+\clearpage
 
 \bibliography{refs}
 \end{document}

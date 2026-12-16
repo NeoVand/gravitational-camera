@@ -359,6 +359,12 @@ export const plainLinks: PlainLink[] = [
 		anchor: 'looking-at-a-body-gives-a-hologram-that-loses-the-null-space'
 	},
 	{ section: 'sec:holography', phrase: 'only by acting on the body', chapter: '13.2' },
+	{
+		section: 'sec:holography',
+		phrase: 'fixed by the mass and spin',
+		chapter: '11.4',
+		anchor: 'whatever-the-tide-what-a-hole-gives-back-is-set-by-its-mass-and-spin'
+	},
 	{ section: 'sec:holography', phrase: 'two different states at once', chapter: '8.1' },
 	{
 		section: 'sec:holography',
@@ -366,9 +372,78 @@ export const plainLinks: PlainLink[] = [
 		chapter: '13.8',
 		anchor: 'gravity-cannot-decohere-a-ball-and-a-shell'
 	},
+
+	// Section XVI
 	{
-		section: 'sec:holography',
-		phrase: 'its mass and spin alone',
-		chapter: '11.4'
+		section: 'sec:front-camera',
+		phrase: 'How much energy does it leave behind?',
+		chapter: '13.5',
+		anchor: 'a-wave-and-its-reverse-together-always-give-energy'
+	},
+	{
+		section: 'sec:front-camera',
+		phrase: 'too much from the middle wave',
+		chapter: '13.7',
+		anchor: 'no-distribution-of-positive-mass-has-the-holes-first-three-sums'
+	},
+
+	// Section XVII
+	{ section: 'sec:null-camera', phrase: 'a very short gravitational wave', chapter: '13.5' },
+	{
+		section: 'sec:null-camera',
+		phrase: 'changing the pressures',
+		chapter: '6.5',
+		anchor: 'some-stresses-are-invisible-to-every-ray'
+	},
+	{
+		section: 'sec:null-camera',
+		phrase: 'put a clock there',
+		chapter: '7.1',
+		anchor: 'clocks-higher-up-run-faster-clocks-read-the-potential'
+	},
+
+	// Section XVIII
+	{ section: 'sec:work-camera', phrase: 'time to get back', chapter: '5.2' },
+	{
+		section: 'sec:work-camera',
+		phrase: 'focusing of a bundle of light',
+		chapter: '11.4',
+		anchor: 'a-changing-tide-loses-energy-through-the-horizon'
+	},
+
+	// Section XIX
+	{ section: 'sec:camera-record', phrase: 'how large the black hole is', chapter: '11.1' },
+	{ section: 'sec:camera-record', phrase: 'the least work for a short push', chapter: '4.5' },
+
+	// Section XX
+	{ section: 'sec:camera-thermal', phrase: 'a quantum system', chapter: '8.1' },
+	{ section: 'sec:camera-thermal', phrase: 'a horizon area', chapter: '11.3' },
+	{ section: 'sec:camera-thermal', phrase: 'fluctuations of the shear', chapter: '8.7' },
+
+	// Section XXI
+	{ section: 'sec:wave-camera', phrase: 'the law of the wave', chapter: '5.1' },
+	{ section: 'sec:wave-camera', phrase: 'a sheet that can vibrate', chapter: '4.3' },
+
+	// Section XXII
+	{
+		section: 'sec:camera-limits',
+		phrase: 'the area of a black hole',
+		chapter: '11.2',
+		anchor: 'the-area-of-a-horizon-never-shrinks-so-spin-holds-energy-that-can-be-taken-out'
+	},
+	{
+		section: 'sec:camera-limits',
+		phrase: 'how gravity can focus light',
+		chapter: '11.4',
+		anchor: 'a-changing-tide-loses-energy-through-the-horizon'
+	},
+
+	// Section XXIII
+	{ section: 'sec:camera-stability', phrase: 'disturbances in a black hole', chapter: '11.4' },
+	{
+		section: 'sec:camera-stability',
+		phrase: 'stable thermal equilibrium',
+		chapter: '11.3',
+		anchor: 'a-hole-that-loses-heat-grows-hotter-so-its-balance-with-a-sky-cannot-last'
 	}
 ];

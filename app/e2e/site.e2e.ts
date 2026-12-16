@@ -62,17 +62,19 @@ test('paper renders its equations, figures, cross-references and bibliography', 
 		'Gravitational Camera: A Thought Experiment'
 	);
 	expect(await page.locator('.equation .katex').count()).toBeGreaterThanOrEqual(18);
-	// seventeen numbered sections and three appendices
-	expect(await page.locator('nav.contents li').count()).toBe(20);
+	// twenty-five numbered sections and seven appendices
+	expect(await page.locator('nav.contents li').count()).toBe(32);
+	await expect(page.locator('nav.contents a[href$="#sec:work-camera"]')).toHaveCount(1);
+	await expect(page.locator('nav.contents a[href$="#app:gcradial"]')).toHaveCount(1);
 	// the plain-language summaries, one at the head of each main section, closed until opened
 	const plain = page.locator('details.plain');
-	expect(await plain.count()).toBe(15);
+	expect(await plain.count()).toBe(23);
 	expect(await page.locator('details.plain[open]').count()).toBe(0);
 	await plain.first().locator('summary').click();
 	await expect(plain.first()).toHaveAttribute('open', '');
 	await expect(plain.first().locator('p').first()).toBeVisible();
 	await expect(page.locator('a.xref').first()).toBeVisible();
-	expect(await page.locator('ol.references li').count()).toBeGreaterThanOrEqual(10);
+	expect(await page.locator('ol.references li').count()).toBe(237);
 	// every reference names its authors: in a list ordered by citation a dash for "the same author as
 	// above" would point at the wrong entry
 	for (const entry of await page.locator('ol.references li').allTextContents()) {
@@ -104,6 +106,35 @@ test('paper renders its equations, figures, cross-references and bibliography', 
 	// nothing from the LaTeX source may leak through unrendered
 	await expect(page.locator('article')).not.toContainText('\\ref');
 	await expect(page.locator('article')).not.toContainText('\\cite');
+});
+
+test('paper: a phone reader can find the revised experiments, downloads and proofs', async ({
+	page
+}) => {
+	await page.setViewportSize({ width: 390, height: 844 });
+	await page.goto('/paper/');
+	const downloads = page.locator('.paper .downloads a[download]');
+	await expect(downloads).toHaveCount(2);
+	await expect(downloads.first()).toHaveAttribute('href', /\/gravitational-camera\.pdf$/);
+	await expect(downloads.last()).toHaveAttribute('href', /\/gravitational-camera-checks\.zip$/);
+	const checks = await page.request.get(
+		await downloads.last().evaluate((a) => (a as HTMLAnchorElement).href)
+	);
+	expect(checks.ok()).toBe(true);
+	expect((await checks.body()).subarray(0, 2).toString()).toBe('PK');
+	const menu = page.locator('details.contents');
+	await menu.locator('summary').click();
+	await expect(menu.locator('a')).toHaveCount(32);
+	await expect(menu.locator('a[href="#app:gcradial"]')).toBeVisible();
+	await menu.locator('a[href="#sec:work-camera"]').click();
+	await expect(page.locator('[id="sec:work-camera"]')).toBeInViewport();
+	await expect(page.locator('[id="fig:gcwork"] svg.drawing')).toBeAttached();
+	for (const width of [390, 360, 320]) {
+		await page.setViewportSize({ width, height: 844 });
+		await expect
+			.poll(() => page.evaluate(() => document.documentElement.scrollWidth))
+			.toBeLessThanOrEqual(width);
+	}
 });
 
 test('near-field figure responds: more sensitivity separates the two masses', async ({ page }) => {

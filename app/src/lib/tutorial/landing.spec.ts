@@ -72,13 +72,14 @@ describe('the wall of equations', () => {
 		).toThrow(/equation 2 .* has no chapter/);
 	});
 
-	it('has one tile for every numbered equation of the paper, each with a chapter', () => {
-		const numbers = new Set([...paperIndex().equations.values()].map((e) => e.number));
+	it('covers the tutorial equations in paper order, including the lettered appendices', () => {
+		const numbers = new Set(
+			[...paperIndex().equations].filter(([id]) => id.startsWith('eq:')).map(([, e]) => e.number)
+		);
 		const { equations: wall } = tutorialLanding();
 		expect(wall.total).toBe(numbers.size);
-		expect(wall.tiles.map((t) => t.number)).toEqual(
-			[...numbers].sort((a, b) => Number(a) - Number(b))
-		);
+		expect(wall.tiles.map((t) => t.number)).toEqual([...numbers]);
+		expect(wall.tiles.at(-1)?.number).toBe('C6');
 		const derived = wall.tiles.filter((t) => t.derived).length;
 		expect(wall.derived).toBe(derived);
 		// the paper's margin map calls these "Derivation"; every other equation is read

@@ -168,6 +168,7 @@ export function indexPaper(doc: { blocks: Node[] }): PaperIndex {
 			} else if (level === 1) {
 				section += 1;
 				subsection = 0;
+				if (appendix) equations = 0;
 				if (id) labels.set(id, sectionName(section));
 			} else if (level === 2) {
 				subsection += 1;
@@ -189,9 +190,10 @@ export function indexPaper(doc: { blocks: Node[] }): PaperIndex {
 			const found = [...String(n.c[1]).matchAll(/\\label\{([^}]+)\}/g)];
 			if (found.length) {
 				equations += 1;
+				const number = (appendix ? sectionName(section) : '') + equations;
 				for (const m of found) {
-					labels.set(m[1], String(equations));
-					equationTex.set(m[1], { tex: String(n.c[1]), number: String(equations) });
+					labels.set(m[1], number);
+					equationTex.set(m[1], { tex: String(n.c[1]), number });
 				}
 			}
 		} else if (n.t === 'Cite') {

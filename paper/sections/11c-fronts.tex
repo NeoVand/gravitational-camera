@@ -1,0 +1,304 @@
+\section{A wave as a camera}\label{sec:front-camera}
+
+\begin{quote}
+\textbf{In plain words.} Let a gravitational wave pass through a body.
+How much energy does it leave behind? We can arrange for a piece twice as
+far from the axis of the wave to count four times as much. With another
+wave it counts sixteen times as much, and with a third, sixty-four times.
+There is a check on the three readings. If we draw the body on a sheet of
+paper, putting more ink where more energy crosses the wave, the same
+drawing must account for all three. For slow matter this is just a
+picture of the mass seen end on.
+
+\textbf{A drawing that fails.} A black hole that does not turn takes too
+much from the middle wave for any such drawing to work. We could discover
+this without knowing even the mass of the hole. Could we use it to tell
+that there is a horizon? An absorbing surface in flat space fails the
+check too.
+\end{quote}
+
+Hold a ring of particles at rest and let them go just before a wave
+arrives. A plane impulse of one polarization sets the particles moving
+out along one diameter and in along the other. Halfway between the two
+diameters the impulse is along the ring. Its magnitude is the same all
+the way round. Double the radius and the speed given by a weak wave
+doubles. So a wave whose tide stretches in one direction and squeezes in
+another can weigh a moment of a perfectly round body.
+
+There are two ways to work out what the camera will see. We can give the wave
+a shape and compute the work it does. Or we can resolve the same wave
+into the spherical waves sent and received by a camera far away. The
+first calculation tells us what the camera weighs. The second lets us
+make the measurement even on a black hole \cite{NeoFront}.
+
+\paragraph{What crosses the wave.} Take $u=ct-z$, $v=ct+z$ and
+$\mathbf s=(x,y)$. An impulse travelling along $z$ has the metric
+\begin{equation}\label{gcfront:metric}
+\dd s^2=-\dd u\,\dd v+\dd\mathbf s^2+
+ H(\mathbf s)\,\delta(u)\,\dd u^2 .
+\end{equation}
+The profile $H$ has units of length and is harmonic across the front in
+vacuum. Match the inertial frames on its two sides by a freely falling
+observer on the axis, where we set $H$ and its gradient to zero.
+Send $H$ and $-H$ through two identical preparations of the body.
+Write $E_+$ and $E_-$ for their energies afterwards and $E_0$ for the
+energy of either before. We count the motion of the body as a whole.
+A measurement of the heat left in it alone would give a different answer.
+
+Equation~\eqref{eq:shock-even} was easy to see for particles. It holds
+even where the pressure is as large as the energy density.
+To see why, neglect the body's gravity and follow the matter
+through the front in continuous coordinates. They agree with the
+inertial ones before the wave. Just after it the inertial coordinates
+are given by~\cite{NeoFront}
+\begin{equation}\label{gcfront:match}
+\begin{aligned}
+ \hat u&=u,\qquad \hat{\mathbf s}=\mathbf s+\tfrac12 u\nabla H,\\
+ \hat v&=v+H+\tfrac14 u|\nabla H|^2 .
+\end{aligned}
+\end{equation}
+Substitution into the flat metric gives a continuous metric whose first
+derivatives have a step. For minimally coupled matter with bounded
+stress, integrate $\nabla_\mu T^\mu{}_\nu=0$ across the step. Only the
+derivative across it can give a finite term in the limit. Thus
+$T^u{}_\nu=-2T_{v\nu}$ agrees on the two sides at $u=0$.
+
+In inertial coordinates the energy crossing the front is
+$\int(T_{vu}+T_{vv})\,\dd v\,\dd^2s$. For a localized body with nothing
+escaping along the front this accounts for all its energy. On the far
+side the measure is unchanged and $T_{\hat v\hat v}=T_{vv}$. Transforming
+the remaining component gives
+\begin{equation}\label{gcfront:jump}
+ T_{\hat v\hat u}=T_{vu}-\tfrac12\partial_iH\,T_{vi}
+                   +\tfrac14|\nabla H|^2T_{vv} ,
+\end{equation}
+where $i$ runs over $x,y$. Averaging the two trials removes the middle
+term. We have, exactly in the strength of the impulse,
+\begin{equation}\label{gcfront:work}
+\begin{aligned}
+ W[H]&=\tfrac12(E_++E_-)-E_0\\
+     &=\tfrac18\int|\nabla H|^2\,\mathcal N(\mathbf s)\,\dd^2s ,\\
+ \mathcal N(\mathbf s)&=2\int T_{vv}(0,v,\mathbf s)\,\dd v .
+\end{aligned}
+\end{equation}
+Here $\mathcal N$ is the energy less $c$ times the forward momentum
+crossing unit area. Along each ray it is the integral of
+$T_{\mu\nu}k^\mu k^\nu$ with $k=\partial_{ct}+\partial_z$ and affine
+parameter $v/2$. Slow matter presents its column density times $c^2$.
+Even in a body at rest, pressure along the ray can contribute as well.
+
+\paragraph{Which moments can be weighed?} Put $s=|\mathbf s|$. Take the
+two familiar polarizations of a plane wave, $x^2-y^2$ and $2xy$, and
+extend them to the real and imaginary parts of $(x+iy)^\ell$.
+For $H_\ell=a_\ell\,\mathrm{Re}\,(x+iy)^\ell$ we have
+$|\nabla H_\ell|^2=a_\ell^2\ell^2s^{2\ell-2}$, and the same holds
+for the imaginary part. Hence
+\begin{equation}\label{gcfront:moments}
+ W[H_\ell]=\frac{a_\ell^2\ell^2}{8}N_{\ell-1},\qquad
+ N_k=\int s^{2k}\mathcal N(\mathbf s)\,\dd^2s .
+\end{equation}
+The first wave has $\ell=2$. A linear $H$ would change the frame
+without any curvature. The missing $N_0$ is known independently for an
+isolated body at rest. It is $Mc^2$.
+
+Combining two waves of different degrees gives the angle around the
+ring as well. For two profiles $H$ and $F$,
+\begin{equation}\label{gcfront:pair}
+\begin{aligned}
+ &4\bigl(W[H+F]-W[H]-W[F]\bigr)\\
+ &\qquad=\int \nabla H\cdot\nabla F\,\mathcal N\,\dd^2s .
+\end{aligned}
+\end{equation}
+To count the moments, choose a length $b$ and write $w=(x+iy)/b$.
+Take $H=b\,\mathrm{Re}\,(w^{p+1})/(p+1)$ and the same profile for $F$
+with $q$ in place of $p$. The two components of $\nabla H$ are the real
+part of $w^p$ and the negative of its imaginary part. Their scalar
+product with $\nabla F$ reads the real part of $w^p\bar w^q$. Taking
+the imaginary part in $H$ instead reads the imaginary part of the
+product.
+
+Every harmonic polynomial on the plane is a sum of such profiles up to
+a constant and a linear term. Thus for degrees through $m$, all with
+zero gradient on the same axis, the even readings weigh precisely
+the real and imaginary parts of $w^p\bar w^q$ with
+$1\le p,q\le m-1$, and their linear combinations. There are
+$(m-1)^2$ independent real numbers, since interchanging $p$ and $q$
+conjugates the product. With all degrees the camera weighs every
+polynomial against $s^2\mathcal N$. On a bounded image these integrals
+determine that measure, since polynomials
+approximate every continuous function there. Only a point mass on the
+axis could be missed by the factor $s^2$, and $N_0$ fixes it. This is a
+statement about exact data. It gives no assurance of resolving small
+features in a noisy picture.
+
+\paragraph{A check with three waves.} Suppose the averaged null energy
+is non-negative along each ray, $\mathcal N\ge0$. In the picture made
+with the first wave the weight of a patch is $s^2\mathcal N\,\dd^2s$.
+The next two waves give the first and second moments of $s^2$ in this
+very picture. Its variance cannot be negative. Indeed, for any $d$,
+\begin{equation}\label{gcfront:variance}
+\begin{aligned}
+ 0&\le\int s^2(s^2-d)^2\mathcal N\,\dd^2s\\
+  &=N_3-2dN_2+d^2N_1 .
+\end{aligned}
+\end{equation}
+Taking $d=N_2/N_1$ gives $N_2^2\le N_1N_3$ when $N_1>0$.
+No symmetry of the body entered the argument. No mass measurement is
+needed. All three weights come from waves with curvature.
+
+\paragraph{What to send from far away.} The ideal impulse extends over
+a plane and its curvature contains every frequency. A finite source
+cannot send it whole. For a static spherical target in linear
+response we can build up the answer one frequency and one spherical
+wave at a time. Send a weak packet and measure the fraction of its
+energy absorbed, accounting for the waves scattered in all directions.
+Write $\Gamma_L(\omega)$ for this fraction at angular frequency
+$\omega$ and spherical degree $L$, averaged over the two parities.
+Assume the parities scatter independently and that no work goes into
+a mode at zero frequency. For test matter we count energy transferred
+to the body, taking the limit of negligible self-gravity before waiting
+for a mode to radiate its energy back as gravitational waves. A narrow
+line can be counted by its integrated strength. For a compact star with
+appreciable radiation damping one would have to say when to read the
+energy. For a nonspherical body one must also retain the interference
+between channels. In any target, energy left in free modes such as
+translation or rotation must be included separately if present.
+
+The tide in Eq.~\eqref{gcfront:metric} fixes the second time derivative
+of the transverse strain, $\ddot h_{ij}=c^2\partial_i\partial_jH\,\delta(u)$.
+At fixed $z$ the Fourier transform of $\delta(u)$ has magnitude $1/c$.
+The incident energy flux is $c^3\dot h_{ij}\dot h_{ij}/(32\pi G)$.
+First keep to a finite band away from zero. Integrating over time and
+combining the two signs of the frequency gives the energy per unit
+area per unit positive angular frequency,
+\begin{equation}\label{gcfront:incident}
+ \frac{c^5\sum_{ij}|\partial_i\partial_j H_\ell|^2}{32\pi^2G\omega^2}
+ =\frac{c^5 a_\ell^2\ell^2(\ell-1)^2}{16\pi^2G\omega^2}s^{2\ell-4}.
+\end{equation}
+For the plane front $H_2$ multiply this by the absorption cross section
+$\sigma$ and integrate. Widen the band in the \emph{absorbed} energy
+where the integral converges. The incident energy itself would diverge
+at zero frequency. Since $W[H_2]=a_2^2N_1/2$, we obtain
+\begin{equation}\label{gcfront:plane}
+\begin{aligned}
+ \sigma(\omega)&=\frac{\pi c^2}{\omega^2}
+      \sum_{L\ge2}(2L+1)\Gamma_L(\omega),\\
+ N_1&=\frac{c^5}{2\pi^2G}\int_0^\infty
+       \sigma(\omega)\,\frac{\dd\omega}{\omega^2}.
+\end{aligned}
+\end{equation}
+
+The curvature of a front of degree $\ell$ has $\ell-2$ powers of
+$x+iy$ left after two derivatives. A small tilt of a plane wave
+supplies one power at a time. To see this, write
+$\mathbf m=\hat{\mathbf x}+i\hat{\mathbf y}$ and combine the two tilts
+into a derivative along $\mathbf n(\alpha)=\hat{\mathbf z}+\alpha\mathbf m$
+at $\alpha=0$. This is a convenient way of taking derivatives with respect to
+two real angles. Since $\mathbf m\cdot\mathbf m=0$, the direction
+still has unit square and the polarization $m_i m_j$ stays transverse.
+Each derivative of $\exp(i\omega\mathbf n(\alpha)\cdot\mathbf x/c)$ brings
+down $i(\omega/c)(x+iy)$.
+
+In spherical waves this combination of tilts raises the azimuthal
+number by one. Starting at $2$, each step from $j$ to $j+1$ gives a
+squared angular momentum matrix element $L(L+1)-j(j+1)$. The opposite
+helicity gives the same weights. Dividing out the factor $\omega/c$
+per step gives a factor $(c/\omega)^2$ in energy. In place of
+the area in Eq.~\eqref{gcfront:plane} one now needs the area weighted
+by $s^{2\ell-4}$. For $k=\ell-1$ its absorbed part is
+$\pi(c/\omega)^{2k}\sum_{L\ge k+1} w_{kL}\Gamma_L$.
+With Eqs.~\eqref{gcfront:moments} and~\eqref{gcfront:incident} this
+gives~\cite{NeoFront}
+\begin{equation}\label{gcfront:waves}
+\begin{aligned}
+ w_{kL}&=(2L+1)\prod_{j=2}^{k}[L(L+1)-j(j+1)],\\
+ N_k&=\frac{k^2c^{2k+5}}{2\pi G}\int_0^\infty
+ \frac{\dd\omega}{\omega^{2k+2}}
+ \sum_{L\ge k+1}w_{kL}\Gamma_L(\omega).
+\end{aligned}
+\end{equation}
+At $k=1$ the product is empty and we recover Eq.~\eqref{gcfront:plane}.
+For test matter these are the moments in Eq.~\eqref{gcfront:moments}.
+For a hole we use $N_k$ to denote the work to second order in the
+wave amplitude, divided by the same factor $a_\ell^2\ell^2/8$. We can
+compute them entirely outside the hole by the deficit in the returning
+flux.
+
+\paragraph{Two readings of a black hole.} For a round body of slow
+matter, $N_1/c^2$ is the moment of inertia about the axis of the wave,
+$I=\tfrac23\int\rho r^2\,\dd V$. The sum $S_2$ for a quadrupolar tide
+in Eq.~\eqref{eq:hole-sum-rule} has the long wavelength calibration
+$I/2$. One might then expect the two measurements to agree on a black
+hole once the factor of two is allowed for.
+
+But the sum uses a wave of spherical degree two. A front of degree two
+is a plane wave at each frequency and contains \emph{every}
+spherical degree from two up. For Schwarzschild the transmission is the
+same for the two parities \cite{Page1976,NeoFront}. Here
+$S_2=0.345\,Mr_s^2$, where $r_s=2GM/c^2$. Keeping just $L=2$ in
+Eq.~\eqref{gcfront:waves} and using
+$\mathrm{Im}\,\chi=5c^5\Gamma_2/(16G\omega^5)$ in $S_2$ gives
+\begin{equation}\label{gcfront:share}
+ N_1\big|_{L=2}=\frac{5c^7}{2\pi G}\int_0^\infty
+       \Gamma_2(\omega)\,\frac{\dd\omega}{\omega^4}
+       =4c^2S_2 .
+\end{equation}
+Half comes from each parity. Together they give $1.38\,Mc^2r_s^2$,
+just under half the reading of the plane wave. The rest comes from
+$L\ge3$.
+
+The first three readings from the Schwarzschild transmission
+probabilities, for $k=1,2,3$ in order, are~\cite{NeoFront}
+\begin{equation}\label{gcfront:readings}
+ \frac{N_k}{Mc^2r_s^{2k}}=2.8431,\quad20.022,\quad131.44 .
+\end{equation}
+They give $N_2^2/(N_1N_3)=1.0727$. No drawing with non-negative
+$\mathcal N$ fits all three. There is no need to assign a radial
+density, positive or negative, to the hole to draw this conclusion.
+
+The accuracy required is worth spelling out. If intervals
+$[N_k^-,N_k^+]$ cover the three positive readings, it suffices that
+$(N_2^-)^2>N_1^+N_3^+$. Intervals of $1.5\%$ on either side of the
+values above would do. They must include the unmeasured frequencies
+and spherical degrees. Even the terms beyond $L=50$ contribute about
+$10\%$ of $N_3$ for the hole \cite{NeoFront}. With only a finite band
+of a passive response we have lower bounds on each reading. Their
+ratio can err in either direction.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/front-rings.pdf}
+\caption{A ring under three waves. (a) Free particles initially at rest
+on the grey circle, seen at fixed $u$ after the impulse $H_\ell$
+(orange) or its reverse (blue). The dots follow one particle in the
+two trials. The displacement is $0.275$ of the initial radius, chosen
+for visibility. On each ring all particles move the same distance,
+though in different directions. (b) For test matter with
+$\mathcal N\ge0$, Eq.~\eqref{gcfront:variance} integrates a square.
+It stays positive for a uniform ball and just touches zero for a thin
+ring seen end on. A Schwarzschild hole and the absorbing boundary in
+flat space both enter the shaded region~\cite{NeoFront}. The darker
+band shows how far the hole's curve could move if each complete
+reading varied by up to $1.5\%$, with both axes rescaled in each trial.
+The tolerance is illustrative.}
+\label{gcfront:figure}
+\end{figure*}
+
+\paragraph{Could this tell us there is a horizon?} Put a spherical
+boundary in flat space and let it absorb a normally incident wave
+completely. More precisely, at its radius $R$ impose
+$\partial_r\psi=-i(\omega/c)\psi$ on each radial wave function of
+either parity, with time dependence $e^{-i\omega t}$. The same three
+readings now give $N_2^2/(N_1N_3)=1.2930$ \cite{NeoFront}. This is a
+prescribed boundary condition, with no account of the matter that
+would have to sustain it.
+
+What the camera has ruled out in each case is a particular account of
+the response. No localized, minimally coupled test body with bounded
+stress and non-negative averaged null energy could have answered all
+three waves that way. This statement concerns complete impulse work,
+including any zero-frequency contribution. Both the hole and the
+absorbing sphere fail the test (Fig.~\ref{gcfront:figure}). Its failure alone cannot establish the presence of a horizon.
+Even when a body passes the test and we have the whole picture,
+there remains the question of how much of its energy and its stress
+we can tell apart.

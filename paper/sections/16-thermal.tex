@@ -1,0 +1,304 @@
+\section{Checks on the thermal shear tests}\label{app:gcthermal}
+
+\paragraph{From two frequencies to one pulse.}
+The pulse in Section~\ref{sec:camera-thermal} has rate
+$q(t)=c(e^{-\ell t}-e^{-kt})$ for $t\ge0$, zero before,
+where $c=\ell k/(k-\ell)$. Reversing a rate leaves its work
+unchanged by the even and odd decomposition leading to
+Eq.~\eqref{gcwork:middle}. Run the reversed pulse up to $t=0$.
+Its retarded solution is
+\begin{equation}
+ h=c\left(e^{\ell t}h_\ell/\ell-e^{kt}h_k/k\right),
+\end{equation}
+since the growing exponentials obey Eq.~\eqref{gcthermal:string}
+in depth. One can first switch on the rate smoothly over a unit
+interval ending at $-L$. At $-L$ the missing tails give a sum of
+two translated disturbances with amplitudes $O(e^{-\ell L})$.
+Their energy is finite since the boundary rates now agree.
+The boundary displacement difference stays constant thereafter,
+so this error energy is conserved and tends to zero.
+
+In Eq.~\eqref{gcwork:final} change variables to $I$ and expand
+the squares. The cross integral for frequencies $v,w$ is
+\begin{equation}
+\begin{aligned}
+ J_{vw}&=\int_\epsilon^\infty
+ \left(Ah_vh_w+\frac{D_v D_w}{vw}\right)\dd I\\
+ &=\left.\frac{D_v h_w/v+D_w h_v/w}{v+w}\right|_\epsilon .
+\end{aligned}
+\end{equation}
+This follows by differentiation. The final energy is
+$\mathcal C c^2(J_{\ell\ell}-2J_{\ell k}+J_{kk})/2$ in the
+limit. Since $A=O(I^{-4/3})$, integrating the mode equation
+from infinity gives $D_v=O(I^{-1/3})$, then $1-h_v=O(I^{2/3})$.
+Replacing $h_v$ by one on the last line therefore costs
+$O(\epsilon^{1/3})$. The divergent terms cancel, giving
+\begin{equation}\label{gcapp:filter}
+ W_{ij}=\frac{\mathcal C\ell^2k^2}{2(k^2-\ell^2)}
+             \mathcal E_A(\ell,k) .
+\end{equation}
+Here $\ell=i\kappa$, $k=j\kappa$. The constant-area comparison
+at $i=1,j=2$ gives $6W_{12}\ge\Theta s$ under the area law.
+Combining the pairs $(1,2)$ and $(2,3)$ cancels the static term,
+\begin{equation}
+ W_{23}-W_{12}=\tfrac{44}{15}\mathcal C\kappa^3
+                   +\tfrac{2}{15}\mathfrak B .
+\end{equation}
+The first term comes from the vacuum response.
+
+Truncating and normalizing one exponential at $L_v$ acts on
+the convolution by $(1-rT_{L_v})/(1-r)$, with $T_L$ a delay
+and $r=e^{-vL_v}$. A delay preserves the work norm. The reverse
+triangle inequality bounds the norm ratio below by one and the
+triangle inequality bounds it above by $(1+r)/(1-r)$. Use both
+factors with $vL_v=12$ and square to get
+$W_{ij}\le W^L_{ij}\le\rho W_{ij}$. This proves
+Eq.~\eqref{gcthermal:finite}.
+
+\paragraph{The interval at fixed temperature.}
+In Fig.~\ref{fig:gcthermal}(a) take $m=1$ and $\chi=0$.
+Write $y=u^3$, $g(y)=u_z=a$, $H=\mathcal R^{-3/2}$ and
+$\beta=2\kappa\mathcal R/3$. Then $\dd y/\dd I=3g$ and
+$g_y=-2P/3$ increases from $-1$ to $-\beta$. Consequently
+\begin{equation}
+ \max\{1-y,\beta(H-y)\}\le g(y)\le 1-y/H .
+\end{equation}
+For $H>1$ one needs $\beta H<1$, hence
+$(2\kappa/3)^2<\mathcal R<1$. The larger speed gives
+larger $y$ at fixed $I$, hence smaller $A$ and smaller response
+by Eq.~\eqref{gcthermal:wronskian}. Both comparison speeds
+decrease as $\mathcal R$ increases, strictly on part of their
+domains. Thus the two limiting responses increase. Neither
+extremizing speed is smooth with the required endpoint slopes.
+
+To approach them, sample the lower speed on an equally spaced
+grid of $N+1$ points and use these values as the coefficients
+in the degree-$N$ Bernstein basis on $[0,H]$. For the second
+polygon replace the segments between the first and last interior
+points by a straight line. The polynomials are decreasing and
+convex by the signs of the first and second differences. Both
+have the exact endpoint slopes for large $N$ and converge to
+the two respective bounds. The cutoff estimates above and
+$h_v\le e^{-v R_h^2 I}$ give continuity of the response by the
+Wronskian. Mixing the polygons therefore fills the open interval.
+For the charged reading with no extra static variance, numerical
+inversion gives endpoints near $0.511970$ and $0.723783$.
+At $N=128$, tangent-polygon weights about $0.93147$ and $0.10071$
+give the examples at $\mathcal R=0.53$ and $0.70$.
+
+\paragraph{Changing the lapse.}
+Here is why the high-frequency subtraction can still bound
+the mass. First take $\chi=0$. Then
+$u=z-mz^4/4+O(z^5)$ and $h_v=1-v^2 z^2/2+h_3 z^3+O(z^4)$.
+The boundary Wronskian $\psi_z\psi_0-\psi\psi_{0,z}$ tends to
+$3h_3-v^3+3m/4$ and vanishes at the horizon. This gives
+Eq.~\eqref{gcthermal:positive} since $3\mathcal C h_3$ is the
+finite dynamical response. The positive integral goes to zero
+as $v\to\infty$, dominated by $(2/z^2-V)/(uz)$, integrable
+at both ends since $2/z^2-V=O(z^2)$ at zero. For $v=0$
+the regular mode has $h_3=0$. As $v\downarrow0$,
+\begin{equation}
+ 1-h_v(I)=v^2\int_0^\infty\min(I,J)A(J)h_v(J)\,\dd J=O_I(v)
+\end{equation}
+by the exponential bound. The static Wronskian and dominated
+convergence therefore give $s_1(0^+)=3/4$. Thus $s_1$ in
+Section~\ref{sec:camera-thermal} decreases from $3/4$ to zero.
+
+When $\chi=o(u^3)$, $u_z=1-mu^3+o(u^3)$ gives
+$I=u^3/3+mu^6/6+o(u^6)$. Consequently $0\le A_{\rm S}-A
+=o(I^{-1/3})$ near zero. The Wronskian at just one frequency
+now converges and gives
+\begin{equation}
+ \frac{\mathfrak S(v)/\mathcal C-m s_1(v/m^{1/3})}{v^2}
+   =\int_0^\infty(A_{\rm S}-A)h_{v,\rm S}h_v\,\dd I .
+\end{equation}
+Indeed the reference term follows by scaling, and the integral
+times $v^2$ vanishes at high frequency. To see the latter,
+put $t=(3I)^{1/3}$. Since $A_{\rm S}\ge t^{-4}$, comparison
+gives $h_{v,\rm S}\le(1+vt)e^{-vt}$. Rescale $t$ by $1/v$
+and use $h_v\le1$. The reference term increases from zero to
+infinity with mass.
+
+For sharpness choose any smaller mass than the ceiling and
+fix $0<\mathcal R<1$ small enough that
+$\beta=2\kappa\mathcal R/(3m^{1/3})<1$. Use $\sigma=3mI$.
+Let $\alpha=2P/(3m)$ decrease smoothly from one to $\beta$
+on $[L,L+1]$, constant on either side. Set
+\begin{equation}
+\begin{aligned}
+ a&=\exp\left(-\int_0^\sigma\alpha(\sigma')\,\dd\sigma'\right),
+ &H_b&=\int_0^\infty a\,\dd\sigma,\\
+ e^\chi&=1+\frac{(H-H_b)b}{\int_0^\infty ba\,\dd\sigma},
+ &\frac{\dd Y}{\dd\sigma}&=a e^\chi .
+\end{aligned}
+\end{equation}
+Here $Y(0)=0$, $H=\mathcal R^{-3/2}$ and $b$ is a smooth
+nondecreasing step, zero near zero and one eventually. For large
+$L$, $H_b\to1$ so both focusing inequalities hold.
+The height is $H$ and the tail $H-Y=e^{\chi_h}a/\beta$
+gives a simple horizon with the required $\kappa$.
+As $L\to\infty$ a step sent to infinity yields the reference
+on every fixed depth interval. Its excess response tends to zero
+by the exponential bound. A step shrunk towards zero instead
+gives $Y\to Hx$ at every positive depth. Since
+$h_v\ge h_{v,\rm S}$, the integral only decreases
+when we replace the product by $h_{v,\rm S}^2$. Its limiting
+integrand diverges as $(1-\mathcal R^2)A_{\rm S}$ near zero,
+so Fatou's lemma gives unbounded readings. At finite $L$
+both steps vanish in a common boundary neighborhood.
+Interpolating the steps attains the prescribed reading by continuity.
+This construction assumes the shear law and allows the matter
+to vary.
+
+The same early and late steps give $A\to\mathcal R^2 A_{\rm S}$
+and $A\to A_{\rm S}$, respectively, at each positive depth.
+The modes converge by comparison and the integrated mode equation.
+In Eq.~\eqref{gcthermal:wronskian} the integrand is uniformly
+$O(I^{-2/3})$ near zero by comparison with the reference modes,
+and the tail decays exponentially. Interpolation therefore fills
+the strict interval in Eq.~\eqref{gcthermal:bounds} for fixed
+$m,\kappa,\mathcal R$ with $0<\mathcal R<1$ and $\beta<1$.
+Equality on the left would require $Y=xY(1)$, incompatible with
+$Y'(0)=1$. Equality on the right would require $Y=x$, incompatible
+with the prescribed height.
+
+\paragraph{A single Dirac field.}
+At unit temperature take Hamiltonian
+$\boldsymbol\sigma\cdot{\bf q}$ and $f(q)=(e^q+1)^{-1}$.
+The pressure is $\pi^{-1}\int_0^\infty q\log(1+e^{-q})\,\dd q$.
+The shear vertex $(q_X\sigma_Y+q_Y\sigma_X)/2$ has angular
+mean square $q^2/8$ for each diagonal and each interband
+matrix element. For example the diagonal element in the upper
+band is $q_Xq_Y/q$ and the square of the full matrix is
+$q^2/4$ times the identity. Summing the transitions across
+the gap $2q$ and the two occupation variances gives, up to
+contacts, at $\nu_n=2\pi n$,
+\begin{equation}
+ G_n=\int_0^\infty\frac{q^3\,\dd q}{16\pi}
+ \left[\frac{4q\tanh(q/2)}{4q^2+\nu_n^2}
+              +2f(1-f)\delta_{n0}\right].
+\end{equation}
+Dividing the vacuum integrand leaves the finite part
+$|\nu_n|^3/256$. Subtracting it gives
+Eq.~\eqref{gcthermal:dirac} at positive frequencies.
+For $\ell=4\pi$, $k=6\pi$ let
+$J(y)=[(1+4y/\ell^2)(1+4y/k^2)]^{-1}$. Including the static
+term gives
+\begin{equation}
+ \mathcal E_{23}=2\pi+\frac{5}{9\pi^3}
+ \left[9\zeta(3)-2\int_0^\infty q^2 fJ(q^2)\,\dd q\right].
+\end{equation}
+The measure $q^2 f\,\dd q$ has mass $3\zeta(3)/2$ and mean
+$q^2$ equal to $15\zeta(5)/\zeta(3)<15$. The convex decreasing
+$J$ has mean above $J(15)>3/5$. Thus
+$\mathcal E_{23}<2\pi+4\zeta(3)/\pi^3<6.439$, stronger than
+the cutoff in Fig.~\ref{fig:gcthermal}(b).
+
+Let $\mathcal D$ be Eq.~\eqref{gcthermal:dynamic}. Combining
+the positive harmonics gives
+\begin{equation}
+ \mathcal D=-\frac{44\pi}{5}+192\pi\int_0^\infty
+ \frac{q^4f\,\dd q}{\prod_{j=1}^3(q^2+j^2\pi^2)} .
+\end{equation}
+Keeping only $2\le q\le4$, with $f>1/56$ and denominator
+below $26\cdot56\cdot106$, gives $\mathcal D>-27.637$.
+
+For the real-time check, sum the same transitions for the work
+in excess of the equilibrium free energy. A pair with population
+difference $\delta p$, gap $\omega>0$ and integrated shear
+matrix element $O_{ab}$ has weight
+$\dd M=\delta p\,|O_{ab}|^2/\omega$ per unit area.
+Its correlation and work contributions are respectively
+$2\omega^2\dd M/(\omega^2+v^2)$ and
+$|\widehat q(\omega)|^2\dd M$, now using $q$ for the rate.
+Indeed the first-order transition amplitude in the instantaneous
+basis has magnitude $|O_{ab}\widehat q(\omega)|/\omega$.
+Diagonal shifts add half the static variance for a unit change
+in strain by the second derivative of the equilibrium free energy.
+Thus $\dd M/\mathcal C=\omega^2\tanh(\omega/4)\dd\omega/\pi$,
+and the extra work divided by $\mathcal C$ is $72\zeta(3)/\pi$.
+It cancels in the uncut difference. Each continuous contribution
+is bounded by its vacuum value. In units $\mathcal C\kappa^3$
+the vacuum works are $2/3,18/5$, so the uncut sum even with
+both static terms is below five. Cutting the factors increases
+the left side of Eq.~\eqref{gcthermal:finite} over the uncut
+difference by at most $5(\rho-1)<0.00025$. But
+$\mathfrak B/(\mathcal C\kappa^3)=-5\mathcal D/\kappa-22<-0.007$.
+The deficit exceeds $2(0.007)/15$ before cutting, so the test
+still fails.
+
+\paragraph{Checking the gravitational cutoffs.}
+For Schwarzschild put $r=m^{1/3}u$, $w=v/m^{1/3}$ and
+$B_w=D_v/(m^{1/3}v^2h_v)-1/r$. Differentiating gives
+\begin{equation}
+ (1-r^3)B_w'=w^2(1+rB_w)^2-r,\quad B_w(1)=1/w-1 .
+\end{equation}
+The response is $m^{1/3}$ times the difference of the two
+$B_w(0)$ values. The accompanying \texttt{thermal.py} uses
+rational polynomials $p$ with the exact endpoint and $1+rp>0$.
+For their residual $R=(1-r^3)p'-w^2(1+rp)^2+r$,
+\begin{equation}
+ |B_w(0)-p(0)|\le\sup_{0\le r<1}|R/(1-r)| .
+\end{equation}
+Indeed the coefficient of $B_w-p$ after subtraction is
+nonnegative since $1+rB_w>0$. Propagation backwards therefore
+contracts the error. The remaining denominator $1+r+r^2$
+is at least one. The program bounds the polynomial after exact
+division by $1-r$ using Bernstein coefficients on subintervals.
+
+For $w=3/2,3,9/2$ write $b_1,b_2,b_3$ for these boundary
+values. Outward enclosures are
+\begin{equation}
+\begin{aligned}
+ -1.224832&<b_1<-1.224831,\\
+ -2.920602&<b_2<-2.920599,\\
+ -4.463694&<b_3<-4.463526 .
+\end{aligned}
+\end{equation}
+They give the Schwarzschild contrast
+$(-5b_1+32b_2-27b_3)/(3/2)-22$ between $0.120$ and $0.124$.
+For the Dirac proposal $m=192\zeta(3)/\pi$, with
+$\mathcal R\kappa/m^{1/3}=3/2$. Thus the required lower comparison
+for $\mathcal E_{23}$ is
+$108\zeta(3)(b_2-b_3)/\pi^3>6.459$.
+At fixed $I$, $A_{\rm S}$ increases with $m$ since
+$m/(1-e^{-3mI})$ does. For an upper comparison on the first pair
+we can therefore raise the reference mass to $(4\pi/3)^3$,
+giving $(4\pi/3)(b_1-b_2)<7.11$. Before any static addition this
+forces $\mathcal D<7.11-(27/5)6.459<-27.642$.
+
+\paragraph{The vector model at high harmonics.}
+For one real component the two shear contractions average to
+$q^4/4$. The frequency sum for a positive external harmonic
+gives $\coth(E/2)/[E(4E^2+v^2)]$, with $E^2=q^2+\mu^2$
+in the leading large-$N$ theory~\cite{GCRom}.
+The radial measure is $E\,\dd E/(2\pi)$, giving the vacuum
+coefficient $1/512$. At $\mu_c=2\log[(1+\sqrt5)/2]$ the
+weight $L_{\mu_c}$ is negative even for $E\ge\mu_c$, since
+\begin{equation}
+ E^2(1-\sqrt{\tanh(E/2)})
+ \le\frac{8e^{-2}}{1+\sqrt{\tanh(\mu_c/2)}}<\mu_c^2
+\end{equation}
+by maximizing $E^2e^{-E}$. The endpoint integrands bound all
+intermediate ones, so the contrast is continuous.
+
+Call the rational kernel in Eq.~\eqref{gcthermal:vector}
+$K_v$, including $120v^4$ in its numerator. Partial fractions
+with weights $5,-8,3$ give
+$\int_0^\infty K_v\,\dd E=\pi/(2v)$ and
+$\int_0^\infty E^2 K_v\,\dd E=\pi v/8$.
+In $L_\mu=-2\mu^2E^2+\mu^4+R_\mu$, the remainder above
+threshold is $2(E^2-\mu^2)^2/(e^E-1)$ and below it is
+$-(\mu^2-E^2)^2$. Its absolute integral is bounded uniformly
+for $0\le\mu\le\mu_c$. Since $v^2K_v\le10/3$,
+\begin{equation}
+ \mathfrak B_n/\mathcal C=-16\mu^2v+32\mu^4/v+O(v^{-2}) .
+\end{equation}
+Hence every fixed positive mass eventually fails the test.
+For the comparison with stable neutral solutions,
+\texttt{thermal.py} bounds the free scalar contrast at $n=1$
+by integrating $E^4$ exactly on quarter-unit intervals up to
+$48$, bounding the decreasing kernel and Bose factor at each
+left endpoint. At zero use $1/(e^E-1)\le1/E$, and past $48$
+use $2e^{-E}$ as an upper bound. This gives the normalized
+upper limit $0.102$.

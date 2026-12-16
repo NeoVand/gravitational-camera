@@ -73,8 +73,23 @@ function pandoc(args: string[], input: string, cwd: string, what: string): strin
  * `table` only, and on the web every figure and table spans the text anyway.
  */
 function readTex(file: string): string {
+	// Pandoc turns both equation and \[...\] into DisplayMath. Mark the
+	// otherwise anonymous numbered displays before that distinction is lost.
+	let anonymous = 0;
 	const text = readFileSync(path.join(PAPER_DIR, file), 'utf8')
 		.replace(/^%.*\n/gm, '')
+		.replace(/\\begin\{equation\}[\s\S]*?\\end\{equation\}/g, (display) =>
+			display.includes('\\label{')
+				? display
+				: display.replace(
+						'\\begin{equation}',
+						'\\begin{equation}\\label{display:' +
+							path.basename(file, '.tex') +
+							'-' +
+							++anonymous +
+							'}'
+					)
+		)
 		.replace(/\\(begin|end)\{(figure|table)\*\}/g, '\\$1{$2}');
 	return text.replace(/\\input\{([^}]+)\}/g, (_, name: string) =>
 		readTex(name.endsWith('.tex') ? name : `${name}.tex`)

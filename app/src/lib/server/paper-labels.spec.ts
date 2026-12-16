@@ -23,7 +23,7 @@ const idsOf = (blocks: Blocks): string[] =>
 				: []
 	);
 
-const LABELLED = /^(sec|par|eq|fig|tab|app):/;
+const LABELLED = /^(sec|par|eq|fig|tab|app|gc[a-z]+|display):/;
 
 describe("the paper's labels", () => {
 	it('are those of the snapshot, with the same numbers', () => {
@@ -32,6 +32,15 @@ describe("the paper's labels", () => {
 
 	it('come with the ids of the snapshot in the rendered paper, run-in headings included', () => {
 		expect(idsOf(paperRendered().blocks).filter((id) => LABELLED.test(id))).toEqual(snapshot.ids);
+	});
+
+	it('numbers the added unlabelled equations and resets numbers in each appendix as in the PDF', () => {
+		const { labels, equations } = paperIndex();
+		expect(equations.size).toBe(234);
+		expect(labels.get('gcwork:comparison')).toBe('140');
+		expect(labels.get('gcstable:count')).toBe('198');
+		expect(labels.get('gcapp:filter')).toBe('E3');
+		expect(labels.get('gccone:nullapp')).toBe('F1');
 	});
 
 	it('are left as they are by the side notes and glosses of the paper page', () => {

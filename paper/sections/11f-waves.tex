@@ -1,0 +1,167 @@
+\section{The camera turned on the wave}\label{sec:wave-camera}
+
+\begin{quote}
+\textbf{In plain words.} To turn the energy lost by a wave into
+an area we needed to know the law of the wave. Could the camera
+find out some of that law for itself?
+
+Imagine a sheet that can vibrate in several directions. The sheet is
+moving and tilted. We make a little disturbance in one direction,
+then another, and follow the first ripples. Suppose that whichever
+direction we choose the ripples reach exactly the same places at
+exactly the same times. Repeat the test at another tilt. In one
+family of wave laws there are sixty unknown numbers. A judicious
+choice of twelve tilts and motions, after a first reading at rest,
+determines all sixty. Moving a flat sheet without tilting it would
+take forty-four readings.
+\end{quote}
+
+The area measurement assumed Eq.~\eqref{gcwork:action}. A first
+warning about trying to infer such a law from travel times alone is
+already in that equation. Changing $u(z)$ changes the weight of a wave
+and the work done in producing it, while the front still runs at
+$|\dd z/\dd t|=1$. The information in a set of propagation directions
+is different from the information in the work.
+
+There is a second way to get at this distinction. Consider a small
+patch of a membrane, with time and two spatial coordinates, and let
+the eight fields $\phi^i$ be its transverse displacements in eleven
+space-time dimensions. We use a local law involving first derivatives
+only, and hold the field values fixed. Put $p_{\mu i}=\partial_\mu\phi^i$.
+These are the slopes and velocities of the patch. A reading will mean
+the whole cone of propagation directions of small waves at one
+prepared $p$, with the axes and the units of the fields calibrated.
+One reading may take many launches. There is no assumption here that
+a real material or a microscopic theory has such a membrane sector.
+
+\paragraph{What all the polarizations must share.}
+Let $L(p)$ be the Lagrangian density. In the equation with the
+highest derivatives, a wave of covector $k$ and polarization $v$
+sees the matrix $P_p(k)$ given by
+\begin{equation}\label{gccone:symbol}
+ v^\top P_p(k)v=
+ \frac{\dd^2}{\dd s^2}L(p+s k v^\top)\bigg|_{s=0}.
+\end{equation}
+This follows by varying the field equation once and retaining its
+two derivatives of the disturbance. Suppose every polarization
+can propagate on the same Lorentzian cone for that $p$, with a
+definite time kinetic term~\cite{GCBarcelo}. In axes making this
+the round unit-speed cone, each entry is a quadratic vanishing
+on $(1,\mathbf n)$ for all unit $\mathbf n$. Comparing opposite
+directions kills the time-space coefficients. The spatial quadratic
+must be constant on the unit circle. Thus
+\begin{equation}\label{gccone:one}
+ P_p(k)=-(k^\top g(p)^{-1} k)M(p),\qquad M(p)>0 ,
+\end{equation}
+up to a choice of sign for $L$. The cone gives $g$ only up to scale.
+Merely finding a repeated root of the determinant would give less
+information if some of the polarizations were missing.
+
+\paragraph{A law and a way of trying to refute it.}
+One law with this property is the area action of a membrane. With
+$\eta=\mathrm{diag}(-1,1,1)$ and a constant $\gamma$, it is
+\begin{equation}\label{gccone:dbi}
+ L=\frac{1-\sqrt{-\det g}}{\gamma},\qquad
+ g=\eta+\gamma pp^\top .
+\end{equation}
+At $\gamma=0$ take the continuous limit. For a direct check,
+differentiate the determinant along $k v^\top$, using
+$\dd\log|\det g|=\mathrm{tr}(g^{-1}\dd g)$.
+The two terms containing $(k^\top g^{-1}p v)^2$ cancel, leaving
+Eq.~\eqref{gccone:one} with
+\begin{equation}
+ M=\sqrt{-\det g}\,(1-\gamma p^\top g^{-1}p).
+\end{equation}
+It is positive near zero slope. The common speed of the
+polarizations on a moving homogeneous background is familiar
+from the theory of several scalar fields~\cite{GCLanglois}.
+
+With all spatial rows zero and the time row $v^\top$, this same law
+predicts
+\begin{equation}\label{gccone:prediction}
+\begin{aligned}
+ c_{\rm wave}^2&=1-\gamma |v|^2,\\
+ L&=\tfrac12 |v|^2+f|v|^4+4f^2|v|^6+O(|v|^8),
+ \qquad f=\gamma/8 .
+\end{aligned}
+\end{equation}
+Thus a single fourth-order energy calibration, converted to a
+Lagrangian coefficient, predicts both a speed and a sixth-order
+coefficient. A Hamiltonian at fixed velocity has coefficients
+$3f$ and $20f^2$ instead, by $E=v\cdot\partial_v L-L$.
+A disagreement in a regime in which this local density describes
+the experiment would falsify the model. Fields free to move
+beside the measured one, or terms with more derivatives, can
+alter a scattering experiment and must be accounted for separately.
+
+Appendix~\ref{app:gccone} proves the converse for twice
+continuously differentiable first-gradient densities satisfying
+Eq.~\eqref{gccone:one} throughout a connected open set containing zero. With invariance under
+the connected proper Lorentz group and a normalized quadratic
+term at the origin, the answer is
+Eq.~\eqref{gccone:dbi} up to a constant and the three-row minors.
+Each minor is affine on $p+s k v^\top$, so no such wave can detect
+it. The difficult step of that result is compatibility between
+gradients, since all the matrices in Eq.~\eqref{gccone:symbol}
+must be second derivatives of the same function. We give here a
+measurement result which can also be used by taking the following
+family as a hypothesis, independently of the converse.
+
+\paragraph{How many settings?}
+Take the more general cone obtained by allowing linear mixing of
+the coordinates of the sheet and the fields. With axes putting
+the initial cone at $\eta$, the pullback of a constant quadratic
+form to a graph of slope $p$ has the form
+\begin{equation}\label{gccone:graph}
+ g(p)=\eta+p Z^\top+Zp^\top+p W p^\top .
+\end{equation}
+Indeed the blocks of that form are $\eta,Z,Z^\top,W$. The unknowns
+are a $3$ by $8$ matrix $Z$ and a symmetric $8$ by $8$ matrix $W$.
+Allow an open set on which $W-Z^\top\eta^{-1}Z$ is positive
+definite. This gives sixty unknowns. The experiment recovers the
+cone law. A common multiplier of the action and terms invisible
+in Eq.~\eqref{gccone:symbol} are still free.
+
+Given a representative $g_i$ of the cone at $p_i$, impose
+\begin{equation}\label{gccone:reading}
+ (g_i)_{00}g(p_i)_{ab}-(g_i)_{ab}g(p_i)_{00}=0
+\end{equation}
+for $ab=01,02,11,12,22$. We stay near zero so that
+$(g_i)_{00}\ne0$. These are five linear equations in the sixty
+numbers. Fewer than twelve settings leave a nonzero kernel, and
+sufficiently small changes in that kernel preserve definiteness
+and the signs of the representative scales.
+
+Here is an explicit set of twelve. Set $p_i=hP_i$, $i=0,\ldots,11$,
+and use rows $a=0,1,2$ and columns $j=0,\ldots,7$. Put
+\begin{equation}\label{gccone:tilts}
+ (P_i)_{aj}=\left(\frac{1+24i+8a+j}{1009}\right),
+\end{equation}
+where the parentheses denote the Legendre symbol, $+1$ for a nonzero
+square modulo the prime $1009$ and $-1$ otherwise here.
+Solve for $hZ$ and $h^2W$. In the limit $h\to0$ put $g_i=\eta$
+in the coefficients of Eq.~\eqref{gccone:reading}, keeping the
+$P_i$ fixed. Stack the five rows in the order above for each
+successive $i$, ordering the unknowns by rows of $hZ$ and then
+lexicographically in the upper triangle of $h^2W$.
+Elimination gives the determinant $815$ modulo $1009$.
+The matrix is therefore invertible for sufficiently small nonzero
+$h$ in each fixed regular model. One can check its rank from the
+actual data. Making $h$ small costs accuracy, especially in the
+term divided by $h^2$.
+
+Compare the same experiment with all changes confined to the time
+row of $p$. The unchanged spatial block fixes the scale. The two
+mixed entries then read the spatial rows of $Z$ applied to $v$.
+Only $g_{00}$ sees the remaining eight linear and thirty-six
+quadratic coefficients. Hence forty-four settings are necessary.
+They suffice. Use the positive and negative of each coordinate
+vector times $h$, then the sum of each pair of positive vectors.
+Differences give the linear coefficients and polarization gives
+the quadratic ones. The reduction from forty-four settings to
+twelve comes from tilting as well as moving the sheet.
+
+These counts assume Eq.~\eqref{gccone:graph} from the start.
+Extra gradients test its predictions. No finite collection can
+establish the hypothesis at every slope or show that the microscopic
+dynamics provides a single isolated set of waves.

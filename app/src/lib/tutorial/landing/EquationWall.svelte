@@ -1,7 +1,7 @@
 <script lang="ts">
 	/**
-	 * The paper's numbered equations, one tile each in the paper's order, toned by the part of the chapter that
-	 * derives it. A filled tile is derived in the tutorial; an outlined one is stated in the paper, and its chapter
+	 * Equations covered by the tutorial, in the paper's order and toned by the part they appear in.
+	 * A filled tile is derived in the tutorial; an outlined one is stated in the paper, and its chapter
 	 * reads it. Pointing at a tile, or reaching it with the keyboard, names the chapter; each tile links there.
 	 */
 	import { resolve } from '$app/paths';
@@ -25,7 +25,7 @@
 </script>
 
 <div class="wall">
-	<ol aria-label="The paper's numbered equations" {@attach rove({ grid: true })}>
+	<ol aria-label="Equations covered by the tutorial" {@attach rove({ grid: true })}>
 		{#each tiles as t (t.number)}
 			<li>
 				{#if t.href}
@@ -55,8 +55,8 @@
 			<span class="id">{active.chapter}</span>
 			{active.title}
 		{:else}
-			<span class="hint pointer">Point at an equation to see where it is derived.</span>
-			<span class="hint touch">Each tile opens the chapter that derives the equation.</span>
+			<span class="hint pointer">Point at an equation to find its chapter.</span>
+			<span class="hint touch">Tap an equation to open its chapter.</span>
 		{/if}
 	</p>
 </div>

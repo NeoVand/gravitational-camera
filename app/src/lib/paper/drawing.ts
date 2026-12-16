@@ -15,6 +15,9 @@ const THEME: Record<string, string> = {
 	'#fffffe': 'var(--bg)',
 	// pale tints of the accents, mixed with the page
 	'#dce7f3': 'color-mix(in srgb, var(--accent-2) 16%, var(--bg))',
+	// shaded intervals and the two signs of the null-energy profiles
+	'#c9d9ec': 'color-mix(in srgb, var(--accent-2) 25%, var(--bg))',
+	'#f1c9a1': 'color-mix(in srgb, var(--accent) 30%, var(--bg))',
 	// a neutral tint of the page, for a sky or a surface drawn flat
 	'#eeebe5': 'color-mix(in srgb, var(--text) 8%, var(--bg))',
 	// a pale tint of the first accent

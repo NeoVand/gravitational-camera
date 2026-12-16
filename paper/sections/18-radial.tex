@@ -1,0 +1,79 @@
+\section{The radial mode at the two ends}\label{app:gcradial}
+
+\paragraph{Which disturbances enter the variational test?}
+All radial norms are per unit area of the plane.
+In Eq.~\eqref{gcstable:wave}
+write $L=-\partial_R(P_0\partial_R)+M$ and take $C=0$.
+Since $R_z=-\ell F$, the substitution $f=R\psi$ gives
+\begin{equation}
+\begin{aligned}
+ \int_{R_h}^\infty W_0|\psi|^2\,\dd R
+ &=\int_0^\infty |f|^2\,\dd z ,\\
+ f_{tt}-f_{zz}+\frac{R_{zz}}{R}f+\frac{M}{W_0}f&=0 .
+\end{aligned}
+\end{equation}
+At the boundary $R_{zz}/R=2/z^2+O(z)$ and $M/W_0=O(z)$
+by the massless vacuum and fast falloff. The two leading powers
+of $f$ are $z^2$ and $z^{-1}$. Only the first has finite norm
+and it fixes the scalar source to zero. At the simple horizon
+both potential terms are $O(e^{-2\kappa z})$.
+
+The quadratic form is bounded below. Cutting the interval at
+a finite positive $z$ with a Dirichlet condition leaves a finite
+interval with compact resolvent and a half-line with a decaying
+potential. On the latter the potential is a compact perturbation
+relative to the free operator, by compactness on finite intervals
+and uniform smallness on the tail. Rejoining changes the resolvent
+by finite rank, since only the matching data at the cut vary.
+The essential spectrum is therefore $[0,\infty)$.
+
+For the trial in Eq.~\eqref{gcstable:trial}, $R\psi_*=O(z^2)$
+at zero and $O(e^{-\kappa z})$ at infinity, with corresponding
+derivative bounds. Cutting it off over $[\epsilon,2\epsilon]$
+and $[Z,Z+1]$ costs $O(\epsilon^3)$ and $O(e^{-2\kappa Z})$
+in the form, respectively. The negative test thus implies a
+discrete negative eigenvalue.
+
+The same norm explains the measure in Eq.~\eqref{gcstable:rate}.
+For radial scalars $R^X{}_X=R^t{}_t$ gives $P=3m/2$, hence
+$a=1-x$ and $1/Y'=\ell$ by Eq.~\eqref{gcwork:convex}.
+The radial equation gives $\ell_R=R\ell|\Phi_R|^2/4$.
+Moving inwards, $\dd\mu=-\dd\ell$, so the measure is positive and
+\begin{equation}
+ W_0|\psi_*|^2|\dd R|
+ =\ell R^2|\Phi_R|^2|\dd R|=4R\,\dd\mu .
+\end{equation}
+Averaging $9m^2/(4R^4)$ in this measure gives the negative of
+the trial Rayleigh quotient. Substituting $R=(m/Y)^{1/3}$ gives
+the stated lower bound on the squared growth rate.
+
+\paragraph{Does the growing mode cross the future horizon?}
+Let $e^{\Omega t}\psi(R)$ be the mode for $-\Omega^2<0$,
+with $\Omega>0$. The exponentially decaying potential gives
+the square-integrable branch $\psi=O(e^{-\Omega z})$.
+In incoming time $v=t-z$ write the same perturbation as
+$e^{\Omega v}\eta(R)$. Put $D=e^{-2\Omega z}$. Substitution of
+$\psi=e^{-\Omega z}\eta$ gives
+\begin{equation}
+ \partial_R(P_0 D\,\eta_R)=D(M\eta-2\Omega R\eta).
+\end{equation}
+With $r=R-R_h$, the factors $P_0/r$ and $D/r^{\Omega/\kappa}$
+are smooth and positive at zero. Boundedness of $\eta$ forces
+the integration constant at $r=0$ to vanish. Integrating to $r$
+and dividing by $P_0D$ then gives bounded $\eta_R$, so $\eta$
+extends continuously. Substituting $r'=rs$ in that integral
+leaves the fixed weight $s^{\Omega/\kappa}$ on $[0,1]$.
+Repeated differentiation now gives smoothness.
+
+In the incoming metric the cross term is $2\ell\,\dd v\,\dd R$.
+At fixed $v$ the radial Einstein equation again gives the first
+of Eqs.~\eqref{gcstable:constraints}. The mixed equation reads
+\begin{equation}
+ -\frac{\partial_v\delta F}{R}
+ =\tfrac12 F\Phi_R\cdot\partial_v\delta\Phi .
+\end{equation}
+After removing $e^{\Omega v}$ this gives the second constraint
+with $C=0$ and $\eta$ in place of $\psi$. Fixing $\delta\ell/\ell=0$
+at infinity reconstructs a smooth metric perturbation with the
+boundary clock unchanged. A change of radial coordinate cannot
+produce a scalar change at fixed areal radius.

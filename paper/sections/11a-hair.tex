@@ -473,7 +473,7 @@ gains the energy
 at any speed, light included. This is Eq.~\eqref{eq:push} without the
 restriction to slow matter. Summed over a body, the first term has either
 sign, so one wave can take energy from what it crosses. The part that is even
-in the wave cannot. With $E_\pm$ the energy of the body after the wave and
+in the wave cannot for particles of positive energy. For a stress tensor we assume non-negative averaged null energy along each ray. With $E_\pm$ the energy of the body after the wave and
 after its reverse, and $E_0$ its energy with no wave,
 \begin{equation}\label{eq:shock-even}
 E_+ + E_- - 2E_0 = \tfrac14\int|\nabla H|^2\,\mathcal N\,\dd^2x_\perp \ge 0 ,
@@ -488,12 +488,13 @@ square of $\nabla H$ is replaced by its variance over the body, which cannot
 be negative either (Appendix~\ref{app:proofs}). Pairs of such waves therefore read the Fourier
 transform, at $\boldsymbol\xi$, of $\mathcal N$: a projection along the wave's path, as
 in X-ray tomography, and waves from all directions give the integrals of the
-stress tensor along every ray of light. What those integrals leave
-undetermined is known \cite{KrishnanSenapatiVashisth2020}. A stress tensor of
+stress tensor along every ray of light. For a compact source in space-time this is a light ray transform
+\cite{KrishnanSenapatiVashisth2020}. Section~\ref{sec:null-camera} treats
+a body confined in space for arbitrarily long times. A stress tensor of
 the form $(\partial_\mu\partial_\nu - \eta_{\mu\nu}\Box)\phi$ integrates to zero
 along every ray of light; for a
 body at rest it adds $\nabla^2\phi$ to the density of energy, with stresses to
-match, and it is excluded when the stresses are small beside $\rho c^2$.
+match. Small stresses bound the ambiguity to the accuracy of the slow-matter approximation. They still permit a small change.
 The particle without mass is the passing mass of Eq.~\eqref{eq:pass} at the
 speed of light. Its wave has the profile
 $H = -(8Gp/c^3)\ln|\mathbf x_\perp - \mathbf b|$, with $p$ its momentum, which
@@ -740,19 +741,18 @@ the centre the body's mass lies: the farther out the mass, the larger the
 total. The same total can be worked out for a black hole. For the simplest
 tide, the hole gives the same total as a thin shell of its own mass at $1.02$
 times its \href{https://en.wikipedia.org/wiki/Schwarzschild_radius}{Schwarzschild
-radius}, the radius of its horizon. So to this tide, the hole replies like a
-shell of matter just outside its horizon.
+radius}, the radius of its horizon. This one integral of the quadrupole absorption therefore agrees with a shell just outside the horizon.
 
 For finer tides, the totals correspond to shells at $1.46$, $1.61$ and more
 times the Schwarzschild radius, a different shell for each kind of tide. Figure~\ref{fig:hole-response} shows these totals, and its live version lets you choose the tide and try the test on them yourself. For an
 ordinary body, all these totals come from one single arrangement of mass, and
 they must then obey certain rules, which hold for any arrangement of positive
-mass. The hole's first three totals break one of these rules. So no
-arrangement of ordinary matter, of any shape, could reply to tides as a black
-hole does.
+mass. The hole's first three totals break one of these rules. No positive density fits all three numbers under this conversion.
+A front sent in from far away combines many spherical waves. We work out
+that experiment separately in Section~\ref{sec:front-camera}.
 \end{quote}
 
-\paragraph{The response of a black hole to a tide.} A black hole responds to a tide as no ordinary body does.
+\paragraph{The response of a black hole to a tide.} We first consider the response of a stationary vacuum black hole in four-dimensional general relativity.
 Its Love numbers are zero \cite{BinningtonPoisson2009,DamourNagar2009}, with
 spin as without \cite{CharalambousDubovskyIvanov2021}: a steady tide raises no
 moment on a hole that does not turn (Fig.~\ref{fig:hole-tide}), and on one that turns it raises one by
@@ -821,15 +821,14 @@ temperature from the field that does not radiate, without absorbing any quantum 
 the radiation. The signal is far beyond reach, like most in this
 paper: for a hole as warm as the graviton sky, $0.905\,\mathrm{K}$, it is
 $4\times10^{-32}\,\mathrm{s^{-2}}$ in a second, a metre away, where the hole's
-steady tide is $2\times10^{13}\,\mathrm{s^{-2}}$. The tremor carries nothing
-else. A stone's tremor carries $\int\rho\,\nabla h\cdot\nabla g\,\dd V$ for
+steady tide is $2\times10^{13}\,\mathrm{s^{-2}}$. This low-frequency coefficient is fixed once the mass is known. A stone's tremor carries $\int\rho\,\nabla h\cdot\nabla g\,\dd V$ for
 every pair of harmonic functions, and so the whole of its interior; a hole's
 carries $M$ again (Table~\ref{tab:hair}).
 
 \begin{figure}
 \centering
 \includegraphics[width=\columnwidth]{figures/hole-response.pdf}
-\caption{The weight of a black hole's response to a tide. (a) The integrand
+\caption{The response of a Schwarzschild hole, one spherical degree at a time. The weights are those of the single-channel diagnostic. A physical front uses the sum in Section~\ref{sec:front-camera}. (a) The integrand
 of Eq.~\eqref{eq:hole-sum-rule}, $(5/32\pi)\,\Gamma_2/x^4$ with
 $x = GM\omega/c^3$, in units of $Mr_s^2$. It is greatest at $x = 0.40$. (b) Its
 sum below each frequency, which tends to $0.345\,Mr_s^2$. The lines are the
@@ -847,9 +846,9 @@ hole (orange) and for a uniform ball that has the hole's first sum
 \paragraph{The weight of a black hole's response.} For ordinary matter the sum
 of Eq.~\eqref{eq:sum-rule} is the inertia that a tide has to move: for a round
 body under a quadrupolar tide, with $Q_{ij}$ normalized as in
-Eq.~\eqref{eq:horizon-friction}, $\tfrac13\int\rho\,r^2\,\dd V$. The response of
-a hole can be weighed in the same way. At any frequency its dissipative part
-is fixed by the fraction $\Gamma_2$ of a quadrupole wave that the hole
+Eq.~\eqref{eq:horizon-friction}, $\tfrac13\int\rho\,r^2\,\dd V$. For a Schwarzschild hole define a comparison using one
+spherical degree. At any frequency define the dissipative part of
+$\chi$ by the fraction $\Gamma_2$ of a quadrupole wave that the hole
 absorbs, $\mathrm{Im}\,\chi = 5c^5\Gamma_2/16G\omega^5$, of which
 Eq.~\eqref{eq:horizon-friction} is the limit at low frequency. With $\Gamma_2$
 found from the Regge--Wheeler equation, and $x = GM\omega/c^3$,
@@ -864,28 +863,23 @@ Three quarters of the sum comes from $0.3 < x < 0.6$, where the reduced
 wavelength $c/\omega$ lies between $1.7$ and $0.8\,r_s$: there the hole is not
 small against the wave, and $\chi$ is the response that this absorption
 defines, not a multipole moment of a small body.
-A round body of the hole's mass has this sum if its mass lies at a
-root-mean-square radius of $1.02\,r_s$: to a changing quadrupolar tide a hole that does
-not turn has the inertia of a shell of its own mass just outside its horizon
-(Fig.~\ref{fig:hole-response}(b)).
+A round body of the hole's mass has this same sum at a
+root-mean-square radius of $1.02\,r_s$ (Fig.~\ref{fig:hole-response}(b)).
+The equality is between two integrals. It does not place the absorbing matter
+of a hole on such a shell.
 The same sum can be taken for the tide of every degree. For a round body each
 tide of degree $\ell$ gives a fixed multiple of $\int\rho\,r^{2\ell-2}\,\dd V$,
 Eq.~\eqref{eq:thermal-multipole}, and the sequence fixes the density at every
 radius. For the hole, written as the radius of the shell of its own mass that
 has the same sum, they are $1.02$, $1.46$, $1.61$, $1.69$ and $1.73\,r_s$ for
-$\ell = 2$ to $6$, and tend to $(3\sqrt3/e)\,r_s = 1.91\,r_s$ (Fig.~\ref{fig:hole-response}(c)). No body has
-these sums. For any distribution of positive mass
+$\ell = 2$ to $6$, and tend to $(3\sqrt3/e)\,r_s = 1.91\,r_s$ (Fig.~\ref{fig:hole-response}(c)). No positive mass measure has all these moments in this calibration. For any distribution of positive mass
 $\int\rho\,r^2(r^2 - a)^2\,\dd V$ cannot be negative, and with the hole's sums
-for $\ell = 2$, $3$ and $4$, taken from the unrounded radii, it is $-2.04\,Mr_s^6$ at $a = 4.34\,r_s^2$ (Fig.~\ref{fig:hole-response}(d)). Read
-through the conversion that holds for every body, the absorption of a black
-hole is therefore the tidal inertia of no distribution of positive mass: one
-tide lets it be drawn as a shell, and three allow no drawing. The moments in
-frequency of the response to one tide are those of a positive measure, since
-$\Gamma_\ell \ge 0$, as for every passive response \cite{KehagiasRiotto2026}; it is the sums across the degrees that belong to no
-body. Any absorber
-that takes all that comes within a fixed radius fails in the same way, and no
-matter does that to a gravitational wave (Sections~\ref{sec:thermal}
-and~\ref{sec:no-lens}).
+for $\ell = 2$, $3$ and $4$, taken from the unrounded radii, it is $-2.04\,Mr_s^6$ at $a = 4.34\,r_s^2$ (Fig.~\ref{fig:hole-response}(d)). Each individual tide has a positive spectral measure for passive
+absorption, since $\Gamma_\ell\ge0$ \cite{KehagiasRiotto2026}.
+The contradiction arises on interpreting numbers from different degrees
+as moments of one common positive density. A second test using the
+weights of a physical front is given in Section~\ref{sec:front-camera}.
+There we also show why the failure cannot by itself identify a horizon.
 The same absorption, put into the dispersion relation that holds for matter,
 $\chi(0) = (2/\pi)\int\mathrm{Im}\,\chi\,\dd\omega/\omega$, would give a body
 of radius $r_s$ the Love number $k_2 = 1.35$ in the convention of Section~\ref{sec:near-field}, and the hole's is zero. That the
@@ -912,7 +906,7 @@ Its tremor & $\langle\dot Q_h\dot Q_g\rangle = k_BT\int\rho\,\nabla h\cdot\nabla
 Its weight, after a tide & after an impulsive one, $\tfrac12\epsilon^2\int\rho\,|\nabla g|^2\,\dd V$ more: the density & after a slow one, $\nu\int(\dot{\tE}_{ij}\dot{\tE}_{ij} + \dot{\tB}_{ij}\dot{\tB}_{ij})\,\dd t$ more: its mass \\
 \end{tabular}
 \caption{What the field outside a body determines of its interior, for ordinary matter
-and for a black hole. $L = \ln\SNR$ and $\Lambda = \ln(R_c/R)$ are those of
+and for an isolated, uncharged Kerr exterior, using the indicated calibrations. The nonrotating hole is used for the spectral sums. $L = \ln\SNR$ and $\Lambda = \ln(R_c/R)$ are those of
 Eq.~\eqref{eq:hair-bits}; $h$ and $g$ are harmonic functions; $\nu$ is the
 horizon's friction, Eq.~\eqref{eq:horizon-friction}; in the last line the
 stone's entry is Eq.~\eqref{eq:push}, and the hole's holds for a tide that
@@ -964,12 +958,11 @@ can be shielded from a tide, that what is read is the mass itself, and that
 the result stays in the field outside.
 \end{itemize}
 
-\textbf{On a black hole the method fails.} A black hole trembles only because of
-quantum physics: its temperature, and with it its trembling, would be zero
-without quantum mechanics. Under a tide, a hole gains energy according to its
-mass and spin alone. So whatever more the field outside a black hole holds
-about what fell into it must be a quantum effect, beyond the reach of this
-paper.
+\textbf{A different exterior.} In the stationary vacuum black-hole
+family used here, the classical response is fixed by the mass and spin.
+That family has already specified much of what the field can do.
+In Section~\ref{sec:work-camera} we give the camera a different family
+of exteriors and ask how much area can lie at the far end of one of them.
 
 \textbf{A quantum consequence.} In quantum physics, a body can be in a
 \href{https://en.wikipedia.org/wiki/Quantum_superposition}{superposition}: in
@@ -998,17 +991,18 @@ way is not. The simplest form of the Di\'osi--Penrose proposal has since been
 ruled out by experiment.
 \end{quote}
 
-\paragraph{Black holes and the classical limit.} For ordinary matter, then,
-the exterior field determines the interior, with a resolution that sharpens as the
+\paragraph{Black holes and the classical limit.} For slow matter, then,
+these active readings determine the leading mass density, with a resolution that sharpens as the
 logarithm of the sensitivity, so that the cells resolved grow as its cube. The statement is one about operations. For a
 given class of bodies, and given tides, moments and times, either two
 interiors are told apart or every allowed measurement gives the same result
-for both, and Eqs.~\eqref{eq:split} and~\eqref{eq:ladder} say which. For a black hole the exterior field gives seven
-numbers at one time, in the frame in which it is at rest, and a temperature at
-two; a hole subjected to a slow tide and then weighed has gained
+for both, and Eqs.~\eqref{eq:split} and~\eqref{eq:ladder} say which. For a settled uncharged Kerr hole, a position in the asymptotic
+frame, a mass and a spin vector give seven parameters at rest. Once the
+state of the incoming radiation is specified, the classical linear response
+in this family is fixed. For instance, for a Schwarzschild hole the work
+of a slow tide is
 $\nu\int(\dot{\tE}_{ij}\dot{\tE}_{ij} + \dot{\tB}_{ij}\dot{\tB}_{ij})\,\dd t$,
-which gives its mass again, and whatever the tide, what it gains is set by its
-mass and spin alone. Whether the exterior field holds more is the question of the fate of
+which gives its mass again. Whether the exterior field holds more is the question of the fate of
 what falls in. It has been argued that in quantum gravity it does:
 that everything massless particles will carry out to infinity can be learnt
 there before they arrive, from correlations of the energy with the waves
@@ -1037,12 +1031,13 @@ peculiar to gravity, since the work done by any applied force can be measured, a
 charges obey the analogue of Eq.~\eqref{eq:push} with the square of the charge
 over the mass in place of the mass; what is peculiar to gravity is that no part
 of a body can be shielded from the tide, that the quantity read is the mass itself, and that the
-result remains in the field outside. On a black hole the method
-fails. The square of a hole's tremor is of order $\hbar$, its temperature in
-Eq.~\eqref{eq:hole-thermometer} being proportional to it: without $\hbar$ a
-hole is at zero temperature and has no tremor, and under a tide it gives only its mass. Whatever more the
-exterior field holds of a hole is of order $\hbar$, beyond the classical
-account given here.
+result remains in the field outside. For a Schwarzschild hole the temperature in
+Eq.~\eqref{eq:hole-thermometer} is proportional to $\hbar$, and the
+specified fluctuation spectrum was calibrated from Hawking radiation.
+This calculation puts no bound on the order in $\hbar$ of information
+in an arbitrary exterior observable. Nor does a test restricted to the
+Kerr family settle what a measurement can learn if the exterior itself
+is unknown.
 
 \paragraph{What gravity cannot decohere.} The null space has a meaning in
 quantum mechanics. Put a body into a superposition of two arrangements of its

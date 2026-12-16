@@ -93,9 +93,9 @@ Eq.~\eqref{eq:thermometer} has no monopole or dipole.
 
 \section{Where each result is checked}\label{app:checks}
 
-Every number in this paper is produced by the reference implementation, a
+The examples in Table~\ref{tab:checks} use the reference implementation, a
 Python package (\texttt{reference/gravcam} in the repository of this paper,
-\url{https://github.com/NeoVand/gravitational-camera}), and is tested there.
+\url{https://github.com/NeoVand/gravitational-camera}).
 Table~\ref{tab:checks} says where. An interactive version of the scenes also
 exists; its images are drawn by separate code and are tested against the
 reference implementation.
@@ -133,11 +133,33 @@ A mass that passes; the bits of a second reading; the two bodies of Fig.~\ref{fi
 The geometry of the near field; the zeros of the shear above a layer; one spin of a reading & \ref{sec:near-field}, \ref{sec:one-pixel} & \texttt{hyperbolic}, \texttt{shearzeros}, \texttt{spins} & \texttt{test\_hyperbolic}, \texttt{test\_shearzeros}, \texttt{test\_spins} \\
 The interactive version's images against the reference & \ref{sec:first-image} & \texttt{export\_fixtures} & \texttt{test\_fixtures}, and its own tests \\
 \end{tabular}
-\caption{Where each result is checked. Modules are files of
+\caption{Checks for the original experiments. Modules are files of
 \texttt{reference/gravcam}, tests are files of \texttt{reference/tests}; the
 name of each test says what it checks. The repository is archived in
 Ref.~\cite{Mohsenvand2026Archive}.}\label{tab:checks}
 \end{table*}
+
+\paragraph{Checks on the added experiments.}
+The three absorption readings are from Ref.~\cite{NeoFront}.
+For Fig.~\ref{gcnull:figure}, integrating the displayed derivative
+separately over the two signs gives the same magnitude on each ray.
+For the later sections we supply Python programs with this article.
+In particular, \texttt{forecast.py} compares direct wave evolution
+with the inverse calculation. It discretizes the triangular kernel in
+Eq.~\eqref{gcwork:wave} along its characteristics. From the works
+of basis rates and their pairwise sums one obtains the matrix of
+the work form. Minimizing it at fixed net strain gives a finite
+resolution estimate. Differences between successive meshes test
+convergence, without certifying the continuum error.
+The example of Section~\ref{sec:camera-record} uses the continuum
+clock integrals for the prediction.
+
+The calculations in \texttt{thermal.py}, \texttt{dirac.py} and
+\texttt{vector\_bounds.py} distinguish rational bounds from numerical
+quadrature. The code in \texttt{tilts.py} performs the elimination
+in Section~\ref{sec:wave-camera} over the finite field and the integers.
+The two orders of limits in Fig.~\ref{fig:gc-limits-fixed}
+are checked using \texttt{rays.py}.
 
 \section{Six short proofs}\label{app:proofs}
 

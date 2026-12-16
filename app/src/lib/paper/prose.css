@@ -323,6 +323,19 @@ article.prose ol.references p {
 	margin: 0;
 }
 
+/* The checks and some citations print the entire URL. */
+article.prose a[href^='http'] {
+	overflow-wrap: anywhere;
+}
+
+/* A single group of an inline formula can exceed a narrow phone column
+   even when the formula can break at its operators. */
+@media (max-width: 380px) {
+	article.paper.prose :is(p, li) .katex {
+		font-size: min(1.04em, 4.6vw);
+	}
+}
+
 /* where a link has just taken you: the number in the accent, no band */
 article.prose :target .number,
 article.prose .equation:target .katex-tag {

@@ -5,7 +5,7 @@
 	import { afterNavigate } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { HugeiconsIcon } from '@hugeicons/svelte';
-	import { Pdf01Icon, PlayCircleIcon } from '@hugeicons/core-free-icons';
+	import { ArchiveArrowDownIcon, Pdf01Icon, PlayCircleIcon } from '@hugeicons/core-free-icons';
 	import { figureDemos, figureDrawing, figureImage, liveFigures } from '#lib/paper/figures.js';
 	import { fitEquations, followHeadings } from '#lib/paper/reading.js';
 	import SiteHeader from '#lib/ui/SiteHeader.svelte';
@@ -132,7 +132,7 @@
 	<title>Paper · Gravitational Camera: a thought experiment</title>
 	<meta
 		name="description"
-		content="Working draft of the paper: what a camera would see if every pixel were a gravitational-wave detector."
+		content="What can tidal sensors learn about a body from outside it? Read the revised paper on gravitational images, what waves measure and how shear can bound a black hole’s horizon area."
 	/>
 	<meta name="author" content={paper.authors.join(', ')} />
 	<!-- for scholarly search engines -->
@@ -147,18 +147,22 @@
 <!-- The HTML below is produced at build time from this repository's own LaTeX
      source (paper/), never from visitors, so rendering it as HTML is safe. -->
 <!-- eslint-disable svelte/no-at-html-tags -->
+{#snippet sections()}
+	<ol>
+		{#each paper.contents as entry (entry.id)}
+			<li>
+				<a href="#{entry.id}" aria-current={active === entry.id ? 'location' : undefined}
+					><span>{entry.number}</span>{@html entry.titleHtml}</a
+				>
+			</li>
+		{/each}
+	</ol>
+{/snippet}
+
 <div class="layout">
 	<nav class="contents" aria-label="Contents">
 		<p>Contents</p>
-		<ol>
-			{#each paper.contents as entry (entry.id)}
-				<li>
-					<a href="#{entry.id}" aria-current={active === entry.id ? 'location' : undefined}
-						><span>{entry.number}</span>{@html entry.titleHtml}</a
-					>
-				</li>
-			{/each}
-		</ol>
+		{@render sections()}
 	</nav>
 
 	<article
@@ -169,15 +173,28 @@
 		{@attach rememberPlace}
 	>
 		<header>
-			<p class="kicker">Working draft</p>
+			<p class="kicker">Revised draft</p>
 			<h1>{@html paper.title}</h1>
 			{#if paper.authors.length}<p class="authors">{@html paper.authors.join(', ')}</p>{/if}
 			<p class="date">{@html paper.date}</p>
-			<!-- the PDF is built from the same LaTeX by the deploy workflow -->
-			<a class="pdf" href="{resolve('/')}gravitational-camera.pdf" download>
-				<HugeiconsIcon icon={Pdf01Icon} size={18} strokeWidth={1.6} /> Download the PDF
-			</a>
+			<div class="downloads">
+				<a class="pdf" href="{resolve('/')}gravitational-camera.pdf" download>
+					<HugeiconsIcon icon={Pdf01Icon} size={18} strokeWidth={1.6} /> Download the PDF (86 pages)
+				</a>
+				<a
+					href="{resolve('/')}gravitational-camera-checks.zip"
+					download
+					title="17 Python scripts for Sections XVIII–XXIII"
+				>
+					<HugeiconsIcon icon={ArchiveArrowDownIcon} size={18} strokeWidth={1.6} /> Numerical checks (ZIP)
+				</a>
+			</div>
 		</header>
+
+		<details class="contents">
+			<summary>Sections and appendices</summary>
+			<nav aria-label="Contents">{@render sections()}</nav>
+		</details>
 
 		<section class="abstract" aria-label="Abstract">
 			<h2>Abstract</h2>
@@ -265,8 +282,22 @@
 		padding: 0 var(--gutter) 6rem;
 	}
 
-	.contents {
+	nav.contents {
 		display: none;
+	}
+
+	details.contents {
+		margin-bottom: 1.4rem;
+	}
+
+	details.contents summary {
+		cursor: pointer;
+		color: var(--accent);
+		font: italic 400 1.05rem/1.4 var(--font-serif);
+	}
+
+	details.contents nav {
+		margin-top: 0.8rem;
 	}
 
 	article {
@@ -290,7 +321,11 @@
 			margin: 0;
 		}
 
-		.contents {
+		details.contents {
+			display: none;
+		}
+
+		nav.contents {
 			display: block;
 			grid-column: 1;
 			justify-self: start;
@@ -360,22 +395,24 @@
 		margin: 4rem 0 2.2rem;
 	}
 
-	.pdf {
+	.downloads {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem 1.5rem;
+		margin-top: 1.1rem;
+	}
+
+	.downloads a {
 		display: inline-flex;
 		align-items: center;
 		gap: 0.45rem;
-		margin-top: 1.1rem;
 		font: italic 400 1.05rem/1 var(--font-serif);
 		color: var(--text-dim);
 		text-decoration: none;
 	}
 
-	.pdf:hover {
+	.downloads a:hover {
 		color: var(--text);
-	}
-
-	.pdf:hover :global(span),
-	.pdf:hover {
 		text-decoration: underline;
 		text-decoration-thickness: 1px;
 		text-underline-offset: 0.25em;

@@ -153,7 +153,7 @@
 	<title>Gravitational Camera: a thought experiment</title>
 	<meta
 		name="description"
-		content="What would a camera see if every pixel were a gravitational-wave detector? A theory of gravitational image formation, with an engine you can play with."
+		content="What would a camera see if every pixel were a gravitational-wave detector? Explore the scenes and read how measurements outside a body can reveal what’s inside."
 	/>
 </svelte:head>
 
@@ -300,8 +300,10 @@
 
 		<section class="ink closing">
 			<p>
-				The paper works this out in linearized gravity: what such a camera could image, how sharply,
-				and what it could never see.
+				In the revised paper, the camera sends pulses towards a black hole with a flat horizon.
+				<a href="{resolve('/paper')}#sec:work-camera"
+					>How much can two energy readings tell us about its area?</a
+				>
 			</p>
 			<nav class="calls" aria-label="More">
 				<a href={resolve('/demo')}>
@@ -317,7 +319,7 @@
 	</main>
 
 	<footer class="ink">
-		<p>Work in progress. The physics is standard; the claims of novelty are provisional.</p>
+		<p>Work in progress. The claims of novelty are provisional.</p>
 	</footer>
 </div>
 
@@ -726,6 +728,12 @@
 		font-size: clamp(1.3rem, 2.2vw, 1.85rem);
 		font-weight: 300;
 		line-height: 1.35;
+	}
+
+	.closing p a {
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.18em;
 	}
 
 	footer {

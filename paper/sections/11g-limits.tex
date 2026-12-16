@@ -1,0 +1,243 @@
+\section{When can the camera stop?}\label{sec:camera-limits}
+
+\begin{quote}
+\textbf{In plain words.} Suppose we can read the area of a black
+hole by watching longer and longer. When do we know that the next
+decimal place is right? Two skies might agree at a hundred watching times and
+give different answers at the hundred and first.
+
+One stopping rule uses bounds on how gravity can focus light
+in the part the camera has yet to see.
+We can also make a family of skies in which each sky has a perfectly
+definite answer, one of just two numbers, but no calculation can
+always tell the camera when it has watched long enough. We have to
+choose the matter in a very special way to do this.
+\end{quote}
+
+Return to the planar experiment of Section~\ref{sec:work-camera}.
+Equation~\eqref{gcwork:depth} determines the horizon area density
+$R_h^2$ uniquely from the complete record, since
+\begin{equation}\label{gclimits:average}
+ \lim_{T\to\infty}\frac{I(T)}{T}=R_h^{-2}.
+\end{equation}
+Give the observer a particularly good instrument. At any positive
+rational half-duration $T$ it returns $I(T)$ to any requested
+absolute error. Take the calibration and $m$ as given computable
+numbers. The error
+must include any uncertainty from restricting the optimization
+to finitely many rates. A minimum over a chosen list of
+trials, however well measured, gives only a lower bound on $I(T)$.
+
+Suppose first we know $C,\sigma>0$ and a travel time $z_0$ beyond
+which $|u(z)^2-R_h^{-2}|\le C e^{-\sigma z}$. For $T-w\ge z_0$ and
+$w>0$, two readings with errors at most $\epsilon$ give
+\begin{equation}\label{gclimits:tail}
+ \left|\frac{I_{\rm obs}(T)-I_{\rm obs}(T-w)}{w}
+               -R_h^{-2}\right|
+ \le C e^{-\sigma(T-w)}+\frac{2\epsilon}{w}.
+\end{equation}
+This follows by averaging over the last interval. Subtraction
+removes the initial travel through the whole exterior. Once the
+lower endpoint for the inverse area is positive, invert the
+interval. Any required accuracy can be reached this way.
+
+A smooth simple horizon gives some such constants. With surface
+gravity $\kappa=e^{-\chi_h}F_R(R_h)/2$,
+$\dd R/\dd z=-2\kappa(R-R_h)+O((R-R_h)^2)$. For any one such
+exterior with computable finite readings, loose rational bounds
+exist and could be built into a program to compute its area. Which
+bounds can an observer actually use?
+
+\paragraph{A stopping rule from curvature.}
+We can also get a stopping rule without knowing when the
+exponential regime begins. Keep the null convergence conditions of
+Section~\ref{sec:work-camera}. In the static orthonormal frame take
+$k=e_{\hat t}+e_{\hat R}$ and put $N=R_{\mu\nu}k^\mu k^\nu$.
+Suppose we are given bounds
+\begin{equation}\label{gclimits:inputs}
+ N\le K\quad(x\ge 1/2),\qquad
+ \alpha=\frac{2P}{3m}\ge \beta>0 .
+\end{equation}
+Here $P$ is given by Eq.~\eqref{gcwork:P}. The second bound is on
+the whole exterior. Both bounds are additional information. In
+Einstein gravity with a static radial scalar as sole matter, $\alpha=1$ and we take $\beta=1$.
+
+Put $H=Y(1)$, so that the area fraction is $H^{-2/3}$.
+At any $1/2\le x<1$ the remaining possible increase satisfies
+\begin{equation}\label{gclimits:budget}
+ 0\le H-Y(x)\le\frac{(1-x)Y'(x)}{\beta}
+                 +\frac{K(1-x)^\beta}{6\beta^2Y(x)} .
+\end{equation}
+Indeed $a'/a=-\alpha/(1-x)$, so $a\le(1-x)^\beta$.
+Using $R'/R=-Y'/(3Y)$ in the radial curvature and differentiating
+Eq.~\eqref{gcwork:convex} gives
+\begin{equation}\label{gclimits:curvature}
+ Y''=\frac{aN}{6Y(1-x)^2}+\frac{1-\alpha}{1-x}Y'.
+\end{equation}
+Thus the derivative of $(1-x)^{1-\beta}Y'$ is at most
+$K/[6Y(1-x)]$. Integrate from $x$ to $t$, replacing $Y$ in the
+denominator by its smaller value at $x$. The increase is bounded
+by $K\log[(1-x)/(1-t)]/[6Y(x)]$. Integrating the resulting
+bound on $Y'(t)$ up to one gives Eq.~\eqref{gclimits:budget}.
+
+We need no derivatives of measured data. Set $x_n=1-2^{-n}$,
+$J_n=Y(x_n)$ and choose half-times $T_n$ by
+$m I(T_n)=n\log(2)/3$. With $\tau_n=m^{1/3}T_n$ form
+\begin{equation}\label{gclimits:bins}
+ B_n=\left[\frac{3(\tau_{n+1}-\tau_n)}{\log 2}\right]^{-3/2}.
+\end{equation}
+Since $\dd\tau/\dd(m I)=Y^{-2/3}$, we have
+$J_n\le B_n\le J_{n+1}$. Convexity bounds $(1-x_n)Y'(x_n)$
+by $2(J_{n+1}-J_n)$. Inserting this in
+Eq.~\eqref{gclimits:budget} and using $\beta\le1$ gives
+\begin{equation}\label{gclimits:four}
+\begin{aligned}
+ B_{n+1}\le H&\le B_{n-1}+\frac{2}{\beta}(B_{n+1}-B_{n-1})\\
+ &\quad+\frac{K\,2^{-n\beta}}{6\beta^2B_{n-1}},\qquad n\ge2 .
+\end{aligned}
+\end{equation}
+Both ends converge to $H$. Four successive target times enter each
+bound. Finding each time can take many queries. Search for two
+nearby rational times whose readings strictly bracket the target
+even after allowing for errors. Trying finer times and precisions
+in parallel succeeds by continuity, strict increase and
+unboundedness of $I$. Carry intervals through the formula, refining
+them until the numerical error also goes to zero, for example below
+$2^{-n}$ in each endpoint. The camera can stop as soon as the
+resulting area interval is narrow enough.
+
+\paragraph{What is the matter allowed to do?}
+For a scalar there is a shorter argument if we know a lower
+bound on the potential at the horizon. The construction in
+Section~\ref{sec:work-camera} gives $V_h=-6HY'(1)$. If
+$V_h\ge-V_*$, convexity alone gives
+\begin{equation}\label{gclimits:potential}
+ 0\le H(H-B_n)\le 2^{-n}HY'(1)\le 2^{-n}V_*/6 .
+\end{equation}
+Thus two matched times suffice for each interval. This applies,
+for example, to an interaction with a known global lower bound.
+It also tells us what to look for in any example meant to
+defeat a stopping rule.
+
+\paragraph{A change arbitrarily far down.}
+Could a camera infer when to stop from its readings alone? Even
+the following family of smooth Einstein--scalar exteriors defeats
+a common rule. Fix $m=1$ and start with
+$Y_0(x)=x+x^3$. For an integer $s\ge1$ put
+\begin{equation}\label{gclimits:delay}
+\begin{aligned}
+ x_s^*&=1-e^{-3s},\qquad t=\frac{x-x_s^*}{1-x_s^*},\\
+ Y_s(x)&=Y_0(x)+2g(t),\\
+ g(t)&=\begin{cases}e^{2(1-1/t)}&t>0,\\0&t\le0.\end{cases}
+\end{aligned}
+\end{equation}
+The extra term starts with all derivatives zero and
+$g''(t)=4(1-t)g(t)/t^4\ge0$ up to $t=1$.
+Both $Y_0$ and $Y_s$ therefore have $Y''/x$ smooth and strictly
+positive through both endpoints. Their horizon areas are
+$2^{-2/3}$ and $4^{-2/3}$ respectively.
+
+Use the scalar construction of Section~\ref{sec:work-camera}.
+Since $\phi_x>0$ through the endpoints, the scalar potential
+along each solution is smooth as a function of $\phi$ and can
+be extended smoothly beyond that interval. It agrees with the
+original one up to the change, in particular near the boundary
+vacuum. Beyond the change we allow it to vary. At the horizon
+$R'(1)=-R_hY'(1)/(3H)$ is finite and nonzero for every member
+and $F_R(R_h)=3R_h H Y'(1)>0$. In the incoming coordinate
+$v=t_{\rm b}-z$, with $t_{\rm b}$ the boundary time, the radial
+metric becomes
+$-e^{-2\chi}F\,\dd v^2+2e^{-\chi}\dd v\,\dd R$.
+It and the scalar extend smoothly across the horizon. The
+profiles give ordinary classical solutions, with no thin source
+at the change. Section~\ref{sec:camera-stability} examines
+the stability of these solutions.
+
+At the change $I=s$. Before it $u^2=Y_0^{2/3}\le2^{2/3}$, so
+the inward light travel time is at least $s/2^{2/3}$. There is
+exact agreement of the two work curves up to that time
+(Fig.~\ref{gclimits:figure}). Even in
+this family the surface gravity $\kappa=3/(2R_h^2)$ is bounded
+away from zero. What fails is the common curvature bound. At
+$t=1/2$ in Eq.~\eqref{gclimits:delay}, $g''=32e^{-2}$ and
+$N=6Y_s(1-x)Y_s''\ge96e^{3s-2}$.
+
+The horizon value $V_h=-96(1+e^{3s})$ also escapes every
+common lower bound. This happens over a bounded field range.
+The original field traverses $\sqrt{8}\,\mathrm{arsinh}(1)$.
+The added contribution to its length is at most $\sqrt{32/3}$
+by $\sqrt{a+b}\le\sqrt a+\sqrt b$, $Y_s\ge 1/2$ in the layer,
+and Cauchy's inequality with $\int_0^1 g''(t)\,\dd t=2$.
+Thus $\phi_h<6$ for all the examples. They cannot share a
+single smooth potential on this interval.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/limits-work.pdf}
+\caption{When two skies part company. At $m=1$ compare $Y_0=x+x^3$
+(blue) with the three delayed profiles $Y_s$ of
+Eq.~\eqref{gclimits:delay} (orange).
+(a) Optimized work relative to $Y_0$ at the same half-duration.
+Each profile agrees exactly with $Y_0$ through its open circle,
+where $I=s$. (b) Two readings of $I=\mathcal C/(2W_*)$ separated
+by $w=1/4$ in half-duration give the estimate
+$w/[I(T)-I(T-w)]$, the reciprocal of the mean slope of $I$.
+It approaches the horizon area density from above. The arrows
+give the limits $2^{-2/3}$ and $4^{-2/3}$. Increasing $s$ delays
+the separation without changing either limit.}
+\label{gclimits:figure}
+\end{figure*}
+
+\paragraph{What can a calculation decide?}
+A real number is computable if an algorithm produces an
+approximation within $2^{-j}$ for every requested integer $j>0$.
+Ask for one algorithm that works on the whole family, given a
+program for the finite readings with that accuracy. Its input
+contains no endpoint data, full scalar potential or temperature.
+
+Take any program started on blank input. Use $Y_s$ if the
+program first halts at step $s$ (counting from one), and $Y_0$
+if it never halts.
+Here is a program for the readings, constructed without deciding
+which case holds. For a requested $T$ run the given program for
+$\lceil 2T\rceil$ steps. A later halt cannot affect $I(T)$.
+Use the selected finite profile in Eq.~\eqref{gcwork:comparison}
+and invert the increasing time function. This calculation can be
+carried out to any precision. Indeed $u^2\le4^{2/3}$, so
+$x(T)\le1-\exp(-3\cdot4^{2/3}T)<1$. The substitution $x=v^3$
+in the integral removes the singularity at zero. On this compact
+interval one can bound all derivatives needed for quadrature.
+Near the change these reduce to powers of $1/t$ times $e^{-2/t}$
+on its positive side. The same construction supplies the metric
+and its derivatives on any finite interior interval in $z$.
+
+Even a program for individual trials can be given. For a smooth
+rate supplied with effective uniform approximations through two
+derivatives, simulate $\lceil 4T\rceil$ steps to cover the full
+wave domain $0\le z\le2T$. There the potential of
+Eq.~\eqref{gcwork:wave} is
+$3u(1-x)[(1-x)Y''-Y']$.
+The kernel iteration there has a computable factorial remainder.
+Apply it to $\dot q$ and $\ddot q$ to recover $p$ and $p_t$ of that
+equation. At the end of the trial $h_z=-up$ and
+$h_t=-\int_0^z u(z') p_t(T,z')\,\dd z'$. In particular $h_t=O(z^2)$ at the boundary with an effective
+bound. The energy integral in Eq.~\eqref{gcwork:final} can then
+be evaluated to any accuracy.
+
+If the area algorithm existed, absolute accuracy $1/16$ would
+distinguish the two values and decide halting. This is impossible
+by the diagonal argument~\cite{GCTuring}. A decider for blank input
+could test whether a given program halts on its own code by
+first writing a program that supplies that input. Now write a
+program which, given a code, loops if this test predicts a halt
+and halts otherwise. Give it its own code.
+
+At every finite duration there are two skies still in agreement.
+The entire record fixes the answer uniquely. The observer lacks
+a common rule for stopping. Each individual area in this example is
+computable. The choice of how to specify the matter puts the
+halting problem into the family. The field equations do not
+choose that family. A thermometer giving $\kappa/(2\pi)$ would
+already separate its two cases. We have found a limit on one
+camera experiment, with no implication that mass or energy is
+intrinsically undecidable.

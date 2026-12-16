@@ -1,0 +1,186 @@
+\section{Fitting a finite work record}\label{app:gcrecord}
+
+At fixed $m$ and $\mathcal C$ the optima give points $(x_j,\tau_j)$ on
+the clock curve of Eq.~\eqref{gcwork:comparison}. Use the notation
+of Section~\ref{sec:camera-record}. A strict record is one made by
+a profile with $Y(0)=0$, $Y'(0)=1$ and $Y''(x)=x h(x)$ for smooth
+$h>0$ on $[0,1]$. We prove the test in Eq.~\eqref{gcrecord:next}
+and the area bounds. The data we fit are the increments
+\begin{equation}
+ D_j(Y)=\int_{x_{j-1}}^{x_j}\frac{\dd t}{3(1-t)Y(t)^{2/3}}
+       =\tau_j-\tau_{j-1}.
+\end{equation}
+Write $J_j=(x_{j-1},x_j)$ and call the bends of
+Eq.~\eqref{gcrecord:spline} knots.
+
+\paragraph{Where the curves cross.}
+Suppose a fit exists and compare it with any strictly convex
+$Y$ giving the same data. The difference $Y-Z_n$ must take
+both signs in every $J_j$, since it cannot vanish throughout
+an interval and the integrand decreases with $Y$. On each
+straight piece of $Z_n$ after a knot there are at most two
+zeros. Before the first knot there are none at positive $x$
+for even $n$ and at most one for odd $n$, since $Y(x)/x$
+increases strictly from one. Thus all $n$ possible zeros are
+needed. None can be at a knot, where it would count twice.
+The piece starting at $d_i$ has its two zeros in $J_i,J_{i+1}$.
+In particular $d_i$ precedes the zero in $J_i$ and follows
+the preceding zero if there is one.
+
+The last crossing is upwards. Hence $Y(1)>Z_n(1)$, and
+$\tau_Y-\tau_{Z_n}$ is negative after $x_n$. Its derivative
+has the sign opposite to $Y-Z_n$. Between successive nodes
+the time difference starts and ends at zero with just one
+turn. Its sign alternates from interval to interval. Inverting
+both clocks and using Eq.~\eqref{gcrecord:prediction} gives
+\begin{equation}
+ (-1)^{n-j}\big[W_*(T)-W_{Z_n}(T)\big]<0
+ \quad(T_j<T<T_{j+1}),
+\end{equation}
+where $T_0=0$ and $T_{n+1}=\infty$.
+
+\paragraph{Why two fits cannot differ.}
+Subtract two candidate splines. The difference is a linear
+combination of $n$ ramps $(t-u_j)_+=\max(0,t-u_j)$.
+Use the two knots for each index $i$ in increasing order,
+inserting an unused knot with zero coefficient in the same
+allowed interval if the two coincide. For odd $n$ start
+with $u_1=0$. Then $u_j<x_j$ and $u_{j+2}>x_{j-1}$ whenever
+defined. Equality of the increments means that integrating
+this combination on each $J_i$ gives zero with a positive
+weight, the divided difference of $-Y^{-2/3}$ between the two
+profiles divided by $3(1-t)$. At zero the only ramp that can
+contribute is $t$, leaving an integrable $O(t^{-2/3})$.
+
+For $t_i\in J_i$ the determinant of $[(t_i-u_j)_+]$ is
+nonnegative. Write each entry as the integral of the product
+of the indicators of $s<t_i$ and $u_j<s$. Expanding and
+ordering the integration variables gives the integral of the
+product of the two step determinants. Each is zero or one,
+and both are one when
+\begin{equation}
+ \max(t_{j-1},u_j)<s_j<\min(t_j,u_{j+1}),
+\end{equation}
+with $t_0=0$, $u_{n+1}=\infty$. There is an open set of
+choices in the intervals $J_i$ with $u_i<t_i$ and, where
+defined, $t_i<u_{i+2}$. For these choices all the displayed
+intervals have positive length. Integrating the determinant
+row by row with the positive weight therefore gives a strictly
+positive determinant. All coefficients of the difference vanish.
+
+\paragraph{Adjusting the knots.}
+Varying $d_i$ and $b_i$ supplies a step and a ramp starting
+at $d_i$, since $b_i>0$. By a change of basis we can vary
+the affine function independently on each piece after a knot.
+For odd $n$ we can also vary the coefficient of $t$ on the
+initial piece. In this basis use the columns $1,t$ restricted
+to each successive piece, preceded in the odd case by the
+initial column. For ordered points the evaluation determinant
+vanishes unless each pair receives two points and the initial column,
+if present, receives one. In that case it is a product of positive
+point differences and the possible initial value. These
+placements have positive volume. For the pair $i,i+1$ take
+$t_i$ after $d_i$ and $t_{i+1}$ before the next knot, which
+lies beyond $x_i$ if present. Integrating the rows with weight
+$2Z_n^{-5/3}/[9(1-t)]$ gives the Jacobian of the negative
+increments. It is nonsingular.
+
+\paragraph{Existence and sharpness.}
+First smooth an allowed spline. Start at slope one and replace
+each interior jump by a smooth nonnegative bump in $Y''$ of
+the same mass, centered at its knot. Put the mass $a$, if
+present, in $(\epsilon,2\epsilon)$. Shrink all widths to zero
+and add $\epsilon^2 x^3$ to the profile. This makes $Y''/x$
+smooth and strictly positive. The increments and their first
+parameter derivatives converge locally uniformly to those of
+the spline. Near zero the initial ramp and its weight derivative
+are bounded by a constant times $t$. Elsewhere the derivatives
+are bounded and converge off the shrinking layers. Write $D_\epsilon$
+for the smoothed increment map, $D$ for the target vector
+and $A$ for the Jacobian of the unsmoothed increments with
+respect to the spline parameters $p$ at the fit.
+For small $\epsilon$ the iteration
+$p\mapsto p-A^{-1}(D_\epsilon(p)-D)$ contracts a small closed
+ball about the fit into itself. All readings can
+be restored exactly with parameter changes tending to zero.
+The profiles converge uniformly, so the area and the work at
+every fixed positive duration approach the fitted values.
+Section~\ref{sec:work-camera} realizes these smooth profiles
+by varying the scalar potential.
+
+Join one such smooth realization to the desired strict profile
+by linear interpolation. Along this path the set admitting a
+fit is nonempty and open by the Jacobian. It is closed as well.
+A diverging slope increment would send the spline to infinity
+at every $t\in J_n$, since all knots are below $x_{n-1}$.
+By dominated convergence $D_n$ would tend to zero, impossible
+on this path. Take a convergent subsequence of the parameters.
+Its limiting spline fits by continuity. Loss of a weight,
+merging knots or moving a knot to zero reduces the maximum
+zero count. The crossing locations proved above force all
+the strict knot inequalities. Thus the fit reaches the desired
+record.
+
+Since a strict profile lies above $x$, the first time is less
+than $S(x_1)$. The last crossing for each nonempty prefix
+then proves necessity of Eq.~\eqref{gcrecord:next}.
+Conversely, suppose these tests pass. Smooth the fitted prefix
+at fixed data closely enough that its time at $x_j$ exceeds
+$\tau_j$. For an empty prefix use $Y=x+\epsilon^2 x^3$.
+Add to $Y''/x$ a multiple of a smooth function zero through
+$x_{j-1}$ and positive thereafter. The next increment decreases
+continuously to zero, so the new datum can be matched. This
+proves sufficiency by induction. For a merely convex competitor
+matching a strict record add $\epsilon x^3$ to the competitor
+and refit its perturbed increments using the local inverse.
+Passing to the limit gives the weak area and work inequalities.
+
+\paragraph{Fixing the endpoint.}
+Put $H_0=Z_n(1)$ and $S_0=Z_n'(1)$. A nonconstant regular
+neutral scalar profile has no affine interval in $Y$.
+Indeed $Y''=3Y|\phi_x|^2/4$ would force a constant field there,
+and uniqueness of the interior field equations extends that
+solution. A constant field is excluded by the strict data.
+Thus $H=Y(1)>H_0$. Every such height can be realized by
+smoothing $Z_n$ at fixed readings and then increasing $Y''$
+beyond $x_n$.
+
+Fit $Z_{n+1}$ using $x_{n+1}=1$ and the value $H$ in place
+of the last time. The preceding proofs apply with $t_{n+1}=1$
+fixed and no integration of the last row. The final pair uses
+a point in $J_n$ after the last knot and the endpoint. In the
+continuation argument all weights are bounded by the height
+and the fact that every knot lies below $x_n$. The last affine
+piece contains the final interior crossing and the zero at one.
+Strict convexity makes $Y-Z_{n+1}$ negative between them, so
+$Y'(1)>M(H)=Z_{n+1}'(1)$.
+Smoothing and retuning now preserve the height as well as the
+readings, with terminal slopes converging to $M(H)$.
+
+At fixed increments, $M'(H)$ is the ratio of two Jacobian
+determinants, replacing the last evaluation row by a slope
+row in the numerator. In the local basis each nonzero
+determinant in the integral changes its last factor from
+$1-t_n$ to one. All other placements give zero in both determinants.
+The ratio is therefore a positive weighted
+average of $1/(1-t_n)$, giving
+\begin{equation}
+ \frac{1}{1-x_{n-1}}<M'(H)<\frac{1}{1-x_n}.
+\end{equation}
+The upward crossing against $Z_n$ gives $M(H)\ge S_0$ by
+smooth approximation. Conversely smoothing $Z_n$ at fixed
+readings gives heights tending to $H_0$ from above and
+slopes tending to $S_0$. Each slope exceeds $M$ at its height.
+Hence $M(H)$ increases from $S_0$.
+
+For any desired slope $S_1>M(H)$ first realize $H-\delta>H_0$
+with slope $s_0<M(H)$ by smoothing its endpoint fit. Add to
+$Y''$ a symmetric bump of mass $S_1-s_0$ centered at
+$1-\delta/(S_1-s_0)$. For
+$\delta<(1-x_n)(S_1-M(H))$ its support can lie in $(x_n,1)$.
+This raises the height by exactly $\delta$ without changing
+any reading. Thus $HM(H)$ increases continuously from $H_0 S_0$
+to infinity and the slope $Q/H$ is attainable exactly when
+$HM(H)<Q$. Equation~\eqref{gcrecord:trace} now gives
+Eq.~\eqref{gcrecord:interval} for either an upper bound or
+an exact value of the curvature datum.

@@ -2,7 +2,7 @@
 	/**
 	 * The tutorial's front page. A banner in the landing page's manner, one scene cut by a seam into light and
 	 * gravity; the fourteen parts and the appendices as a gallery; the routes, each the shortest path to one part of the paper; and
-	 * every numbered equation of the paper with the chapter that derives it.
+	 * each equation covered by the tutorial with its chapter.
 	 */
 	import { resolve } from '$app/paths';
 	import { HugeiconsIcon } from '@hugeicons/svelte';
@@ -71,7 +71,7 @@
 	<title>Tutorial · Gravitational Camera</title>
 	<meta
 		name="description"
-		content="A tutorial that leads from calculus, vectors and probability to every argument of the paper Gravitational Camera: A Thought Experiment."
+		content="Learn how a gravitational camera forms images, starting with calculus, vectors and probability. Follow the arguments and equations behind the paper’s original experiments."
 	/>
 </svelte:head>
 
@@ -116,9 +116,8 @@
 			<p class="kicker">Tutorial</p>
 			<h1 id="title">From calculus to the gravitational camera</h1>
 			<p class="lede">
-				If you know some calculus, vectors and a little probability, this tutorial will take you the
-				rest of the way: through every argument and every equation of the paper, one question at a
-				time.
+				Start with some calculus, vectors and a little probability. Work through the paper’s
+				original experiments, from the reading of one pixel to an image of the sky.
 			</p>
 			<nav class="calls" aria-label="Start">
 				<a href={href(data.parts[0].chapters[0].href)}>
@@ -251,13 +250,13 @@
 	<!-- the equations -->
 	<section class="equations" aria-labelledby="equations">
 		<header class="head">
-			<h2 id="equations">Every equation of the paper, and where it is derived</h2>
+			<h2 id="equations">Equations covered by the tutorial</h2>
 			<p>
-				The paper numbers {data.equations.total} equations. Each tile is one of them, in the paper’s order,
-				and leads to the chapter that derives it:
+				Each tile carries an equation number from the paper and opens the chapter that explains it.
 				<strong
 					>{data.equations.derived} of {data.equations.total} are derived in the tutorial</strong
-				>; {data.equations.total - data.equations.derived} are stated in the paper and read there.
+				>. For the other {data.equations.total - data.equations.derived}, the chapter takes the
+				result from the paper and shows how to read it.
 			</p>
 		</header>
 		<EquationWall tiles={data.equations.tiles} />

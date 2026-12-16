@@ -168,7 +168,7 @@
 		display: block;
 	}
 
-	@media (max-width: 560px) {
+	@media (max-width: 670px) {
 		nav a span {
 			display: none;
 		}
@@ -190,7 +190,7 @@
 
 		nav a,
 		nav button {
-			padding: 0 0.42rem;
+			padding: 0 clamp(0.2rem, 4vw - 0.6rem, 0.42rem);
 		}
 	}
 </style>

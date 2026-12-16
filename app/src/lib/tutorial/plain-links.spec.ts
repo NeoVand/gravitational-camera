@@ -51,7 +51,7 @@ function boxes(): Map<string, string> {
 describe('the plain-words links of plain-links.ts', () => {
 	it('give every box two to five phrases, each found exactly once in its box', () => {
 		const all = boxes();
-		expect(all.size).toBe(15);
+		expect(all.size).toBe(23);
 		const counts = new Map<string, number>();
 		for (const l of plainLinks) counts.set(l.section, (counts.get(l.section) ?? 0) + 1);
 		expect([...counts.keys()].sort()).toEqual([...all.keys()].sort());

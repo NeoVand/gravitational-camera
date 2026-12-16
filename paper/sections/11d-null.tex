@@ -1,0 +1,310 @@
+\section{What the energy along a ray leaves out}\label{sec:null-camera}
+
+\begin{quote}
+\textbf{In plain words.} Suppose we send a very short gravitational
+wave through a hollow ball and weigh the ball afterwards. We try
+again with a fresh copy of the ball, from another direction, and
+keep going until we know what every such wave would do. Can we now
+tell how much matter there is in each part of the wall?
+
+We can move some of the matter from one part of
+the wall to another and make up for the move by changing the pressures
+in the wall. The energy the ball gains from each wave stays the same.
+The camera outside sees the same tide too. Even a camera in the hollow
+centre sees no tide in either case. But put a clock there and compare
+it with one far away, and the two balls can be told apart.
+
+The reason is that each reading adds up contributions along a whole
+ray. A change can give more at one place and less at another.
+The hard part is to arrange for the two to cancel along \emph{every}
+ray. We find all the changes that do this for a body whose own gravity
+can be neglected in the experiment.
+\end{quote}
+
+\paragraph{At a point and along a line.}
+The density in Section~\ref{sec:second-order} was the density of
+slow matter. In relativity the stresses weigh too. Write $x^0=ct$
+and take $k=(1,\mathbf n)$, with $|\mathbf n|=1$.
+At one event the null energy density in direction $\mathbf n$ is
+\begin{equation}\label{gcnull:local}
+ T_{\mu\nu}k^\mu k^\nu
+ = T_{00}+2n_iT_{0i}+n_i n_j T_{ij}.
+\end{equation}
+Suppose we knew it at that event in every direction. Its mean on the
+sphere gives $T_{00}+T_{ii}/3$, its dipole the three $T_{0i}$,
+and its quadrupole the five components of the spatial stress with
+its trace removed. That makes nine of the ten numbers. A multiple of
+the metric $\eta_{\mu\nu}$ drops out. If we had these nine numbers
+at every event for a conserved source of finite extent, we would have
+all ten. Two such sources could differ only by $f\eta_{\mu\nu}$.
+Conservation gives $\partial_\nu f=0$, and $f$ vanishes outside.
+
+The weighing of Section~\ref{sec:front-camera} gives a different
+measurement. Label a ray by the place $\mathbf y$ where it crosses
+$x^0=0$. Write $\lambda=x^0$ along it. The ideal data, once
+the moments on each front have been recovered, are
+\begin{equation}\label{gcnull:line}
+ \mathcal N(\mathbf y,\mathbf n)
+ =\int_{-\infty}^{\infty}
+ T_{\mu\nu}(\lambda,\mathbf y+\lambda\mathbf n)k^\mu k^\nu\,\dd \lambda .
+\end{equation}
+The two components of $\mathbf y$ across the wave pick out a ray
+in the front. The front reaches the origin at
+$t=-\mathbf n\cdot\mathbf y/c$.
+We assume the same preparation for each trial. For a finite measure
+on a front we include its total, so even a point mass on the axis
+is counted. Photographing the tide in empty space gives no such
+set of integrals by itself.
+
+\paragraph{What two bodies can differ by.}
+Take the difference $S_{\mu\nu}$ of two symmetric stress tensors
+in flat space-time, in units of energy density. Suppose
+$\partial^\mu S_{\mu\nu}=0$ and $S$ is a tempered distribution
+supported in $\mathbb R\times K$ for some compact set $K$ in space.
+The two bodies give the same data in Eq.~\eqref{gcnull:line}
+if and only if
+\begin{equation}\label{gcnull:improvement}
+ S_{\mu\nu}=(\partial_\mu\partial_\nu-\eta_{\mu\nu}\Box)\Omega ,
+ \qquad \Box=\nabla^2-\partial_0^2 ,
+\end{equation}
+where the scalar distribution $\Omega$ vanishes outside the spatial
+convex hull of $K$.
+Such a change of a stress tensor is called an \emph{improvement}.
+It conserves energy and momentum identically. Along the ray its
+contribution to Eq.~\eqref{gcnull:local} is $\dd^2\Omega/\dd \lambda^2$,
+which integrates to zero. The term odd in the impulse also agrees
+for the two sources. In the coordinates of Eq.~\eqref{gcfront:jump},
+$S_{vi}=\partial_v\partial_i\Omega$ integrates to zero in $v$.
+
+The companion paper~\cite{NeoNull} proves the converse for a finite
+sum of frequencies, including a static body, and for time dependence
+integrable in a norm of spatial distributions of fixed order. We give
+a proof here allowing any tempered distribution in space-time with
+the stated support. This includes bounded sources with no period.
+For distributions, Eq.~\eqref{gcnull:line} is read after averaging
+against test functions of the line labels. The more general statement
+is about the integrals. To obtain them by sending a wave through
+matter still requires the assumptions of Section~\ref{sec:front-camera}.
+
+\paragraph{Why there is just one function.}
+Use the Fourier phase $\exp[i(\nu x^0-\mathbf q\cdot\mathbf x)]$
+and put $p=(\nu,\mathbf q)$, so that $p^2=|\mathbf q|^2-\nu^2$.
+For a source of compact support in time as well as space, taking
+the Fourier transform of Eq.~\eqref{gcnull:line} in $\mathbf y$
+gives, for zero difference of readings,
+\begin{equation}\label{gcnull:slice}
+ \widehat S_{\mu\nu}(p)k^\mu k^\nu=0,\qquad
+ \nu=\mathbf q\cdot\mathbf n .
+\end{equation}
+Indeed, the change of variable is just
+$\mathbf y=\mathbf x-\lambda\mathbf n$.
+
+For a body that lasts indefinitely, first cut off $S$ smoothly
+at large $|x^0|$. Its integrals converge as tempered distributions
+when the cutoff is removed. On the source,
+$|\mathbf y|\ge |x^0|-\sup_K|\mathbf x|$, so a rapidly decreasing
+test function of $\mathbf y$ still decreases rapidly in $x^0$,
+even after differentiation in direction. In the region $p^2>0$
+we can use $(\mathbf q,\nu,\alpha)$ as coordinates on
+$(\mathbf q,\mathbf n)$, where $\alpha$ is the azimuth of
+$\mathbf n$ about $\mathbf q$. The polar cosine is
+$\nu/|\mathbf q|$, strictly between $-1$ and $1$.
+In these local coordinates the Fourier transform on the left of
+Eq.~\eqref{gcnull:slice} is a distribution of the four independent
+variables $p$ multiplied by smooth functions of $p,\alpha$.
+The slice formula for the cutoff tensors therefore passes to the
+limit there, giving Eq.~\eqref{gcnull:slice} when the readings
+agree. Conservation is required only of the limit.
+
+For a spacelike $p$ the space perpendicular to $p$ has one
+time and two space directions. Its light rays have tangents
+proportional to $(1,\cos\theta,\sin\theta)$ in an orthonormal
+frame in that space. On inserting this vector in
+Eq.~\eqref{gcnull:slice} the constant, the sine and cosine of
+$\theta$, and those of $2\theta$ all have zero coefficients.
+The two spatial diagonal entries of the restriction of $\widehat S$
+must therefore be equal and opposite to the time entry, and all
+three off-diagonal entries vanish. This argument works in smooth
+local frames with distributional coefficients. Conservation sets
+every component along $p$ to zero. Of the six entries left by
+conservation, five are measured and one is free.
+
+It follows that for
+$F_{\mu\nu}=S_{\mu\nu}-\eta_{\mu\nu}S^\rho{}_\rho/3$
+only the component of $\widehat F$ along $p_\mu p_\nu$
+can remain. Thus
+\begin{equation}\label{gcnull:curl}
+ p_\rho\widehat F_{\mu\nu}-p_\mu\widehat F_{\rho\nu}=0 .
+\end{equation}
+No ray samples a timelike $p$. To cross this gap, average
+Eq.~\eqref{gcnull:curl} against any smooth test function supported
+in $|\nu|\le B$. The result is the spatial Fourier transform
+of a distribution supported in $K$, hence entire in $\mathbf q$.
+It vanishes for $|\mathbf q|>B$, so it vanishes everywhere.
+This is the continuation used for the scalar light ray transform
+\cite{Stefanov2017}. Since the test function was arbitrary,
+Eq.~\eqref{gcnull:curl} holds at all frequencies.
+
+In position space the equation says that the columns of $F$
+are gradients. To exhibit the common potential, integrate twice
+along just one spatial axis,
+\begin{equation}\label{gcnull:primitive}
+ \Omega=\int_{-\infty}^{x^1}(x^1-r)
+ F_{11}(x^0,r,x^2,x^3)\,\dd r .
+\end{equation}
+By Eq.~\eqref{gcnull:curl} and symmetry,
+$\partial_\mu\partial_\nu F_{11}=\partial_1^2F_{\mu\nu}$.
+Thus $\partial_\mu\partial_\nu\Omega-F_{\mu\nu}$ has zero
+second derivative in $x^1$ and vanishes to the left of $K$.
+It vanishes everywhere. Taking the trace now gives
+Eq.~\eqref{gcnull:improvement}. Outside the convex hull of $K$
+the Hessian of $\Omega$ is zero. This region is connected, and
+the affine function there vanishes on the left, as required.
+
+An open patch of directions suffices if all the intercepts are
+known. For the related result on tensors of compact space-time
+support see Ref.~\cite{KrishnanSenapatiVashisth2020}. A trigonometric
+polynomial is fixed by any open arc. Take $\mathbf q$ perpendicular
+to a direction inside the patch and large enough that for every
+$|\nu|\le B$ the circle $\mathbf q\cdot\mathbf n=\nu$ meets
+the patch in an arc. This persists on an open set of $\mathbf q$,
+enough for the continuation. The price is accuracy. For instance,
+take only spatial stresses
+$S_{ij}=(\partial_i\partial_j-\delta_{ij}\nabla^2)f(\mathbf x)
+\cos(\nu x^0)$ with a fixed smooth bump $f$. They are conserved
+and have fixed peak size. Repeated integrations by parts along each
+line make the readings smaller than any power of $1/|\nu|$ as
+$|\nu|$ grows. Even before the costs of recovering the moments
+are counted, uniqueness says little about resolution.
+
+\paragraph{One weight that would settle it.}
+The ambiguity survives a first moment \emph{along} the ray. For the
+difference of Eq.~\eqref{gcnull:improvement}, integrations by parts
+give
+\begin{equation}\label{gcnull:second}
+\begin{aligned}
+ \int \lambda\, S_{\mu\nu}k^\mu k^\nu\,\dd \lambda &=0 ,\\
+ \int \lambda^2 S_{\mu\nu}k^\mu k^\nu\,\dd \lambda
+ &=2\int\Omega\,\dd \lambda .
+\end{aligned}
+\end{equation}
+Knowing the second moment as well as Eq.~\eqref{gcnull:line}
+on every ray would therefore settle the question. If the right hand
+side vanished, the scalar version of Eq.~\eqref{gcnull:slice}
+and the same continuation would give $\Omega=0$. The choice of
+origin on each ray drops out of this comparison. The moments in
+Eq.~\eqref{gcfront:moments} are taken \emph{across} the rays.
+Increasing the degree of the tide does not supply this extra weight.
+We have no prescription here for making that measurement.
+For smooth tensors of compact space-time support,
+Bhattacharyya, Mondal and Sahoo~\cite{GCMomentum} recover a rank-two
+tensor up to a metric multiple from second moments about all origins.
+Here conservation lets us use one origin per ray together with the
+unweighted data, even for a source that persists in time.
+
+\paragraph{What a pixel could add.}
+For a static body Eq.~\eqref{gcnull:improvement} reads
+\begin{equation}\label{gcnull:static}
+\begin{aligned}
+ S_{00}&=\nabla^2\Omega,\qquad S_{0i}=0 ,\\
+ S_{ij}&=\partial_i\partial_j\Omega-\delta_{ij}\nabla^2\Omega .
+\end{aligned}
+\end{equation}
+Thus the rays fix the momentum density and the scalar
+$e=T_{00}+T_{ii}/2$ point by point.
+They also fix the trace-free part of the stress in the plane
+perpendicular to each nonzero spatial Fourier vector. When pressure is small
+compared with the energy density, $e/c^2$ gives the mass density
+to the accuracy of the Newtonian approximation. Even very small
+stresses allow a small ambiguity.
+
+Now include the body's field to first order in $G$, with no
+independent gravitational wave added. In Einstein gravity a pixel
+inside the matter, at rest in the chosen frame, reads
+\begin{equation}\label{gcnull:pixel}
+ \mathrm{tr}\,\tE=c^2 R_{00}
+ =\frac{4\pi G}{c^2}(T_{00}+T_{ii}).
+\end{equation}
+Together the two readings give the energy density itself,
+\begin{equation}\label{gcnull:energy}
+ T_{00}=2e-\frac{c^2}{4\pi G}\,\mathrm{tr}\,\tE .
+\end{equation}
+With this reading throughout the matter the ambiguity is gone.
+A spatially compact $\Omega$ with $\nabla^2\Omega=0$
+vanishes. This is precisely the reading our pixels \emph{outside}
+the body lack.
+
+Indeed the change of metric produced by Eq.~\eqref{gcnull:static}
+is, in one gauge,
+\begin{equation}\label{gcnull:metric}
+ \Delta g_{\mu\nu}=-\frac{\Omega}{\Omega_0}\,\eta_{\mu\nu},
+ \qquad \Omega_0=\frac{c^4}{8\pi G}.
+\end{equation}
+Substitution gives the linearized Einstein tensor
+$S_{\mu\nu}/\Omega_0$. The exterior pixels see the very same
+$\tE$ and $\tB$. Within the body, Eq.~\eqref{eq:tidal} gives
+\begin{equation}\label{gcnull:tide}
+ \Delta\tE_{ij}=-\frac{4\pi G}{c^2}\,\partial_i\partial_j\Omega .
+\end{equation}
+
+\paragraph{Two hollow balls.}
+Take a spherical wall $a<r<b$. Start with a uniform positive
+energy density there and no stress. Give the second wall a radial
+pressure $P(r)$ vanishing at both faces. Conservation requires a
+pressure $P+rP'/2$ in each tangential direction. To leave the ray
+readings unchanged we must alter the energy density too, by
+\begin{equation}\label{gcnull:compensate}
+ S_{00}=-\tfrac12(3P+rP')
+        =-\frac{1}{2r^2}(r^3P)' .
+\end{equation}
+Its integral over the wall is zero. To check \emph{every} ray,
+extend $P$ by zero and set
+\begin{equation}\label{gcnull:shell}
+ \Omega(r)=\tfrac12\int_r^\infty r'P(r')\,\dd r' .
+\end{equation}
+The radial stress in Eq.~\eqref{gcnull:static} is
+$-2\Omega'/r=P$, and the other entries follow by differentiation.
+For sufficiently small pressure amplitude both energy densities
+exceed the magnitudes of all the principal pressures. These are
+conserved test sources. We have prescribed their stresses without
+specifying a material to sustain them.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/null-rays.pdf}
+\caption{Two hollow balls that give the same answer to every impulse.
+The wall extends from $a$ to $2a$. The second ball has radial pressure
+$P=P_0\sin^2[\pi(r-a)/a]$ in the wall and the change of energy density
+in Eq.~\eqref{gcnull:compensate}. (a) The change in local null energy
+density for rays travelling to the right, on a section through the centre.
+(b) The same quantity along ray 1, which misses the centre by $1.3a$,
+and ray 2, a diameter. The orange and blue areas are equal on each ray.
+Indeed the change is $-\tfrac12\,\partial_x[xP(r)]$ along a ray at
+fixed transverse position, so its integral vanishes on every complete
+ray. The arrows mark directions and paths.}
+\label{gcnull:figure}
+\end{figure*}
+
+Take $P=P_0\sin^2[\pi(r-a)/(b-a)]$ in the wall.
+Figure~\ref{gcnull:figure} shows how the changes cancel on two rays.
+For $P_0>0$ the missing second moment along a diameter,
+Eq.~\eqref{gcnull:second}, differs by
+$4\int_0^b\Omega(r)\,\dd r=2\int_a^b r^2P(r)\,\dd r>0$.
+At a pixel in the wall the change of either tangential tide is
+$2\pi GP/c^2$. In the hollow centre $\Omega$ is constant,
+$P_0(b^2-a^2)/8$, so even a pixel there sees no change of tide.
+But compare the rate of a clock at the centre with one at infinity.
+By Eq.~\eqref{gcnull:metric} the change is
+\begin{equation}\label{gcnull:clock}
+ \Delta\left(\frac{\dd\tau_{\mathrm{centre}}}{\dd t_\infty}\right)
+ =-\frac{\pi GP_0}{2c^4}(b^2-a^2) .
+\end{equation}
+A clock can reveal what the weighing after every impulse and the
+tidal field on both sides of the wall have missed.
+
+The two steps in this comparison have different ranges of validity.
+We let the wave act on test matter in flat space-time. We then found
+the weak field of each undisturbed source. A calculation in which
+that field itself affects the passing wave would be another experiment.
+In particular this argument gives no way of assigning a stress tensor
+behind a horizon from the energy a black hole absorbs.

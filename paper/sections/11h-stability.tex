@@ -1,0 +1,257 @@
+\section{Can the body wait that long?}\label{sec:camera-stability}
+
+\begin{quote}
+\textbf{In plain words.} Suppose the camera were so good that
+it could weigh two nearly equal disturbances in a black hole.
+One way to see the difference more easily is to watch longer.
+What if, in the time it takes to make the picture, the body
+itself changes?
+
+There is a useful warning in the picture. In one family of
+black holes a single weighing can tell us that a little
+disturbance of another kind will grow. Repeating such a weighing
+would mean preparing the same body again each time. Requiring
+the body to be in stable thermal equilibrium rules out the very
+examples that made it hard to know when to stop.
+\end{quote}
+
+Can the late changes of Section~\ref{sec:camera-limits} occur
+with one fixed matter law? If so, can the body remain stable
+long enough to see them?
+
+\paragraph{Two readings very nearly alike.}
+Use
+$m=1$, two neutral scalar fields with ordinary kinetic terms,
+and $\sigma=3 I=-\log(1-x)$ in place of radius. Let the fields
+move along a straight ray in their two-dimensional field space,
+a distance $\phi$ from the vacuum. A dot in this paragraph
+denotes differentiation in $\sigma$. The radial equations give
+\begin{equation}\label{gcstable:ray}
+ \ddot Y+\dot Y=\tfrac34Y\dot\phi^2,\qquad
+ V_\phi=9 e^\sigma Y^2\ddot\phi .
+\end{equation}
+Take $N\ge5$ and $p=1/N$. Set $\dot\phi=p$ until
+$\sigma=N^2$. The solution on this interval is
+\begin{equation}\label{gcstable:free}
+\begin{aligned}
+ D&=\sqrt{1+3p^2},\qquad \rho=(D-1)/2 ,\\
+ Y&=e^{\rho\sigma}(1-e^{-D\sigma})/D,\qquad V=-6 .
+\end{aligned}
+\end{equation}
+The field has now reached $\phi=N$. With $t=\sigma-N^2$
+continue the speed as $p e^{-t b(t)}$, where $b(t)$ goes
+smoothly from zero to one on $[0,1]$ and stays one thereafter.
+For Fig.~\ref{fig:gc-limits-fixed} take
+$b(t)=f(t)/[f(t)+f(1-t)]$, with $f(t)=e^{-1/t}$ for $t>0$
+and zero otherwise.
+
+Solve the linear equation for $Y$, then read off the potential
+$V_N(\phi)$ from Eq.~\eqref{gcstable:ray}. The field is strictly
+increasing. The integration constant was fixed in
+Eq.~\eqref{gcstable:free}. Indeed the constraint gives
+$V=6e^\sigma(Y\ddot Y-\dot Y^2)$. This starts at $-6$ and
+its derivative is $V_\phi\dot\phi$ by Eq.~\eqref{gcstable:ray}.
+After $t=1$ we have constant
+$\phi_x=p e^{N^2}$, $Y_{\phi\phi}=3Y/4$ and
+$V_N'=-9p e^{N^2}Y^2$. These equations also continue the solution
+smoothly beyond the simple horizon at $x=1$.
+
+How can different $N$ belong to one theory? For fields
+$(\xi,\zeta)$ write $\phi^2=\xi^2+\zeta^2$ and use the interaction
+\begin{equation}\label{gcstable:interaction}
+\begin{aligned}
+ v&=\phi^2/\zeta^2,\qquad N(v)=4+v-\frac{\sin(2\pi v)}{2\pi},\\
+ V(\xi,\zeta)&=V_{N(v)}(\phi) .
+\end{aligned}
+\end{equation}
+The expression extends by $-6$ on the axis $\zeta=0$.
+Indeed for $v$ large enough in any bounded region the interaction
+is still constant. At every positive integer $v$ the derivative of
+$N(v)$ vanishes. Thus on each such ray the force transverse to
+the ray vanishes too. The one action has solutions for every
+integer $N\ge5$, as well as the unperturbed Schwarzschild
+solution. It allows very large negative potentials far from
+the vacuum.
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/fixed-time.pdf}
+\caption{Watching longer with the same law of matter.
+(a) Least work in the scalar solutions divided by that in the
+Schwarzschild planar hole, at equal half-duration $T$. The dots
+mark $\sigma=N^2$. The work already differs before the dot.
+(b) At $T=2$ the ratio for $N=100$ is within four parts in
+a hundred thousand of one. Waiting indefinitely first gives the
+ratio of areas. All values are calculated in the infinitesimal
+shear experiment. The scalar solutions are radially unstable.}
+\label{fig:gc-limits-fixed}
+\end{figure*}
+
+For every fixed finite watching time
+Eq.~\eqref{gcstable:free} approaches Schwarzschild as
+$N\to\infty$. The convergence is effective. On a fixed interval
+the formula and its derivatives are smooth in $p$ through zero,
+with $Y/\sigma$ regular at the origin. But at $\sigma=N^2$
+we have $Y\to e^{3/4}$. The remaining change tends to zero.
+Indeed $Y+\dot Y$ has logarithmic derivative
+$3Y\dot\phi^2/[4(Y+\dot Y)]$, bounded above by $3\dot\phi^2/4$.
+The integral of this upper bound past $N^2$ is $O(p^2)$ and
+$\dot Y(N^2)=O(p^2)$. Thus $R_h^2\to e^{-1/2}$, about $0.607$,
+while the Schwarzschild value is one.
+
+Use $p=0$ if a program never halts and $p=1/(4+j)$ if it first
+halts at step $j$. The number $p$ can be calculated to any
+accuracy by running the program for a finite number of steps.
+A late halt leaves arbitrarily small $p$. For each finite
+reading one can check enough steps that every later choice stays
+within Eq.~\eqref{gcstable:free} for that reading. For instance
+the preceding bound on $\dot\phi$ gives $H<3$, which bounds
+$\dd\sigma/\dd T=3Y^{2/3}$. The same numerical inversion as
+before gives the reading to requested accuracy. The area is
+separated from one by a fixed amount for all these choices
+with $p>0$, since $Y(N^2)>e^{3/8}$ by
+Eq.~\eqref{gcstable:free}. Thus the obstruction to a uniform
+stopping rule survives in one fixed matter theory. For any finite set of observing times and positive error tolerances,
+a sufficiently late halt gives readings within those tolerances of
+Schwarzschild. The earlier construction gave exact agreement
+on an initial interval.
+
+\paragraph{What one pulse can rule out.}
+In this neutral model an energy measurement tells us something
+about a different disturbance. Suppose any one shear pulse
+at fixed net strain gives a strict improvement on the mass
+bound by Eq.~\eqref{gcwork:chord} and the single-trial argument
+there. This excludes $Y=x$. There must be a nonconstant scalar.
+Every such profile in the following class is unstable to a
+homogeneous radial disturbance.
+
+Take ordinary Einstein gravity with the scalars as sole matter,
+a smooth massless vacuum, fast falloff $O(R^{-3})$ with derivatives
+and fixed, vanishing boundary sources. There are known examples
+of growing modes in ordered scalar phases~\cite{GCBuchel}.
+Here is a test independent of the shape of the potential.
+Write $\Phi$ for the vector of scalars. Define
+\begin{equation}
+ \ell=e^{-\chi},\quad P_0=R^2\ell F,\quad W_0=R^2/(\ell F) .
+\end{equation}
+At fixed areal radius let $\psi=\delta\Phi$. The linearized radial
+constraints give
+\begin{equation}\label{gcstable:constraints}
+\begin{aligned}
+ \partial_R(\delta\ell/\ell)&=\tfrac12 R\Phi_R\cdot\psi_R,\\
+ \delta F&=-\tfrac12 RF\Phi_R\cdot\psi+C/(R\ell).
+\end{aligned}
+\end{equation}
+The second equation follows by varying
+$(R\ell F)_R=-R^2\ell V/2$ and using the static scalar equation
+$(P_0\Phi_R)_R=R^2\ell\nabla V$. The mixed Einstein equation makes
+$C$ constant in time. Substitution into the wave equation gives
+\begin{equation}\label{gcstable:wave}
+\begin{aligned}
+ W_0\psi_{tt}+L\psi&=C\,\partial_R(R\Phi_R),\\
+ L\psi&=-\partial_R(P_0\psi_R)+R^2\ell(\nabla^2 V)\psi\\
+ &\quad+\tfrac12\partial_R(R P_0\Phi_R\Phi_R^\top)\psi .
+\end{aligned}
+\end{equation}
+The last derivative acts on the matrix only. Omitting the
+gravitational perturbation would lose this term.
+
+Scale $R$ to $R/b$ in the background profiles and multiply
+$F$ by $b^2$. This gives another solution. Differentiating at
+one gives $q=-R\Phi_R$ and $\delta F=2F-RF_R$, hence
+$C=-3m$ from Eq.~\eqref{gcstable:constraints} at the original
+horizon. So $Lq=3m q_R$. A growing mode must have $C=0$.
+To get a test function for that problem put
+$\psi_*=\sqrt a\,q$. With $P_0(\sqrt a)_R=3m\sqrt a/2$ the two
+terms in $q_R$ cancel exactly, leaving
+\begin{equation}\label{gcstable:trial}
+ L\psi_*=-\frac{9m^2}{4R^4}W_0\psi_* .
+\end{equation}
+The test function vanishes as the square root of the distance
+in $R$ to the horizon and has the fast falloff at infinity. It
+has finite norm and negative quadratic energy.
+
+In $z$ the variable $R\psi$ has ordinary square norm. Its wave
+potential tends to zero exponentially at the horizon and has
+leading term $2/z^2$ at the boundary. Thus the continuous spectrum
+starts at zero and a negative test implies a discrete negative
+eigenvalue. A mode of eigenvalue $-\Omega^2$ grows as
+$e^{\Omega t}$ and decays as $e^{-\Omega z}$ at the horizon,
+the regular branch in incoming time $t-z$. See Appendix~\ref{app:gcradial}
+for the horizon constraints and domain.
+
+The largest growth rate is bounded from below by the same curve
+that measured the area. In fact $W_0|\psi_*|^2|\dd R|=
+4m^{1/3}Y^{-1/3}\dd\mu$ with $\dd\mu=Y''\dd x/Y'^2$. The
+variational bound is
+\begin{equation}\label{gcstable:rate}
+ \Omega^2\ge\frac{9m^{2/3}}4
+ \frac{\int_0^1 Y\,\dd\mu}{\int_0^1 Y^{-1/3}\,\dd\mu}.
+\end{equation}
+The quotient averages the increasing function $Y^{4/3}$. We
+may stop both integrals at any earlier point with positive
+denominator and retain a lower bound. For the solutions of
+Fig.~\ref{fig:gc-limits-fixed}, stopping at
+$\sigma=4\log N$ already gives a lower bound on $\Omega$
+approaching $3/2$. To see this, the weight below $x=1-p$
+is $O(p)$ by Eq.~\eqref{gcstable:free}. At $x=1-p^4$,
+$Y'\sim3/(4p^2)$. Since $\dd\mu=\dd(1-1/Y')$, the mass between
+these points tends to one while $Y\to1$ there. The time to see
+an appreciable difference in work grows as $N^2$. Small errors
+in preparing the radial fields can grow long before then.
+
+\paragraph{Which part of an entropy calculation follows?}
+Only the scalar-free geometry can represent a stable, regular,
+homogeneous thermal state in this neutral sector. We still have
+to assume that a quantum theory realizes this phase.
+
+To see the numerical consequence, restore the AdS length $L$
+and use it as unit of length. Put $g=G_4/L^2$ in natural units.
+Suppose the boundary stress has the Einstein normalization and
+the temperature $\Theta$ is fixed by regularity of the Euclidean
+time circle~\cite{GCBK,GCWitten}. Then
+\begin{equation}\label{gcstable:pressure}
+ \Theta=\frac{3m^{1/3}}{4\pi},\quad
+ P_{\rm th}=\frac{m}{16\pi g},\quad
+ \frac{P_{\rm th}}{\Theta^3}=\frac{4\pi^2}{27g}.
+\end{equation}
+For the homogeneous plane,
+$\partial_\Theta P_{\rm th}=4\pi\lim_{T\to\infty}2T W_*(T)$.
+The work limit is the shear viscosity, as expected
+from the Einstein result~\cite{GCKSS}.
+
+An ordinary positive thermal trace has a useful consequence.
+Assume extensivity and the same leading pressure on a hot
+unit two-sphere as on the plane, so with $\beta=1/\Theta$
+\begin{equation}
+ \log Z(\beta)\sim A/\beta^2,\qquad
+ A=4\pi\,P_{\rm th}/\Theta^3 .
+\end{equation}
+Use the high-energy limit at fixed theory before comparing the
+leading coefficient in the classical gravity regime. For a related count on a spatial torus,
+see Ref.~\cite{GCShag}. For the cumulative number of
+states $\mathcal D(E)$ the upper estimate
+$\log\mathcal D(E)\le\beta E+\log Z(\beta)$ is optimized to
+leading order at $\beta=(2A/E)^{1/3}$. For the reverse bound,
+the fraction of Gibbs weight outside a fixed fractional window
+around $E_\beta=2A/\beta^3$ is exponentially small. Indeed at
+the upper edge $(1+\epsilon)E_\beta$ compare with
+$Z((1-\delta)\beta)$. The coefficient of $A/\beta^2$ in the
+logarithmic probability bound is
+$(1-\delta)^{-2}-1-2\delta(1+\epsilon)<0$ for small enough
+$\delta>0$. The lower edge uses the opposite signs. Set the
+upper edge at $E$. Counting just this window gives a lower
+bound $(1-o(1))Z(\beta)\exp[\beta(1-\epsilon)E_\beta]$.
+Letting $\epsilon$ decrease to zero gives
+\begin{equation}\label{gcstable:count}
+ \log\mathcal D(E)\sim\tfrac32(2A)^{1/3}E^{2/3}.
+\end{equation}
+Only now take the leading classical value of $A$ from
+Eq.~\eqref{gcstable:pressure}. The coefficient of $E^{2/3}$
+becomes $\pi\,2^{2/3}g^{-1/3}$. For the large neutral spherical solution with $y=R_h/L\gg1$
+and $E\simeq y^3/(2g)$ this gives $\pi y^2/g$, the leading
+quarter-area result. This uses the classical
+equation of state. An independent count would have to derive
+$P_{\rm th}/\Theta^3$ from the ordinary microscopic trace.
+Vacuum shear calibrates $g=G_4/L^2$. Predicting Newton's constant
+requires a separate scale and a relation to gravity in our world.

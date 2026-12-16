@@ -1,0 +1,297 @@
+\section{How long must the camera watch?}\label{sec:work-camera}
+
+\begin{quote}
+\textbf{In plain words.} If a signal has not had time to get back
+from somewhere, how can we learn anything about what is there?
+One way is to have a rule about the way things can change on the
+way in. Gravity has such a rule. Under certain conditions the
+focusing of a bundle of light can go only one way.
+
+We give the camera a different sky for this experiment. It has a
+flat boundary, on which we can move the rows of a grid sideways
+with respect to one another. At the far end is a black hole with
+a flat horizon. We let the camera find the gentlest way of moving
+the rows a given distance in a given time. The less energy this
+takes, the smaller the horizon can be forced to be.
+
+In the example we give the camera a mass and two energy readings.
+If the mass alone allows a horizon of area one, these two readings
+rule out every area above 0.776. We can make the area almost that
+large, or much smaller, with the very same readings. Each energy
+reading here is a minimum. Finding it can take many trials.
+\end{quote}
+
+There is a drawback to asking how much we can learn about the horizon
+of a Schwarzschild hole by disturbing it. If we are given the solution
+and the mass we already know the area. Let us instead give the camera
+a family of possible exteriors, with matter allowed between the horizon
+and the observer, and ask for the largest area consistent with what it
+has seen. Appendix~\ref{app:gcrecord} extends the construction to
+finite records and includes the effect of a curvature bound.
+
+The operation of Section~\ref{sec:second-order} survives the change.
+Disturb the field from outside and read the energy before and after.
+We change the geometry and the source. We work in four-dimensional
+asymptotically anti-de Sitter space, with a static, isotropic planar
+horizon. The plane is infinite and every area or energy is quoted
+per unit coordinate area on the boundary. A planar solution has
+different asymptotic conditions from the holes in Section~\ref{sec:hole}.
+We use units in which the speed of light and the anti-de Sitter length
+are one.
+
+\paragraph{The two clocks.}
+Use $R$ for the areal radius and $z$ for the time light takes to
+travel radially in from the boundary, measured on the boundary clock.
+With $u=1/R$ the metric reads
+\begin{equation}\label{gcwork:metric}
+\begin{aligned}
+ \dd s^2&=-e^{-2\chi}F\,\dd t^2+\frac{\dd R^2}{F}
+                 +R^2(\dd X^2+\dd Y_{\rm b}^2)\\
+ &=\frac{a(-\dd t^2+\dd z^2)+\dd X^2+\dd Y_{\rm b}^2}{u^2},\\
+ a&=e^{-2\chi}F/R^2,\qquad \dd z=-e^\chi\dd R/F .
+\end{aligned}
+\end{equation}
+Here $\chi$ denotes the lapse exponent, unrelated to the susceptibility
+in Eq.~\eqref{eq:hole-sum-rule}. We require a good areal radius,
+a simple horizon at $R_h$, $F>0$ outside it and a regular lapse.
+At $z=0$ take $u=z+O(z^3)$, $\chi\to0$ and
+$a=1-mu^3+o(u^3)$ with differentiated falloff. The positive number
+$m$ is the mass parameter, taken as given. Relating it to a
+boundary energy requires a stress prescription. We assume smooth
+boundary expansions and $u_{zz}/u$ smooth on every finite
+interval including $z=0$. The boundary clock
+has been normalized to give $a(0)=1$. A clock at rest in the
+interior runs at $\sqrt a/u$ in these units.
+
+Give the boundary a shear, replacing $\dd Y_{\rm b}$ by
+$\dd Y_{\rm b}+h\,\dd X$. Start in the undisturbed exterior.
+The rate $q(t)=h_t(t,0)$ is smooth, zero outside $[-T,T]$,
+and of integral one after taking out a small amplitude.
+We also use limits of these rates in the work norm $\sqrt{W}$,
+including continuous piecewise smooth pulses with corners. The final
+plane is flat again in sheared coordinates. Assume no static cost for
+this change and a single homogeneous shear mode with the quadratic
+action
+\begin{equation}\label{gcwork:action}
+ \frac{\mathcal C}{2}\int u^{-2}(h_t^2-h_z^2)\,\dd t\,\dd z .
+\end{equation}
+This is the tensor action for Einstein gravity with a radial neutral
+scalar, with $\mathcal C=1/(16\pi G_4)$. Matter with a shear modulus,
+extra modes and corrections to the gravitational action need separate
+checks. For $u=z$ the retarded wave is
+$h=h_0(t-z)+zq(t-z)$, where $h_0$ is the imposed strain.
+The work $W$ per squared amplitude is then
+$\mathcal C\int \dot q^2\,\dd t$. We can calibrate the camera in
+vacuum.
+
+\paragraph{The least work.}
+Write $W_*(T)$ for the infimum over the rates just described. We claim
+that a sequence of weighings determines the integrated inverse area
+to a depth set by the time allowed,
+\begin{equation}\label{gcwork:depth}
+ I(T)=\frac{\mathcal C}{2 W_*(T)}
+     =\int_0^T u(z)^2\,\dd z .
+\end{equation}
+Thus the derivative with respect to \emph{half} the duration reads
+the inverse area at that depth. The observer does not need an
+instrument there. Inverse spectral problems have a related
+construction by boundary control~\cite{GCMikhaylov}. Recovering a
+metric from a frequency response has also been studied with shear
+and with probe fields~\cite{GCYan,GCFan}. For the area we can do
+without a full inversion.
+
+To prove Eq.~\eqref{gcwork:depth}, at the end of the trial the work is
+the energy
+\begin{equation}\label{gcwork:final}
+ W[q]=\frac{\mathcal C}{2}\int_0^\infty
+              \frac{h_t^2+h_z^2}{u^2}(T,z)\,\dd z .
+\end{equation}
+Indeed the energy to the right of a cut at $z=\epsilon$ changes
+at rate $-\mathcal C h_t h_z/u^2$ there. As the cut approaches the
+boundary, $h=h_0-z^2\dot q/2+O(z^3)$. The divergent work is an
+endpoint term proportional to $q^2/\epsilon$, zero at both ends.
+This prescription removes local reversible work.
+
+For an even rate, $h(t,z)+h(-t,z)-1$ is a wave with its boundary value
+fixed at zero. At the end it has the same derivatives as $h$, and
+halfway through it has zero velocity. Conservation gives
+\begin{equation}\label{gcwork:middle}
+ W[q]=2\mathcal C\int_0^T\frac{h_z(0,z)^2}{u(z)^2}\,\dd z .
+\end{equation}
+There is no contribution beyond $T$ at the midpoint by finite
+propagation. An odd part of the rate adds energy independently.
+For its solution take the difference of the wave and its time reverse.
+At the midpoint this gives zero displacement and only a velocity,
+orthogonal in the energy to the first wave. The odd rate contributes
+nothing to the net strain and can be dropped.
+
+Halfway through, the strain has to go from $1/2$ at $z=0$ to zero at
+$z=T$. Cauchy's inequality gives
+\begin{equation}\label{gcwork:cauchy}
+ W[q]\ge\frac{\mathcal C}{2\int_0^T u^2\,\dd z},
+\end{equation}
+with equality for $-h_z(0,z)$ proportional to $u^2$.
+Can the observer make that profile? Set $p=-h_z/u$. Then
+\begin{equation}\label{gcwork:wave}
+ p_{tt}-p_{zz}+(u_{zz}/u)p=0,\qquad p(t,0)=\dot q(t).
+\end{equation}
+For a smooth bounded potential on the interval, the front gives
+$\dot q(-z)$ at the midpoint, and the scattered wave adds
+$\int_z^T K(z,s)\dot q(-s)\,\dd s$ with a bounded kernel.
+For example, putting $U=u_{zz}/u$, substitution of the direct delta
+pulse and its tail gives
+$K_{ss}-K_{zz}+UK=0$, $K(0,s)=0$,
+$K(z,z)=-\int_0^z U(w)\,\dd w/2$. In characteristic coordinates the successive
+integrals on a finite triangle converge, bounded term by term by
+$(LT/2)(LT^2)^j/(j!)^2$ for $|U|\le L$.
+The map from the boundary derivative to $p(0,z)$ is the identity
+plus an upper triangular integral. Its inverse converges by the
+factorial from ordering the integrations. For any smooth $b$ supported
+strictly inside $(0,T)$, the even rate
+$q(t)=\int_{|t|}^T b(s)\,\dd s$ has $\dot q(-z)=b(z)$ for $0<z<T$.
+These $b$ are dense in square mean. The net strain
+$2\int_0^T u(z)p(0,z)\,\dd z$ is continuous in that norm.
+We can therefore approach the desired profile and rescale the rates
+to restore unit strain. This proves the infimum. A convenient
+procedure for a finite set of controls is to weigh each one and
+each pairwise sum. This gives all entries of the matrix of their
+work and hence its minimum subject to the linear constraint.
+
+\paragraph{What is the area bound?}
+The static planar Penrose inequality bounds $R_h^2$ by $m^{2/3}$
+under null convergence~\cite{GCXiao}. We can improve the bound at
+each duration. Introduce two quantities calculated from the work
+curve,
+\begin{equation}\label{gcwork:coords}
+ x=1-e^{-3m I},\qquad Y=m u^3=m(I')^{3/2} .
+\end{equation}
+Here $I'$ is the derivative in $T$. The boundary lies at $x=0$ and
+the horizon at $x=1$. Put
+\begin{equation}\label{gcwork:P}
+ P=\tfrac12 R^4 e^\chi a_R=-\frac{(\log a)_z}{2u^2}.
+\end{equation}
+The two independent contractions of the Ricci tensor with null
+directions are
+\begin{equation}
+\begin{aligned}
+ R^R{}_R-R^t{}_t&=-2F\chi_R/R,\\
+ R^X{}_X-R^t{}_t&=e^\chi P_R/R^2 .
+\end{aligned}
+\end{equation}
+Suppose both are non-negative. As we travel inwards $\chi$
+can only increase and $P$ can only decrease from $3m/2$.
+Writing $Y'$ for the derivative in $x$ gives
+\begin{equation}\label{gcwork:convex}
+ Y'=\frac{e^\chi a}{1-x},\qquad
+ \frac{\dd\log Y'}{\dd I}=\frac{\dd\chi}{\dd I}+3m-2P\ge0 .
+\end{equation}
+Thus $Y$ is convex, starting at zero with slope one.
+The two kinds of focusing both bend the graph the same way.
+
+Use dimensionless half-duration $\tau=m^{1/3}T$. Its value at a
+given $x$, and its value $S$ for a Schwarzschild planar hole of
+the same mass parameter, are respectively
+\begin{equation}\label{gcwork:comparison}
+\begin{aligned}
+ \tau_Y(x)&=\int_0^x\frac{\dd t}{3(1-t)Y(t)^{2/3}},\\
+ S(x)&=\int_0^{x^{1/3}}\frac{\dd v}{1-v^3}.
+\end{aligned}
+\end{equation}
+For the reference hole $Y=x$. For the unknown hole the slope
+$\dd\tau/\dd S=(x/Y)^{2/3}$ decreases from one to
+$\mathcal R=R_h^2/m^{2/3}$. Thus any two optimized work values at
+$T_1<T_2$ give
+\begin{equation}\label{gcwork:chord}
+ \mathcal R\le\frac{\tau_2-\tau_1}{S_2-S_1}
+ \le\frac{\tau_2}{S_2}\le\frac{\tau_1}{S_1}\le1 .
+\end{equation}
+Even one trial gives an upper bound. Using the work of any allowed
+rate in place of $W_*$ lowers $x$ and hence raises $\tau/S(x)$.
+This substitution is unsafe in the difference of two readings.
+
+\paragraph{The largest remaining area.}
+One can do better still with the same data. For strict inequalities
+between the chord, the first slope from the origin and one, fit
+\begin{equation}\label{gcwork:corner}
+ Z(x)=x+b\max(0,x-c),\qquad 0<c<x_1,\quad b>0
+\end{equation}
+by requiring $\tau_Z(x_i)=\tau_i$ in Eq.~\eqref{gcwork:comparison}.
+Here $c$ denotes the position of the bend. Start with $c=0$ and
+$b=(S_1/\tau_1)^{3/2}-1$. As $b$ increases, adjust $c$ to keep
+the first time fixed. The second time decreases continuously
+to the first. Indeed, for $c>0$ differentiation of the two time
+intervals gives rows proportional to
+$(-\langle x-c\rangle,b)$, with positive weights
+$Z^{-5/3}/(1-x)$ on $(c,x_1)$ and $(x_1,x_2)$.
+The second mean exceeds the first, giving strict decrease.
+Since $S(c)\le\tau_1$, the bend stays away from $x_1$ in the limit.
+There is one fit.
+
+Now $Y-Z\ge0$ up to the bend and $Y-Z$ is convex beyond it.
+Agreement of the first time forces a negative difference somewhere
+before $x_1$, unless the profiles already agree up to $x_1$.
+The second time then forces a positive difference before $x_2$.
+The secant from the negative value to the positive one slopes up,
+and by convexity the graph must continue upwards. In the case of
+initial agreement, convexity already gives $Y\ge Z$ afterwards.
+Thus $Y(1)\ge Z(1)$, or
+\begin{equation}\label{gcwork:sharp}
+ \mathcal R\le [1+b(1-c)]^{-2/3}.
+\end{equation}
+
+\begin{figure*}
+\centering
+\includegraphics[width=\textwidth]{figures/work-bounds.pdf}
+\caption{The horizon area allowed by two work readings, for
+$Y=x+0.8x^3$. (a) Each point compares the half-times needed to
+deposit equal minimum energy in this exterior and in the reference
+one. The two points are at $x=0.30$ and $0.93$. The slope of the
+line through them is an upper bound. (b) The sharp bound uses
+where the two points lie as well as the slope. The numbers are area
+fractions. The open circles mark limiting ceilings for smooth profiles.
+The diamond gives the chord estimate and the dark dot the true area.}\label{fig:gcwork}
+\end{figure*}
+
+This limit is sharp in the class of geometries considered.
+For example, round the bend by a narrow smooth positive bump in
+$Y''/x$, adding a small positive constant to that ratio throughout.
+The two parameter derivatives just calculated are independent.
+The rounded duration map and its first derivatives converge to
+the original ones by integration, so both parameters can be
+adjusted to keep both readings exact. For each such smooth $Y$
+with $Y(0)=0$, $Y'(0)=1$, put
+\begin{equation}
+\begin{aligned}
+ R&=(m/Y)^{1/3},\qquad a=1-x,\qquad e^\chi=Y',\\
+ F&=R^2(1-x)Y'^2,\qquad \phi_x=\sqrt{4Y''/(3Y)},\\
+ V&=-6(1-x)Y'^2-6YY'+6(1-x)YY'' .
+\end{aligned}
+\end{equation}
+These satisfy Einstein's equations with scalar Lagrangian
+$-(\nabla\phi)^2/2-V$ inside the same overall coefficient as the
+Ricci scalar. Indeed $P=3m/2$, $\chi_R=-R\phi_R^2/4$ and the time
+equation gives the displayed potential. Since $\phi$ increases
+strictly it defines $V$ as a function of the field. Taking $\phi(0)=0$
+gives $\phi=O(R^{-3})$ and $V=-6+O(\phi^3)$ at the boundary.
+The potential changes between these examples. The radial mode in
+Section~\ref{sec:camera-stability} makes them unstable. We take
+the amplitude to zero at each fixed duration and use a fresh
+stationary preparation for each trial.
+
+In Fig.~\ref{fig:gcwork}, rounding to three decimal places, the
+mass-only bound is one, the later time
+alone gives $0.884$, the chord $0.804$ and the two-time bound
+$0.776$. The actual fraction is $0.676$. The data leave considerable
+freedom in the other direction. A positive bump added to $Y''/x$
+beyond the last measurement changes neither time and can make
+the horizon arbitrarily small. It changes the temperature as well.
+An independent thermometer would be a new measurement.
+
+\paragraph{What is being counted?}
+In Einstein gravity the entropy per unit area of the boundary plane
+is $R_h^2/(4G_4)$ in units with $\hbar=k_B=1$. With this additional
+identification the same observations give an entropy bound.
+The camera calculation determined a restriction on geometry.
+It did not enumerate the states. Neither the work formula nor the
+focusing assumption is guaranteed for a quantum theory with extra
+propagating fields or corrections to the action.
