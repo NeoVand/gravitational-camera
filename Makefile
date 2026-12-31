@@ -118,8 +118,9 @@ fixtures: ## Regenerate the fixtures the engine is tested against (CI checks the
 paper: ## Build the PDF, paper/main.pdf
 	cd paper && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 
-site-pdf: paper ## Copy the PDF where the site serves it
+site-pdf: paper ## Copy the PDF and the programs of Appendix B where the site serves them
 	cp paper/main.pdf app/static/gravitational-camera.pdf
+	$(PY) paper/ancillary.py --run
 
 figures: ## Redraw the paper's charts and renders from the reference implementation
 	$(PY) paper/figures/make_figures.py

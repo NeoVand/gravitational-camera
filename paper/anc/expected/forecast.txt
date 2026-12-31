@@ -1,0 +1,15 @@
+m=1, Y=x+0.8x^3, anchors x=.30,.93 at T=0.724947260,1.522247760
+c=0.2118641674  b=0.5888628009  bc/(1+b)=0.0785208937  S(c)=0.632222697
+All triples in half-time order T=(0.55, 1.00, 2.00), work divided by C
+Exact forecast Z   9.38367693  1.59894544  0.33607175
+Exact optimum  Y   9.33536096  1.69087223  0.31910446
+bins      Z from both binned anchors     |       direct binned optimum Y       |       direct parabolic pulse
+ 128  9.38367693  1.59897464  0.33607277 |  9.33549868  1.69089507  0.31910354 |  9.33552518  1.69145446  0.31917673
+ 256  9.38367693  1.59895274  0.33607200 |  9.33539539  1.69087794  0.31910423 |  9.33542189  1.69143737  0.31917743
+ 512  9.38367693  1.59894727  0.33607181 |  9.33536957  1.69087365  0.31910440 |  9.33539607  1.69143310  0.31917761
+1024  9.38367693  1.59894590  0.33607176 |  9.33536311  1.69087258  0.31910444 |  9.33538962  1.69143203  0.31917765
+Parabolic pulse, second-order extrapolation   9.33538746  1.69143168  0.31917766
+PASS second-order mesh checks. Raw padded pulse 72.49334 exceeds both outer forecasts.
+PASS three strict rectangle directions and flat-to-quadratic onset at S(c)
+PASS 50 convex polygons, 4015 duration probes including extrema, all late intercepts
+PASS identical hinge and late extra bend

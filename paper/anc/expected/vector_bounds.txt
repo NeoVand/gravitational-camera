@@ -1,0 +1,15 @@
+O(N), leading large N, T=1, positive harmonics (n,2n,3n)
+n=1  contrast per real component / C, C=1/512
+mu=0.4306800000  [0.00028344338416, 0.00028344343977]
+mu=0.4306831078  [0.00000000365648, 0.00000000371209]
+mu=0.4306831079  [-0.00000000546383, -0.00000000540821]
+mu=0.4306900000  [-0.00062859046381, -0.00062859040820]
+mu_1 in [0.4306831078, 0.4306831079]
+lambda/T at zero in [0.34907830125, 0.34907830152]
+PASS strict endpoint signs, positive coupling, unique root for every n>=1
+analytic enclosures for mu_n^2*(2*pi*n)^3
+n=100   [211.15616518, 211.24225783]
+n=1000  [211.24033774, 211.24119837]
+n=10000 [211.24117916, 211.24118777]
+limit 640*zeta(5)/pi in [211.24118766111, 211.24118766112]
+PASS exact rational bounds, including all displayed rounding

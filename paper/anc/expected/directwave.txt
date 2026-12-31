@@ -1,0 +1,20 @@
+Charged brane, m=1. Polarized retarded work at k=2 ell.
+T= 8  n= 256  E=1.1260467305
+T= 8  n= 512  E=1.1261661893
+T= 8  n=1024  E=1.1261960570
+ratio 3.99959  extrapolation 1.1262060130
+T=16  n= 256  E=1.1267325995
+T=16  n= 512  E=1.1272105993
+T=16  n=1024  E=1.1273301478
+ratio 3.99837  extrapolation 1.1273699973
+T=24  n= 256  E=1.1259388640
+T=24  n= 512  E=1.1270136384
+T=24  n=1024  E=1.1272825778
+ratio 3.99634  extrapolation 1.1273722243
+independent imaginary-time value 1.1273722505
+PASS retarded versus Euclidean comparison
+Two prescribed pulses. Work in C kappa^3, free Dirac field.
+untruncated 0.7602258803 3.6844052476  contrast -0.0686547457
+truncated   0.7602418110 3.6844929665  rho 1.0000491549
+test 2.9242885233   required above 2.9333333333
+PASS finite-duration violation with static term and analytic margins

@@ -1,0 +1,28 @@
+Positive harmonics 1, 2, 3. Fixed contact convention.
+Schwarzschild kappa=1.500000000000
+  (thermal - vacuum)/(C kappa^3): -0.183445410245 -0.211731322594 -0.218339382817
+  contrast/C = 0.4104181611  contrast/(C kappa^3) = 0.121605381073
+charged kappa=0.780909700993
+  (thermal - vacuum)/(C kappa^3): -0.698942771023 -1.021109818664 -1.187487465265
+  contrast/C = 0.5294085580  contrast/(C kappa^3) = 1.111702298403
+scalar eps=0.01 kappa=2.381101577952
+  (thermal - vacuum)/(C kappa^3): 0.558652766205 1.203693048120 1.443031738323
+  contrast/C = -33.8470020760  contrast/(C kappa^3) = -2.507185338962
+free Dirac kappa=6.283185307180
+  (thermal - vacuum)/(C kappa^3): -0.033082654227 -0.015225948987 -0.008349688811
+  contrast/C = -17.0298243190  contrast/(C kappa^3) = -0.068654745677
+PASS affine shifts, Dirac integral and divided differences through order three
+Smooth scalar limit at H=2:
+  eps 1e-02   contrast/C -33.84700208
+  eps 1e-04   contrast/C -153.97648420
+  eps 1e-06   contrast/C -205.98057252
+  eps 1e-08   contrast/C -218.73923578
+  eps 1e-10   contrast/C -221.56039929
+  limit -222.33958184
+Threshold mass from high-frequency-subtracted response. True m=1.
+  Schwarzschild 1 S/C 0.130871740  m_max 1.00000000
+  Schwarzschild 2 S/C 0.035406786  m_max 1.00000000
+  Schwarzschild 3 S/C 0.013104583  m_max 1.00000000
+  charged 1 S/C 0.417153441  m_max 1.34765949
+  charged 2 S/C 0.263732878  m_max 1.67030901
+  charged 3 S/C 0.184501460  m_max 1.99835468

@@ -1,0 +1,23 @@
+Exact rational tests, temperature 1
+73.46430 < P/C < 73.46431,  0.99985460 < R_entropy < 0.99985461
+F(2,3) < 6.451626 from the single exponential bound
+F(2,3) < 6.438259 from Jensen
+Schwarzschild flux difference >= 374/243, required F(2,3) > 6.444132
+PASS exact barrier identities, endpoint signs and analytic separation
+7.16416 < F(1,2) < 7.16575 by monotone cells
+6.43030 < F(2,3) < 6.43070 by monotone cells
+PASS F(1,2) > 7.16416, equal-mass upper bound < 7.156 without entropy
+PASS nonzero modes alone, Dirac > -27.637, required < -27.642
+Numerical controls from two quadratures
+C, C_T, P, m, R_entropy: 0.00390625 0.0189977219329383 0.286969947023378 73.4643064379847 0.999854606126157
+G_n/C, n=0..3, with vacuum term |nu|^3: 36.7321532189924 239.84405400009 1980.62490764322 6695.28462085302
+i j    interband       diagonal         full F
+1 2 6.11821927297648 1.04674084927875 7.16496012225523
+2 3 6.2366593567973 0.193840898014584 6.43050025481189
+Nonzero-mode combination: -27.559741253729
+Sign test with mass and chemical potential, B/(C kappa^3)
+0 0 -0.06865474568
+1 0 -0.08033181379
+0 3 -0.4030956365
+1 3 -0.4094598519
+5 10 -5.069845598

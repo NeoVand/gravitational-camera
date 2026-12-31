@@ -1,0 +1,10 @@
+w=1.5 B(0) approx -1.2248318846  error < 7.0591e-09
+w=3.0 B(0) approx -2.9206007534  error < 1.0497e-06
+w=4.5 B(0) approx -4.4636100517  error < 8.3526e-05
+Schwarzschild normalized chord 0.12008011352222223 0.12312883370888889
+Free scalar normalized chord upper bound 0.10150908997559566
+PASS stable neutral scalar window excludes the full leading O(N) family
+Schwarzschild 012 ratio 5.087303439094 5.087309773354
+Schwarzschild requirement at Dirac area 6.4601696705687965 6.46087723630895
+Analytic upper bound on free Dirac response 6.451625736668873
+PASS all bounds use rational arithmetic. Dirac passes mass ceiling and fails shear test.

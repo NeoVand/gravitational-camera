@@ -1,0 +1,22 @@
+charged m=1, ell=kappa, k=2 kappa
+u_h=1.265002173907  kappa=0.780909700993  true R=0.624909973911  3/(2 kappa)=1.920836683284
+B_ell=-0.235098510662  B_k=-1.362470761193  F=1.127372250530
+UV coefficient, difference integral, two product integrals
+1.127372250530  1.127372250530  1.127372250530  1.127372250530
+general lower at true R=0.546794439786  F_S=1.287976376402  R_max=0.937007205506
+charged with chi=0 and known kappa
+beta=0.325332173916  H=2.024295061238  d=0.506073765309  (2 kappa/3)^2=0.271031093824
+chord F=1.071327060523  tangents F=1.187213218800  at true R
+R_min=0.511970219381  R_max=0.723783082463  (limiting endpoints)
+smooth chi=0 witnesses, degree 128, same m, kappa and F
+R=0.53  F(0)=1.0290728263  F(1)=1.1361012248  mix=0.9314717457  F=1.1273722505
+R=0.70  F(0)=1.1192248062  F(1)=1.2174194704  mix=0.1007147174  F=1.1273722505
+cubic m=1, ell=kappa, k=2 kappa
+u_h=1.216440399115  kappa=2.219590866897  true R=0.675800221730  3/(2 kappa)=0.675800221730
+B_ell=-2.118917536412  B_k=-4.405560556093  F=2.286643019681
+UV coefficient, difference integral, two product integrals
+2.286643019681  2.286643019681  2.286643019681  2.286643019681
+general lower at true R=0.774467714996  F_S=2.320917075571  R_max=0.994845298691
+PASS maxima and minima bracketed, comparison geometry and response checks
+PASS UV match and three integrals within 2e-11 of Riccati flux differences
+PASS varied cutoff, UV radius, series order and solver tolerances within 2e-10

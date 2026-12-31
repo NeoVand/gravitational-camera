@@ -1,0 +1,22 @@
+m=1. Growth lower bounds from the shear curve and four radial test functions
+    c  shear formula  four vectors         kappa
+ 0.05    1.11471745    1.14636775    1.54959233
+ 0.20    1.10553697    1.14568065    1.69386485
+ 0.80    1.07685132    1.14077856    2.21959087
+ 2.00    1.03944308    1.12830893    3.12012573
+ 4.00    1.00129270    1.10879702    4.38602661
+Fixed potential. Partial integral up to s=4 log N, omitting deeper weight
+    N    weight mass  growth bound
+    5    0.95365004    1.48787582
+   10    0.98741926    1.49822857
+   20    0.99673272    1.49968903
+   50    0.99946897    1.49995881
+  100    0.99986684    1.49999011
+  500    0.99999467    1.49999961
+ 1000    0.99999867    1.49999990
+PASS scalar Hessian, gravitational constraint, shear quotient and ray limit
+Three mean durations, m=1, Y=x+0.8x^3, same local potential bounds
+Anchor d=1/256, b=0.90, x=0.93.  Upper Y(b) 1.4832452755 lower Y(x) 1.5734383046
+Numerator >= 0.4066430452 denominator <= 6.3806127759
+Growth rate >= 0.3786750914
+PASS rational data and outward rounding

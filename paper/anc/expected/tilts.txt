@@ -1,0 +1,19 @@
+All twelve 3 x 8 probes have rank three modulo 1009
+60 x 60 trace-free rank, determinant modulo 1009: (60, 876)
+60 x 60 00-chart rank, determinant modulo 1009: (60, 815)
+00-chart determinant over integers: -142184985761969582703944723916791480554881024
+00-chart infinity norm of inverse: 57395674396921/438141314754
+strict integer upper bound: 131
+PASS perturbed normalized g_01 at epsilon=1/1000000, exact error <= bound < 1/1000
+finite h=1/1024, sign(D)=+1: full rank, exact residual zero, scaled det mod 1009 = 393
+finite h=1/1024, sign(D)=-1: full rank, exact residual zero, scaled det mod 1009 = 420
+finite h=1/1024, sign(D)=+0: full rank, exact residual zero, scaled det mod 1009 = 401
+PASS repeated finite tests in a nondiagonal Lorentzian frame
+Timelike rank-one probes at full column rank
+ d  m   fixed-axis   variable-axis
+ 2  2            5               4
+ 2  3            9               6
+ 2  8           44              36
+ 3  2            5               3
+ 3  8           44              36
+ 4  4           14              10

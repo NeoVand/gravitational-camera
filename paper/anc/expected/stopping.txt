@@ -1,0 +1,8 @@
+PASS nonconstant P, beta=1/2 H=1.449556918, 29 pairs of intervals
+delay 1 agreement through T=1.56517225  area 0.62996052 vs 0.39685026
+delay 2 agreement through T=2.20870402  area 0.62996052 vs 0.39685026
+delay 3 agreement through T=2.83932479  area 0.62996052 vs 0.39685026
+delay 4 agreement through T=3.46931814  area 0.62996052 vs 0.39685026
+delay 6 agreement through T=4.72924091  area 0.62996052 vs 0.39685026
+PASS scalar baseline and five delays, 174 pairs of intervals
+PASS 125 streams, prefix agreement and exact maximum decoding

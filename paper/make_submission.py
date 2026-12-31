@@ -1,6 +1,6 @@
-"""The paper's source as a journal or arXiv wants it: one .tex file, its figures beside it, and nothing else.
+"""The paper's source as a journal or arXiv wants it: one .tex file, its figures beside it, and the programs it promises.
 
-    python paper/make_submission.py        (from the repository root, after `make paper`)
+    .venv/bin/python paper/make_submission.py        (from the repository root, after `make paper`)
 
 Writes paper/submission/ (not kept in git) and paper/submission.tar.gz:
 
@@ -8,9 +8,12 @@ Writes paper/submission/ (not kept in git) and paper/submission.tar.gz:
                         gcpaper.sty set into the preamble, and the plain-language summaries (the quote environments,
                         which only the website shows) taken out
     fig01.pdf, ...      the figures, named in the order in which they appear, which is the order of their numbers
+    anc/                the programs of Appendix B with their README (paper/anc/, paper/ancillary.py). A replacement on
+                        arXiv replaces every file, so a package without them takes them off arXiv
 
-It then builds main.tex there and checks that the result has the pages of paper/main.pdf and no undefined reference
-or citation, so that what is sent is what was read.
+It then unpacks the archive afresh, builds main.tex there and checks that the result has the pages of paper/main.pdf
+and no undefined reference or citation, runs every program there, and checks that the abstract fits arXiv's form, so
+that what is sent is what was read.
 """
 from __future__ import annotations
 
@@ -20,6 +23,9 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import tempfile
+
+import ancillary
 
 PAPER = pathlib.Path(__file__).resolve().parent
 OUT = PAPER / "submission"
@@ -77,25 +83,48 @@ def main() -> int:
     assert "figures/" not in text and "\\input{" not in text and "\\bibliography{" not in text
     (OUT / "main.tex").write_text(text, encoding="utf-8")
 
-    # build it where it lies, with nothing else beside it, and compare
-    for _ in range(3):
-        run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "main.tex"], OUT)
-    log = (OUT / "main.log").read_text(encoding="utf-8", errors="replace")
-    problems = [line for line in log.splitlines() if "undefined" in line.lower() or line.startswith("Overfull")]
-    there, here = pages(OUT / "main.pdf"), pages(PAPER / "main.pdf")
-    if problems or there != here:
-        sys.exit(f"the submission builds to {there} pages against {here}, with:\n" + "\n".join(problems[:20]))
-    for junk in list(OUT.glob("main.*")) + list(OUT.glob("mainNotes.bib")):
-        if junk.suffix not in (".tex", ".pdf"):
-            junk.unlink()
-    pdf = OUT / "main.pdf"
-    pdf.rename(PAPER / "submission.pdf")           # the built copy, to look at; not part of the source
+    # the programs that Appendix B promises
+    (OUT / "anc").mkdir()
+    for name, data in ancillary.files().items():
+        (OUT / "anc" / name).write_bytes(data)
+
+    # arXiv's form takes an abstract of plain characters, 1,920 at most
+    abstract = " ".join(text.split("\\begin{abstract}")[1].split("\\end{abstract}")[0].split())
+    if len(abstract) > 1920 or not abstract.isascii():
+        sys.exit(f"the abstract has {len(abstract)} characters (arXiv takes 1920, ASCII only)")
+    sent = sorted(f for f in OUT.rglob("*") if f.is_file())
+    for f in sent:
+        if re.search(rb"/Users/|/private/|/home/", f.read_bytes()):
+            sys.exit(f"{f.relative_to(OUT)} holds a path of this computer")
+
+    def nobody(info):
+        info.uid = info.gid = 0
+        info.uname = info.gname = ""
+        info.mode = 0o755 if info.isdir() else 0o644
+        return info
+
     with tarfile.open(PAPER / "submission.tar.gz", "w:gz") as tar:
-        for f in sorted(OUT.iterdir()):
-            tar.add(f, arcname=f.name)
+        for f in sent:
+            tar.add(f, arcname=str(f.relative_to(OUT)), filter=nobody)
+
+    # build and run what the archive holds, with nothing else beside it, and compare
+    with tempfile.TemporaryDirectory() as tmp:
+        fresh = pathlib.Path(tmp)
+        with tarfile.open(PAPER / "submission.tar.gz") as tar:
+            tar.extractall(fresh, filter="data")
+        ancillary.run_all(fresh / "anc")
+        for _ in range(3):
+            run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "main.tex"], fresh)
+        log = (fresh / "main.log").read_text(encoding="utf-8", errors="replace")
+        problems = [line for line in log.splitlines() if "undefined" in line.lower() or line.startswith("Overfull")]
+        there, here = pages(fresh / "main.pdf"), pages(PAPER / "main.pdf")
+        if problems or there != here:
+            sys.exit(f"the submission builds to {there} pages against {here}, with:\n" + "\n".join(problems[:20]))
+        shutil.copyfile(fresh / "main.pdf", PAPER / "submission.pdf")      # to look at; not part of the source
     size = (PAPER / "submission.tar.gz").stat().st_size / 1e6
-    print(f"wrote paper/submission/ ({len(names)} figures, {boxes} summaries left out), {there} pages as paper/main.pdf, "
-          f"and paper/submission.tar.gz ({size:.1f} MB)")
+    print(f"wrote paper/submission/ ({len(names)} figures, {len(ancillary.programs())} programs, {boxes} summaries left "
+          f"out), {there} pages as paper/main.pdf, abstract of {len(abstract)} characters, and "
+          f"paper/submission.tar.gz ({size:.1f} MB)")
     return 0
 
 

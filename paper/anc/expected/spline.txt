@@ -1,0 +1,11 @@
+Y=x+0.8x^3, m=1. Additional readings at increasing depth.
+ n   last x   interior    jump at zero    area ceiling
+ 1  0.300       0        yes          0.992251463
+ 2  0.930       1         no          0.775565961
+ 3  0.950       1        yes          0.689392839
+ 4  0.970       2         no          0.677141689
+ 5  0.980       2        yes          0.676390133
+ 6  0.988       3         no          0.676029580
+True area 0.675800222
+PASS data recovery, alternation, two-point fit, area and all corner directions
+Four nested synthetic records, 30 prefixes through eight observations

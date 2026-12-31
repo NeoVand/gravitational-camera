@@ -1,0 +1,49 @@
+Gravitational Camera: A Thought Experiment
+Numerical checks for Sections {sec:work-camera} to {sec:camera-stability}
+
+Keep these files together. From their directory, for example, run
+
+    python -B -W error dirac.py
+    python -B -W error forecast.py
+
+Use ordinary Python with assertions enabled. Each script prints its own
+results. There are no external data files or network calls. The model
+readings are synthetic. The programs behind the other sections, with their
+tests, are at https://github.com/NeoVand/gravitational-camera
+
+Standard library only
+    thermal.py        Schwarzschild bounds by rational residuals (Appendix {app:gcthermal})
+    vector_bounds.py  rational checks of the vector-model sign change
+    tilts.py          finite-field ranks and exact reconstruction (Section {sec:wave-camera})
+
+Standard library, and mpmath for the last test
+    dirac.py          bounds for one Dirac field, the Schwarzschild test, and
+                      the sign for any mass and density
+
+The remaining programs use NumPy and SciPy. Versions tested locally were
+{versions}. For these programs treat the
+last digits as machine dependent. Mesh and quadrature checks alone do not
+give rigorous enclosures.
+
+Sections {sec:work-camera} and {sec:camera-record}, Figures {fig:gcwork} and {fig:gcrecord}
+    example.py      two optimized works, limiting area and direct evolution
+    competitors.py  competing profiles and smoothing checks
+    forecast.py     third-measurement bounds and direct finite-grid costs
+    spline.py       additional readings and fitted slope changes
+    horizon.py      interval at fixed horizon curvature
+
+Section {sec:camera-thermal}, Figures {fig:gcthermal} and {fig:gcsign}
+    flux.py         Euclidean solutions and the charged example
+    directwave.py   comparison with real-time pulses and a finite cutoff
+    sign.py         three positive harmonics after vacuum subtraction
+    vector.py       quadrature in the large-N family
+
+Sections {sec:camera-limits} and {sec:camera-stability}, Figures {gclimits:figure} and {fig:gc-limits-fixed}
+    envelope.py     outward rounding and finite stopping certificates
+    stopping.py     finite checks of stopping bounds and delayed profiles
+    rays.py         long-delay examples with a fixed scalar potential
+    instability.py  constrained radial test functions
+
+Some programs import functions from others in this directory. A finite run
+tests individual examples. The claim about a uniform algorithm is proved
+in the article and cannot be established by a finite run.

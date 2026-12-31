@@ -179,12 +179,12 @@
 			<p class="date">{@html paper.date}</p>
 			<div class="downloads">
 				<a class="pdf" href="{resolve('/')}gravitational-camera.pdf" download>
-					<HugeiconsIcon icon={Pdf01Icon} size={18} strokeWidth={1.6} /> Download the PDF (86 pages)
+					<HugeiconsIcon icon={Pdf01Icon} size={18} strokeWidth={1.6} /> Download the PDF
 				</a>
 				<a
 					href="{resolve('/')}gravitational-camera-checks.zip"
 					download
-					title="17 Python scripts for Sections XVIII–XXIII"
+					title="The Python programs of Appendix B, for the later sections"
 				>
 					<HugeiconsIcon icon={ArchiveArrowDownIcon} size={18} strokeWidth={1.6} /> Numerical checks (ZIP)
 				</a>

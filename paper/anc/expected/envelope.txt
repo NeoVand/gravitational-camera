@@ -1,0 +1,11 @@
+Y=x+(4/5)x^3, m=1.  M=6, lambda=3/2, B=4, r0=1/4, alpha0=1/16, rho=1/36
+Anchor d=1/256.  Y'(d)-1 <= 0.0001130365 < 3/8192
+ n    T(n+2)~    j     area fraction from interval data   shown width
+20    4.378833   27   tail test still inconclusive
+22    4.691119   29   [0.6667005102, 0.6758005153]    0.0091000051
+26    5.315691   33   [0.6752278683, 0.6758002401]    0.0005723718
+32    6.252550   39   [0.6757912749, 0.6758002221]    0.0000089472
+40    7.501694   47   [0.6758001867, 0.6758002218]    0.0000000351
+48    8.750838   55   [0.6758002215, 0.6758002218]    0.0000000003
+Each late mean 3*Delta T/log(2) has input interval width <= 2^(-j).
+Areas rounded outwards. Half-times are approximate, for display only.
