@@ -33,17 +33,38 @@ def test_optics_bound_against_its_sources():
     b = optics_bound(M, R, omega, STEEL["c_shear"], Q)
     # phase: Peters' index, n - 1 = 2 pi G rho / omega^2, over the diameter
     assert math.isclose(b["phase"], 2 * math.pi * G * rho / omega**2 * omega * 2 * R / c, rel_tol=1e-12)
-    # reflection: Press's dispersion k^2 = (omega/c)^2 (1 - 16 pi G mu / c^2 omega^2), |r| = |n - 1| / 2
+    # reflection: half the step of Peters' index at a sharp face
+    assert math.isclose(b["reflection"], math.pi * G * rho / omega**2, rel_tol=1e-12)
+    # its part from stiffness: Press's dispersion k^2 = (omega/c)^2 (1 - 16 pi G mu / c^2 omega^2), |r| = |n - 1| / 2
     mu = rho * STEEL["c_shear"] ** 2
     x = 16 * math.pi * G * mu / (c**2 * omega**2)
     one_minus_n = x / (1 + math.sqrt(1 - x))  # 1 - n without the rounding of 1 - sqrt(1 - x)
-    assert math.isclose(b["reflection"], one_minus_n / 2, rel_tol=1e-9)
+    assert math.isclose(b["reflection_stiffness"], one_minus_n / 2, rel_tol=1e-9)
     # depth: alpha = 16 pi G eta / c^3 with Re eta = rho c_T^2 / (omega Q), over the diameter
     eta = mu / (omega * Q)
     assert math.isclose(b["depth"], absorption_coefficient(eta) * 2 * R, rel_tol=1e-12)
     # focal ratio: the lens of Eq. lens-compactness that has this mass and radius
     assert math.isclose(lens_mass(R, b["focal_ratio"]), M, rel_tol=1e-12)
     assert math.isclose(schwarzschild_radius(M) / R, 2 * compactness(M, R), rel_tol=1e-12)
+
+
+def test_a_wall_reflects_by_its_mass():
+    """A wave h = e^{-i omega t} psi(z) crossing a slab of matter obeys psi'' + (omega/c)^2 (1 - 4 Phi/c^2) psi = 0 with
+    Phi'' = 4 pi G rho. The slab returns 2 (pi G rho / omega^2) |sin(omega L / c)|: the two faces, each with half the step
+    of the index. The same follows from the back-scattering of single masses, d sigma / d Omega = (G m / c^2)^2 (Peters
+    1976), added in step over a thin sheet. Units G = c = 1, with weak fields."""
+    k, rho = 1.0, 1e-7
+    for L in (0.02, 0.7, 2.0):
+        phi = lambda z: 2 * math.pi * rho * (z * z if abs(z) < L / 2 else L * abs(z) - L * L / 4)
+        # first order: r = (1 / 2ik) int k^2 (4 Phi) e^{2ikz} dz, with the growth of Phi far away switched off smoothly
+        z = np.linspace(-400, 400, 800001)
+        window = np.exp(-((z / 80) ** 4))
+        f = 4 * k * k * np.array([phi(x) for x in z]) * window * np.exp(2j * k * z)
+        r = abs(np.sum((f[1:] + f[:-1]) / 2) * (z[1] - z[0])) / (2 * k)
+        assert math.isclose(r, 2 * math.pi * rho / k**2 * abs(math.sin(k * L)), rel_tol=2e-3)
+    # thin sheet from single scatterers: r = (2 pi / k) (surface density) (G / c^2)
+    L = 0.02
+    assert math.isclose(2 * math.pi * rho / k**2 * math.sin(k * L), 2 * math.pi / k * rho * L, rel_tol=1e-3)
 
 
 def test_surface_glow_is_kirchhoff_of_the_surface_absorptivity():

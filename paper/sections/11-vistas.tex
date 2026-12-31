@@ -36,8 +36,8 @@ leaves a memory.
 \textbf{white dwarfs}, the small, dense remains of stars like the Sun. Each pair
 orbits in minutes or hours and sends out gravitational waves at millihertz
 frequencies, that is, a few thousandths of a cycle per second. The centre of the
-Galaxy is hidden from ordinary light by dust, which dims it by about a million
-million times. Dust does not stop gravitational waves, so in this glow the
+Galaxy is hidden from ordinary light by dust, which dims it by some
+hundred million million times. Dust does not stop gravitational waves, so in this glow the
 centre is the brightest part of the sky, about a hundred times brighter than
 the opposite side. Figure~\ref{fig:milky-way} shows both maps, and the link under it opens a full-screen version. These waves are very long, so a sharp picture of this glow
 would need a camera some 50 times as wide as the distance from the Earth to
@@ -71,7 +71,7 @@ strengthens the waves that circle in the same direction as its spin
 \textbf{Other views.} The section also describes the view of a camera falling
 into a black hole, and of a pixel flown through a room at nearly the speed of
 light: to that pixel, every piece of furniture looks like a wave coming from
-ahead, and only the invariants of Section VIII show that the room is still. A
+ahead, and only the invariants of Section VIII stay what they are for a pixel at rest. A
 straight \textbf{cosmic string}, a thin line of energy that may have been left
 from the early universe, has no tide around it, so the near field cannot see it,
 but it makes double images of things behind it. The Sun is transparent to
@@ -84,8 +84,8 @@ from how it pulls, or from how it responds to a pull.
 \end{quote}
 
 The scenes so far are rooms and planets. This section follows the same
-equations to astrophysical scales, in problems that
-have exact or closed-form solutions.
+equations to astrophysical scales, in problems simple enough to be
+solved exactly or computed directly.
 
 \paragraph{A pair of black holes, from the near zone to the wave zone.} Outside any compact
 source, linearized gravity has an exact solution organized by multipoles
@@ -246,8 +246,8 @@ every direction; so their brightness on the sky is the column integral of
 Eq.~\eqref{eq:column} over a model of the stellar mass, here two exponential discs and a central bulge with masses and
 sizes from Bland-Hawthorn and Gerhard \cite{BlandHawthornGerhard2016}. Light
 from the same stars passes through a thin disc of dust, which in this model
-dims the light of the Galactic centre by about thirty magnitudes, at the low
-end of the thirty to fifty inferred from the infrared \cite{Fritz2011}. Figure~\ref{fig:milky-way}
+dims the light of the Galactic centre by about thirty-six magnitudes, within the
+thirty to fifty inferred from infrared and X-ray measurements \cite{Fritz2011}. Figure~\ref{fig:milky-way}
 shows both on one scale. In light the centre is hardly brighter than the opposite
 side of the sky; in gravitational waves it is a hundred times brighter, and
 the map is a map of where the Galaxy's stars are. Seeing it this sharply as
@@ -403,7 +403,7 @@ less deep than the black disc of the geometric cross-section $27\pi G^2M^2/c^4$
 suggests, because the sky's gravitons are not short compared with the hole:
 against the $0.905\,\mathrm{K}$ background, a hole ten times the equilibrium
 mass is, in energy, $93\%$ as dark as that disc, three times, $54\%$, and twice, $29\%$;
-only above about a hundred times, $10^{25}\,\mathrm{kg}$, is it black.
+and above thirty times, $4\times10^{24}\,\mathrm{kg}$, it is black to within one per cent.
 
 \begin{figure*}
 \centering
@@ -440,14 +440,16 @@ shadow, bluer there and redder behind.
 
 \paragraph{Through a room at nearly the speed of light.} Fly a pixel through a
 still room at speed $\beta c$. The reading is the room's, carried by a boost:
-its invariants do not change and its eigenvalues stay real, so the pixel
-can tell that the scene is still; but the magnetic part grows to match the electric,
+its invariants do not change and its eigenvalues stay real, as they must for a still scene,
+though real eigenvalues alone do not prove that a scene is still
+(Section~\ref{sec:one-pixel}); but the magnetic part grows to match the electric,
 $|\tB|/|\tE| \to 1$, and the four principal null directions, which mark
 directions of travel, all
 crowd toward the direction behind it, within angles of it that shrink as $1/\gamma$
 (flying along the axis of the tide's middle eigenvalue, onto one cone of
 half-angle $\arccos\beta$ about it; a field of type D flown along its own axis
-is the exception, and does not change). Every piece of furniture then looks, to
+does not change at all, and a principal null direction that points
+exactly along the flight stays ahead). Every piece of furniture then looks, to
 one pixel, like a wave coming from in front, a gravitational shock of the kind
 Aichelburg and Sexl found for a mass moving at the speed of light
 \cite{AichelburgSexl1971}, and only the unchanged invariants say otherwise.
@@ -462,11 +464,13 @@ from a thermal sky, such as the $0.905\,\mathrm{K}$ glow, they bunch,
 $g^{(2)} = 2$ for counts within one mode and one coherence time. Inflation leaves neither: it makes gravitons in pairs of
 opposite momentum, a two-mode squeezed state
 \cite{GrishchukSidorov1990}, in which each direction alone looks thermal while
-counts in opposite directions coincide with $g^{(2)}_{12} = 2 + 1/\bar n$ for
-$\bar n$ gravitons per mode, more than any two classical fields of thermal statistics allow. Two
-counting pixels looking in opposite directions would tell a sky born hot from
-one born in inflation; intensity interferometry of primordial gravitons has
-been proposed for the purpose \cite{KannoSoda2019}.
+counts in two opposite modes coincide with $g^{(2)}_{12} = 2 + 1/\bar n$ for
+$\bar n$ gravitons per mode, more than any two classical fields of thermal statistics allow.
+In principle this tells a sky born in inflation from one born hot, and intensity interferometry
+of primordial gravitons has been proposed for the purpose \cite{KannoSoda2019}. The phase that
+ties the two modes together has turned ever since the waves began to oscillate, however, and it
+averages away in any shorter record. Allen, Flanagan and Papa found that an experiment able to
+see it would have to last about the age of the universe \cite{AllenFlanaganPapa2000}.
 
 \paragraph{A cosmic string.} Space around a straight
 cosmic string is flat: a wedge of angle $8\pi G\mu/c^2$ is missing around it,
@@ -487,7 +491,8 @@ Lubkin proposed \cite{CyranskiLubkin1974}: the delay of a wave that crosses
 the Sun changes with impact parameter at the rate
 $-4GM_{\mathrm{cyl}}(b)/c^3b$, and for the steady waves of a turning neutron
 star that the Sun eclipses this has been worked out, with the diffraction
-\cite{MarchantEtAl2020,TakahashiMorisakiSuyama2023,JungKim2023}.
+\cite{MarchantEtAl2020,TakahashiMorisakiSuyama2023}, as it has for the chirps of merging
+pairs \cite{JungKim2023}.
 For Eddington's standard model of the Sun the bending peaks at $4.2''$ for
 rays passing $0.27$ of a radius from the centre, more than twice the
 $1.75''$ of rays that graze it (Fig.~\ref{fig:sun-lens}). Rays through the
@@ -552,6 +557,6 @@ not change its density, but they move mass, and so appear in $\tB$, through
 Eq.~\eqref{eq:current-column}. In curved space a burst does not arrive all at once.
 Huygens's principle fails: waves scatter off the curvature they cross and
 arrive followed by a tail inside the light cone \cite{DeWitt1960}, an echo whose
-size records the mass between the source and the camera; for a binary it shifts
-the phase of the wave by an amount set by the system's total mass
+size is set by the mass whose curvature scatters the wave; for a binary that is its total
+mass, which also shifts the phase of the wave by a known amount
 \cite{BlanchetDamour1992}.

@@ -6,7 +6,7 @@ the \href{https://en.wikipedia.org/wiki/No-hair_theorem}{no-hair theorem}, the
 gravity outside a black hole shows only its mass, its spin and its electric
 charge. Nothing else about what fell into it can be seen from outside. Any
 other detail that the outside could show is called \textbf{hair}. This section
-and the three after it ask the same question about ordinary bodies such as
+and the four after it ask the same question about ordinary bodies such as
 stones, planets and stars: how much of a body's inside can be learnt from the
 gravity outside it?
 
@@ -69,7 +69,7 @@ The limits of the near field were met one at a time in
 Section~\ref{sec:near-field}: an ambiguity, a blur, a count of bits, a tie
 broken by heat. They are one subject, and its natural name is hair:
 what the field outside a body fixes of its interior. This
-section and the three that follow put them together, in the form that
+section and the four that follow put them together, in the form that
 quantum mechanics gives them, and compare a black hole with an ordinary body.
 
 \paragraph{The field at one time.} Outside a body, with no waves coming in from elsewhere,
@@ -88,9 +88,9 @@ hole, spinning and in general moving, outside it \cite{CorvinoSchoen2006}. The s
 has been added (Section~\ref{sec:one-pixel}).
 
 \paragraph{The number of bits.} Read on a sphere of radius $R_c$ about a
-body of radius $R$, the multipole of degree $\ell$ is weaker than the monopole
-by $(R/R_c)^\ell$, and there are $2\ell + 1$ of each. If the monopole is read at
-the signal-to-noise ratio $\SNR$, the argument that gave
+body of radius $R$, the potential of the multipole of degree $\ell$ is weaker than the
+monopole's by $(R/R_c)^\ell$, and there are $2\ell + 1$ of each. If the monopole's potential is
+read at the signal-to-noise ratio $\SNR$, the argument that gave
 Eq.~\eqref{eq:capacity} gives, for the whole body at one time,
 \begin{equation}\label{eq:hair-bits}
 \begin{gathered}
@@ -101,8 +101,11 @@ L = \ln\SNR, \qquad \Lambda = \ln\frac{R_c}{R}
 bits, whose leading term is that of Eq.~\eqref{eq:capacity} for a camera close
 to the surface, and is the $\varepsilon$-entropy of the harmonic functions
 between the two spheres, the number of bits that fix one of them to the
-accuracy $\varepsilon = 1/\SNR$ \cite{KolmogorovTikhomirov1959,SkibaZahariuta2000}. From a distance of three of its radii, a camera with $\SNR = 10^6$ reads
-$1200$ bits of a body, and at the ceiling of
+accuracy $\varepsilon = 1/\SNR$ \cite{KolmogorovTikhomirov1959,SkibaZahariuta2000}. In the tide the degree $\ell$ is stronger, relative to the monopole, by
+$(\ell+1)(\ell+2)/2$; this leaves the leading term as it is and adds to the others. The counts
+of this section are for readings of the potential. From a distance of three of its radii, a
+camera with $\SNR = 10^6$ reads the moments up to degree $12$,
+$1200$ bits of a body (up to degree $17$ and $2600$ bits, if it reads the tide), and at the ceiling of
 Section~\ref{sec:near-field}, $10^{70}$, it reads $1.7\times10^6$: two hundred
 kilobytes, for a person watched for the age of the universe. A black hole has
 less. All the moments of its field are fixed by its mass and its spin
@@ -111,10 +114,12 @@ which it is at rest (its velocity adds three, as any body's does): at most
 $7\log_2\SNR$ bits, $140$ at $10^6$ and $1600$ at $10^{70}$, whatever its
 size. A neutron star is nearly as bald, its moment of inertia, its quadrupole
 and its yielding to a tide being tied to one another, to about one per cent,
-whatever it is made of \cite{YagiYunes2013}. Having no hair is the end of a scale on which every body
-lies, and the scale is short. Between a person and a black hole there is a
+whatever it is made of \cite{YagiYunes2013}. A black hole is one end of a scale on which
+every body can be placed, and the scale is short. Between a person and a black hole there is a
 factor of about eight and a half in what gravity can tell at $\SNR = 10^6$, and of a thousand at
-that ceiling (Fig.~\ref{fig:hair}(b)).
+that ceiling (Fig.~\ref{fig:hair}(b)). The recoil of the scene lowers the ceiling to about
+$2\times10^{44}$, where the body gives $4.3\times10^5$ bits, some four hundred times as many as
+a black hole (Section~\ref{sec:cost}).
 
 \begin{figure*}
 \centering
@@ -222,8 +227,7 @@ the other half of the mass. The two shells are sized so that the mass of each
 body lies, on average, equally far from the centre (more exactly, the average
 of the squared distance is the same).
 \end{itemize}
-The two bodies pull alike, and every quadrupolar tide gives them the same
-energy. An octupolar tide gives one of them twice the energy of the other. A
+The two bodies pull alike, and every sudden quadrupolar tide gives them the same energy. An octupolar tide gives one of them twice the energy of the other. A
 single mass passing at one and a half times the radius of the larger shell
 leaves energies inside them that differ by $30\%$, not counting the push that
 moves each body as a whole, which is the same for both. Figure~\ref{fig:ladder} shows the two bodies under the two kinds of tide, and the link under it opens a full-screen version in which you can apply the tides yourself. Figure~\ref{fig:passing} shows them under one pass, and its live version lets you move the passing mass and watch the two energies change.
@@ -358,7 +362,7 @@ $2\pi/|\boldsymbol\xi|$ costs exponentially in sensitivity, as in
 Eq.~\eqref{eq:evanescent}. This is a known property of Calder\'on's
 problem, whose stability, for conductivities bounded beforehand, is logarithmic
 and cannot be better \cite{Alessandrini1988,Mandache2001}. Readings at two
-times remove the ambiguity and keep the blur.
+times remove the ambiguity but not the blur.
 
 \paragraph{An impulsive tide and a weighing.} The second reading can be of a single
 number. Let a tide act on the body impulsively: masses outside make, for
@@ -374,7 +378,8 @@ in time instead of frequency, and it holds of the operators of quantum
 mechanics, where the impulse is $e^{i\epsilon Q_g/\hbar}$. Energy has weight:
 the mass that the monopole of the body's field reports rises by $\Delta E/c^2$, and
 an isolated body keeps the gain until it is read. Impulses of both signs,
-given to two copies of the body prepared alike, and two weighings give $\int\rho\,|\nabla g|^2\,\dd V$ and,
+given to two copies of the body prepared alike, and two weighings, with the weight
+before known, give $\int\rho\,|\nabla g|^2\,\dd V$ and,
 separately, $\dot Q_g$. The first, with the impulses taken in pairs, is the left-hand
 side of Eq.~\eqref{eq:calderon}: sixteen weighings for each Fourier component of the
 density. The second then gives the motion. For a body of $N$ parts the
@@ -452,7 +457,7 @@ Arrows: the impulses that parts of each shell receive, less that of the body
 as a whole, outward (orange) or inward (blue), at the four places where they
 lie along the radius; the mass at the centre receives none. Bars: the internal
 energy left in each, $0.080$ and $0.104\,MC^2/2R^2$. (b) That energy against
-the distance of the pass, in the same units. The two gain alike from every quadrupolar tide
+the distance of the pass, in the same units. The two gain alike from every impulsive quadrupolar tide
 (Fig.~\ref{fig:ladder}) and are told apart by one pass. The cutaway bodies are pictures made with an image model, and the skins, the mass at the
 centre and the bead are drawn with some size.}\label{fig:passing}
 \end{figure}
@@ -473,7 +478,8 @@ gains the energy
 at any speed, light included. This is Eq.~\eqref{eq:push} without the
 restriction to slow matter. Summed over a body, the first term has either
 sign, so one wave can take energy from what it crosses. The part that is even
-in the wave cannot for particles of positive energy. For a stress tensor we assume non-negative averaged null energy along each ray. With $E_\pm$ the energy of the body after the wave and
+in the wave cannot for particles of positive energy. For matter described by a stress tensor the same holds
+if the averaged null energy is non-negative along each ray, which we assume. With $E_\pm$ the energy of the body after the wave and
 after its reverse, and $E_0$ its energy with no wave,
 \begin{equation}\label{eq:shock-even}
 E_+ + E_- - 2E_0 = \tfrac14\int|\nabla H|^2\,\mathcal N\,\dd^2x_\perp \ge 0 ,
@@ -494,7 +500,9 @@ a body confined in space for arbitrarily long times. A stress tensor of
 the form $(\partial_\mu\partial_\nu - \eta_{\mu\nu}\Box)\phi$ integrates to zero
 along every ray of light; for a
 body at rest it adds $\nabla^2\phi$ to the density of energy, with stresses to
-match. Small stresses bound the ambiguity to the accuracy of the slow-matter approximation. They still permit a small change.
+match. When the
+stresses are small the ambiguity is no larger than the error of the slow-matter
+approximation, but it is not zero.
 The particle without mass is the passing mass of Eq.~\eqref{eq:pass} at the
 speed of light. Its wave has the profile
 $H = -(8Gp/c^3)\ln|\mathbf x_\perp - \mathbf b|$, with $p$ its momentum, which
@@ -516,19 +524,19 @@ of radius $R_c$, the energies left by a mass held for an instant hold every
 moment $\int\rho\,r^{\ell+2j}Y_\ell\,\dd V$: $(n+1)(n+2)/2$ of them of total
 degree $n = \ell + 2j$, where the field at one time has $2n + 1$. The count of
 Eq.~\eqref{eq:hair-bits} then grows as the fourth power of $\ln\SNR$ in place
-of the cube, a volume's worth of the body against a surface's worth, each
-logarithmic. From three radii, with one mass held at a time and after the cost of telling apart
+of the cube, because there are about $n^2/2$ moments of each degree $n$ in place of $2n + 1$. From three radii, with one mass held at a time and after the cost of telling apart
 radial powers that fall off from nearly the same radius, a body gives
 $1300$ bits at a signal-to-noise ratio of $10^6$ and $9.6\times10^6$ at
 $10^{70}$, against the $1200$ and $1.7\times10^6$ of the first
 reading. Held on a single sphere, one mass at a time gives only as many as the
-first reading; masses held in pairs give every moment. The ratio meant is that of the second
-reading's own leading term, which for a passing mass is smaller than that of
-the first by $2G\mu/bV^2$.
+first reading; masses held in pairs give every moment. The signal-to-noise ratio meant is that of the second reading's own leading term. For
+a passing mass that term is an energy $C^2M/2b^2$, smaller than the first-order energy
+$GM\mu/b$ by the factor $2G\mu/bV^2$.
 
 \paragraph{What a tide of a given degree reaches.} A tide made by masses
-outside a body is, within it, a sum of harmonic polynomials: of degree two if the
-masses are far away, with terms of higher degree as they come near. How much
+outside a body is, within it, a sum of harmonic polynomials: beyond the uniform pull,
+which moves the body as a whole, of degree two if the masses are far away, with terms of
+higher degree as they come near. How much
 of the interior is reached depends on that degree. Let the applied profile $g$
 be any harmonic polynomial of degree at most $m$, and the moment read, $Q_h$,
 any at all. The functions $\nabla h\cdot\nabla g$, against which the density
@@ -540,9 +548,10 @@ polynomials $P$ that satisfy
 In each angular sector these are the radial moments
 $\int\rho\,r^{\ell+2j}\,Y_\ell\,\dd V$, with $Y_\ell$ a surface harmonic of
 degree $\ell$ and $j < m$, of which a reading at one
-time has only $j = 0$. A quadrupolar tide adds one radial moment to every
-sector, an octupolar tide the next (Fig.~\ref{fig:ladder}(b)). To leading order in the strength of the tide, no tide of degree $m$ reaches
-further, whatever is read, because for harmonic $h$ and $g$
+time has only $j = 0$. An impulsive quadrupolar tide adds one radial moment to every
+sector, an octupolar one the next (Fig.~\ref{fig:ladder}(b)). To leading order in the
+strength of the tide, and before the forces within the body have had time to act, no tide of
+degree $m$ reaches further, whichever moment is read, because for harmonic $h$ and $g$
 \begin{equation}\label{eq:ladder-identity}
 \nabla^{2m}(\nabla h\cdot\nabla g) = 2^m\,
 (\partial_{i_1}\!\cdots\partial_{i_{m+1}}h)\,
@@ -559,8 +568,9 @@ Here it is a statement of what an observer with limited tides cannot tell
 apart. Two
 densities that differ by $\nabla^{2m}\psi$, with $\psi$ and its derivatives to
 order $2m - 1$ vanishing on the body's surface, therefore have the same exterior
-field and the same response to every tide of degree up to $m$, and in general
-differ under a tide of degree $m + 1$; in the variables
+field and the same response to every impulsive tide of degree up to $m$, and in general
+differ under one of degree $m + 1$ (a tide that lasts also tests the forces within, and can
+tell them apart sooner); in the variables
 of Eq.~\eqref{eq:cone} the difference of their transforms vanishes at the cone
 as $(\kappa^2 - K^2)^m$, and that of their second readings as
 $(\kappa^2 - K^2)^{m+1}$. The simplest such pair (Fig.~\ref{fig:ladder}(a)) is
@@ -568,7 +578,7 @@ a thin shell of mass $M$ and radius $R/\sqrt2$, and a point of mass $M/2$ at the
 radius $R$ that holds the other half. The two have the same exterior field
 and the same $\int\rho\,r^2\,\dd V$. An impulsive tide of profile
 $(x^2 - y^2)/2$ gives each the energy $\tfrac12\epsilon^2\,MR^2/3$ of
-Eq.~\eqref{eq:push}, and every other quadrupolar tide treats them alike
+Eq.~\eqref{eq:push}, and every other impulsive quadrupolar tide treats them alike
 to leading order, whichever moment is read. A tide of profile $(x^3 - 3xy^2)/3$ gives the first
 $\tfrac12\epsilon^2\,(2/15)\,MR^4$ and the second twice as much.
 
@@ -650,8 +660,8 @@ algebraically. A
 quantity whose Poisson bracket with every harmonic moment vanishes does not
 depend on the momenta, and if its bracket with the energy vanishes too it is a
 constant (Appendix~\ref{app:proofs}). In this sense the moments and the weight, all of them
-measured outside, generate all that can be determined of the body; the moments
-alone leave every function of position undetermined. The moments are
+measured outside, generate all that can be determined of the body; the moments alone do not suffice, since every function of the positions has a
+vanishing bracket with all of them. The moments are
 themselves generators. In general relativity the mass moments are the charges
 of the transformations $(f/c)\,\partial_t + ct\,\nabla f\cdot\nabla$
 with $f$ harmonic, which are the translation in time for $f = 1$
@@ -822,7 +832,7 @@ the radiation. The signal is far beyond reach, like most in this
 paper: for a hole as warm as the graviton sky, $0.905\,\mathrm{K}$, it is
 $4\times10^{-32}\,\mathrm{s^{-2}}$ in a second, a metre away, where the hole's
 steady tide is $2\times10^{13}\,\mathrm{s^{-2}}$. This low-frequency coefficient is fixed once the mass is known. A stone's tremor carries $\int\rho\,\nabla h\cdot\nabla g\,\dd V$ for
-every pair of harmonic functions, and so the whole of its interior; a hole's
+every pair of harmonic functions, and so the whole of its density; a hole's
 carries $M$ again (Table~\ref{tab:hair}).
 
 \begin{figure}
@@ -898,9 +908,11 @@ The field at one time & the harmonic moments of its mass and its flow & at rest,
 Bits, at $\SNR$ & $[L^3/3\Lambda^2 + L^2/2\Lambda]/\ln 2$ & $7\log_2\SNR$ \\
 A steady tide & its Love numbers & nothing, if it does not turn \\
 A changing tide & when fast, $-\omega^{-2}\int\rho\,\nabla h\cdot\nabla g\,\dd V$: the density & when slow, friction, $\nu$ \\
-Tides of degree up to $m$ & the moments $\int\rho\,r^{\ell+2j}Y_\ell\,\dd V$ with $j < m$ & nothing more \\
+
+Impulsive tides of degree up to $m$ & the moments $\int\rho\,r^{\ell+2j}Y_\ell\,\dd V$ with $j < m$ & nothing more \\
 The sums, tide by tide & multiples of $\int\rho\,r^{2\ell-2}\,\dd V$: the density of a round body & the moments of no distribution of positive mass \\
 A mass that passes & its own loss of energy, $\tfrac12C^2\int\Sigma\,|\mathbf b - \mathbf s|^{-2}\,\dd^2s$: the density & what the hole absorbs, set by its mass and spin \\
+One reading in an instant, of error $\delta Q_h$ & at least $(\hbar^2/8\,\delta Q_h^2)\int\rho\,|\nabla h|^2\,\dd V$ of energy left, with no mean impulse (Section~\ref{sec:cost}): the density & energies in the proportions of no non-negative $\mathcal N$ (Section~\ref{sec:front-camera}) \\
 Two tides, in either order & $\{\dot Q_h, \dot Q_g\}$: the flow & nothing more \\
 Its tremor & $\langle\dot Q_h\dot Q_g\rangle = k_BT\int\rho\,\nabla h\cdot\nabla g\,\dd V$: the density, at a known temperature & $S_Q = 2k_BT\nu$ at low frequencies: the temperature \\
 Its weight, after a tide & after an impulsive one, $\tfrac12\epsilon^2\int\rho\,|\nabla g|^2\,\dd V$ more: the density & after a slow one, $\nu\int(\dot{\tE}_{ij}\dot{\tE}_{ij} + \dot{\tB}_{ij}\dot{\tB}_{ij})\,\dd t$ more: its mass \\
@@ -936,7 +948,10 @@ read shrinks only slowly as the instrument improves. For example, a camera three
 body radii away, at a signal-to-noise ratio of a million, reads about 170
 numbers, and kicks from pairs of masses, described next, reach about 270 cells of the body; at
 $10^{70}$ the two counts are about twenty thousand and a quarter of a million.
-Looking alone can never fill in the inside.
+In classical physics, looking alone can never fill in the inside of a body whose
+parts are at rest. In a warm body the parts move, the gravity outside trembles a
+little, and the trembling does depend on the inside. In quantum physics a short look
+sets the parts in motion itself, and the next section explains what follows.
 
 \textbf{Doing something gives the inside.} The rest can be learnt from outside,
 but only by acting on the body, as Section XIII showed. A mass is brought close
@@ -996,7 +1011,8 @@ these active readings determine the leading mass density, with a resolution that
 logarithm of the sensitivity, so that the cells resolved grow as its cube. The statement is one about operations. For a
 given class of bodies, and given tides, moments and times, either two
 interiors are told apart or every allowed measurement gives the same result
-for both, and Eqs.~\eqref{eq:split} and~\eqref{eq:ladder} say which. For a settled uncharged Kerr hole, a position in the asymptotic
+for both; for a reading at one time Eq.~\eqref{eq:split} says which, and for impulsive
+tides of limited degree Eq.~\eqref{eq:ladder}. For a settled uncharged Kerr hole, a position in the asymptotic
 frame, a mass and a spin vector give seven parameters at rest. Once the
 state of the incoming radiation is specified, the classical linear response
 in this family is fixed. For instance, for a Schwarzschild hole the work
@@ -1016,15 +1032,22 @@ and that
 quantum corrections to the field outside an ordinary body depend on its
 density profile where the classical field does not \cite{CalmetEtAl2022}.
 The first two are said by their authors to have no classical counterpart, and
-for a reading at one time they have none, by Newton's shell theorem. From three radii the harmonic moments
-number about $170$ at $\SNR = 10^6$ and $2.2\times10^4$ at $10^{70}$, against the
+for a reading at one time they have none, by Newton's shell theorem. From three
+radii, and at equal signal-to-noise ratios of the two readings, the harmonic moments number
+about $170$ at $\SNR = 10^6$ and $2.2\times10^4$ at $10^{70}$, against the
 $270$ and $2.5\times10^5$ cells of the body that masses held in pairs resolve: a
-gain of $1.6$ and of $12$, set by the logarithm of the sensitivity.
+gain of $1.6$ and of $12$, set by the logarithm of the sensitivity. (The cells are the
+singular values of the reading above the noise, taken as white over the pairs of places on
+the sphere $R_c$ and $1/\SNR$ of the largest; other models of the noise change the counts by
+about a tenth. For one and the same camera the ratio of the second reading is far smaller,
+as Section~\ref{sec:second-order} shows, and so is the gain.)
 An impulsive tide followed by a weighing is what remains of the first two
 without $\hbar$:
 an operation made from
 outside and then a reading of the energy. Its differences from the quantum
-results show what in them is quantum. It needs time, for the tide to reach the
+results show what in them is quantum. When $\hbar$ is restored the tide need not
+be applied, since every reading of the field brings one with it
+(Section~\ref{sec:cost}). The operation needs time, for the tide to reach the
 body and the change of mass to be read, where
 they need next to none. It gives a density and a motion, not a state. It is not
 peculiar to gravity, since the work done by any applied force can be measured, and
@@ -1043,7 +1066,7 @@ is unknown.
 quantum mechanics. Put a body into a superposition of two arrangements of its
 mass that have the same field outside: a ball and a shell, the nugget and its
 skin, or two stages of any motion that keeps a body round. At any one time the
-field outside is the same in both branches, if they have the same energy. It holds no record of which, and
+field outside is the same in both branches, if they have the same energy. It holds no record of which branch the body is in, and
 nothing outside that touches the body through its field alone can learn which
 from a reading at one time; if the superposition is made by a motion that leaves the field
 outside unchanged throughout, as a round motion does, no graviton is emitted in
@@ -1066,7 +1089,8 @@ $R^2/9\delta^2$. Such a pair would separate two ways in which gravity might end
 a superposition. The ordinary way, by carrying away a record of it
 \cite{Belenchia2018,DanielsonSatishchandranWald2022}, is closed (save for
 tides from outside, which the branches answer differently, Eq.~\eqref{eq:dust},
-at second order in the coupling), and a collapse
+at second order in the coupling, among them the impulse that comes with every
+reading, Eq.~\eqref{gccost:bound}), and a collapse
 of Di\'osi's and Penrose's kind is not (in its simplest form, with no free
 length, it has since been excluded by experiment \cite{DonadiEtAl2021}). A spherical
 disturbance with no change of mass has been noted, for dark matter, to be the

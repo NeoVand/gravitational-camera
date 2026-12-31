@@ -35,20 +35,22 @@ and $0.70$ times $(r^2/b)/\rho^{1/2}$.
 
 \paragraph{The worked inversion.} The array of the worked case of
 Section~\ref{sec:near-field} is a square a metre across, of $11\times11$ pixels $10\,\mathrm{cm}$
-apart, centred on the camera and facing the safes; the noise $\sigma$ on each component
-is set by $\SNR = 2Gm/z^2\sigma b$ for $m = 324\,\mathrm{kg}$, $z =
+apart, centred on the camera and facing the safes; the noise $\sigma$ on each of the five
+entries $xx$, $yy$, $xy$, $xz$ and $yz$ is set by $\SNR = 2Gm/z^2\sigma b$ for $m = 324\,\mathrm{kg}$, $z =
 3.5\,\mathrm{m}$ and spacing $b$ (so that $N_0 = \sigma^2b^2$). The image is the Gaussian posterior on point
 masses at the nodes of a grid $25\,\mathrm{cm}$ apart, $5\,\mathrm{m}\times
 2.5\,\mathrm{m}$, in the plane of the safes, each with prior standard deviation
 equal to the gold's mass; it is computed through the singular values of the
-design matrix, which stays exact at any noise. A safe's mass is the sum over the
-cells of its footprint, $0.9\,\mathrm{m}$ wide. Gold $0.2\,\mathrm{m}$ farther
+design matrix, which stays accurate at every noise level used here. A safe's mass is the sum over the
+twelve cells of its footprint, $0.9\,\mathrm{m}$ wide, that lie within $0.73\,\mathrm{m}$ of the
+floor, where the gold is; over the safe's full height of a metre the first of the uncertainties
+below is $\pm850\,\mathrm{kg}$. Gold $0.2\,\mathrm{m}$ farther
 back and $14\%$ heavier, so as to raise the same tide at the array's centre, is told
 apart at $\SNR \approx 10^3$, chiefly by the turn of the line to it, $1.3^\circ$, which every pixel sees.
 The posterior uncertainty is $\pm 730\,\mathrm{kg}$ at $\SNR = 10^3$ and $\pm
 490\,\mathrm{kg}$ at $10^6$ for the metre-wide array, and $\pm 350\,\mathrm{kg}$
-at $10^6$ for one six metres across; these belong to the array and the noise,
-not to the data. Tilting changes nothing in principle, since each pixel reads
+at $10^6$ for one six metres across; these are set by the array, the
+noise and the assumed prior, not by the data. Tilting changes nothing in principle, since each pixel reads
 the whole tensor wherever it points: turned through $70^\circ$, the metre-wide
 array tells the two safes apart $9\%$ better, and the six-metre one, whose near
 edge then comes within $0.28\,\mathrm{m}$ of the left safe, thirty times better. The
@@ -70,7 +72,8 @@ $\langle\delta Q_h^2\rangle = k_BT\sum_n c_n^2/\omega_n^2$. The first sum equals
 $k_BT\int\rho\,|\nabla h|^2\,\dd V$ to rounding error for any stiffnesses, as
 Eq.~\eqref{eq:thermal-moment} requires; for $h = x$ all of it lies in the free
 translation, the Brownian motion of Eq.~\eqref{eq:thermal-multipole} with
-$\ell = 1$. The steel ball's numbers use Rayleigh's method with the
+$\ell = 1$. The steel ball's numbers, for a density of
+$7800\,\mathrm{kg\,m^{-3}}$ and shear sound at $3000\,\mathrm{m\,s^{-1}}$, use Rayleigh's method with the
 displacement $\mathbf{u} = (q/R)(-x/2, -y/2, z)$, which has no divergence, so
 that it changes the density nowhere and moves mass only at the surface: effective mass $3M/10$, stiffness $3\mu V/R^2$, a
 quadrupole $\tfrac15 MRq\,\mathrm{diag}(-1,-1,2)$ and so a tide
@@ -82,8 +85,8 @@ $\chi_0 = \chi_h(0)$ the static compliance. With $\chi_0$ and the sum $A$ of Eq.
 finite, the measure $(2/\pi\chi_0)\,\mathrm{Im}\,\chi(\omega)\,\dd\omega/\omega$
 has unit weight and mean square frequency $A/\chi_0$, and the quantum
 fluctuation--dissipation theorem gives the jitter as its average of
-$\tfrac12\hbar\chi_0\,\omega\coth(\hbar\omega/2k_BT)$. Since
-$\sqrt{x}\coth(s\sqrt{x})$ is concave in $x$ for any $s > 0$,
+$\tfrac12\hbar\chi_0\,\omega\coth(\hbar\omega/2k_BT)$. Since $\sqrt{x}\coth(s\sqrt{x})$ is concave in $x$ for any $s > 0$, the inequality of Falk
+and Bruch follows \cite{FalkBruch1969,DysonLiebSimon1978},
 \begin{equation}\label{eq:jitter-bounds}
 k_BT\chi_0 \le \langle\delta Q_h^2\rangle \le
 \frac{\hbar}{2}\sqrt{A\chi_0}\,\coth\!\Big(\frac{\hbar}{2k_BT}\sqrt{\frac{A}{\chi_0}}\Big),
@@ -107,9 +110,9 @@ number quoted beside it is the accuracy of the check.
 
 \begin{table*}
 \centering
-\begin{tabular}{p{0.29\linewidth}p{0.08\linewidth}p{0.25\linewidth}p{0.30\linewidth}}
+\begin{tabular}{p{0.40\linewidth}p{0.07\linewidth}p{0.20\linewidth}p{0.26\linewidth}}
 Result & Section & Module & Tests \\ \hline
-The tidal field of a scene and its trace inside matter & \ref{sec:pixel} & \texttt{tidal} & \texttt{test\_tidal} \\
+The tidal field of a scene, its trace inside matter, and its form as an integral over the sky & \ref{sec:pixel}, \ref{sec:near-field} & \texttt{tidal}, \texttt{nearfield} & \texttt{test\_tidal}, \texttt{test\_nearfield} \\
 The magnetic part of moving and spinning bodies; the current column & \ref{sec:near-field} & \texttt{gravitomagnetic}, \texttt{currents} & \texttt{test\_gravitomagnetic}, \texttt{test\_currents} \\
 Same outside, different inside; the Earth from outside; silent flows; the shear zeros of a buried pair & \ref{sec:near-field} & \texttt{nullspace} & \texttt{test\_nullspace}, \texttt{test\_silent\_flows} \\
 The thermal tremor, the sum rule, the thermometer, the jitter bounds & \ref{sec:near-field}, \ref{app:benchmarks} & \texttt{response} & \texttt{test\_response} \\
@@ -128,19 +131,22 @@ A pair of black holes; memory; the Sun as a lens & \ref{sec:vistas} & \texttt{bi
 The Milky Way, the primordial background, a black hole and its modes & \ref{sec:vistas} & \texttt{galaxy}, \texttt{primordial}, \texttt{schwarzschild}, \texttt{bhmodes}, \texttt{kerrmodes}, \texttt{skies} & \texttt{test\_vistas}, \texttt{test\_bhmodes}, \texttt{test\_glow\_skies}, \texttt{test\_kerrmodes} \\
 Hair: the field at two times, the count of bits, a black hole's friction and tremor, an impulsive tide and a weighing, what gravity cannot decohere & \ref{sec:hair}--\ref{sec:holography} & \texttt{hair}, \texttt{bhmodes} & \texttt{test\_hair} \\
 The two readings as one transform; the reach of a tide of given degree; the flow; the brackets of the moments; an impulsive wave & \ref{sec:second-order}, \ref{app:proofs} & \texttt{readings}, \texttt{spins} & \texttt{test\_readings}, \texttt{test\_spins} \\
+The energy cost of a reading, for any camera; the ceilings and the finest cells & \ref{sec:cost}, \ref{app:proofs} & \texttt{cost} & \texttt{test\_cost} \\
+The two periods of a reading & \ref{sec:one-pixel} & \texttt{periods} & \texttt{test\_periods} \\
 The weight of a black hole's response, tide by tide & \ref{sec:hole} & \texttt{holeresponse}, \texttt{bhmodes} & \texttt{test\_holeresponse} \\
 A mass that passes; the bits of a second reading; the two bodies of Fig.~\ref{fig:ladder} & \ref{sec:second-order} & \texttt{passing} & \texttt{test\_passing} \\
 The geometry of the near field; the zeros of the shear above a layer; one spin of a reading & \ref{sec:near-field}, \ref{sec:one-pixel} & \texttt{hyperbolic}, \texttt{shearzeros}, \texttt{spins} & \texttt{test\_hyperbolic}, \texttt{test\_shearzeros}, \texttt{test\_spins} \\
 The interactive version's images against the reference & \ref{sec:first-image} & \texttt{export\_fixtures} & \texttt{test\_fixtures}, and its own tests \\
 \end{tabular}
-\caption{Checks for the original experiments. Modules are files of
+\caption{Checks for Sections~\ref{sec:pixel} to~\ref{sec:cost}. Modules are files of
 \texttt{reference/gravcam}, tests are files of \texttt{reference/tests}; the
 name of each test says what it checks. The repository is archived in
 Ref.~\cite{Mohsenvand2026Archive}.}\label{tab:checks}
 \end{table*}
 
-\paragraph{Checks on the added experiments.}
-The three absorption readings are from Ref.~\cite{NeoFront}.
+\paragraph{Checks on the later sections.}
+The three absorption readings are from Ref.~\cite{NeoFront}; their programs are in the folder
+\texttt{letters} of the repository.
 For Fig.~\ref{gcnull:figure}, integrating the displayed derivative
 separately over the two signs gives the same magnitude on each ray.
 For the later sections we supply Python programs with this article.
@@ -161,11 +167,11 @@ in Section~\ref{sec:wave-camera} over the finite field and the integers.
 The two orders of limits in Fig.~\ref{fig:gc-limits-fixed}
 are checked using \texttt{rays.py}.
 
-\section{Six short proofs}\label{app:proofs}
+\section{Seven short proofs}\label{app:proofs}
 
-Two statements of Section~\ref{sec:one-pixel} and four of
-Section~\ref{sec:second-order} are exact, and their proofs are short enough to give in
-full.
+Two statements of Section~\ref{sec:one-pixel}, four of
+Section~\ref{sec:second-order} and one of Section~\ref{sec:cost} are exact, and
+their proofs are short enough to give in full.
 
 \paragraph{The principal null directions of a moving body.} In the body's rest frame its field is
 static, $\mathcal W = (GM/R_*^3)(1 - 3\,\hat n_0\hat n_0^{T})$, with $\hat n_0$
@@ -344,3 +350,39 @@ rest mass $2.5\,m$ together, and the wave whose $\nabla H$ at each is
 $-2\mathbf p_\perp/q$ stops their motion apart and leaves $2\,m$, moving
 together along $-z$ at $0.22\,c$.
 
+\paragraph{The energy cost of a reading.} Let the camera, enlarged if need be,
+begin in a pure state. The contact turns the wave function $\psi$ of the body into
+$\psi\,|c(Q)\rangle$, with the $Q_i$ functions of the places. The energy of forces that
+do not depend on velocity is unchanged. The kinetic energy of the part $a$ is
+$(\hbar^2/2m_a)\int\|\nabla_a(\psi|c\rangle)\|^2$. Since $\langle c|c\rangle = 1$,
+$\langle c|\nabla_ac\rangle = (i/\hbar)\sum_i\epsilon_i\nabla_aQ_i$, and the part
+linear in $\nabla_a|c\rangle$ is $\sum_i\langle\epsilon_i\dot Q_i\rangle$, symmetrized.
+The quadratic part follows from
+$\mathrm{Re}\,\langle\partial_ic|\partial_jc\rangle = \tfrac14\mathcal F_{ij} +
+\epsilon_i\epsilon_j/\hbar^2$, Eq.~\eqref{gccost:fisher}, and
+$\nabla_aQ_i = m_a\nabla h_i(\mathbf x_a)$. The sum over the parts is
+Eq.~\eqref{gccost:law}, with $\epsilon_i$ and $\mathcal F_{ij}$ inside the averages. No
+record made from the camera holds more than $\mathcal F$ \cite{BraunsteinCaves1994}, and
+Cram\'er and Rao's inequality gives Eq.~\eqref{gccost:bound}.
+
+The array of Eq.~\eqref{eq:array-data} holds about the place of a mass $m$ the
+information $(m^2/N_0)\int 2k^2(2\pi Gk\,e^{-kz})^2\,\dd^2k/(2\pi)^2 =
+\tfrac{15}{2}\pi G^2m^2/N_0z^6$, summed over the three directions. Times $\hbar^2/8m$,
+with $N_0 = 4G^2m^2/z^4\SNR^2$, it is Eq.~\eqref{gccost:array}.
+
+If the parts of a thin skin move along the radius by $s\sqrt{4\pi}\,Y_{\ell m}$, of root
+mean square $s$, the moment of $r^\ell Y_{\ell m}$ changes by
+$M\ell a^{\ell-1}s/\sqrt{4\pi}$, while $\int\rho\,|\nabla(r^\ell Y_{\ell m})|^2\,\dd V$
+is $M\ell(2\ell+1)a^{2\ell-2}/4\pi$ in the mean over $m$,
+Eq.~\eqref{eq:thermal-multipole}. Reading one harmonic to $s$ leaves
+$(\hbar^2/8Ms^2)(2\ell+1)/\ell$, and all of them up to a large degree $n$,
+$\hbar^2n^2/4Ms^2$. Independent errors $a/n$ in $n^2$ cells are errors $s = a/n^2$ in the
+harmonics, which gives $\hbar^2n^6/4Ma^2$.
+
+For Eq.~\eqref{gccost:classical}, the potential of a unit mass at $\mathbf x$ is,
+outside $R$, that of a layer of mass on the sphere of radius $R$, and so a sum of noise kernels
+with one point on that sphere. The information per unit time about two such masses is therefore
+the mutual energy of their layers,
+$(G/\kappa\hbar)\sum_\ell r^\ell r'^\ell P_\ell/R^{2\ell+1}$. Its
+gradients in $\mathbf x$ and $\mathbf x'$, at one point, are half of the Laplacian of
+$1/R(1 - r^2/R^2)$.

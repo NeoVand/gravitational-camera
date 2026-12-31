@@ -69,11 +69,13 @@ per second squared for every metre between them, as long as they are much
 closer to each other than to the person. This is about a billionth of the
 acceleration of a falling apple. Suppose the person stands beside one of LIGO's
 mirrors and sways by five centimetres once a second. The mirror is then pulled
-back and forth by about a hundred-millionth of a millimetre, and LIGO reads a
-strain of about $3\times10^{-15}$. This is about three million times the strain
-of the waves that LIGO was built to detect, which is why people and vehicles
+back and forth by about a hundred-millionth of a millimetre, a strain of about
+$3\times10^{-15}$. This is about three million times the strain
+of the waves that LIGO was built to detect. LIGO does not record it, because it
+listens only to changes faster than about ten a second, and the sway is slower.
+The sudden jerks of a person's footsteps do reach that range, which is why people
 must be kept away from its mirrors. The disturbance
-that LIGO must remove is exactly the signal that our camera wants to record.
+that LIGO must avoid is exactly the signal that our camera wants to record.
 
 Instruments that measure tides already exist, and they are called
 \textbf{\href{https://en.wikipedia.org/wiki/Gravity_gradiometry}{gravity
@@ -166,10 +168,12 @@ strain $h = 2\,\delta\tE/\omega^2 \approx 7\times10^{-11}$, where
 $\omega = 2\pi f$ is the angular frequency, here $2\pi\,\mathrm{s^{-1}}$.
 Beside one of LIGO's mirrors, which alone feels the sway, the strain over its
 four-kilometre arm is about $3\times10^{-15}$. The
-waves LIGO detects have strains near $10^{-21}$. This is why people and
-vehicles must be kept away from its mirrors \cite{ThorneWinstein1999}. The
-signal that the observatory removes as contamination is the one that a
-near-field camera records.
+waves LIGO detects have strains near $10^{-21}$, but at frequencies above about
+$10\,\mathrm{Hz}$, where it is not disturbed by so slow a motion. The sharp jerks at
+the start and end of a footstep do disturb it, at up to about $25\,\mathrm{Hz}$, and
+people must therefore be kept some ten metres, and vehicles some thirty, from its mirrors
+\cite{ThorneWinstein1999}. The pull that the observatory avoids as contamination is
+the signal that a near-field camera records.
 
 An ideal pixel records all of $\tE_{ij}$, and also its magnetic counterpart
 \begin{equation}\label{eq:magnetic}
@@ -189,7 +193,7 @@ velocity $\mathbf v$, which lies along the flow. The pixel is also assumed
 not to rotate: a frame turning at angular velocity $\Omega$ feels a
 centrifugal pseudo-tide of order $\Omega^2$, and the Earth's own turning gives
 $5\times10^{-9}\,\mathrm{s^{-2}}$, some thirty thousand times the tide of the
-Moon, so gyroscopes must hold the frame still. We call an array of such pixels a
+Moon, so gyroscopes must hold the frame still, or its turning be known well enough to subtract. We call an array of such pixels a
 gravitational camera.
 
 \paragraph{What the premise asks.} A pixel of this kind is an old idea. The
@@ -221,8 +225,8 @@ supply (Section~\ref{sec:first-image}).
 planet's own, $2GM/R^3 = 3.1\times10^{-6}\,\mathrm{s^{-2}}$ along the vertical,
 three hundred times that of the person a metre away. It is steady and known,
 and it is subtracted, as the empty room is in Section~\ref{sec:near-field}: the
-rooms of this paper are what remains, or rooms in free fall far from any
-planet. The planet's turning is in the reading too. A pixel at rest on the
+rooms in this paper are shown with that tide subtracted, or as they would be in free fall far
+from any planet. The planet's turning is in the reading too. A pixel at rest on the
 equator moves with the ground at $\Omega R = 465\,\mathrm{m\,s^{-1}}$ through
 the field of a planet that is itself spinning, and the two together
 (Eq.~\eqref{eq:magnetic-point} and the spin dipole of

@@ -4,7 +4,8 @@ The optics bound (paper, Section VII, Eq. optics-bound). For a body of mass M an
 C = G M / (R c^2), and a wave of reduced wavelength lambda-bar = c / omega crossing it (a path 2R):
 
     phase delay          dphi = 3 C (lambda-bar / R)                     (index of Peters 1974, Eq. index)
-    reflected amplitude  |r|  = 3 C (c_T / c)^2 (lambda-bar / R)^2       (dispersion of an elastic medium, Press 1979)
+    reflected amplitude  |r|  = (3/4) C (lambda-bar / R)^2               (half the step of Peters's index at a sharp face)
+      part from stiffness       3 C (c_T / c)^2 (lambda-bar / R)^2       (dispersion of an elastic medium, Press 1979)
     optical depth        tau  = 24 C (c_T / c)^2 (lambda-bar / R) / Q    (alpha = 16 pi G eta / c^3, Re eta = rho c_T^2 / (omega Q))
     focal ratio          N    = 1 / (8 C)                                (the body as a gravitational lens, Eq. lens-compactness)
 
@@ -45,12 +46,14 @@ def compactness(mass: float, radius: float) -> float:
 
 
 def optics_bound(mass: float, radius: float, omega: float, c_shear: float, quality: float) -> dict[str, float]:
-    """The four effects of a uniform body on a wave of angular frequency omega."""
+    """The four effects of a uniform body on a wave of angular frequency omega, and the part of the reflection that is
+    due to stiffness."""
     C = compactness(mass, radius)
     lam = c / omega
     return {
         "phase": 3 * C * lam / radius,
-        "reflection": 3 * C * (c_shear / c) ** 2 * (lam / radius) ** 2,
+        "reflection": 0.75 * C * (lam / radius) ** 2,
+        "reflection_stiffness": 3 * C * (c_shear / c) ** 2 * (lam / radius) ** 2,
         "depth": 24 * C * (c_shear / c) ** 2 * (lam / radius) / quality,
         "focal_ratio": 1 / (8 * C),
     }

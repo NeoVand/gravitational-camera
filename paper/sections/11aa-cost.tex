@@ -1,0 +1,291 @@
+\section{The energy cost of a reading}\label{sec:cost}
+
+\begin{quote}
+\textbf{In plain words.} So far, this paper has assumed that looking at a body
+does nothing to it. In everyday life that is a safe assumption. In
+\href{https://en.wikipedia.org/wiki/Quantum_mechanics}{quantum physics} it is
+not true: every measurement disturbs the thing that is measured. This section
+works out how large the disturbance must be when a gravitational camera looks at
+a body. The disturbance depends on something about the body that the
+picture cannot show.
+
+\textbf{Why looking disturbs.} In 1927 the physicist Werner Heisenberg explained
+this with an imaginary microscope. To find out where a small particle is, you
+have to let something touch it, such as a ray of light. The light gives the
+particle a small push, and you cannot know in advance how strong that push will
+be. The more exactly you want to know the position, the stronger and the less
+predictable the push has to be. This rule is called the
+\textbf{\href{https://en.wikipedia.org/wiki/Uncertainty_principle}{uncertainty
+principle}}.
+
+A gravitational camera obeys the same rule. To feel the pull of a body, the
+camera must have some mass of its own, and that mass pulls on the body in return.
+Each part of the body receives a small push that nobody can predict. The pushes
+leave some energy behind, so that after the picture has been taken the body is a
+little warmer, or moves a little.
+
+\textbf{What the energy tells.} Compare a hollow shell and a solid ball that have
+the same size and the same mass. By Newton's
+\href{https://en.wikipedia.org/wiki/Shell_theorem}{shell theorem}, the gravity
+outside them is the same, so the camera takes the same picture of both. The
+pushes, however, are not the same. The parts of a body that lie far from its
+centre are pushed harder than the parts near the centre. All of the shell lies
+far from the centre, and much of the ball does not. The picture therefore leaves
+more energy in the shell than in the ball. The picture cannot tell the two
+bodies apart, but the energy that the picture costs can.
+
+Newton's theorem is still correct. It is a statement about a body whose parts are
+at rest. When the parts move, the gravity outside the body changes with time, and
+these changes do depend on the inside. In a warm body the parts move by themselves.
+In a cold body they are at rest, and in classical physics, the physics that leaves
+quantum effects out, one can look at such a body and leave it at rest. In quantum
+physics one cannot: a short look always sets the parts in motion.
+
+\textbf{How sharp a picture can be.} A sharper picture costs more energy. For a
+person one metre away, a picture with a blur of about fourteen degrees costs
+about $10^{-58}$ joules, which is far too little ever to notice. The cost then
+rises very quickly. The energy that would warm the person by one degree buys a
+blur of $2.75$ degrees. All the energy contained in the person's mass, by
+Einstein's formula $E = mc^2$, buys a blur of $2.35$ degrees. No short look at
+the person through gravity can be sharper than that without costing more than the
+person contains.
+
+\textbf{What is assumed.} The look has to be short, so that the body has no time
+to move while the picture is taken. The result is about averages: one picture
+gives one uncertain amount of energy, so the inside could be found only by taking
+pictures of many identical copies of the body. All these energies are far too
+small to be measured with anything that exists today.
+\end{quote}
+
+The readings of Section~\ref{sec:hair} were assumed to leave the body as it was.
+In classical mechanics they can. In quantum mechanics a camera that learns
+something of a moment gives the body an impulse that it does not control, and the
+energy that this leaves can be computed whatever the camera is.
+
+\paragraph{The energy left by a snapshot.} Let a camera outside the body meet it
+for an instant and through its exterior field alone. The camera then acts on the
+matter only through the moments $Q_i = \sum_a m_a h_i(\mathbf x_a)$, with each
+$h_i$ harmonic in the body. It may be any quantum system. If it begins in a pure
+state, it ends in a state $|c(Q)\rangle$ that depends on the moments, and two
+quantities describe what has passed between it and the body. With
+$\partial_i = \partial/\partial Q_i$, they are the mean impulse and the quantum
+Fisher information \cite{BraunsteinCaves1994},
+\begin{equation}\label{gccost:fisher}
+\begin{gathered}
+\epsilon_i = \hbar\,\mathrm{Im}\,\langle c|\partial_i c\rangle ,\\
+\mathcal F_{ij} = 4\,\mathrm{Re}\,\bigl[\langle\partial_i c|\partial_j c\rangle
+- \langle\partial_i c|c\rangle\langle c|\partial_j c\rangle\bigr] .
+\end{gathered}
+\end{equation}
+The second bounds what any measurement made on the camera can tell of the
+moments: to read one of them with the error $\delta Q$ takes
+$\mathcal F \ge 1/\delta Q^2$. The mean energy of the body changes by
+\begin{equation}\label{gccost:law}
+\begin{aligned}
+\Delta E ={}& \sum_i\epsilon_i\,\langle\dot Q_i\rangle\\
+&+ \frac12\sum_{ij}\Bigl(\epsilon_i\epsilon_j
++ \frac{\hbar^2}{4}\,\mathcal F_{ij}\Bigr)
+\int\rho\,\nabla h_i\cdot\nabla h_j\,\dd V ,
+\end{aligned}
+\end{equation}
+in every state of the body and for any forces within it that do not depend on
+velocity (Appendix~\ref{app:proofs}). This is a known identity applied to a body and
+a camera. The kinetic energy of one part of a composite quantum system is the sum of
+the energy of its phase gradient and a second term, set by how fast the state of the
+other part changes with the position of the first; it is used in the theory of
+molecules for nuclei and electrons \cite{AbediMaitraGross2012,RequistLiGross2022}. It is written here for $\epsilon_i$ and
+$\mathcal F_{ij}$ that vary little over the spread of the moments; otherwise they
+are averaged together with the density. For a camera that learns nothing this is
+Eq.~\eqref{eq:push}. For one that gives no mean impulse and yields an unbiased
+estimate of a moment, whatever its value, it gives
+\begin{equation}\label{gccost:bound}
+\Delta E\;\delta Q_h^2 \;\ge\; \frac{\hbar^2}{8}\int\rho\,|\nabla h|^2\,\dd V ,
+\end{equation}
+with equality when the error is Gaussian and nothing that the camera has learnt is
+left unread. The same bound follows from Heisenberg's relation between the error of an
+unbiased measurement and the disturbance it causes, in the form proved by Ozawa
+\cite{Ozawa2004}, applied to $Q_h$ and to each component of momentum in turn. What we add is its use for the field outside a body: for every $h$ beyond the dipole
+the integral on the right is one that the static field does not contain, and its values
+for all harmonic $h$ determine the density.
+
+The integral is that of Eqs.~\eqref{eq:sum-rule} and~\eqref{eq:push}. For the dipole, $h = x$, it is the mass, and
+Eq.~\eqref{gccost:bound} is the recoil in Heisenberg's microscope: a body whose place
+is read to $\delta x$ takes up the energy $\hbar^2/8M\delta x^2$. The moments of
+higher degree are read with the same recoil, divided among the parts of the body
+according to where they lie. The mechanism is the known quantum limit on measurement
+\cite{ClerkEtAl2010}, from which Mehdi and others estimate the energy left in a cold
+gas when its density is imaged cell by cell \cite{MehdiEtAl2024}.
+
+In quantum mechanics, then, a reading of the field and an impulsive tide are not
+two experiments. They differ only in whether the impulse has a mean or a spread.
+An observer who applies no tide, reads the exterior field with cameras of
+different kinds and keeps account of the energy obtains the integrals of
+Eq.~\eqref{gccost:law} for every pair of harmonic functions, since the errors of
+two moments can be correlated, and with them, by Eq.~\eqref{eq:calderon}, the
+density. The energy comes from the camera and adds to the weight of the body. It is a
+mean, so the density has to be found from many copies of the body prepared alike. As
+$\hbar \to 0$ at a fixed error it vanishes.
+
+Newton's shell theorem concerns a body whose parts are at rest, for only then is the
+exterior field constant in time. In a warm body the parts move by themselves, and in
+classical equilibrium the tremor of the exterior field, $\langle\dot Q_h\dot Q_g\rangle =
+k_BT\int\rho\,\nabla h\cdot\nabla g\,\dd V$, contains the same
+integrals (Section~\ref{sec:second-order}). A cold classical body is at rest, and a
+reading can leave it so; the theorem then hides its interior. In quantum mechanics no
+short reading of given error leaves a body at rest, however cold it is.
+
+\paragraph{One reading of three bodies.} The simplest camera reads the potential
+at one point $\mathbf y$ outside the body, with the error $\delta\Phi$. It leaves
+at least
+\begin{equation}\label{gccost:look}
+\Delta E = \frac{\hbar^2G^2}{8\,\delta\Phi^2}
+\int\frac{\rho(\mathbf x)}{|\mathbf x - \mathbf y|^4}\,\dd V ,
+\end{equation}
+in which nothing about the camera appears. This is the integral read by a mass
+held for an instant at $\mathbf y$ (Section~\ref{sec:second-order}), and its
+values at the points outside a body determine the density. A point, a uniform
+ball and a thin shell of the same mass $M$, the last two of radius $R$, have the
+same potential at $1.5R$ from their centres, and there the integral is $0.198$,
+$0.395$ and $0.640\,M/R^4$ (Fig.~\ref{gccost:figure}(a)). For the shell it is
+$M/(y^2 - R^2)^2$ at the distance $y$. The first of the three numbers is the
+recoil of the body as a whole, common to all, and the rest is internal energy.
+
+\begin{figure}
+\centering
+\includegraphics[width=\columnwidth]{figures/cost.pdf}
+\caption{What a reading costs. (a) The energy left by one reading of the
+potential at the distance $y$ from the centre of a body, Eq.~\eqref{gccost:look},
+over that left in a point of the same mass, for a uniform ball and a thin shell
+of radius $R$. The potential is the same for the three at every $y$ shown. Dots
+mark $y = 1.5R$. (b) The blur of the image of a person, taken as a point of
+$70\,\mathrm{kg}$ one metre from a flat array, against the energy that the image
+leaves in them, Eqs.~\eqref{eq:resolution} and~\eqref{gccost:array}. Dots: a
+signal-to-noise ratio of $10^6$, the energy that would warm them by one kelvin,
+and their rest energy.}\label{gccost:figure}
+\end{figure}
+
+\paragraph{Harmonic moments and least disturbance.} Equation~\eqref{gccost:bound}
+holds for a reading of $\int\rho f\,\dd V$ with any weight $f$, harmonic or not,
+by a camera able to couple to it. Let the body be uniform, and compare the weights that
+take given values on its surface. For a given error the reading that leaves the
+least energy is the one for which $\int|\nabla f|^2\,\dd V$ is least, and by
+Dirichlet's principle its weight is harmonic. The quantities carried by the field
+outside a uniform body are therefore those that can be read with the least
+disturbance. In a body that is not uniform the least is reached by the solution of
+$\nabla\cdot(\rho\,\nabla f) = 0$, the potential in a conductor of conductivity
+$\rho$. The two weights agree only if $\nabla\rho\cdot\nabla h = 0$ throughout, so
+what a harmonic reading costs above the least measures how far the body is from
+uniform.
+
+\paragraph{Readings at any speed.} On a null front the harmonic moments of the
+density are replaced by $Q_H = \int H\,\mathcal N\,\dd^2x_\perp$, with
+$\mathcal N$ the averaged null energy of Eq.~\eqref{eq:shock-even} and $H$
+harmonic. A camera that reads $Q_H$ sends through the body a front of profile $H$
+whose strength is uncertain, and by Eq.~\eqref{eq:shock-even}
+\begin{equation}\label{gccost:front}
+\Delta E\;\delta Q_H^2 \;\ge\; \frac{\hbar^2c^2}{8}
+\int|\nabla H|^2\,\mathcal N\,\dd^2x_\perp ,
+\end{equation}
+provided that the averaged null energy is non-negative along every ray and that the
+camera gives no mean impulse. Such a reading cannot lower the mean energy of what it
+reads. The result is exact for particles at any speed; for fields it assumes that a
+front acts on the stress tensor as in Section~\ref{sec:front-camera}.
+
+The simplest case is a ray of light that passes the body at $\mathbf b$. It is
+the massless particle of Eq.~\eqref{eq:massless-pass}, and the body displaces it
+along its path by the Shapiro delay. To time it to within the length $\delta\ell$
+its momentum must be uncertain by $\hbar/2\delta\ell$, so that a compact body of
+energy $E$ whose parts are at rest takes up at least
+\begin{equation}\label{gccost:ray}
+\frac{\Delta E}{E} = 2\Bigl(\frac{\ell_P^2}{b\,\delta\ell}\Bigr)^2 ,
+\qquad \ell_P^2 = \frac{G\hbar}{c^3} .
+\end{equation}
+The error along the ray times the distance across it is measured in units of the
+Planck area. Newton's constant cancels when the error is compared with the scale
+of the delay itself, $4GE/c^4$:
+\begin{equation}\label{gccost:snr}
+\SNR \le \sqrt8\,\frac{Eb}{\hbar c}\Bigl(\frac{\Delta E}{E}\Bigr)^{1/2} .
+\end{equation}
+The number $2\pi Eb/\hbar c$ is Bekenstein's bound on the entropy of a system of
+energy $E$ and radius $b$ \cite{Bekenstein1981}. A reading that leaves no more
+than the rest energy of the body has a signal-to-noise ratio of at most
+$\sqrt2/\pi = 0.45$ of it.
+
+\paragraph{The recoil of the scene as a limit on sensitivity.} The ceiling of
+Section~\ref{sec:near-field} came from the energy of the camera. The recoil of the
+scene gives another. The flat array of Eq.~\eqref{eq:array-data}, reading a point
+mass $m$ at the depth $z$, leaves in it at least
+\begin{equation}\label{gccost:array}
+\Delta E = \frac{15\pi}{64}\,\frac{\hbar^2\,\SNR^2}{m z^2} .
+\end{equation}
+Repeated snapshots add their information and their energies in the same
+proportion, and a free body at rest takes up this recoil however long the
+exposure, so the limit does not depend on the time. For a person one metre away,
+taken as a point mass, $\SNR = 10^6$ costs $10^{-58}\,\mathrm{J}$. The energy that
+would warm them by one kelvin allows $4.6\times10^{37}$ and a blur of
+$2.75^\circ$. Their whole rest energy allows $2.3\times10^{44}$ and a blur of
+$2.35^\circ$ (Fig.~\ref{gccost:figure}(b)), by the formula for slow matter carried to
+its limit; the relativistic one raises the ratio by a fifth and does not change the blur. The numbers quoted at $10^{70}$ in
+Sections~\ref{sec:near-field} and~\ref{sec:hair} are upper bounds which this
+lowers. At $2.3\times10^{44}$ the picture holds $4.8\times10^4$ bits per area
+$z^2$, not $1.8\times10^5$, and the body read from three of its radii
+$4.3\times10^5$ bits, not $1.7\times10^6$.
+
+\paragraph{The finest image of a surface.} The cost of reading the moments also
+limits how many of them the camera of Section~\ref{sec:hair} can use. Take a thin skin of mass $M$ on a sphere of
+radius $a$, divide it into $n^2$ cells, and read the exterior moments up to the
+degree $n$ well enough to find each cell in depth to within its own size, $a/n$.
+For large $n$ the energy left is $\hbar^2n^6/4Ma^2$ (Appendix~\ref{app:proofs}),
+which reaches the rest energy of the body when
+\begin{equation}\label{gccost:grain}
+n^3 = \frac{2Mca}{\hbar} .
+\end{equation}
+This is Bekenstein's number for the body, divided by $\pi$. If Eq.~\eqref{gccost:grain} is carried to a body as compact as a
+black hole, $a = r_s$, it reads $n^3 = r_s^2/\ell_P^2$, and the size of a cell is
+$(r_s\ell_P^2)^{1/3}$. K\'arolyh\'azy, and Ng and van Dam, found the same length as
+the least uncertainty of a distance $r_s$, from the quantum mechanics of clocks
+\cite{Karolyhazy1966,NgVanDam1994}. Here it is an order of magnitude only, since
+slow matter without gravity of its own has been extrapolated to where neither
+holds, and it counts the cells of a picture, not the states of a body.
+
+\paragraph{A black hole.} Fronts whose strengths are uncertain by given amounts
+leave in a Schwarzschild hole energies in the proportions of the $N_k$ of
+Eq.~\eqref{gcfront:readings}, which Section~\ref{sec:front-camera} finds by
+scattering waves. The first three of these cannot be the moments of any
+non-negative $\mathcal N$. A hole that is only looked at, with no mean tide
+applied, is therefore heated in proportions in which no body with non-negative
+averaged null energy would be.
+
+\paragraph{If the exterior potential were classical.} A potential with a definite
+value at each moment is in effect being read all the time, and the body that makes
+it is heated. Kafri, Milburn and Taylor estimated this heating for a Newtonian gravity
+that carries only classical information, with a shortest length below which their model fails
+\cite{KafriMilburnTaylor2015}. Let the potential outside the radius $R$ be classical, with noise
+of the form that Di\'osi proposed \cite{Diosi1987},
+$\langle\delta\Phi(\mathbf y, t)\,\delta\Phi(\mathbf y', t')\rangle =
+\kappa\,\hbar G\,\delta(t - t')/|\mathbf y - \mathbf y'|$, where $\kappa$ is a
+number. The information this holds of the matter within heats it at a rate of at least
+\begin{equation}\label{gccost:classical}
+P = \frac{\hbar G}{8\kappa R^3}\int\rho\,
+\frac{3 + r^2/R^2}{(1 - r^2/R^2)^3}\,\dd V ,
+\end{equation}
+which is $3\hbar GMR/8\kappa(R^2 - a^2)^2$ for a uniform ball of radius $a < R$. That
+less noise in a classical field means more disturbance of the matter is the trade-off
+of Oppenheim and others \cite{Oppenheim2023}, and the heating of neutron stars already
+bounds models of this kind \cite{TilloyStace2019}. Such models usually need a shortest
+length to keep the heating finite, and forms of them have been singled out by the least
+decoherence \cite{TilloyDiosi2017} and by the least heating \cite{Piccione2026}. Here
+the gap between the matter and $R$ takes the place of that length, and the rate grows
+without limit as $a \to R$.
+
+\paragraph{Slower readings.} Equation~\eqref{gccost:law} supposes that the
+reading is over before the body can respond, but takes longer than light needs to
+cross the scene. In linear response a reading spread over time with the profile
+$f(t)$, of unit integral and Fourier transform $\tilde f(\omega)$, leaves
+\begin{equation}\label{gccost:slow}
+\Delta E = \frac{\hbar^2\mathcal F}{8}\,\frac{2}{\pi}
+\int_0^\infty\omega\,\mathrm{Im}\,\chi_h(\omega)\,|\tilde f(\omega)|^2\,\dd\omega ,
+\end{equation}
+with $\chi_h$ the response of Eq.~\eqref{eq:sum-rule}. A short exposure leaves the
+whole sum, which is the density. A long exposure of a stiff body leaves its recoil
+and what its friction takes up.

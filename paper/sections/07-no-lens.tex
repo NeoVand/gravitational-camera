@@ -15,9 +15,10 @@ to use.
 travels slower than in empty space by only about one part in $10^{13}$. A steel lens
 a metre thick and two metres across would bring such waves to a focus about
 $6\times10^{12}$ metres away, as far as the orbit of Pluto.
-\item A steel wall, however thick, reflects only $3\times10^{-46}$ of the energy
-of such a wave.
-\item Absorption is even smaller, as the previous section showed.
+\item The face of a very thick steel wall reflects only $2\times10^{-27}$ of the
+energy of such a wave.
+\item Absorption is negligible too: a kilometre of steel takes up about one part in
+$10^{27}$ or less.
 \end{itemize}
 Each of these effects is small for the same reason. Its size is set by the
 ratio $GM/Rc^2$ of the body, where $M$ is its mass, $R$ its radius, $G$
@@ -83,9 +84,12 @@ stiffness, free to move with the wave, responds only through the spread of its
 velocities, a fraction of order $(v/c)^2$ as large \cite{FlaugerWeinberg2018}. A steel lens a metre thick and a metre in radius would bring such a wave to a
 focus only some $6\times10^{12}$ metres away, at the distance of Pluto; and since the wave
 is three hundred kilometres long, a lens able to act on it at all would have
-to be far larger. Reflection needs stiffness: a steel wall, however thick, reflects the amplitude
-$4\pi G\mu/c^2\omega^2 = 1.7\times10^{-23}$ of a kilohertz wave, and
-$3\times10^{-46}$ of its energy. Absorption is negligible too
+to be far larger. A sharp face reflects half the step of the index, as it does for light: the
+face of a steel wall wider and thicker than the wave returns the amplitude
+$\pi G\rho/\omega^2 = 4\times10^{-14}$ of a kilohertz wave, and
+$2\times10^{-27}$ of its energy \cite{Peters1974}. Its stiffness, with shear sound at
+$3000\,\mathrm{m\,s^{-1}}$, adds only $4\pi G\mu/c^2\omega^2 = 1.7\times10^{-23}$ to the
+amplitude. Absorption is negligible too
 (Section~\ref{sec:thermal}).
 
 A mass does bend passing waves by its gravity, exactly as it bends light, by
@@ -100,19 +104,20 @@ $\bar\lambda = c/\omega$,
 \begin{equation}\label{eq:optics-bound}
 \begin{gathered}
 \Delta\phi = 3\,\mathcal{C}\,\frac{\bar\lambda}{R} , \qquad
-|r| = 3\,\mathcal{C}\Bigl(\frac{c_T}{c}\Bigr)^{2}
-\Bigl(\frac{\bar\lambda}{R}\Bigr)^{2} , \\
+|r| = \tfrac34\,\mathcal{C}\Bigl(\frac{\bar\lambda}{R}\Bigr)^{2} , \\
 \tau = \frac{24\,\mathcal{C}}{Q}\Bigl(\frac{c_T}{c}\Bigr)^{2}
 \frac{\bar\lambda}{R} , \qquad
 N = \frac{1}{8\,\mathcal{C}} :
 \end{gathered}
 \end{equation}
-the phase by which the body's field delays the wave along a diameter,
-Eq.~\eqref{eq:index}, good to a factor of order one for a body of finite size; the
-amplitude its stiffness reflects; its optical depth from internal friction,
+the phase that the index of Eq.~\eqref{eq:index} adds along a
+diameter, good to a factor of order one for a body of finite size (the potential itself adds
+$\tfrac{16}{3}\,\mathcal{C}R/\bar\lambda$, the delay that makes the body a lens); the
+amplitude that a sharp face of its matter reflects, to which stiffness adds the fraction
+$4(c_T/c)^2$; its optical depth from internal friction,
 Eq.~\eqref{eq:alpha} with $\mathrm{Re}\,\eta = \rho c_T^2/\omega Q$; and its
 focal ratio as a gravitational lens, Eq.~\eqref{eq:lens-compactness} below.
-After $\mathcal{C}$, every factor is below one for ordinary matter at the
+Apart from $\mathcal{C}$, and leaving the lens to $N$, every factor is below one for ordinary matter at the
 wavelengths a body of its size could act on: sound is slower than light, and a
 body smaller than the wavelength diffracts the wave instead of bending,
 reflecting or shadowing it. So no body much less compact than a black hole
@@ -165,7 +170,7 @@ $b^2/2r_s$, so a camera on the axis at the distance $d$ collects the rays near
 the Einstein radius $b_E = \sqrt{2 r_s d}$, from a patch of sky
 $\sqrt{2r_s/d}$ in angular radius.
 
-The camera cannot sit close. At a metre the ring is $1.2^\circ$ in radius, but the
+The camera cannot sit close. At a metre the ring is $1.15^\circ$ in radius, but the
 tide is $2\times10^{13}\,\mathrm{s^{-2}}$, enough to tear the camera apart. It
 falls to a bearable $1\,\mathrm{s^{-2}}$ only $26\,\mathrm{km}$ away
 (Fig.~\ref{fig:black-hole-camera}). There the ring is $26''$ in radius, the
@@ -248,8 +253,8 @@ sharpness is that of any aperture of width $D$,
 \end{equation}
 shown in Fig.~\ref{fig:array}. The pixels need not all exist at once if the
 source is steady: one pixel carried across the aperture synthesizes it, as
-a radar synthesizes an aperture with one moving antenna, for the near field and
-for pairs of stars that orbit for millions of years. Thermal radiation, whose
+a radar synthesizes an aperture with one moving antenna. This serves for a still scene in the
+near field and for pairs of stars that keep the same orbit for millions of years. Thermal radiation, whose
 phase wanders within $\hbar/k_BT$, about $3\times10^{-14}\,\mathrm{s}$ at room
 temperature, needs pixels recording together, at least in pairs. In the near field there are
 no delays to undo, and the image is instead obtained by the inversion of

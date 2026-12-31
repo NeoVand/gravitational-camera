@@ -73,28 +73,29 @@ numbers predicts. The limit belongs to Laplace's equation, not to the detector,
 so clocks and accelerometers that sense gravity meet the same limit. Figure~\ref{fig:resolution-law} gives the blur at every signal-to-noise ratio. A rough
 estimate from quantum physics suggests that no camera could do better than a
 signal-to-noise ratio of about $10^{70}$ on a person, even watching for the age
-of the universe. That gives a blur of $1.5^\circ$, so no camera of this kind
-could draw a face.
+of the universe. That gives a blur of $1.5^\circ$. Section~\ref{sec:cost} finds a lower limit,
+about $10^{44}$ and a blur of $2.35^\circ$. No camera of this kind could draw a face.
 
 \textbf{A blurred picture can still give a precise measurement.} The blur limits
 how much detail can be drawn of an unknown scene. It does not limit how
 precisely a simple scene can be measured. If the camera knows that the scene
 holds a single mass, a signal-to-noise ratio of a thousand places that mass to
-within a millimetre at a distance of one metre, even though its picture is
+about a millimetre at a distance of one metre, even though its picture is
 $24^\circ$ wide. It also helps that mass is never negative. When a scene holds
 only a few compact objects, this fact lets the camera separate them far more
 finely than the blur would suggest. In one example, a bar of gold of
 $324$ kilograms lies in one of two steel safes $3.5$ metres away, and a camera
 of 121 pixels a metre across must find it. At a signal-to-noise ratio of 34,
 the camera picks the wrong safe only once in a thousand tries. At a ratio of a
-thousand, and using only the fact that mass is positive, it finds $315 \pm 20$
+thousand, and using only the distance of the safes and the fact that mass is
+positive, it finds $315 \pm 20$
 kilograms in the right safe. Figure~\ref{fig:locked-safe} shows this scene, and its live version sets it beside the view in ordinary light.
 
 A near-field picture also holds very little information. A
 \href{https://en.wikipedia.org/wiki/Bit}{bit} is the answer to one yes-or-no
 question. At a signal-to-noise ratio of a thousand, the picture holds about 38
 bits for each square patch of the scene whose side equals its distance from the
-camera. At the quantum ceiling of $10^{70}$, it holds about 22 kilobytes, the
+camera. At a ratio of $10^{70}$, the looser of the two quantum limits, it holds about 22 kilobytes, the
 size of a small thumbnail photograph. Figure~\ref{fig:capacity} shows how slowly this grows. The near field is where everyday things
 can be seen, but its pictures can never be sharp. Sharp pictures need waves.
 \end{quote}
@@ -187,7 +188,7 @@ $\tB_{ij} = -(3G/cr^{4})[L_i\hat n_j + \hat n_iL_j
 a solid ball of equal mass and size spinning at the same rate, whose electric
 fields are identical everywhere outside them, differ in $\tB$ by their moments
 of inertia, a factor $5/3$. At equal angular momentum they are identical
-outside, and so motion too can hide. A uniform ball of radius $2^{-1/5}R$
+outside, so some motions leave no trace outside the body. A uniform ball of radius $2^{-1/5}R$
 turning one way inside a shell of the same density that fills the rest of the
 sphere out to $R$ and turns the other way at the same rate has no angular momentum, and outside it no magnetic field at all,
 though all of it moves.
@@ -433,7 +434,8 @@ on precisely the combination $y = D\!:\!\tE$ that the pixel reads. Then
 \begin{equation}\label{eq:thermometer}
 T = \frac{\omega\,S_{yy}(\omega)}{2k_B\,\mathrm{Im}\,\chi_{yy}(\omega)} ,
 \end{equation}
-where $S_{yy}$ is the spectrum of the reading and $\chi_{yy}$ its response to
+where $S_{yy}(\omega) = \int\langle y(t)\,y(0)\rangle\,e^{i\omega t}\,\dd t$ is the two-sided
+spectrum of the reading and $\chi_{yy}$ its response to
 $f$, and every unknown about the body, its modes, their shapes and how each
 shows at the pixel, cancels. The shell's own field at the pixel,
 $6Gf D/a^5$, is in phase with $f$ and adds nothing to $\mathrm{Im}\,\chi_{yy}$.
@@ -546,7 +548,7 @@ values computed directly (dots) and the first
 estimate $\pi/\ln\SNR$ (dashed).}\label{fig:resolution-law}
 \end{figure*}
 
-For an array at least as wide as the scene is deep, the angular blur does
+For an array at least twice as wide as the scene is deep, the angular blur does
 not depend on distance or on the size of the array, only, through $q_c$, on the
 logarithm of its sensitivity. A signal-to-noise ratio of a thousand gives
 $24^\circ$; a million, $14^\circ$; $10^{30}$, still $3.4^\circ$. To match the
@@ -610,7 +612,7 @@ $r$. Detail of degree $\ell$ therefore needs $\SNR \gtrsim (2r/D)^{\ell-2}$, and
 A camera ten centimetres across, looking at a lorry fifteen metres away with
 $\SNR = 10^6$, sees detail of about $40^\circ$, not $14^\circ$. A single pixel,
 $D \to 0$, sees the quadrupole alone. Widening the camera helps logarithmically
-until it is about as wide as the scene is deep; beyond that,
+until it is about twice as wide as the scene is deep; beyond that,
 Eq.~\eqref{eq:resolution} applies.
 
 \paragraph{The precision of a simple scene.} The blur limits what
@@ -621,10 +623,10 @@ position to within $\sqrt{2/5}\,z/\mathcal{R}$ across and $z/\mathcal{R}$ in
 depth, and its mass to within $\sqrt5/\mathcal{R}$ of itself, where
 $\mathcal{R} = (\sqrt{3\pi}/4)\,\SNR$ is the signal-to-noise ratio of the whole
 field pattern (the Cram\'er--Rao bounds with position and mass estimated
-jointly). At one metre and $\SNR = 10^3$ the mass is placed to within a
-millimetre, while its image is $24^\circ$ wide. Two equal masses, by contrast,
-can be told from one only when they are farther apart than about
-$z/\sqrt{\mathcal{R}}$, because the difference they make grows as the square
+jointly). At one metre and $\SNR = 10^3$ the mass is placed to about a
+millimetre ($0.8$ across and $1.3$ in depth), while its image is $24^\circ$ wide. Two equal masses, by contrast,
+can be told from one, at one standard deviation, only when they are farther apart than about
+$1.7\,z/\sqrt{\mathcal{R}}$, because the difference they make grows as the square
 of their separation.
 
 \paragraph{A worked case.} The locked safe (Fig.~\ref{fig:locked-safe}) shows
@@ -656,7 +658,7 @@ are.
 never negative. A Gaussian image allows a cell to hold plus five hundred
 kilograms of gold with minus five hundred spread round it, and the near field
 cannot see the difference; that is where its large errors hide. Requiring every
-cell's mass to be positive, and assuming nothing else, the same data at
+cell's mass to be positive, and assuming nothing else but the plane of the safes, the same data at
 $\SNR = 10^3$ put $315 \pm 20\,\mathrm{kg}$ in the right-hand safe (the mean
 and spread over noise) and almost nothing in the left; at $\SNR = 10^4$,
 $328 \pm 1\,\mathrm{kg}$, the
@@ -684,7 +686,7 @@ the empty room, which is known, subtracted. (d) Panel (c) blurred by the point
 spread of the Wiener reconstruction at a signal-to-noise ratio of $10^{20}$,
 Eq.~\eqref{eq:resolution}: the gold still stands out through the steel.
 Blurring $S$ in this way treats the scene as if it lay at a single depth; it
-shows what an array as wide as the scene is deep could resolve, not a
+shows what an array much wider than the scene is deep could resolve, not a
 reconstruction from simulated data (\emph{A worked case}, in the text).
 Panels (b)--(d) share one scale. (e) The tidal field of the two safes on a
 sphere of radius $3.8\,\mathrm{m}$ about the camera, which passes through the middle of
@@ -707,9 +709,10 @@ perpendicular bisector of the pair and exactly $d$ apart, whatever the depth: wi
 $x = \pm d/2$, on the bisector $x = 0$ the term $\tE_{xy}$ vanishes by symmetry
 and $\tE_{xx} - \tE_{yy}$ is proportional to $y^2 - d^2/4$. Shallower than
 $\tfrac{\sqrt3}{2}d$, four more zeros appear off the bisector. The separation of the two zeros gives $d$ directly, with no
-reconstruction (Fig.~\ref{fig:buried-ruler}). Noise places each to within about $z^2/2\mathcal{R}d$, so they
-separate two masses once $d$ exceeds about $z/\sqrt{2\mathcal{R}}$: the scale of
-\emph{The precision of a simple scene}, above, now reached by inspection. For unequal masses the zeros
+reconstruction (Fig.~\ref{fig:buried-ruler}). With a best fit to
+the whole tensor, noise places each to within about $z^2/2\mathcal{R}d$, so they stand clear of
+the midpoint once $d$ exceeds about $z/\sqrt{\mathcal{R}}$, the scale of
+\emph{The precision of a simple scene}, above. For unequal masses the zeros
 move with depth, and their separation gives $d$ only approximately. The rule
 for any thin layer of matter, seen from a height $z$ much greater than its
 width $R$, is that the two zeros stand at
@@ -755,14 +758,20 @@ The estimate is generous: a camera of mass $zc^2/2G$ three
 metres away would pull on the person with $10^{15}$ times the Earth's gravity.
 Asking it to pull no harder than the Earth does lowers its mass, and the
 ceiling, by fifteen orders of magnitude, to about $10^{55}$, and widens the
-blur only from $1.5^\circ$ to $1.9^\circ$.
+blur only from $1.5^\circ$ to $1.9^\circ$. Reading a scene also
+disturbs it. The recoil that an image leaves in the scene sets a lower ceiling, whatever the
+exposure (Section~\ref{sec:cost}): for a person a metre away, a recoil energy no larger than
+their rest energy allows a signal-to-noise ratio of $2.3\times10^{44}$ and a blur of
+$2.35^\circ$.
 
 Quantum mechanics sets a sharper limit when the scene is itself quantum. Hold a
 mass $m$ behind a wall in a superposition of two places a distance $d$ apart.
 The centre of mass of an isolated system cannot move, so the two branches
-differ in their quadrupole, by about $md^2$ when the body that recoils is centred on the mass, and a camera that read it before
-light from the place where the superposition is undone could arrive would learn
-which way the mass went faster than causality allows. The resolution of
+differ in their quadrupole, by about $md^2$ when the body that recoils is centred on the mass.
+Suppose that a camera could read this difference in less time than light takes to reach it from
+the mass. The superposition would have to lose its coherence, since its path would be known, and
+whoever holds the mass could discover this by undoing the superposition and looking for
+interference. They would learn that the camera had looked before light could tell them. The resolution of
 exactly this thought experiment \cite{Belenchia2018,DanielsonSatishchandranWald2022}
 is that the vacuum fluctuations of the field forbid localizing any probe to
 better than about a Planck length, which limits what a camera can learn in a
@@ -806,13 +815,14 @@ $q_c \approx \ln\SNR$ the information grows, eventually, as
 $(\ln\SNR)^3/12\pi\ln 2$. At
 $\SNR = 10^3$ a near-field picture holds 38 bits per area $z^2$, about nine
 patterns of four bits each. At $10^6$ it holds 200 bits; at $10^{30}$,
-$1.6\times10^4$. At the ceiling of \emph{Limits on sensitivity}, a person
-watched for the age of the universe, it holds $1.8\times10^5$ bits, some 22
+$1.6\times10^4$. At the looser ceiling of \emph{Limits on sensitivity}, $10^{70}$ for a person watched for
+the age of the universe, it holds $1.8\times10^5$ bits, some 22
 kilobytes, spread over 2200 patterns of 80 bits each: about the size of a
 thumbnail photograph, after sixty-seven orders of magnitude more sensitivity
-(Fig.~\ref{fig:capacity}). This is also why a blurred image and a precise
-measurement are compatible. The data hold few bits, and a scene known to be
-simple spends them all on a few numbers.
+(Fig.~\ref{fig:capacity}). At the lower ceiling set by recoil it holds $4.8\times10^4$ bits,
+six kilobytes. This is also why a blurred image and a precise
+measurement are compatible. The data hold few bits, and when the scene is known to be
+simple they all go into a few numbers.
 
 \begin{figure}
 \centering
@@ -833,7 +843,7 @@ sensitivity adds bits only in proportion to its logarithm. In the near field
 there is no aperture to fix the number of patterns; sensitivity sets it
 through $e^{-kz}$, and that is why the power is three rather than one. The
 cube of the logarithm is the law of Kolmogorov and Tikhomirov for the number of
-bits that fix an analytic function to a given accuracy
+bits that fix an analytic function of two variables to a given accuracy
 \cite{KolmogorovTikhomirov1959}. A single
 pixel, at the other extreme, is limited by geometry rather than noise: from a
 sky of many overlapping sources it learns twenty-five numbers of its

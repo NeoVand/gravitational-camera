@@ -36,9 +36,9 @@ describe("the paper's labels", () => {
 
 	it('numbers the added unlabelled equations and resets numbers in each appendix as in the PDF', () => {
 		const { labels, equations } = paperIndex();
-		expect(equations.size).toBe(234);
-		expect(labels.get('gcwork:comparison')).toBe('140');
-		expect(labels.get('gcstable:count')).toBe('198');
+		expect(equations.size).toBe(246);
+		expect(labels.get('gcwork:comparison')).toBe('151');
+		expect(labels.get('gcstable:count')).toBe('209');
 		expect(labels.get('gcapp:filter')).toBe('E3');
 		expect(labels.get('gccone:nullapp')).toBe('F1');
 	});

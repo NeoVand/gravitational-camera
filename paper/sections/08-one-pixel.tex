@@ -107,7 +107,7 @@ gravitational pixel records ten, Eqs.~\eqref{eq:tidal} and~\eqref{eq:magnetic}.
 A detector that reads one
 component cannot tell a wave from the pull of a passing lorry
 (Section~\ref{sec:pixel}), and even the
-whole electric part cannot find a wave beneath an unknown pull. With
+whole electric part cannot separate a wave from an unknown pull. With
 all ten numbers a pixel can, by the shape of the field and by its magnetic
 part, and a handful of pixels can do more. This section shows what the six extra numbers
 give, then what a few pixels add. Most of it follows from writing the ten
@@ -283,8 +283,7 @@ orientation of the field's own axes. The imaginary part,
 $e^{2iK_0} = P^{\dagger}P$, gives three more: the velocity of the one frame in
 which $\tE$ and $\tB$ share their axes, the field's own rest frame (the
 principal observer of Refs.~\cite{CostaWyllemanNatario2021,WyllemanCostaNatario2021}; for a field of type I
-it is unique, and it is the rest frame of matter only for a stationary
-source). It is also the frame in which the reading is least,
+it is unique, and it is the rest frame of matter only for a static source). It is also the frame in which the reading is least,
 $|\tE|^2 + |\tB|^2 = \sum_a|w_a|^2$ \cite{FerrandoSaez2012}.
 
 For a scene of masses at rest, $\tB = 0$ in the
@@ -307,7 +306,14 @@ speed across the line to the person to about two metres per second.
 
 The converse is a test for relative motion within the scene: if the eigenvalues
 are complex, something in the scene moves relative to the rest of it, or turns;
-the pixel's own motion cannot make them so (Fig.~\ref{fig:speedometer}). The phase of the eigenvalues measures turning. Outside a spinning
+the pixel's own motion cannot make them so (Fig.~\ref{fig:speedometer}).
+The test works in one direction only. If the masses and their velocities all lie in
+one plane that contains the pixel, reflection in that plane makes
+$\mathrm{tr}\,\mathcal W^2$ and $\mathrm{tr}\,\mathcal W^3$ real, and at everyday speeds the
+eigenvalues are then real however the masses move. The motion of two bodies in the
+plane that they form with the pixel is an example. The eigenvalues do not distinguish such
+a scene from one at rest, and a pixel that takes it to be at rest reads a wrong velocity
+for itself. The phase of the eigenvalues measures turning. Outside a spinning
 body of mass $M$ and angular momentum $Mca$, the eigenvalues are, to first
 order in $a$, proportional to $(r - ia\cos\vartheta)^{-3}$, as in Kerr's solution
 \cite{Kerr1963}, so their phase, $3a\cos\vartheta/r$ for $a \ll r$, reads the
@@ -382,6 +388,36 @@ $r^{-3}$ (while $\gamma^2 r|\ddot r| \ll c^2$), the pixel reads when it will arr
 \frac{\tE_\parallel\,\ddot{\tE}_\parallel}{\dot{\tE}_\parallel^2} = \frac43 - \frac{r\ddot r}{3\dot r^2},
 \end{equation}
 and from the second ratio whether it is coasting ($4/3$), braking or driven.
+
+\paragraph{Four invariants as two complex times.} The sphere of the sky, branched
+at the four principal null directions, is a torus: the curve
+$y^2 = -\mathbf m(z)^T\mathcal W\,\mathbf m(z)$. Nurowski attached this curve to each
+point of an Einstein space-time and showed that its degenerate forms follow the
+Petrov types \cite{Nurowski1998,NurowskiHughstonRobinson1999}. Here we use its
+scale. Since $\mathcal W$ is an inverse time squared, the integral of $\dd z/y$
+along a closed path on the curve is a time. A change of observer moves $z$ by a
+M\"obius map and leaves $\dd z/y$ as it was, up to a sign, so the two complex
+periods of the torus are the same for every observer at the event. They are the
+periods of $y^2 = 4(x - w_1)(x - w_2)(x - w_3)$, and carry the same information as
+the four invariants.
+
+Beside one round mass
+$\mathbf m^T\mathcal W\,\mathbf m = -12\,(GM/r^3)\,z^2$. One period then has the size
+$T/2\sqrt3$, with $T = 2\pi(r^3/GM)^{1/2}$ the period of a circular orbit at that
+distance, and the other is infinite: the torus has opened into a cylinder. Turning
+the pixel about the line to the mass moves $z$ around the cylinder, and changing
+its speed along that line, which one reading cannot show, moves $z$ along it. In
+Schwarzschild's field this holds at every areal radius, inside the horizon as well
+as outside, and a pixel that fell from rest far away reaches the singularity after
+the time $(\sqrt2/3)(r^3/GM)^{1/2}$, so for such a pixel one reading gives the time
+that is left. If a second body parts the two equal eigenvalues to $w(1 \pm e)$,
+with $e$ small, the infinite period becomes finite, $\ln(24/e)/\pi$ times the
+other. A plane wave has no finite period. In Kasner's field, the model of a
+general approach to a singularity between one bounce and the next, the
+eigenvalues are in the ratio $-(1 + u) : u : 1$, with $u$ the parameter of its
+exponents \cite{BiniCherubiniJantzen2007}. Both periods are then in proportion to
+the time left before the singularity, as measured by observers at rest in that
+field, and their ratio gives $u$.
 
 \paragraph{Separating waves at one point.} Several waves crossing a pixel at
 once add their matrices, and the algebra of squares lets one pixel separate
