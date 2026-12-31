@@ -1,7 +1,7 @@
 ---
 id: '3.3'
 title: 'Measuring a number: likelihood, detection, Fisher information, Cramér–Rao'
-question: 'The tide of a mass one metre from the camera makes a bump about a metre wide; how can the same data place that mass to within a millimetre?'
+question: 'The tide of a mass one metre from the camera makes a bump about a metre wide; how can the same data place that mass to about a millimetre?'
 part: '3'
 requires: ['1.4', '3.1', '3.2']
 paper: [sec:near-field, fig:locked-safe, app:benchmarks, eq:depth-bound, sec:one-pixel, sec:first-image]
@@ -13,7 +13,7 @@ depth: A
 A mass at a distance $z$ from a flat array makes a bump of tide on it about $z$ wide
 ([section 3.2](/tutorial/noise/random-signals/#the-variance-of-noise-spread-over-a-plane-falls-as-one-over-the-area)),
 so a person one metre away makes a bump about a metre across, even when it stands a thousand times above the
-noise.[^blur] Yet the same data place the mass to within a millimetre.[^precision] How can a bump a metre wide do
+noise.[^blur] Yet the same data place the mass to about a millimetre.[^precision] How can a bump a metre wide do
 that? A similar claim concerns the locked safe: 324 kg of gold lie in one of two safes 3.5 m away, and at a
 signal-to-noise ratio of 10 the two possibilities give readings 1.8 standard deviations apart, so the camera picks the
 wrong safe 18% of the time.
@@ -233,8 +233,9 @@ the average reaches.
 signal-to-noise ratio it is nearly linear over the range that the noise explores. In 4000 simulated fits of
 the place of one mass across the plane, with its depth and mass known, the scatter is within 2% of the bound when the
 whole pattern stands 10 noise standard deviations above zero (the ratio $\mathcal R$ of [the section on one
-mass](#one-mass-a-metre-away-is-placed-to-a-millimetre)). At $\mathcal R = 2$ it is 6.1 times the bound, and 69% of
-the fits land more than half a depth away, on a bump of the noise:[^weak] a weak signal gives a likelihood with
+mass](#one-mass-a-metre-away-is-placed-to-a-millimetre)). At $\mathcal R = 2$, in a search up to
+four depths from the true place, it is 6.1 times the bound, and about 70% of the fits land more than half a depth away,
+on a bump of the noise:[^weak] a weak signal gives a likelihood with
 several peaks.
 
 ## An unknown we do not want can only enlarge the error of one we do
@@ -437,7 +438,7 @@ to mimic the pair (box below). A camera that does not know the scene must allow 
 
 **The numbers.** Solving for the separation gives $\delta = z\sqrt{D/\kappa\mathcal R}$.[^scale] The scale
 $z/\sqrt{\mathcal R}$ is the separation at which $D = \kappa = 0.34$, far too small to decide: at $\mathcal R = 767$
-and $z = 1\unit{m}$ it is 3.6 cm. The pair reaches $D = 1$ at 6.2 cm, and $D = 2$ at 8.8 cm, where the test is wrong
+and $z = 1\unit{m}$ it is 3.6 cm. The pair reaches $D = 1$ at $1.7\,z/\sqrt{\mathcal R}$, or 6.2 cm, and $D = 2$ at 8.8 cm, where the test is wrong
 $P(Z > 1) = 16\%$ of the time: the camera that places one mass to 0.82 mm tells two masses from one, wrong one time in
 six, only when they are about 9 cm apart. A shift changes the data in proportion to its size, a split in proportion to its square. At $\SNR = 10^6$ the scale $z/\sqrt{\mathcal R}$ falls to 1.1 mm: a few compact
 masses can be resolved far more finely than an arbitrary scene, as sections 3.7 and 3.9 explain.
@@ -558,7 +559,8 @@ detail than a place, so it costs more.
 
 ::: paper
 - [*The precision of a simple scene*](/paper/#par:the-precision-of-a-simple-scene) (Section IV) states the three
-  bounds, $\mathcal R$ and the two-mass scale $z/\sqrt{\mathcal R}$.
+  bounds, $\mathcal R$ and the separation $1.7\,z/\sqrt{\mathcal R}$ at which two masses are told from one at one
+  standard deviation.
 - [*A worked case*](/paper/#par:a-worked-case) (Section IV) and [*The worked
   inversion*](/paper/#par:the-worked-inversion) (Appendix A) give the safe's separation of 1.8 and its error rates.
 - [*What heat reveals*](/paper/#par:what-heat-reveals) (Section IV) uses the information $T/r^{20}$ of a tremor.
@@ -578,7 +580,7 @@ detail than a place, so it costs more.
 [^blur]: Section [3.7](/tutorial/noise/blur-law/) finds that a camera which assumes nothing about the scene draws this
     mass as a blur 24° wide, 42 cm across. This section does not use that result.
 
-[^precision]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in the paragraph
+[^precision]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in the paragraph
     [*The precision of a simple scene*](/paper/#par:the-precision-of-a-simple-scene); the safe is its
     [worked case](/paper/#par:a-worked-case), with the inputs of its Appendix A.
 
@@ -586,15 +588,18 @@ detail than a place, so it costs more.
 
 [^model]: This is the model camera of the paper's Sec. IV, [](/paper/#eq:array-data).
 
-[^scale]: The two-mass scale $z/\sqrt{\mathcal R}$ is the one given in the paper's Sec. IV.
+[^scale]: The separation at one standard deviation, $1.7\,z/\sqrt{\mathcal R}$, is discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. IV.
 
-[^heat]: First shown in *The gravitational camera* (Mohsenvand 2026), in the paragraph [*What heat reveals*](/paper/#par:what-heat-reveals), Sec. IV.
+[^heat]: Discussed in *The gravitational camera* (Mohsenvand 2026), in the paragraph [*What heat reveals*](/paper/#par:what-heat-reveals), Sec. IV.
 
 [^average]: The mean of $(y_i - f_i(\theta))^2 = (f_i(\theta_0) - f_i(\theta) + n_i)^2$ is $(f_i(\theta_0) -
     f_i(\theta))^2 + \sigma_n^2$, because $\langle n_i\rangle = 0$; the $\sigma_n^2$ goes into the constant.
 
 [^weak]: The camera is a square 32 depths across, with pixels a quarter of a depth apart; the scatter is the
-    root-mean-square error of one coordinate, against the bound $\sqrt{2/5}\,z/\mathcal R$.
+    root-mean-square error of one coordinate, against the bound $\sqrt{2/5}\,z/\mathcal R$. The fit searches places up to
+    4 depths from the true one along each axis. A wider search finds more bumps of the noise and gives a larger ratio at
+    $\mathcal R = 2$: 27 over the whole camera.
 
 [^weights]: Cauchy–Schwarz again shows why. With $v_l = (F^{-1})_{l1}$, $w_1 = v_kF_{kl}w_l$, whose square is at
     most $(v_kF_{kl}v_l)(w_kF_{kl}w_l) = (F^{-1})_{11}\,w_kF_{kl}w_l$. So no weights give more than $(F^{-1})_{11}$,

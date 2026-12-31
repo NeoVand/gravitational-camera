@@ -628,8 +628,9 @@ $c^2R_{0i0j}$, so that $c^2R_{0i0j}$ becomes $\partial_i\partial_j\field\Phi$ ne
   and [GPS](https://neovand.github.io/general-relativity/chapter-16.html#16-7-gps-calculate-the-competing-clock-effects).
 :::
 
-[^pa]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:tidal); the
-    paper's [](/paper/#eq:newton) gives its Newtonian limit, derived in the last problem below.
+[^pa]: F. A. E. Pirani (1956) read the curvature by the relative acceleration of free bodies [@Pirani1956]. Discussed
+    in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:tidal); the paper's
+    [](/paper/#eq:newton) gives its Newtonian limit, derived in the last problem below.
 
 [^letters]: The metric $\field g_{\mu\nu}$ and the perturbation $\field h_{\mu\nu}$ always have two indices; a bare $g$
     is the acceleration of fall, a bare $h$ a height.
@@ -647,7 +648,7 @@ $c^2R_{0i0j}$, so that $c^2R_{0i0j}$ becomes $\partial_i\partial_j\field\Phi$ ne
 [^towers]: R. V. Pound and G. A. Rebka found shifts across a tower 22.5 m high agreeing with $gh/c^2 = 2.46 \times
     10^{-15}$ to ten per cent (*Physical Review Letters* 4, 337, 1960).
 
-[^clocks]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which notes that pixels linked into
+[^clocks]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which notes that pixels linked into
     one array could compare clocks, reading the potential itself.
 
 [^sea]: A clock at the distance $r_\perp$ from the Earth's axis has the rate $1 + (\field\Phi - \tfrac12\obs\Omega^2

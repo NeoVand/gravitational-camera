@@ -121,7 +121,7 @@ mass of a single atom (Nobel Prize, 1926): about $7\times10^{23}$, some 15% abov
 We want the trembling of a warm oscillator at each frequency. We take the cart of section 4.1, of mass $\matter m$ on a
 spring of stiffness $k$, and let its friction come from a bath, as for the grain. We assume that **the bath acts on the
 cart only through the drag $-\matter m\Gamma\dot q$ and the kicks of [](#eq:kick-strength)**. The cart's law is the
-driven oscillator of 4.1 with the random force as the push, so $\tilde q = \chi\,\tilde F_{\rm th}$, with the
+driven oscillator of section 4.1 with the random force as the push, so $\tilde q = \chi\,\tilde F_{\rm th}$, with the
 [response function](/tutorial/response/oscillator/#a-steady-push-gets-a-steady-answer-the-response-function-times-the-push)
 $\sym{response-function}{\chi}(\omega) = 1/\matter m(\omega_0^2 - \omega^2 - i\Gamma\omega)$. By the rule of the last
 section the spectrum of $q$ is the spectrum of the force times $|\chi|^2$:
@@ -279,8 +279,8 @@ the Brownian motion of the whole body, $1.1\times10^{-11}\unit{m\,s^{-1}}$ along
 2.5](/tutorial/outside/null-space/#the-nugget-the-flush-and-the-skin-differ-only-in-what-the-outside-cannot-read)). A
 uniform ball has $\tfrac35\matter MR^2$, and a thin shell of the same mass and radius has $\matter MR^2$, so their
 quadrupoles tremble in the ratio $5/3$, whatever their elastic constants and their friction. A shell whose thickness is
-a third of its radius trembles 1.234 times as much as the ball.[^thick] For a round body the whole sequence of degrees
-fixes the density at every radius, because a distribution on a finite interval is fixed by all its moments ([section
+a third of its radius trembles 1.234 times as much as the ball.[^thick] For a round body the tremors of all the
+degrees together fix the density at every radius, because a distribution on a finite interval is fixed by all its moments ([section
 3.9](/tutorial/noise/positivity/#a-positive-distribution-of-mass-is-fixed-by-a-few-of-its-moments)).
 
 **Where the tremor lies.** The modes say where each total is spent. We number the particles by $p$. A mode moves particle $p$ by $a_n\vect
@@ -446,7 +446,7 @@ In 1863 William Thomson, later Lord Kelvin, asked how much the solid Earth yield
 tides are measured against the shore, so if the ground rose and fell with the water, the tides would look smaller than
 for a rigid Earth. They do not look much smaller, and from that alone he concluded that the Earth's rigidity "must be
 greater than that of glass" (*Philosophical Transactions of the Royal Society* 153, 573, 1863). A. E. H. Love
-introduced the numbers that measure the yielding in 1909, and T. Shida named them Love numbers in 1912.
+introduced the numbers that measure the yielding in 1909, and T. Shida added a third in 1912.
 :::
 
 **A check from the trial shape.** We want the Love number of the trial shape of section 4.3. We take an axial
@@ -454,7 +454,7 @@ tide, $\curv{\tE} = \curv{\tE}_{zz}\,\mathrm{diag}(-\tfrac12, -\tfrac12, 1)$, an
 Section 4.3 found that the shape changes the second moment $\int\matter\rho x_ix_j\,\dd V$ by $\tfrac15\matter
 MRq\,\mathrm{diag}(-1, -1, 2)$, a change with no trace. The body's energy in the tide's potential is
 $\int\matter\rho\,\tfrac12\curv{\tE}_{ij}x_ix_j\,\dd V$, which changes by $\tfrac12\curv{\tE}_{ij}$ times that change,
-$\tfrac3{10}\matter MR\curv{\tE}_{zz}q$. With the stiffness $K = 3\matter\mu V/R^2$ of 4.3, the energy is
+$\tfrac3{10}\matter MR\curv{\tE}_{zz}q$. With the stiffness $K = 3\matter\mu V/R^2$ of section 4.3, the energy is
 
 $$\tfrac12Kq^2 + \tfrac3{10}\matter MR\,\curv{\tE}_{zz}\,q ,$$
 
@@ -598,7 +598,9 @@ $S_Q/\nu$ is $\hbar c^3/4\pi G\matter M$, so
 $$T = \frac{S_Q}{2\kB\,\nu} = \frac{\hbar c^3}{8\pi G\matter M\kB} ,$$
 
 the Hawking temperature. A hole of $1.356\times10^{23}\unit{kg}$, about twice the Moon's mass, is at 0.905 K, the
-temperature of gravitons left from the early universe: the hole is as warm as the sky round it.[^p5] Section
+temperature of gravitons left from the early universe: the hole is as warm as the sky round it.[^p5] The noise $S_Q$ was
+itself found by matching to radiation at the Hawking temperature, so this is a check of consistency and not a second
+derivation of that temperature. Section
 [13.7](/tutorial/what-a-field-keeps/thermometer/#beside-a-hole-a-camera-can-read-its-temperature-without-catching-a-graviton)
 reads this result.
 
@@ -725,25 +727,26 @@ $\omega_0 = 7.9\times10^4\unit{s^{-1}}$ and $x = 1.0\times10^{-9}$, so the exces
   proofs.
 :::
 
-[^p]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^p]: The theorem is H. B. Callen and T. A. Welton's (1951) [@CallenWelton1951]. Discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:thermometer), with the sum rule [](/paper/#eq:sum-rule) derived from the theorem.
 
-[^p2]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^p2]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:thermal-multipole).
 
 [^p3]: The lattices and Figure [](/paper/#fig:tremor) are those of the paper's Appendix A.
 
 [^p4]: The paper's [](/paper/#eq:jitter-bounds), Appendix A.
 
-[^p5]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIV, equation [](/paper/#eq:hole-thermometer); the temperature of the relic
+[^p5]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIV, equation [](/paper/#eq:hole-thermometer); the temperature of the relic
     gravitons is its [](/paper/#eq:graviton-temperature).
 
-[^yield]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VII, in the paragraph
+[^yield]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VII, in the paragraph
     [*What a lens would add*](/paper/#par:what-a-lens-would-add), which also estimates a slab of steel some ten thousand kilometres thick.
 
 [^letters]: Here $f$ is the strength of a push, not a frequency in hertz; $a$ is the radius of the thermometer's shell, not
     the semi-major axis of section 1.8; the surface gravity is $g_{\rm s}$, so that $g$ is always the second profile of
-    4.2; and $k_2$ is a Love number, not a stiffness.
+    section 4.2; and $k_2$ is a Love number, not a stiffness.
 
 [^sides]: With a one-sided spectrum, $S_1(f) = 2S(\omega)$ in section 3.2, the theorem reads $S_1 = 4\kB T\,
     \mathrm{Im}\,\chi/\omega$, the form engineers quote.

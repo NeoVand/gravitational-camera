@@ -32,7 +32,8 @@ new direction. On a flat sheet it comes back unchanged, whatever grid of labels 
 what curvature means, and no relabelling of the points can create it or remove it.
 
 Spacetime can be curved in the same sense. There the measuring device is a pair of free balls falling side by side. Each
-moves as straight as it can, yet the gap between them grows or shrinks, at a rate set by the curvature. The table that
+moves as straight as it can, yet the gap between them does not grow or shrink at a steady speed: its speed
+changes, at a rate set by the curvature. The table that
 holds the curvature is the Riemann tensor, with twenty independent numbers at each place and moment. For an observer at
 rest, six of them are the tide that a pixel measures, which near slow matter is Newton's tide.
 :::
@@ -91,7 +92,7 @@ $$\delta v^\alpha = -\sym{riemann}{\curv R}^\alpha{}_{\beta\gamma\delta}\,v^\bet
 
 which we state without proof (the last box of this section). The table $\curv R^\alpha{}_{\beta\gamma\delta}$ that links
 the change to the arrow and the loop is the **Riemann tensor**. Carrying an arrow without turning uses the Christoffel
-symbols $\sym{christoffel}{\Gamma^\mu{}_{\alpha\beta}}$ of 7.1, so the table is built from them and their derivatives.
+symbols $\sym{christoffel}{\Gamma^\mu{}_{\alpha\beta}}$ of section 7.1, so the table is built from them and their derivatives.
 With $\sigma$ summed over its four values, it is
 
 $$\boxed{\;\begin{aligned}\curv R^\alpha{}_{\beta\gamma\delta} &= \partial_\gamma\Gamma^\alpha{}_{\beta\delta} - \partial_\delta\Gamma^\alpha{}_{\beta\gamma}\\
@@ -208,7 +209,7 @@ The first ball, the reference, follows the path $x^\mu(\obs\tau)$ with four-velo
 \dd x^\mu/\dd\obs\tau$, in metres per second, and $\sym{proper-time}{\obs\tau}$ its proper time. The second follows
 $x^\mu + \sym{separation}{\xi}^\mu$, where $\xi^\mu(\obs\tau)$ is the **separation**, in metres. We label the second
 ball's events by the reference ball's $\obs\tau$ and assume that **this label runs at a steady rate against the second
-ball's own proper time**, so that it is an affine parameter there too, a label in which the geodesic equation of 7.1
+ball's own proper time**, so that it is an affine parameter there too, a label in which the geodesic equation of section 7.1
 keeps its form. Each ball obeys that equation, with the Christoffel symbols taken at its own place:
 
 $$\begin{aligned}
@@ -252,8 +253,8 @@ steady speed, as in the inertial frames of section 6.1.
 **What was dropped.** For a mass at the distance $r$ the next term of the Taylor expansion is smaller by about
 $3\xi/2r$ (section 1.4), 1.5 per cent for balls 1 cm apart a metre from the person.
 
-**What it means.** Free bodies, each moving as straight as it can, drift together or apart only if spacetime is curved
-between them. What falling cannot remove is the change of the Christoffel symbols across the gap, which is the Riemann tensor
+**What it means.** Free bodies, each moving as straight as it can, accelerate toward or away from one another only if
+spacetime is curved between them. What falling cannot remove is the change of the Christoffel symbols across the gap, which is the Riemann tensor
 (Figure [](#fig:deviation)).
 
 ::: gap
@@ -317,7 +318,7 @@ We want the Riemann tensor of a weak field in terms of the metric itself; the ti
 gravitational wave, are all weak.
 
 **Step 1: the assumption.** **The field is weak**: $\field g_{\mu\nu} = \field\eta_{\mu\nu} +
-\sym{metric-perturbation}{\field h}_{\mu\nu}$, with the perturbation $\field h_{\mu\nu}$ of 7.1 a table of small pure
+\sym{metric-perturbation}{\field h}_{\mu\nu}$, with the perturbation $\field h_{\mu\nu}$ of section 7.1 a table of small pure
 numbers, $|\field h_{\mu\nu}| \ll 1$. We keep the first order in $\field h$ and drop every product of $\field h$ or its
 derivatives with another.
 
@@ -370,11 +371,11 @@ h_{\alpha\gamma}$.
 - In the cyclic sum over $\beta\gamma\delta$, each second derivative appears once with each sign, so the sum vanishes.
 :::
 
-At an event where the local inertial frame of 7.1 makes the metric $\field\eta_{\mu\nu}$ and its first derivatives zero,
+At an event where the local inertial frame of section 7.1 makes the metric $\field\eta_{\mu\nu}$ and its first derivatives zero,
 every Christoffel symbol is zero, so the products of Step 3 vanish exactly. Step 2 there reads only $0 = 0$, but its
 derivative holds exactly, because the extra term from differentiating the inverse metric multiplies first derivatives of
 $\field g$, which are zero there. So [](#eq:linearized) holds exactly at that event with $\field g$ in place of $\field
-h$: the curvature is a combination of the metric's second derivatives, the twenty that survive the count of 7.1. The
+h$: the curvature is a combination of the metric's second derivatives, the twenty that survive the count of section 7.1. The
 symmetries therefore hold exactly there, and, as equations between tensors, at every event and in every frame. Sections
 [7.4](/tutorial/geometry/linearized-gravity/#relabelling-the-coordinates-changes-the-table-not-the-curvature),
 [7.5](/tutorial/geometry/gravitomagnetism/#moving-matter-makes-the-magnetic-part-through-the-potential-of-its-flow) and
@@ -384,7 +385,7 @@ formula.
 ## Near slow matter the curvature is Newton's tide
 
 We want the tide of slowly moving matter from [](#eq:linearized), to close the circle with section 1.4. We assume first
-that **the field is static**, so that no entry of $\field h_{\mu\nu}$ changes in time. From 7.1, $\field h_{00} =
+that **the field is static**, so that no entry of $\field h_{\mu\nu}$ changes in time. From section 7.1, $\field h_{00} =
 -2\sym{potential}{\field\Phi}/c^2$, where $\field\Phi$ is the gravitational potential, in joules per kilogram.
 
 We set $\alpha = \gamma = 0$, $\beta = i$ and $\delta = j$ in [](#eq:linearized):
@@ -404,11 +405,11 @@ $\curv R$ only at second order. With [](#eq:tide-curvature),
 $$\boxed{\;\curv\tE_{ij} = \partial_i\partial_j\field\Phi ,\;}$$
 
 which is section [1.4](/tutorial/newton/tides/#the-difference-in-gravity-is-a-table-of-second-derivatives)'s tidal
-tensor, the Hessian of the potential.[^newton] This is the step that the last problem of 7.1 left to this section.
+tensor, the Hessian of the potential.[^newton] This is the step that the last problem of section 7.1 left to this section.
 
 **A check.** For a point mass, $\field\Phi = -G\matter M/r$ gives section 1.4's $\curv\tE_{ij} = (G\matter
 M/r^3)(\delta_{ij} - 3\hat n_i\hat n_j)$, with $\hat n$ the unit vector toward the mass: a stretch of $-2G\matter M/r^3$
-along the line and squeezes of $+G\matter M/r^3$ across it, the ratio $-2 : 1 : 1$ of 1.4. That it holds in Einstein's
+along the line and squeezes of $+G\matter M/r^3$ across it, the ratio $-2 : 1 : 1$ of section 1.4. That it holds in Einstein's
 theory too, outside matter, is the result of section
 [7.3](/tutorial/geometry/einstein-equation/#a-single-mass-stretches-twice-as-hard-as-it-squeezes-in-einsteins-theory-too).
 Figure [](/paper/#fig:tidal-field) maps this tide around one mass, with every ring stretched toward it.
@@ -473,13 +474,6 @@ if you drag the mass to 2 m, what happens to $\curv R_{0r0r}$ and to the radius 
 grows by $\sqrt 8 = 2.83$, to $8.8 \times 10^{12}$ m.)
 :::
 
-<!-- try: tidal-ring, addition (small change to the existing TidalRing readout panel) — Under the principal values in
-eötvös, add two lines for the stretch along the line to the mass: "as curvature: R₀ᵣ₀ᵣ = 𝓔ᵣᵣ/c² = … × 10⁻²⁶ m⁻²" and
-"radius of curvature |R₀ᵣ₀ᵣ|^(−1/2) = … × 10¹² m (… AU)", to three figures, with c = 2.998 × 10⁸ m s⁻¹ and
-1 AU = 1.496 × 10¹¹ m. At the opening state (70 kg at 1 m): −10.4 × 10⁻²⁶ m⁻² and 3.10 × 10¹² m (20.7 AU); at 2 m:
-−1.30 × 10⁻²⁶ m⁻² and 8.77 × 10¹² m (58.6 AU). Shown only when the section asks for it (a prop on the component), so
-that section 1.4's page is unchanged. -->
-
 ## Four free balls read the whole tide, and a moving pair reads the magnetic part too
 
 How would a pixel read all six numbers of the tide? The oldest answer is the **gravitational compass** of F. A. E. Pirani
@@ -528,10 +522,13 @@ Braginsky, C. M. Caves and K. S. Thorne [@BraginskyCavesThorne1977], carried rou
 and C. M. Will [@MashhoonPaikWill1989]. **A number.** At $7.0\times10^6$ m from the Earth's centre, above its equator,
 the Earth's spin makes a magnetic part of about $1.6\times10^{-12}\unit{s^{-2}}$ (section 7.5), so a gradiometer in orbit
 at $7.5\unit{km\,s^{-1}}$ reads a change of order $2(w/c)|\curv\tB| = 8\times10^{-17}\unit{s^{-2}}$, a few parts in
-$10^{11}$ of the Earth's tide there, $2.3\times10^{-6}\unit{s^{-2}}$.
+$10^{11}$ of the Earth's tide there, $2.3\times10^{-6}\unit{s^{-2}}$. The speed alone also changes the tide's own part, by
+terms of second order in $w/c$ that [](#eq:moving-tide) leaves out. They are of order $(w/c)^2|\curv\tE| =
+1.5\times10^{-15}\unit{s^{-2}}$, larger than the magnetic term, but they are the same at $\vect w$ and $-\vect w$, so the
+difference of the two readings removes them.
 
 **The idea to keep: falling removes gravity at a point but not the curvature of spacetime. Two neighbouring free balls
-drift apart by $-\curv R^\mu{}_{\alpha\nu\beta}\obs u^\alpha\xi^\nu\obs u^\beta$, so for an observer at rest the tide
+accelerate relative to one another by $-\curv R^\mu{}_{\alpha\nu\beta}\obs u^\alpha\xi^\nu\obs u^\beta$, so for an observer at rest the tide
 is $c^2\curv R_{0i0j}$, and near slow matter that piece of the curvature is the Hessian of Newton's potential. A pixel
 reads six of the curvature's twenty numbers through the tide, and eight more through the magnetic part.**
 
@@ -562,7 +559,7 @@ By [](#near-slow-matter-the-curvature-is-newtons-tide), $c^2\curv R_{0i0j} = \pa
 the Earth is $(G\matter M/R_\oplus^3)(\delta_{ij} - 3\hat n_i\hat n_j)$. Here $G\matter M/R_\oplus^3 = 1.54 \times
 10^{-6}\unit{s^{-2}}$. Along the vertical, $\curv R_{0r0r} = -2G\matter M/c^2R_\oplus^3 = -3.43 \times
 10^{-23}\unit{m^{-2}}$, a stretch, with radius of curvature $1.71 \times 10^{11}$ m. Along a horizontal direction,
-$\curv R_{0x0x} = +G\matter M/c^2R_\oplus^3 = +1.71 \times 10^{-23}\unit{m^{-2}}$, a squeeze, with radius $2.41 \times
+$\curv R_{0x0x} = +G\matter M/c^2R_\oplus^3 = +1.72 \times 10^{-23}\unit{m^{-2}}$, a squeeze, with radius $2.41 \times
 10^{11}$ m, larger by $\sqrt2$.
 :::
 
@@ -649,12 +646,14 @@ c^2\curv R_{0i0j}$. In a static weak field [](#eq:linearized) gives $\curv R_{0i
 - Misner, Thorne and Wheeler, *Gravitation*, chapter 11, derive geodesic deviation in this convention.
 :::
 
-[^pa]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equations [](/paper/#eq:tidal) and
-    [](/paper/#eq:deviation), with the ring of its [](/paper/#fig:tidal).
+[^pa]: A standard result (Misner, Thorne and Wheeler, *Gravitation*, chapter 11). Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. II, as its equations [](/paper/#eq:tidal) and [](/paper/#eq:deviation), with the
+    ring of its [](/paper/#fig:tidal).
 
-[^newton]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:newton).
+[^newton]: A standard result (Misner, Thorne and Wheeler, *Gravitation*). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:newton).
 
-[^magnetic]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
+[^magnetic]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
     [](/paper/#eq:magnetic).
 
 [^bianchi]: The derivatives of the Riemann tensor obey a second rule, which relates them at neighbouring places. In a

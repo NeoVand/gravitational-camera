@@ -467,7 +467,7 @@ average of $\varpi^2$ (the sum of section
 rubidium-87 atoms of $1.44 \times 10^{-25}\unit{kg}$, $\varpi$ of $5\unit{\mu m}$ in root mean square and $\hbar$ per
 atom give
 
-$$\omega_+ - \omega_- = \frac{2 \times 1.055 \times 10^{-34}}{1.44 \times 10^{-25} \times 2.5 \times 10^{-11}}\unit{s^{-1}} = 58\unit{s^{-1}} ,$$
+$$\omega_+ - \omega_- = \frac{2 \times 1.055 \times 10^{-34}}{1.44 \times 10^{-25} \times 2.5 \times 10^{-11}}\unit{s^{-1}} = 59\unit{s^{-1}} ,$$
 
 about 9 Hz. The ellipse's axes then turn at $15\unit{rad\,s^{-1}}$, $0.84°$ in a millisecond, so a few milliseconds of
 ringing show the vortex's sense and its quantum of angular momentum.
@@ -576,7 +576,7 @@ $-4 \times \tfrac{8}{15} \times \tfrac35\,\matter M\Omega R^4 = -1.28\,\matter M
   two motions that part by the square of the step.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equations
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equations
     [](/paper/#eq:flow-bracket) and [](/paper/#eq:hidden-spin), with Tables [](/paper/#tab:null) and [](/paper/#tab:hair).
 
 [^units]: Since $\epsilon\nabla g$ is a velocity, with $[h]$ the unit of $h$ the first term is in

@@ -116,7 +116,7 @@ $1/535$ at 30 cm, because only $kh$ enters.](tut-evan-fade){#fig:evan-fade}
 
 **A limit.** As $k \to 0$ the factor $e^{-kh}$ tends to 1, so a ripple with crests very far apart hardly fades, and
 neither does its vertical pull, $-\partial_h\field\Phi = kA\cos(\vect k\cdot\vect a)\,e^{-kh}$,
-over any height small compared with $1/k$. The pull of a uniform sheet does not weaken with height at all (chapter
+over any height small compared with $1/k$. The pull of a uniform sheet does not weaken with height at all (section
 [1.3](/tutorial/newton/gauss-and-poisson/#a-uniform-sheet-pulls-equally-at-every-height)), and the
 [third section](#a-thin-sheet-makes-each-ripple-of-the-potential-on-its-own) shows that a very broad ripple gives
 exactly that pull.
@@ -145,7 +145,7 @@ reads
 $$\nabla^2\field\Phi = 4\pi G\,\matter\sigma(\vect a)\,\delta(h) .$$
 
 We take the Fourier transform across the plane, $\tilde{\field\Phi}(\vect k, h) = \int\field\Phi(\vect a,
-h)\,e^{-i\vect k\cdot\vect a}\,\dd^2a$, at each height, with the conventions of chapter
+h)\,e^{-i\vect k\cdot\vect a}\,\dd^2a$, at each height, with the conventions of section
 [2.6](/tutorial/outside/fourier/#the-papers-convention-is-a-plus-sign-in-space-and-a-minus-sign-in-time). By its
 derivative rule the two derivatives along the plane become a factor $-k^2$, while the derivative along the height is
 untouched:
@@ -235,15 +235,15 @@ $k + \dd k$ fill a ring of radius $k$ and width $\dd k$, whose area is $\dd^2k =
 
 $$\begin{aligned}\curv d(0) &= \int_0^\infty 2\pi G\matter m\,k\,e^{-kz}\,\frac{2\pi k\,\dd k}{(2\pi)^2}\\ &= G\matter m\int_0^\infty k^2e^{-kz}\,\dd k = \frac{2G\matter m}{z^3} ,\end{aligned}$$
 
-because two integrations by parts give $\int_0^\infty k^2e^{-kz}\,\dd k = 2/z^3$. This is chapter
+because two integrations by parts give $\int_0^\infty k^2e^{-kz}\,\dd k = 2/z^3$. This is section
 [1.4](/tutorial/newton/tides/#beside-one-mass-the-ring-stretches-along-the-line-and-squeezes-across-it)'s stretch
 $2G\matter M/r^3$ with the mass straight below, and for the person of 70 kg at a metre it is
 $9.3 \times 10^{-9}\unit{s^{-2}}$.
 
 **A second number.** Suppose the concrete floor of section 1.3, 1.5 m below the camera, is uneven: its top surface rises
 and falls by 1 cm, with crests a metre apart. At $2400\unit{kg\,m^{-3}}$ that is a ripple of
-$\matter\sigma_1 = 24\unit{kg\,m^{-2}}$ with $k = 6.28\unit{m^{-1}}$. Here $kz = 9.4$, the fade is
-$e^{-9.4} = 8.1 \times 10^{-5}$, and by [](#eq:data) the ripple of the readings has the size
+$\matter\sigma_1 = 24\unit{kg\,m^{-2}}$ with $k = 6.28\unit{m^{-1}}$. Here $kz = 9.42$, the fade is
+$e^{-9.42} = 8.1 \times 10^{-5}$, and by [](#eq:data) the ripple of the readings has the size
 $2\pi Gk\matter\sigma_1e^{-kz} = 5.1 \times 10^{-12}\unit{s^{-2}}$, about 1800 times smaller than the person's tide at a
 metre.
 
@@ -256,7 +256,7 @@ $q\,e^{-q}$ (multiplied by $e$ so that its peak at $q = 1$ is 1), the pull's $e^
 Only the tide's factor has a peak and vanishes for the broadest ripples; all three share the fade at large $q$.](tut-evan-kernel){#fig:evan-kernel}
 
 **Other sensors.** The same steps give the factors for sensors that read other parts of the field, which section 3.7 compares. A sensor that compares clocks
-reads the potential itself (chapter
+reads the potential itself (section
 [1.2](/tutorial/newton/field-and-potential/#a-potential-is-one-number-per-point-whose-downhill-slope-is-the-field)),
 and by [](#eq:sheet) at $h = z$ its factor goes as $k^{-1}e^{-kz}$. An **accelerometer** is an instrument that
 measures the pull of gravity on a small test mass held inside it, in $\mathrm{m\,s^{-2}}$. A very precise accelerometer that reads the vertical pull is a **gravimeter**, and here the two words name the same
@@ -278,7 +278,7 @@ tide carry the same fade.
 ## Only the uniform part of a layer is lost, and the factor $k$ is the reason
 
 Section 1.3 found that an endless uniform sheet pulls with $2\pi G\matter\sigma$ at every height,
-$3.0 \times 10^{-7}\unit{m\,s^{-2}}$ for a density of $720\unit{kg\,m^{-2}}$, and chapter
+$3.0 \times 10^{-7}\unit{m\,s^{-2}}$ for a density of $720\unit{kg\,m^{-2}}$, and section
 [2.5](/tutorial/outside/null-space/#a-uniform-sheet-is-invisible-to-a-tidal-camera) put such a sheet in the tidal
 camera's blind spot. Ripple by ripple, the reason is the factor $k$ in [](#eq:data). An endless uniform sheet has all
 its density in the one ripple $\vect k = 0$, which has no crests (section 2.6), and there the factor is zero. At every
@@ -308,7 +308,7 @@ shows that such noise is equally strong in every ripple, as white light holds ev
 fade therefore enlarges the noise of a ripple by $e^{kz}$; this growth is called **noise amplification**. For ripples with crests 10 cm apart, seen from 20 cm, the factor is $2.9 \times 10^5$.
 
 **The inputs.** Suppose that a ripple of the scene that did not fade at all would stand $\sym{snr}{\SNR}$ times above
-its noise. Here $\SNR$ is the camera's signal-to-noise ratio, defined loosely for this estimate; chapter
+its noise. Here $\SNR$ is the camera's signal-to-noise ratio, defined loosely for this estimate; section
 [3.7](/tutorial/noise/blur-law/#step-1-one-number-measures-the-camera) defines it exactly. We take the scene's ripples
 to be of similar size before the fade, and we ignore the factor $k$, which changes slowly compared with the
 exponential. No ripple escapes the fade entirely: even the best-seen ones, at $kz = 1$, keep only $e^{-1} = 0.37$ of
@@ -325,7 +325,7 @@ a crest to a trough. So detail finer than
 
 $$\boxed{\;\frac{\pi z}{\ln\SNR}\;}$$
 
-cannot be recovered, which is an angle of $\pi/\ln\SNR$ radians seen from the camera. [^estimate]
+cannot be recovered, which is an angle of $\pi/\ln\SNR$ radians seen from the camera.[^estimate]
 
 **The answer.** At $\SNR = 10^3$ and $z = 1\unit{m}$, $\ln\SNR = 6.9$, so $k_{\max} = 6.9\unit{m^{-1}}$, with crests
 0.91 m apart, and the finest detail is 0.45 m, an angle of 0.45 radians, or 26.1°. At $10^6$ the estimate gives 13.0°: a thousand times the sensitivity adds
@@ -473,18 +473,20 @@ than $\pi/q_c$ (section [3.7](/tutorial/noise/blur-law/#step-7-an-exact-calculat
 - John David Jackson, *Classical Electrodynamics* (Wiley, 3rd edition, 1999), section 2.9: separation of variables.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:nearfield).
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:nearfield).
 
-[^evan]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^evan]: A standard result (Blakely, *Potential Theory in Gravity and Magnetic Applications*). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:evanescent), where $z$ is the height that is called $h$ here.
 
-[^array]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^array]: The factor $e^{-kz}$ for each ripple of a layer is standard in geophysics [@Parker1973]; the tide's second
+    derivative brings the $k$. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:array-data).
 
-[^estimate]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV; the last column of its Table
+[^estimate]: Near-field acoustics uses the same estimate, with the ratio in decibels (see the history box)
+    [@MaynardWilliamsLee1985]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV; the last column of its Table
     [](/paper/#tab:resolution) is this estimate as an angle.
 
-[^nolens]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VII.
+[^nolens]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VII.
 
 [^units]: On the right, $G\,k\,\tilde{\matter\sigma}$ is in $\mathrm{m^3\,kg^{-1}\,s^{-2}} \times \mathrm{m^{-1}} \times \mathrm{kg} = \mathrm{m^2\,s^{-2}}$, the unit of $\tilde{\curv d}$.
 

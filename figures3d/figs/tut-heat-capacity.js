@@ -34,7 +34,7 @@ const CLEAR = 1.5;                               // a curve is left out where it
 const NAME = 7;                                  // from the panels' top to the axes' names' baseline region
 const KEY_LINE = 15, PITCH = 12.5;              // the key: its samples, baseline to baseline
 const KEY_AT = [1.45, 0.5];                     // the key's first sample's left end and height, left panel units
-const caption = 'Look first at the left panel\'s dots: at room temperature copper\'s modes are nearly all awake and diamond\'s mostly frozen. On the right, a black hole\'s heat capacity is negative at every temperature. Curves exact.';
+const caption = 'Look first at the left panel\'s dots: at room temperature copper\'s modes hold nearly their classical energy and most of diamond\'s hold almost none. On the right, a black hole\'s heat capacity is negative at every temperature. Curves exact.';
 
 export default async function () {
 	const { state, dots, hole } = await chapter(check);

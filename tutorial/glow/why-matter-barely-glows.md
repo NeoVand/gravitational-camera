@@ -166,7 +166,7 @@ $2\Delta\matter\mu\,u_{xy}^2 = \tfrac12\cdot(3\matter n/2E_F)\cdot16E_F^2u_{xy}^
 
 $$\boxed{\Delta\matter\mu = \tfrac25\,\matter nE_F = \tfrac15\,\matter nmv_F^2} :$$
 
-38.2 GPa for copper and 122 GPa for iron. A relaxed electron gas keeps no shape, so $\matter\mu_0 = 0$ and
+38.2 GPa for copper and 121 GPa for iron. A relaxed electron gas keeps no shape, so $\matter\mu_0 = 0$ and
 $\matter\mu_\infty = \Delta\matter\mu$.
 
 ::: derivation
@@ -498,7 +498,7 @@ $10^{-35}\unit{W\,m^{-3}}$ and $\kB T$, the models above give:
 - **Copper.** The electrons alone give $\matter\eta_{\rm eff} = 1.28$, $P/V = 2.67$ and $\bar E = 1.43$; the pairs add
   the rest, to 1.3, 2.8 and 1.4.
 - **Iron.** Its real conduction band is not a free gas, and its collision time is not known. So we take the ceiling of
-  section 4.4, $\Delta\matter\mu/2\omega$ with 122 GPa: $P/V = 12.2$ and $\matter\eta_{\rm eff} \le 5.9$. A friction that
+  section 4.4, $\Delta\matter\mu/2\omega$ with 121 GPa: $P/V = 12.2$ and $\matter\eta_{\rm eff} \le 5.9$. A friction that
   falls as $1/\omega$ has, by the Bose integrals of section 10.1, $\bar E = 2\zeta(3)/(\pi^2/6) = 1.46$.
 - **Silicon.** Its line alone gives 1.59, 3.31 and 2.55.
 - **Diamond.** Its line, at 1333 cm⁻¹ or 40.0 THz, lies at $x = 6.546$ in the Wien tail, so it is faint and blue: 0.12,
@@ -575,7 +575,7 @@ nearly doubles diamond's bound and adds an eighth to its glow: 0.251 against the
 1.1 against the bound of its 15.3 GPa is 39%.
 
 **Numbers.** At room temperature 30 GPa radiates at most $5.6\times10^{-35}\unit{W\,m^{-3}}$. The hot iron of the
-closed furnace, 122 GPa at 1500 K, can glow at most $3.1\times10^{-32}\unit{W\,m^{-3}}$. To glow as brightly as the
+closed furnace, 121 GPa at 1500 K, can glow at most $3.0\times10^{-32}\unit{W\,m^{-3}}$. To glow as brightly as the
 placeholder, a material would need 112 GPa at 293 K and 2.09 TPa at 5500 K; to send as many gravitons at 5500 K, 1.70
 TPa. The 2.09 TPa is about four times the shear stiffness of diamond, 536 GPa, so no material has the placeholder's
 friction at high temperature.
@@ -762,7 +762,7 @@ is scattered, or its free path $\ell$ over its reduced wavelength $c_T/\omega = 
 from how well a solid conducts heat: in the kinetic theory of heat conduction (stated), phonons that carry the heat
 capacity $C$ per cubic metre at the speed $v$ over the free path $\ell$ give the conductivity $\kappa = \tfrac13Cv\ell$.
 Silica glass, with $\kappa = 1.4\unit{W\,m^{-1}\,K^{-1}}$, $C = 1.6\times10^6\unit{J\,m^{-3}\,K^{-1}}$ and $v \approx
-4100\unit{m\,s^{-1}}$, has $\ell = 3\kappa/Cv = 0.62$ nm, six of its reduced wavelengths of 0.10 nm: $Q \approx 6$.
+4100\unit{m\,s^{-1}}$, has $\ell = 3\kappa/Cv = 0.64$ nm, six of its reduced wavelengths of 0.11 nm: $Q \approx 6$.
 Ordinary solids at room temperature have $Q$ of this order, and only cold, pure crystals have far more.
 
 ![Look first at the dots on the right: even diamond, the faintest of the materials, glows more through its volume than
@@ -851,14 +851,17 @@ $$P_\odot \approx 4.2\times10^{-17}\unit{W\,m^{-3}}\times2.2\times10^{24}\unit{m
 Steane, who computed the factor $g$ from the classical and the quantum limits, found $76 \pm 20$ MW [@Steane2024], and
 García-Cely and Ringwald, with the plasma's other processes as well, found $1.3\times10^8$ W
 [@GarciaCelyRingwald2025]. **The Sun radiates about $10^8$ W in gravitational waves**, $3\times10^{-19}$ of its
-light, in gravitons of about a kiloelectronvolt. Spread over a sphere through the Earth,
-$10^8$ W is $3.6\times10^{-16}\unit{W\,m^{-2}}$, roughly one graviton per square metre each second.
+light, most of it carried by gravitons of about a kiloelectronvolt. Spread over a sphere through the Earth,
+$10^8$ W is $3.6\times10^{-16}\unit{W\,m^{-2}}$. At the mean energy of a constant friction, $2.70\,\kB T$, that is
+roughly one graviton per square metre each second. This is a low value, because the plasma's friction falls with
+frequency and many of its gravitons are softer (section
+[R10b](/tutorial/glow/reading-section-ix/#at-midnight-the-suns-core-outshines-the-ground-ten-billion-times)).
 
 **The idea to keep: a gravitational wave shears matter uniformly, so it cannot make one phonon. It shakes only free
 electrons, the optical vibration of a crystal, the disorder of a glass and pairs of phonons, and causality gives each a
 fixed budget of friction, its stiffness that relaxes. Even with the whole budget at the peak of Planck's spectrum, no
 material glows brighter than $11.4\,G\Delta\matter\mu(\kB T)^3/\hbar^2c^5$ per volume. Matter barely glows because
-this is $G/c^5$ times a stiffness, and no matter's stiffness goes much past a terapascal.**
+this is $G/c^5$ times a stiffness, and no solid or liquid on Earth has a stiffness much past a terapascal.**
 
 ::: problems
 ### Practice
@@ -912,12 +915,12 @@ changes over $\Delta x \approx 1$, so its whole weight sits at $x = 6.546$, and 
 1)]/1.4214 = 0.28$. It reaches the bound at $x = 2.821$, at $293\unit{K}\times6.546/2.821 = 680\unit{K}$.
 :::
 
-**[10.3]** Silicon has $\matter n = 5.01\times10^{28}\unit{m^{-3}}$ and $\omega_D = 8.52\times10^{13}\unit{s^{-1}}$
+**[10.3]** Silicon has $\matter n = 4.99\times10^{28}\unit{m^{-3}}$ and $\omega_D = 8.52\times10^{13}\unit{s^{-1}}$
 (651 K). Find the weight of its pairs at absolute zero and compare it with the classical $2\matter n\kB T$ at 293 K.
 
 ::: solution
-$\tfrac34\matter n\hbar\omega_D = 0.75\times5.01\times10^{28}\times1.055\times10^{-34}\times8.52\times10^{13} =
-0.34$ GPa, against $2\matter n\kB T = 0.41$ GPa. The full $\coth$ at 293 K, below silicon's Debye temperature,
+$\tfrac34\matter n\hbar\omega_D = 0.75\times4.99\times10^{28}\times1.055\times10^{-34}\times8.52\times10^{13} =
+0.34$ GPa, against $2\matter n\kB T = 0.40$ GPa. The full $\coth$ at 293 K, below silicon's Debye temperature,
 gives 0.50 GPa, more than either.
 :::
 
@@ -945,7 +948,7 @@ $X = 0.70$.
 
 Derive the bound on the glow and the integrated optical depth $8\pi^2GL\,\Delta\matter\mu/c^3$, and find the stiffness
 at which a material would glow as brightly as the placeholder at 293 K and at 5500 K, and send as many gravitons at
-5500 K. The answers are 0.110 TPa, 2.1 TPa and 1.7 TPa.
+5500 K. The answers are 0.11 TPa, 2.1 TPa and 1.7 TPa.
 
 ::: solution
 The derivation is that of the section [on the bound](#no-material-can-glow-brighter-than-its-weight-allows). The
@@ -975,11 +978,12 @@ second bound gives 1.70 TPa at 5500 K.
   (1969) 529: why a body without friction absorbs at its surface.
 :::
 
-[^p]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its Table [](/paper/#tab:materials)
+[^p]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its Table [](/paper/#tab:materials)
     and Fig. [](/paper/#fig:materials).
 
-[^sum]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
-    [](/paper/#eq:friction-sum); the bound below is its equation [](/paper/#eq:glow-bound).
+[^sum]: The sum rule is that of Srivastava, Widom and Pizzella (2003) [@SrivastavaWidomPizzella2003]. Discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation [](/paper/#eq:friction-sum); the bound
+    below is its equation [](/paper/#eq:glow-bound).
 
 [^table]: Each material's row of the table in Sec. VI of *The gravitational camera* (Mohsenvand 2026) gives the same
     three numbers.
@@ -989,25 +993,23 @@ second bound gives 1.70 TPa at 5500 K.
 [^einstein]: The product $u_xu_y$ of one atom swings at $2\omega_E$ and also has a steady part, which the second
     derivative removes.
 
-[^pairs]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, where the pair bands enter its Table
+[^pairs]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, where the pair bands enter its Table
     [](/paper/#tab:materials).
 
 [^units]: $G\Delta\matter\mu$ is $\mathrm{m^3\,kg^{-1}\,s^{-2}\cdot kg\,m^{-1}\,s^{-2}}$, and $(\kB T)^3/\hbar^2c^5$
     is $\mathrm{J^3/(J^2\,s^2\,m^5\,s^{-5})} = \mathrm{J\,m^{-5}\,s^3}$; their product is $\mathrm{J\,m^{-3}\,s^{-1}}$.
 
-[^vol]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
-    [](/paper/#eq:volume-surface), whose prefactor there, 5.5, follows from the coefficient corrected above.
+[^vol]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
+    [](/paper/#eq:volume-surface).
 
 [^steels]: Another steel, with $c_T = 3000\unit{m\,s^{-1}}$, gives $5.1\times10^{-46}$ W and $1.2\times10^8$.
 
-[^coef]: This coefficient corrects the one printed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, equation
-    [](/paper/#eq:surface-glow), which carries a factor $\pi^2/24$ with the sound-speed ratio inverted, $3c_T/2c_L$.
-    The derivation here was checked against a sum over the sphere's quadrupole modes.
+[^coef]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
+    [](/paper/#eq:surface-glow).
 
 [^thirty]: Diamond's crossing is
     165 nm with the sound speeds of its own elastic constants, $c_T = 12.35$ and $c_L = 18.15\unit{km\,s^{-1}}$;
-    rounder sound speeds give about 175 nm. *The gravitational camera* (Mohsenvand 2026) first gave this crossing, as
-    30 nm, from the coefficient corrected above.
+    rounder sound speeds give about 175 nm. *The gravitational camera* (Mohsenvand 2026) rounds it to 170 nm.
     Every other material of the table crosses below 1 nm.
 
 [^drs]: Their coefficient, $\tfrac{\pi^2}{24}(1 + 3c_T/2c_L)$ in place of $\tfrac{16\pi}{15}(1 + 2c_T/3c_L)$, is

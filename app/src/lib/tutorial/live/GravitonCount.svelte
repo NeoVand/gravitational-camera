@@ -221,7 +221,7 @@
 	const perTile = $derived(shot.tiles.reduce((s, t) => s + t.counts[step], 0) / shot.tiles.length);
 
 	// --- the numbers ----------------------------------------------------------------------------------------------------
-	/** A count in words: "438", "35,064", "2.6 × 10⁷"; a mean below one to two figures. */
+	/** A count in words: "447", "35,780", "2.6 × 10⁷"; a mean below one to two figures. */
 	function count(x: number) {
 		if (x === 0) return '0';
 		if (x < 0.01) return sci(x);
@@ -278,8 +278,8 @@
 		</p>
 		<p class={['answer', { shown: revealed }]} aria-live="polite">
 			{#if revealed}
-				<strong>Only {pictureElements(lifetimeMu)}.</strong> Eighty years at one graviton every
-				twenty hours is {Math.round(lifetimeMu).toLocaleString('en-US')} gravitons. Each element needs
+				<strong>Only {pictureElements(lifetimeMu)}.</strong> Eighty years at one graviton every 19.6
+				hours is {Math.round(lifetimeMu).toLocaleString('en-US')} gravitons. Each element needs
 				<Tex math={`(${SIGMAS}/${CONTRAST})^2 = ${COUNTS_PER_ELEMENT}`} /> of them, for a difference of
 				ten per cent to stand five standard deviations above the counting noise, so
 				<Tex

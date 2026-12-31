@@ -106,8 +106,8 @@ that of the readings averaged over a square patch whose sides are as long as the
 To recover a ripple, the camera must enlarge it by its fading factor, which enlarges the noise by the same factor, so
 a ripple whose fading factor exceeds the signal-to-noise ratio is lost. The finest
 ripple that survives sets the **blur**, the width of the camera's best picture of one point mass. Only the product $kz$
-enters the fading, so the blur is an angle: for an array at least as wide as the scene is deep, it is the same fraction
-of the distance at every distance. At a ratio of a thousand it is 42 cm for a scene one metre away, about the width of
+enters the fading, so the blur is an angle: for an array at least twice as wide as the scene is deep, it is the same
+fraction of the distance at every distance. At a ratio of a thousand it is 42 cm for a scene one metre away, about the width of
 a person's shoulders.
 
 A first estimate is that the blur is about $\pi/\ln\SNR$ radians.[^law] At a ratio of a thousand,
@@ -117,9 +117,11 @@ $\pi/\ln 1000 = 3.14/6.91 = 0.45$ radians, or 26°. Each factor of ten adds only
 - a million gives 14° (the estimate, 13°);
 - $10^{30}$ still gives 3.4° (the estimate, 2.6°).
 
-To match the human eye, which resolves a sixtieth of a degree, the camera would need a ratio of about $10^{6600}$. A
-rough quantum estimate caps any camera watching a person at about $10^{70}$, which gives 1.5°: no camera of this kind
-could draw a face.[^eye]
+To match the human eye, which resolves a sixtieth of a degree, the camera would need a ratio of about $10^{6600}$. On a
+rough quantum estimate no camera could watch a person at a ratio above about $10^{70}$, which gives 1.5°. Reading a
+scene also pushes on it, and this recoil sets a lower ceiling, $2.3 \times 10^{44}$ for a person a metre away, which
+gives 2.35°. No
+camera of this kind could draw a face.[^eye]
 
 {{paper fig:resolution-law}}
 
@@ -148,8 +150,9 @@ so the camera picks the wrong safe 18% of the time. At 34 it is wrong once in a 
 only to within $\pm 730\unit{kg}$ at a ratio of a thousand. It allows plus five hundred kilograms in one place with
 minus five hundred spread round it, and the near field cannot see the difference.[^cautious]
 
-**How much gold, if mass is never negative?** Requiring every part of the picture to hold a positive mass, the same
-data find $315 \pm 20\unit{kg}$ in the right-hand safe and almost nothing in the left.[^positive]
+**How much gold, if mass is never negative?** If every part of the picture must hold a positive mass, and the distance
+of the safes is known, the same data give $315 \pm 20\unit{kg}$ in the right-hand safe and almost nothing in the
+left.[^positive]
 
 {{paper fig:locked-safe}}
 
@@ -165,8 +168,9 @@ sensitivity to $10^3$. Then raise it half a power of ten at a time until the two
 does this happen, and what does the blur bar read?
 
 ::: solution
-At $10^6$, where the bar reads 0.21 times the depth. The threshold is touchy: 4% in the separation costs a whole
-power of ten.
+At $10^6$, where the bar reads 0.21 times the depth, or 12°. The figure shows a single row of pixels above long rods,
+and its blur is a little finer than the 14° of a full array. The threshold is sensitive: a separation 4% smaller needs a
+ratio about twice as large.
 :::
 
 **[0.2]** Why does a camera a thousand times more sensitive draw a picture less than twice as sharp?
@@ -179,7 +183,7 @@ blur falls from 24° to 14°.
 ### Stretch
 
 **[0.2]** At a ratio of a thousand the blur is 0.42 m wide at one metre. How wide is it at the safes, 3.5 m away, for
-an array at least as wide as the scene is deep?
+an array at least twice as wide as the scene is deep?
 
 ::: solution
 The blur is an angle, so it grows with the distance: $0.42\unit{m} \times 3.5 = 1.5\unit{m}$.
@@ -212,14 +216,14 @@ insides give the same pull outside.
   compares the Earth's tide with other sources.
 :::
 
-[^regimes]: Section [0.1](/tutorial/evening/a-camera-for-gravity/). First shown in *The gravitational
+[^regimes]: Section [0.1](/tutorial/evening/a-camera-for-gravity/). Discussed in *The gravitational
     camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
 
 [^newton]: Section [1.2](/tutorial/newton/field-and-potential/#the-field-is-the-pull-per-unit-mass-and-fields-add)
     gives Newton's law and the rule that pulls add.
 
 [^bright]: Derived in section [1.4](/tutorial/newton/tides/#tidal-brightness-is-density-times-the-cube-of-angular-size).
-    First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:tidal-brightness).
 
 [^column]: The sum is the tidal column of *The gravitational camera* (Mohsenvand 2026), its equation
@@ -228,7 +232,7 @@ insides give the same pull outside.
 
 [^shell]: Proved in section [1.3](/tutorial/newton/gauss-and-poisson/#outside-a-round-body-only-its-mass-counts).
 
-[^split]: Proved in section 2.5. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its
+[^split]: Proved in section 2.5; the result is in Victor Isakov's *Inverse Source Problems* [@Isakov1990]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its
     equation [](/paper/#eq:split).
 
 [^least]: Why, in section 2.5, from the best guess of section 3.5.
@@ -242,19 +246,23 @@ insides give the same pull outside.
 
 [^ripples]: Section 2.6 shows how.
 
-[^evanescent]: Derived in section 2.7. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its
+[^evanescent]: Derived in section 2.7. Geophysicists have long used this fading to continue surveys of gravity toward
+    their sources [@Clarke1969; @Parker1973]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its
     equation [](/paper/#eq:evanescent).
 
 [^snr]: Section [3.7](/tutorial/noise/blur-law/#what-the-law-means) explains this choice.
 
-[^law]: Made exact in section [3.7](/tutorial/noise/blur-law/#what-the-law-means).
+[^law]: Made exact in section [3.7](/tutorial/noise/blur-law/#what-the-law-means). The same logarithm limits gravity
+    surveys and the acoustics of vibrating bodies ([2.7](/tutorial/outside/evanescent/)).
 
-[^table]: Recomputed in section [3.7](/tutorial/noise/blur-law/#what-the-law-means). First tabulated in *The gravitational camera*
+[^table]: Recomputed in section [3.7](/tutorial/noise/blur-law/#what-the-law-means). Tabulated in *The gravitational camera*
     (Mohsenvand 2026), Table [](/paper/#tab:resolution).
 
-[^eye]: Computed in section [3.7](/tutorial/noise/blur-law/#what-the-law-means); the ceiling itself is Part 8's.
+[^eye]: Computed in section [3.7](/tutorial/noise/blur-law/#what-the-law-means). Section
+    [8.6](/tutorial/quantum/quantum-limit/) treats both ceilings.
 
-[^goce]: Read in section [3.7](/tutorial/noise/blur-law/#what-the-law-means). First shown in *The gravitational
+[^goce]: Read in section [3.7](/tutorial/noise/blur-law/#what-the-law-means) from the fineness at which the mission's
+    final maps run out of signal [@BrockmannSchubertSchuh2021; @Kvas2021]. Discussed in *The gravitational
     camera* (Mohsenvand 2026), Sec. IV.
 
 [^sensors]: At a ratio of a thousand, clocks, accelerometers and tidal pixels keep ripples up to $kz$ of 6.2, 8.1 and
@@ -265,6 +273,7 @@ insides give the same pull outside.
 [^which]: The camera errs when the noise carries its readings past the midpoint, 0.9 spreads away (section 3.3).
 
 [^cautious]: This array is small beside its distance, so its blur is about 32°, 2 m at the safes, as wide as the gap
-    between them. Section R3 works the case.
+    between them. The $\pm 730\unit{kg}$ also grows nearly in proportion to the mass that each small piece of the
+    picture is allowed beforehand, here 324 kg. Section R3 works the case.
 
 [^positive]: Section 3.9 explains why positivity is so powerful.

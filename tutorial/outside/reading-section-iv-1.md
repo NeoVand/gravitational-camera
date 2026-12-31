@@ -51,8 +51,8 @@ radius $0.2557\unit{m}$. At 1 m, $\theta = 0.2557$ and $\theta^3 = 0.0167$, and 
 
 $$\frac{2 \times 6.674 \times 10^{-11} \times 70}{1^3}\unit{s^{-2}} = 9.34 \times 10^{-9}\unit{s^{-2}}.$$
 
-This is $9.34 \times 10^{-9}/1.73 \times 10^{-13} = 54{,}000$ times the Moon's stretch, so a person a metre away outweighs
-the Moon in the camera's view some fifty thousand times.[^rod]
+This is $9.34 \times 10^{-9}/1.73 \times 10^{-13} = 54{,}000$ times the Moon's stretch, so a person a metre away raises a
+stretch about 54,000 times the Moon's.[^rod]
 
 ## The image is the tidal column, and a pixel reads only five of its numbers
 
@@ -122,10 +122,10 @@ is $3\sqrt2/\sqrt6 = \sqrt3$ times $v_\perp/c$. For a person walking past at $1.
 $$\frac{\sqrt3 \times 1.4\unit{m\,s^{-1}}}{2.998 \times 10^8\unit{m\,s^{-1}}} = 8.1 \times 10^{-9}.$$
 
 One reading gives the line on which a body lies, along the stretch $-2G\matter M/r^3$, and this ratio gives the
-sideways speed, which Part 9 makes exact at any speed.
+sideways speed, which section 9.4 makes exact at any speed.
 
 Outside a spherical body spinning with angular momentum $\sym{angular-momentum}{\vect L}$, in
-$\mathrm{kg\,m^2\,s^{-1}}$, the field is exactly that of a spin dipole, as Part 7 shows. Outside a round body whose
+$\mathrm{kg\,m^2\,s^{-1}}$, the field is exactly that of a spin dipole, as section 7.5 shows. Outside a round body whose
 layers turn rigidly, the potential of the flow is $\vect L\times\vect x/2r^3$, which depends on nothing but $\vect L$
 ([section 2.8](/tutorial/outside/flows/#a-swirl-shows-through-its-angular-momentum-and-two-swirls-can-cancel)). The
 moment of inertia measures how far the mass lies from the axis
@@ -412,7 +412,7 @@ the radius of the core lies in the null space. The glow gives it from the kinks 
 **[2.5]** Find the flush's density at the near and far walls for $s = 0.7R$.
 
 ::: solution
-With $t = 0.7$ the near wall has $(3 + 6t - t^2)/(1 - t)^3 = 6.71/0.027 = 248$ and the far wall has
+With $t = 0.7$ the near wall has $(3 + 6t - t^2)/(1 - t)^3 = 6.71/0.027 = 249$ and the far wall has
 $(3 - 6t - t^2)/(1 + t)^3 = -1.69/4.913 = -0.34$, in units of $\matter m/4\pi R^3$.
 :::
 :::
@@ -438,24 +438,26 @@ $(3 - 6t - t^2)/(1 + t)^3 = -1.69/4.913 = -0.34$, in units of $\matter m/4\pi R^
   25 (1981): the Earth's density by depth, which the two-layer model compresses into two numbers.
 :::
 
-[^near]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
+[^near]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
 
-[^bright]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*How bright*](/paper/#par:how-bright), as its equation [](/paper/#eq:tidal-brightness).
+[^bright]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*How bright*](/paper/#par:how-bright), as its equation [](/paper/#eq:tidal-brightness).
 
 [^rod]: As an upright rod 1.7 m long ([section 2.3](/tutorial/outside/multipoles/#a-body-that-is-not-round-has-a-tide-that-the-ball-model-misses))
     the person gives $5.63 \times 10^{-9}\unit{s^{-2}}$ at a metre, 0.60 of the ball's and about 33,000 times the Moon's.
 
-[^column]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What the image is*](/paper/#par:what-the-image-is), as its equation [](/paper/#eq:tidal-column).
+[^column]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What the image is*](/paper/#par:what-the-image-is), as its equation [](/paper/#eq:tidal-column).
 
-[^magnetic]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*The magnetic picture*](/paper/#par:the-magnetic-picture), as its equations [](/paper/#eq:magnetic-point) and
+[^magnetic]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*The magnetic picture*](/paper/#par:the-magnetic-picture), as its equations [](/paper/#eq:magnetic-point) and
     [](/paper/#eq:current-column). Equation [](/paper/#eq:star-velocity) of [Sec. VIII](/paper/#sec:one-pixel) gives
     the exact sideways speed.
 
-[^cannot]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What the image cannot show*](/paper/#par:what-the-image-cannot-show).
+[^cannot]: Yurtsever, Marzban and Meilă build such pairs of bodies in the same way [@YurtseverMarzbanMeila2011]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What the image cannot show*](/paper/#par:what-the-image-cannot-show).
 
-[^split]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What the image does show*](/paper/#par:what-the-image-does-show), as its equations [](/paper/#eq:split) and
+[^split]: The split rests on Hermann Weyl's method of orthogonal projection (1940), and Isakov's book applies it to
+    sources [@Isakov1990]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What the image does show*](/paper/#par:what-the-image-does-show), as its equations [](/paper/#eq:split) and
     [](/paper/#eq:harmonic-point).
 
-[^tie]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What breaks the tie*](/paper/#par:what-breaks-the-tie).
+[^tie]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*What breaks the tie*](/paper/#par:what-breaks-the-tie).
 
-[^fade]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*How sharp*](/paper/#par:how-sharp), as its equations [](/paper/#eq:evanescent) and [](/paper/#eq:array-data).
+[^fade]: Geophysicists have long used this fading to continue surveys of gravity toward their sources [@Clarke1969;
+    @Parker1973]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in [*How sharp*](/paper/#par:how-sharp), as its equations [](/paper/#eq:evanescent) and [](/paper/#eq:array-data).

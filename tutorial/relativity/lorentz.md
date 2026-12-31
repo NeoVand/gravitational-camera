@@ -10,9 +10,9 @@ live: [lorentz-diagram]
 depth: A
 ---
 
-A pixel crosses a room of four masses at 0.6 of the speed of light and reads its own velocity from the tide alone. To
-interpret what it reads, we must know what the pixel's clock measures and what it means by "now", for both depend on how
-the pixel moves.[^first]
+A pixel crosses a still room of four masses at 0.6 of the speed of light and reads its own velocity from the tide
+alone. To interpret what it reads, we must know what the pixel's clock measures and what it means by "now", for both
+depend on how the pixel moves.[^first]
 
 {{paper fig:speedometer}}
 
@@ -497,14 +497,15 @@ wR_*^3/G$ is the stated result. Directly across the path $\obs v_\perp = \obs v$
 - E. F. Taylor and J. A. Wheeler, *Spacetime Physics* (2nd edition, Freeman, 1992), chapters 1 to 3 and 5.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its Fig. [](/paper/#fig:speedometer);
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its Fig. [](/paper/#fig:speedometer);
     the tide of an observer at rest is defined in Sec. II, [](/paper/#eq:tidal).
 
 [^hoop]: Two equal hoops, one at rest and one moving along their common axis, pass through each other. If motion
     shrank the moving hoop, it would pass inside the hoop at rest; but in the moving hoop's frame the other hoop moves
     and would shrink and pass inside. Both cannot happen, so motion leaves sizes across it unchanged.
 
-[^now]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*The absence of gravitational
+[^now]: For bodies that accelerate the same holds only approximately, as Carlip showed (2000) [@Carlip2000]. Discussed
+    in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*The absence of gravitational
     aberration*](/paper/#par:the-absence-of-gravitational-aberration) and Fig. [](/paper/#fig:present).
 
 [^clock]: Muons circling in a storage ring at $\obs\gamma = 29.3$, accelerating at about $10^{18}$ times the Earth's
@@ -514,7 +515,7 @@ wR_*^3/G$ is the stated result. Directly across the path $\obs v_\perp = \obs v$
 [^sun]: The Sun's gravity slows the Earth's clocks by twice as much, $9.9\times10^{-9}$ ([section 7.1](/tutorial/geometry/metric/#clocks-higher-up-run-faster-clocks-read-the-potential)).
     On a circular orbit the effect of motion is exactly half that of gravity, because $\obs v^2 = G\matter M_\odot/r$.
 
-[^state]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*The state of a moving
+[^state]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*The state of a moving
     body*](/paper/#par:the-state-of-a-moving-body), as its equation [](/paper/#eq:moving-state), which also gives the
     body's distance and its rate of change.
 

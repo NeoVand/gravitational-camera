@@ -20,7 +20,7 @@ terms:
     definition: 'In the paper, a small cloud or ring of free test masses whose relative motion is watched. It measures the tide at one place.'
     chapter: '0.1'
   - term: trace-free
-    definition: 'A square table of numbers whose diagonal entries add up to zero. Outside matter, the tidal tensor is trace-free.'
+    definition: 'Said of a square table of numbers whose diagonal entries add up to zero. Outside matter, the tidal tensor is trace-free.'
     chapter: '1.5'
   - term: free fall
     definition: 'The motion of a body on which gravity is the only force. A freely falling observer cannot feel the pull of gravity at their own place.'
@@ -597,7 +597,7 @@ terms:
     chapter: '0.2'
     anchor: the-blur-shrinks-only-with-the-number-of-digits-of-the-sensitivity
   - term: signal-to-noise ratio
-    definition: 'The size of a signal divided by the typical size of the noise, a pure number. Chapter 3.7 gives the exact form the paper uses for the near-field camera.'
+    definition: 'The size of a signal divided by the typical size of the noise, a pure number. Section 3.7 gives the exact form the paper uses for the near-field camera.'
     chapter: '0.2'
     anchor: the-blur-shrinks-only-with-the-number-of-digits-of-the-sensitivity
   - term: blur
@@ -665,11 +665,11 @@ terms:
     chapter: '1.8'
     anchor: energy-and-angular-momentum-fix-the-size-and-shape-of-an-orbit
   - term: escape speed
-    definition: 'The speed at which a bodys total energy is zero, $\sqrt{2GM/r}$; at the Earths surface $11.2\,\mathrm{km\,s^{-1}}$.'
+    definition: 'The speed at which a body''s total energy is zero, $\sqrt{2GM/r}$; at the Earth''s surface $11.2\,\mathrm{km\,s^{-1}}$.'
     chapter: '1.8'
     anchor: energy-and-angular-momentum-fix-the-size-and-shape-of-an-orbit
   - term: semi-major axis
-    definition: 'Half the longest diameter of an elliptical orbit. It alone fixes the orbits energy and period.'
+    definition: 'Half the longest diameter of an elliptical orbit. It alone fixes the orbit''s energy and period.'
     chapter: '1.8'
     anchor: energy-and-angular-momentum-fix-the-size-and-shape-of-an-orbit
   - term: eccentricity
@@ -702,7 +702,7 @@ terms:
     chapter: '1.8'
     anchor: what-a-pass-leaves-inside-a-body-is-a-weighted-sum-of-its-projected-mass
   - term: virial theorem
-    definition: 'For a bound system held by gravity, twice the time average of the kinetic energy equals minus the time average of the potential energy, $2\langle K\rangle = -\langle U\rangle$. For a star at rest it reads $\int3p\,\mathrm dV = -U$. Chapter 1.8 states it; chapter 12.1 derives it.'
+    definition: 'For a bound system held by gravity, twice the time average of the kinetic energy equals minus the time average of the potential energy, $2\langle K\rangle = -\langle U\rangle$. For a star at rest it reads $\int3p\,\mathrm dV = -U$. Section 1.8 states it; section 12.1 derives it.'
     chapter: '12.1'
     anchor: in-a-bound-system-the-motion-is-half-the-binding
   - term: state
@@ -754,7 +754,7 @@ terms:
     chapter: '1.7'
     anchor: a-sudden-kick-changes-the-kinetic-energy-in-two-parts
   - term: impulsive tide
-    definition: 'A tide that acts for an instant, with the potential $-\epsilon\,g(\vect x)\,\delta(t)$. It gives each part of a body the impulse $\epsilon m\nabla g$ where it stands and leaves the energy $\epsilon\dot Q_g + \tfrac12\epsilon^2\int\rho|\nabla g|^2\,\mathrm dV$. Its relativistic form is the impulsive plane wave of chapter 13.5, with $\epsilon g$ replaced by $\tfrac12cH$.'
+    definition: 'A tide that acts for an instant, with the potential $-\epsilon\,g(\vect x)\,\delta(t)$. It gives each part of a body the impulse $\epsilon m\nabla g$ where it stands and leaves the energy $\epsilon\dot Q_g + \tfrac12\epsilon^2\int\rho|\nabla g|^2\,\mathrm dV$. Its relativistic form is the impulsive plane wave of section 13.5, with $\epsilon g$ replaced by $\tfrac12cH$.'
     chapter: '1.7'
     anchor: an-impulsive-tide-is-the-motion-generated-by-a-moment-of-the-mass
   - term: moment of the mass
@@ -854,27 +854,27 @@ terms:
     chapter: '0.5'
     anchor: one-reading-shows-only-a-list-of-weighted-totals
   - term: hair
-    definition: 'Any detail of a body that its gravitational field outside could show, beyond its mass, its spin and its electric charge. By the no-hair theorem a black hole has none; chapter 11.2 states the theorem with its conditions.'
+    definition: 'Any detail of a body that its gravitational field outside could show, beyond its mass, its spin and its electric charge. By the no-hair theorem a black hole has none; section 11.2 states the theorem with its conditions.'
     chapter: '0.5'
     anchor: the-list-is-short-and-a-black-holes-is-the-shortest
   - term: first order
-    definition: 'Said of an effect that grows in proportion to a small quantity: the pull of a body on a small mass doubles when the small mass doubles. Chapter 13.1 makes it precise for a probe: the momentum a passing mass trades with a body and the odd part of a push are first order, and hold only what the steady field holds.'
+    definition: 'Said of an effect that grows in proportion to a small quantity: the pull of a body on a small mass doubles when the small mass doubles. Section 13.1 makes it precise for a probe: the momentum a passing mass trades with a body and the odd part of a push are first order, and hold only what the steady field holds.'
     chapter: '0.5'
     anchor: the-bodys-reply-to-a-pull-reveals-its-inside
   - term: second order
-    definition: 'Said of an effect that grows as the square of a small quantity: the energy a small mass leaves in a body quadruples when the small mass doubles. The shell theorem holds at first order only. Chapter 13.1 shows that a passing mass''s loss of energy, a second-order effect, fixes the density.'
+    definition: 'Said of an effect that grows as the square of a small quantity: the energy a small mass leaves in a body quadruples when the small mass doubles. The shell theorem holds at first order only. Section 13.1 shows that a passing mass''s loss of energy, a second-order effect, fixes the density.'
     chapter: '0.5'
     anchor: the-bodys-reply-to-a-pull-reveals-its-inside
   - term: quadrupolar tide
-    definition: 'The tide of a distant mass, which stretches a body along one line and squeezes it across that line. It is a tide of degree two: along every line out from the centre, the kick it gives grows in proportion to the distance. Chapter 13.3 makes it precise: its profile is a harmonic quadratic, and it reaches one radial moment beyond the field in every angular pattern, such as $\int\rho\,r^2\,\mathrm dV$.'
+    definition: 'The tide of a distant mass, which stretches a body along one line and squeezes it across that line. It is a tide of degree two: along every line out from the centre, the kick it gives grows in proportion to the distance. Section 13.3 makes it precise: its profile is a harmonic quadratic, and it reaches one radial moment beyond the field in every angular pattern, such as $\int\rho\,r^2\,\mathrm dV$.'
     chapter: '0.5'
     anchor: the-bodys-reply-to-a-pull-reveals-its-inside
   - term: octupolar tide
-    definition: 'The finer part of a tide that a nearer mass adds, because it stretches the side of a body that faces it more than the far side. It is a tide of degree three, and in a round body it weighs each piece by the fourth power of its distance from the centre. Chapter 13.3 makes it precise: its profile is a harmonic cubic, and it reaches one radial moment more than a quadrupolar tide in every angular pattern, such as $\int\rho\,r^4\,\mathrm dV$.'
+    definition: 'The finer part of a tide that a nearer mass adds, because it stretches the side of a body that faces it more than the far side. It is a tide of degree three, and in a round body it weighs each piece by the fourth power of its distance from the centre. Section 13.3 makes it precise: its profile is a harmonic cubic, and it reaches one radial moment more than a quadrupolar tide in every angular pattern, such as $\int\rho\,r^4\,\mathrm dV$.'
     chapter: '0.5'
     anchor: the-reply-can-be-read-by-weighing-the-body-or-by-watching-the-passer
   - term: horizon
-    definition: 'The surface of a black hole from which nothing, not even light, can escape. A changing tide loses energy through it, as if it had friction. Chapter 11.1 derives it from the Schwarzschild metric: the sphere $r = r_s$, where a clock at rest would stop as seen from far away.'
+    definition: 'The surface of a black hole from which nothing, not even light, can escape. A changing tide loses energy through it, as if it had friction. Section 11.1 derives it from the Schwarzschild metric: the sphere $r = r_s$, where a clock at rest would stop as seen from far away.'
     chapter: '0.5'
     anchor: a-black-hole-replies-with-friction-and-a-temperature
   - term: fluctuation–dissipation theorem
@@ -1026,7 +1026,7 @@ terms:
     chapter: '2.2'
     anchor: patterns-of-different-degree-are-orthogonal-and-every-pattern-is-a-sum-of-them
   - term: completeness
-    definition: 'The property of the spherical harmonics that every pattern on the sky is a sum of them, with an error whose average square goes to zero as more degrees are added. Stated in chapter 2.2 without proof.'
+    definition: 'The property of the spherical harmonics that every pattern on the sky is a sum of them, with an error whose average square goes to zero as more degrees are added. Stated in section 2.2 without proof.'
     chapter: '2.2'
     anchor: patterns-of-different-degree-are-orthogonal-and-every-pattern-is-a-sum-of-them
   - term: addition theorem
@@ -1574,7 +1574,7 @@ terms:
     chapter: '3.5'
     anchor: seen-in-space-a-filter-is-a-blur
   - term: ringing
-    definition: 'The faint dips and bumps that surround each point of an image when the fine ripples are cut off sharply; for the ideal low-pass filter the first dip is $-0.217$ of the peak.'
+    definition: 'The faint dips and bumps that surround each point of an image when the fine ripples are cut off sharply; for the ideal low-pass filter the first dip is $-0.217$ of the peak on a line, and $-0.132$ for a round cut-off on a plane.'
     chapter: '3.5'
     anchor: seen-in-space-a-filter-is-a-blur
   - term: representer property
@@ -1757,7 +1757,7 @@ terms:
     chapter: '3.9'
     anchor: non-negative-least-squares-keeps-only-the-masses-the-data-need
   - term: Gaussian image
-    definition: 'The best linear guess of a scene under a Gaussian prior (the Wiener filter of chapter 3.5). For the locked safe at a signal-to-noise ratio of a thousand it weighs the right-hand safe only to within $\pm730$ kg.'
+    definition: 'The best linear guess of a scene under a Gaussian prior (the Wiener filter of section 3.5). For the locked safe at a signal-to-noise ratio of a thousand it weighs the right-hand safe only to within $\pm730$ kg, when its prior allows each cell of 25 cm a mass of 324 kg either way.'
     chapter: '3.9'
     anchor: a-linear-image-cannot-use-the-sign-of-mass
   - term: positivity constraint
@@ -2184,7 +2184,7 @@ terms:
     chapter: '4.4'
     anchor: a-metals-electrons-relax-like-a-maxwell-liquid-and-their-friction-has-a-ceiling
   - term: Fermi energy
-    definition: 'The energy of the fastest free electrons of a metal. Quantum mechanics allows at most two electrons in each state of motion, so the electrons fill the states from the slowest upward, up to this energy: 7.0 eV in copper (chapter 10.3 derives it).'
+    definition: 'The energy of the fastest free electrons of a metal. Quantum mechanics allows at most two electrons in each state of motion, so the electrons fill the states from the slowest upward, up to this energy: 7.0 eV in copper (section 10.3 derives it).'
     chapter: '4.4'
     anchor: a-metals-electrons-relax-like-a-maxwell-liquid-and-their-friction-has-a-ceiling
   - term: Fermi speed
@@ -2268,7 +2268,7 @@ terms:
     chapter: '4.6'
     anchor: the-theorem-holds-for-every-linear-body-at-every-frequency
   - term: Love number
-    definition: 'The pure number $k_2$ that says how much a round body yields to a steady tide: its new quadrupole adds, at its surface, $k_2$ times the tide''s potential. A uniform fluid ball has $\tfrac32$, a rigid one 0, the Earth about 0.30, and a black hole that does not turn exactly 0, because its horizon allows no reply (chapter 11.4).'
+    definition: 'The pure number $k_2$ that says how much a round body yields to a steady tide: its new quadrupole adds, at its surface, $k_2$ times the tide''s potential. A uniform fluid ball has $\tfrac32$, a rigid one 0, the Earth about 0.30, and a black hole that does not turn exactly 0, because its horizon allows no reply (section 11.4).'
     chapter: '4.6'
     anchor: the-static-end-of-the-response-is-the-love-number
   - term: surface gravity
@@ -2308,7 +2308,7 @@ terms:
     chapter: '5.2'
     anchor: beside-an-oscillating-source-the-slope-of-the-field-has-a-near-part-and-a-wave-part-equal-at-kr-1
   - term: far-field condition
-    definition: 'For a source of radius $L$, the condition $r \gg L^2/\lambda$ under which the path from each piece of the source to the field point may be taken as $r - \hat n\cdot\vect y$ in the phase. It is chapter 3.6''s far field seen from the other side.'
+    definition: 'For a source of radius $L$, the condition $r \gg L^2/\lambda$ under which the path from each piece of the source to the field point may be taken as $r - \hat n\cdot\vect y$ in the phase. It is section 3.6''s far field seen from the other side.'
     chapter: '5.2'
     anchor: far-away-each-direction-carries-one-ripple-of-the-source
   - term: array factor
@@ -2348,7 +2348,7 @@ terms:
     chapter: '5.3'
     anchor: delaying-and-adding-the-records-of-many-pixels-points-the-array
   - term: reciprocity (of an array)
-    definition: 'The rule that an array receives from each direction as strongly as it would send toward it, used as a set of sources with the phases of its steering. The camera''s delay-and-sum factor is the array factor of chapter 5.2 for those phases.'
+    definition: 'The rule that an array receives from each direction as strongly as it would send toward it, used as a set of sources with the phases of its steering. The camera''s delay-and-sum factor is the array factor of section 5.2 for those phases.'
     chapter: '5.3'
     anchor: delaying-and-adding-the-records-of-many-pixels-points-the-array
   - term: beam pattern
@@ -2380,7 +2380,7 @@ terms:
     chapter: '5.3'
     anchor: a-near-source-needs-the-delays-from-a-point
   - term: coherent sources
-    definition: 'Sources that oscillate in step, with fixed phases. Their amplitudes add before the picture is squared, so two of them with equal phases need a separation of about $1.4\lambda r/D$ to show a dip of a fifth, against $1.0\lambda r/D$ for incoherent sources.'
+    definition: 'Sources that oscillate in step, with fixed phases. Their amplitudes add before the picture is squared, so for a row of pixels of length $D$ two of them with equal phases need a separation of about $1.4\lambda r/D$ to show a dip of a fifth, against $1.0\lambda r/D$ for incoherent sources.'
     chapter: '5.3'
     anchor: sources-in-step-blur-more-than-sources-out-of-step
   - term: incoherent sources
@@ -2509,7 +2509,7 @@ terms:
     chapter: '5.5'
     anchor: matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact
   - term: reflection amplitude
-    definition: 'The amplitude of a reflected wave divided by that of the arriving wave. For a gravitational wave the paper gives $4\pi G\mu/c^2\omega^2$, so the tutorial''s steel, with $\mu = 71$ GPa, reflects $1.7 \times 10^{-23}$ of a 1 kHz wave''s amplitude (the paper''s stiffer steel, $2 \times 10^{-23}$).'
+    definition: 'The amplitude of a reflected wave divided by that of the arriving wave. A sharp face of matter, wider and thicker than the wave, reflects half the step of the refractive index: for a gravitational wave $\pi G\rho/\omega^2$, which is $4.2 \times 10^{-14}$ of the amplitude for steel at 1 kHz. The stiffness of the steel, with $\mu = 71$ GPa, adds only $4\pi G\mu/c^2\omega^2 = 1.7 \times 10^{-23}$.'
     chapter: '5.5'
     anchor: matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact
   - term: chord
@@ -2517,7 +2517,7 @@ terms:
     chapter: '5.6'
     anchor: from-the-surface-of-a-round-planet-each-line-of-sight-is-a-chord
   - term: Abel transform
-    definition: 'The brightness of the lines of sight through a round body as a function of their impact parameter $b$, the distance by which they miss the centre, $N(b) = 2\int_b^R j_N(r)\,r\,\mathrm dr/\sqrt{r^2 - b^2}$, made from the glow as a function of the radius. It is the paper''s eq:abel.'
+    definition: 'The brightness of the lines of sight through a round body as a function of their impact parameter $b$, the distance by which they miss the centre, $N(b) = 2\int_b^R j_N(r)\,r\,\mathrm dr/\sqrt{r^2 - b^2}$, made from the glow as a function of the radius.'
     chapter: '5.6'
     anchor: from-the-surface-of-a-round-planet-each-line-of-sight-is-a-chord
   - term: Abel inversion
@@ -2593,7 +2593,7 @@ terms:
     chapter: '6.1'
     anchor: a-moving-clock-runs-slow-and-a-clocks-own-time-is-the-length-of-its-path
   - term: proper time
-    definition: 'The time that a clock itself reads along its path, $\tau = \int\sqrt{1 - v^2/c^2}\,\mathrm dt$: the length of the path measured with the interval, divided by $c$. Every observer computes the same value. Chapter 7.1 extends it to curved spacetime.'
+    definition: 'The time that a clock itself reads along its path, $\tau = \int\sqrt{1 - v^2/c^2}\,\mathrm dt$: the length of the path measured with the interval, divided by $c$. Every observer computes the same value. Section 7.1 extends it to curved spacetime.'
     role: obs
     chapter: '6.1'
     anchor: a-moving-clock-runs-slow-and-a-clocks-own-time-is-the-length-of-its-path
@@ -2673,7 +2673,7 @@ terms:
     chapter: '6.2'
     anchor: a-tensor-is-a-table-whose-every-index-changes-with-the-boost
   - term: rank of a tensor
-    definition: 'The number of its indices: 0 for an invariant number, 1 for a four-vector, 2 for a table such as $\eta_{\mu\nu}$, 4 for the Riemann tensor. (Not the rank of a matrix in chapter 3.4.)'
+    definition: 'The number of its indices: 0 for an invariant number, 1 for a four-vector, 2 for a table such as $\eta_{\mu\nu}$, 4 for the Riemann tensor. (Not the rank of a matrix in section 3.4.)'
     chapter: '6.2'
     anchor: a-tensor-is-a-table-whose-every-index-changes-with-the-boost
   - term: contraction of indices
@@ -2769,7 +2769,7 @@ terms:
     chapter: '6.3'
     anchor: light-from-ahead-is-bluer-and-light-from-behind-is-redder
   - term: black body
-    definition: 'Radiation in thermal equilibrium at one temperature, the glow inside a closed box whose walls are at that temperature (chapter 10.1 derives its spectrum). Seen by a moving observer it is a black body in every direction, at the temperature $T/\gamma(1 - \beta\cos\alpha'')$.'
+    definition: 'Radiation in thermal equilibrium at one temperature, the glow inside a closed box whose walls are at that temperature (section 10.1 derives its spectrum). Seen by a moving observer it is a black body in every direction, at the temperature $T/\gamma(1 - \beta\cos\alpha'')$.'
     chapter: '6.3'
     anchor: a-moving-black-body-is-still-a-black-body-hotter-ahead
   - term: local inertial frame
@@ -2920,7 +2920,7 @@ terms:
     chapter: '6.5'
     anchor: ten-numbers-say-where-energy-and-momentum-are-and-where-they-flow
   - term: momentum flux
-    definition: 'The momentum along one direction that crosses a square metre facing another direction each second, in pascals. A pressure is a positive momentum flux and a tension a negative one, the opposite sign to the stress of chapter 4.3.'
+    definition: 'The momentum along one direction that crosses a square metre facing another direction each second, in pascals. A pressure is a positive momentum flux and a tension a negative one, the opposite sign to the stress of section 4.3.'
     chapter: '6.5'
     anchor: in-the-stresses-the-sign-is-that-of-a-flow-of-momentum
   - term: principal stresses
@@ -3000,7 +3000,7 @@ terms:
     chapter: '7.2'
     anchor: near-slow-matter-the-curvature-is-newtons-tide
   - term: second Bianchi identity
-    definition: 'A rule relating the derivatives of the Riemann tensor at neighbouring places, $\nabla_\sigma R_{\alpha\beta\gamma\delta} + \nabla_\gamma R_{\alpha\beta\delta\sigma} + \nabla_\delta R_{\alpha\beta\sigma\gamma} = 0$; stated in chapter 7.2 and used in 7.3 and 9.7.'
+    definition: 'A rule relating the derivatives of the Riemann tensor at neighbouring places, $\nabla_\sigma R_{\alpha\beta\gamma\delta} + \nabla_\gamma R_{\alpha\beta\delta\sigma} + \nabla_\delta R_{\alpha\beta\sigma\gamma} = 0$; stated in section 7.2 and used in 7.3 and 9.7.'
     chapter: '7.2'
     anchor: the-pixel-reads-six-of-the-twenty-numbers-and-the-magnetic-part-eight-more
   - term: Ricci tensor
@@ -3162,7 +3162,7 @@ terms:
     chapter: '7.7'
     anchor: a-compact-source-is-read-at-zero-wavevector-where-its-stress-is-half-the-acceleration-of-its-quadrupole
   - term: "Birkhoff's theorem"
-    definition: 'In Einstein''s theory, the field outside any spherically symmetric body is the static field of its mass, even while the body pulsates. So a sphere that keeps its shape sends no gravitational wave. Chapter 7.7 states it; chapter 11.1 sketches its proof.'
+    definition: 'In Einstein''s theory, the field outside any spherically symmetric body is the static field of its mass, even while the body pulsates. So a sphere that keeps its shape sends no gravitational wave. Section 7.7 states it; section 11.1 sketches its proof.'
     chapter: '7.7'
     anchor: a-swelling-sphere-and-a-smooth-wheel-send-nothing
   - term: all-zone solution
@@ -3214,7 +3214,7 @@ terms:
     chapter: '7.8'
     anchor: the-waves-own-energy-leaves-a-memory-too
   - term: quantum state
-    definition: 'The state of a system in quantum mechanics: a list of complex amplitudes, one for each outcome of a complete measurement, whose squared sizes add to one. It gives the probability of every outcome, not the value of any quantity. (Not chapter 1.7''s classical state, a point of phase space.)'
+    definition: 'The state of a system in quantum mechanics: a list of complex amplitudes, one for each outcome of a complete measurement, whose squared sizes add to one. It gives the probability of every outcome, not the value of any quantity. (Not section 1.7''s classical state, a point of phase space.)'
     chapter: '8.1'
     anchor: a-quantum-state-is-a-list-of-complex-amplitudes
   - term: amplitude (quantum)
@@ -3250,7 +3250,7 @@ terms:
     chapter: '8.1'
     anchor: amplitudes-add-so-two-paths-can-cancel
   - term: superposition of states
-    definition: 'A quantum state that is a sum of other states with complex amplitudes, such as a particle on two paths at once. It is not ignorance of which state holds: its parts interfere, while a mixture''s do not. (Not chapter 1.2''s superposition of fields.)'
+    definition: 'A quantum state that is a sum of other states with complex amplitudes, such as a particle on two paths at once. It is not ignorance of which state holds: its parts interfere, while a mixture''s do not. (Not section 1.2''s superposition of fields.)'
     chapter: '8.1'
     anchor: amplitudes-add-so-two-paths-can-cancel
   - term: mixture
@@ -3298,7 +3298,7 @@ terms:
     chapter: '8.2'
     anchor: a-measurable-quantity-is-a-hermitian-table
   - term: Pauli matrices
-    definition: 'The three Hermitian tables $\sigma_1$, $\sigma_2$, $\sigma_3$ of two rows, each with the outcomes $\pm1$; $\sigma_3 = \mathrm{diag}(1, -1)$ asks which of two paths a particle took. Chapter 8.4 uses them for a spin.'
+    definition: 'The three Hermitian tables $\sigma_1$, $\sigma_2$, $\sigma_3$ of two rows, each with the outcomes $\pm1$; $\sigma_3 = \mathrm{diag}(1, -1)$ asks which of two paths a particle took. Section 8.4 uses them for a spin.'
     chapter: '8.2'
     anchor: a-measurable-quantity-is-a-hermitian-table
   - term: commutator
@@ -3318,7 +3318,7 @@ terms:
     chapter: '8.2'
     anchor: momentum-is-a-derivative-and-x-p-ihbar
   - term: "Heisenberg's uncertainty relation"
-    definition: 'The bound $\sigma_x\sigma_p \ge \hbar/2$ on the spreads of position and momentum in any state: Robertson''s inequality with $[x, p] = i\hbar$, and chapter 2.6''s uncertainty relation with $p = \hbar k$. A Gaussian wave packet reaches it.'
+    definition: 'The bound $\sigma_x\sigma_p \ge \hbar/2$ on the spreads of position and momentum in any state: Robertson''s inequality with $[x, p] = i\hbar$, and section 2.6''s uncertainty relation with $p = \hbar k$. A Gaussian wave packet reaches it.'
     chapter: '8.2'
     anchor: the-uncertainty-relation-is-robertsons-inequality-for-position-and-momentum
   - term: chirp
@@ -3394,7 +3394,7 @@ terms:
     chapter: '8.3'
     anchor: a-warm-mode-holds-about-k_bthbaromega-quanta
   - term: coherent state
-    definition: 'An oscillator''s ground state moved in phase space to a point $(x_0, p_0)$: an eigenvector of the lowering operator, $a|\alpha\rangle = \alpha|\alpha\rangle$, holding $\bar n = |\alpha|^2 = E/\hbar\omega$ quanta, whose blob of zero-point width circles the classical ellipse. It is the quantum state of a classical swing. (Not chapter 5.3''s coherent sources, though it is the state of one mode of such a source.)'
+    definition: 'An oscillator''s ground state moved in phase space to a point $(x_0, p_0)$: an eigenvector of the lowering operator, $a|\alpha\rangle = \alpha|\alpha\rangle$, holding $\bar n = |\alpha|^2 = E/\hbar\omega$ quanta, whose blob of zero-point width circles the classical ellipse. It is the quantum state of a classical swing. (Not section 5.3''s coherent sources, though it is the state of one mode of such a source.)'
     chapter: '8.3'
     anchor: a-classical-oscillation-is-a-state-of-many-quanta-in-step
   - term: mode of a field
@@ -3418,7 +3418,7 @@ terms:
     chapter: '8.4'
     anchor: a-spin-one-half-is-a-state-of-two-components
   - term: spin (quantum)
-    definition: 'An angular momentum that belongs to a particle itself rather than to any orbit. Its value $s$ is the largest outcome of the spin along an axis, in units of $\hbar$; it is chapter 1.5b''s spin, the power of $e^{-i\theta}$, of the state''s extreme component.'
+    definition: 'An angular momentum that belongs to a particle itself rather than to any orbit. Its value $s$ is the largest outcome of the spin along an axis, in units of $\hbar$; it is section 1.5b''s spin, the power of $e^{-i\theta}$, of the state''s extreme component.'
     chapter: '8.4'
     anchor: a-spin-one-half-is-a-state-of-two-components
   - term: spin one half
@@ -3446,7 +3446,7 @@ terms:
     chapter: '8.4'
     anchor: a-mixture-is-described-by-a-density-matrix-and-its-arrow-is-shorter
   - term: unpolarized (spin)
-    definition: 'Said of a spin one half with Bloch vector zero, $\varrho = \tfrac12$: every axis gives $\pm\tfrac12$ equally often. (Chapter 5.4''s unpolarized wave is the same idea for a wave''s pattern.)'
+    definition: 'Said of a spin one half with Bloch vector zero, $\varrho = \tfrac12$: every axis gives $\pm\tfrac12$ equally often. (Section 5.4''s unpolarized wave is the same idea for a wave''s pattern.)'
     chapter: '8.4'
     anchor: a-mixture-is-described-by-a-density-matrix-and-its-arrow-is-shorter
   - term: partial trace (reduced state)
@@ -3470,7 +3470,7 @@ terms:
     chapter: '8.4'
     anchor: a-spin-s-is-a-symmetric-state-of-2s-spins-one-half
   - term: spin component
-    definition: 'The outcome $m$, from $-s$ to $s$, of the spin along an axis; a turn by $\theta$ about that axis multiplies the component $m$ of a state by $e^{-im\theta}$. (Not a mass, and not chapter 2.2''s order, though it is the same kind of number.)'
+    definition: 'The outcome $m$, from $-s$ to $s$, of the spin along an axis; a turn by $\theta$ about that axis multiplies the component $m$ of a state by $e^{-im\theta}$. (Not a mass, and not section 2.2''s order, though it is the same kind of number.)'
     chapter: '8.4'
     anchor: a-spin-s-is-a-symmetric-state-of-2s-spins-one-half
   - term: Majorana stars
@@ -3478,7 +3478,7 @@ terms:
     chapter: '8.4'
     anchor: a-spin-s-is-2s-stars-on-the-sky
   - term: spin coherent state
-    definition: 'The state of a spin $s$ with all its $2s$ spins one half up along one direction $\hat n$, so that all its stars sit at $\hat n$. Two of them overlap as $\cos^{4s}(\vartheta/2)$, and those of all directions are complete. (Not chapter 8.3''s coherent state of an oscillator, though both are the states closest to classical.)'
+    definition: 'The state of a spin $s$ with all its $2s$ spins one half up along one direction $\hat n$, so that all its stars sit at $\hat n$. Two of them overlap as $\cos^{4s}(\vartheta/2)$, and those of all directions are complete. (Not section 8.3''s coherent state of an oscillator, though both are the states closest to classical.)'
     chapter: '8.4'
     anchor: a-spin-s-is-2s-stars-on-the-sky
   - term: completeness (of coherent states)
@@ -3574,7 +3574,7 @@ terms:
     chapter: '8.6'
     anchor: the-standard-quantum-limit-belongs-to-one-way-of-reading-and-it-can-be-beaten
   - term: amplitude spectral density
-    definition: 'The square root of a noise spectrum, in the unit of the quantity per root hertz; LIGO quotes its strain noise so, one-sided, near $10^{-24}\,\mathrm{Hz^{-1/2}}$ at 100 Hz.'
+    definition: 'The square root of a noise spectrum, in the unit of the quantity per root hertz; LIGO quotes its strain noise so, one-sided, a few times $10^{-24}\,\mathrm{Hz^{-1/2}}$ at 100 Hz.'
     chapter: '8.6'
     anchor: the-standard-quantum-limit-belongs-to-one-way-of-reading-and-it-can-be-beaten
   - term: phase-insensitive amplifier
@@ -3598,7 +3598,7 @@ terms:
     chapter: '8.6'
     anchor: no-state-changes-faster-than-its-energy-spread-allows-and-that-caps-every-camera
   - term: Margolus–Levitin bound
-    definition: 'The quantum speed limit $t_\perp \ge \pi\hbar/2\langle E - E_0\rangle$ by the mean energy above the lowest level (1998); named in chapter 8.6.'
+    definition: 'The quantum speed limit $t_\perp \ge \pi\hbar/2\langle E - E_0\rangle$ by the mean energy above the lowest level (1998); named in section 8.6.'
     chapter: '8.6'
     anchor: no-state-changes-faster-than-its-energy-spread-allows-and-that-caps-every-camera
   - term: quantum Fisher information
@@ -3678,7 +3678,7 @@ terms:
     chapter: '8.7'
     anchor: the-thermometer-still-needs-no-model
   - term: spin weight
-    definition: 'The power $m$ of $e^{-i\psi}$ by which a turn by $\psi$ about an axis multiplies a table: from $-2$ to 2 for the five tables of a reading, $\vect m\vect m^{\mathsf T}$ having 2. It is chapter 8.4''s spin component, and chapter 1.5b''s spin counted for each component. On the sky, a quantity has a spin weight when a turn of the axes across each line of sight multiplies it by such a phase.'
+    definition: 'The power $m$ of $e^{-i\psi}$ by which a turn by $\psi$ about an axis multiplies a table: from $-2$ to 2 for the five tables of a reading, $\vect m\vect m^{\mathsf T}$ having 2. It is section 8.4''s spin component, and section 1.5b''s spin counted for each component. On the sky, a quantity has a spin weight when a turn of the axes across each line of sight multiplies it by such a phase.'
     chapter: '9.1'
     anchor: a-readings-five-numbers-carry-spin-weights-from--2-to-2-about-any-axis
   - term: extreme weight
@@ -3704,11 +3704,11 @@ terms:
     chapter: '9.1'
     anchor: two-squares-overlap-less-than-two-vectors
   - term: spin-weighted spherical harmonic
-    definition: 'One of the basic patterns on the sky for a quantity of spin weight $s$. They exist only from the degree $\ell = |s|$ up, with $2\ell + 1$ for each degree; for $s = 0$ they are chapter 2.2''s spherical harmonics.'
+    definition: 'One of the basic patterns on the sky for a quantity of spin weight $s$. They exist only from the degree $\ell = |s|$ up, with $2\ell + 1$ for each degree; for $s = 0$ they are section 2.2''s spherical harmonics.'
     chapter: '9.1'
     anchor: on-the-sky-a-quantity-of-spin-weight-s-begins-at-degree-s
   - term: peeling
-    definition: 'Sachs''s result that the field of a source at the distance $r$ splits by spin weight about the line of sight, the extreme weight falling as $1/r$, the next as $1/r^2$, the middle one as $1/r^3$, and so on. (Not chapter 5.6''s onion peeling.)'
+    definition: 'Sachs''s result that the field of a source at the distance $r$ splits by spin weight about the line of sight, the extreme weight falling as $1/r$, the next as $1/r^2$, the middle one as $1/r^3$, and so on. (Not section 5.6''s onion peeling.)'
     chapter: '9.1'
     anchor: on-the-sky-a-quantity-of-spin-weight-s-begins-at-degree-s
   - term: complex symmetric table
@@ -3788,7 +3788,7 @@ terms:
     chapter: '9.3'
     anchor: ten-numbers-are-four-invariants-three-angles-and-a-velocity
   - term: radial blind spot
-    definition: 'The part of a pixel''s velocity that a single round body leaves unreadable: its speed along the line to the body. Two eigenvalues of the body''s reading are equal, and a boost along that line changes nothing at any speed. A second body removes it everywhere off the line through the two bodies, and so does a body that is not round, off any axis of symmetry.'
+    definition: 'The part of a pixel''s velocity that a single round body leaves unreadable: its speed along the line to the body. Two eigenvalues of the body''s reading are equal, and a boost along that line changes nothing at any speed. A second body off that line generally removes it, and so does a body that is not round, off any axis of symmetry. It remains where the pulls of two bodies are equal and at right angles, along the normal to their plane.'
     chapter: '9.3'
     anchor: in-a-room-at-rest-a-pixel-reads-its-own-velocity
   - term: celestial sphere
@@ -3804,7 +3804,7 @@ terms:
     chapter: '9.4'
     anchor: four-directions-solve-one-quartic
   - term: Petrov type
-    definition: 'The pattern of coincidences among a reading''s four principal null directions: I (four separate), II (two together, two apart), D (two pairs), III (three together), N (all four together) and O (no field). It goes with the shape of chapter 9.2, so the invariants and the powers of the reading test it without solving the quartic.'
+    definition: 'The pattern of coincidences among a reading''s four principal null directions: I (four separate), II (two together, two apart), D (two pairs), III (three together), N (all four together) and O (no field). It goes with the shape of section 9.2, so the invariants and the powers of the reading test it without solving the quartic.'
     chapter: '9.4'
     anchor: the-pattern-of-the-four-directions-is-the-fields-petrov-type
   - term: algebraically special
@@ -4113,7 +4113,7 @@ terms:
     anchor: free-electrons-give-copper-its-friction-and-iron-a-ceiling
 
   - term: graviton budget
-    definition: 'How many gravitons a detector of one square metre would receive from a scene, and so how long it waits for one: from 0.73 a second for the Sun''s core to one every 19.6 hours for the whole Earth below and one in $9\times10^7$ years for the closed furnace''s hot iron at 3.5 m.'
+    definition: 'How many gravitons a detector of one square metre would receive from a scene, and so how long it waits for one: from 0.73 a second for the Sun''s core, a low estimate, to one every 19.6 hours for the whole Earth below and one in $1.1\times10^8$ years for the closed furnace''s hot iron at 3.9 m.'
     chapter: R10b
     anchor: the-earth-below-sends-a-square-metre-one-graviton-every-twenty-hours
   - term: counting pixel
@@ -4172,7 +4172,7 @@ terms:
     chapter: '11.1'
     anchor: far-from-a-mass-light-bends-by-twice-newtons-angle
   - term: Einstein radius
-    definition: 'The impact parameter $b_E = \sqrt{2r_sd}$ of the rays that a point mass brings to a camera on its axis at the distance $d$; the camera sees them at the angle $\sqrt{2r_s/d}$: $25.6''''$ at 26.3 km from the paper''s black hole.'
+    definition: 'The impact parameter $b_E = \sqrt{2r_sd}$ of the rays that a point mass brings to a camera on its axis at the distance $d$; the camera sees them at the angle $\sqrt{2r_s/d}$: $25.5''''$ at 26.3 km from the paper''s black hole.'
     chapter: '11.1'
     anchor: a-mass-is-a-lens-with-a-line-of-foci-and-an-einstein-ring
   - term: Einstein ring
@@ -4180,7 +4180,7 @@ terms:
     chapter: '11.1'
     anchor: a-mass-is-a-lens-with-a-line-of-foci-and-an-einstein-ring
   - term: extended lens
-    definition: 'A transparent body used as a lens. In a weak field a ray at the distance $b$ from its centre is bent only by the mass inside the cylinder of radius $b$ along the ray, $\alpha(b) = 4GM_{\rm cyl}(b)/c^2b$; chapter 12.1 derives it for the Sun.'
+    definition: 'A transparent body used as a lens. In a weak field a ray at the distance $b$ from its centre is bent only by the mass inside the cylinder of radius $b$ along the ray, $\alpha(b) = 4GM_{\rm cyl}(b)/c^2b$; section 12.1 derives it for the Sun.'
     chapter: '11.1'
     anchor: a-mass-is-a-lens-with-a-line-of-foci-and-an-einstein-ring
   - term: Shapiro delay
@@ -4336,7 +4336,7 @@ terms:
     anchor: a-shadow-stays-pale-while-the-skys-gravitons-are-long
 
   - term: horizon friction
-    definition: 'The friction $\nu$ with which a black hole''s horizon takes energy from a slowly changing tide, at the rate $\nu(\dot{\mathcal E}_{ij}\dot{\mathcal E}_{ij} + \dot{\mathcal B}_{ij}\dot{\mathcal B}_{ij})$, with $\nu = Mr_s^5/90c^3$ for a hole that does not turn. The same number fixes the hole''s absorption of long gravitational waves, and with the hole''s noise it gives back the Hawking temperature (chapter 13.7).'
+    definition: 'The friction $\nu$ with which a black hole''s horizon takes energy from a slowly changing tide, at the rate $\nu(\dot{\mathcal E}_{ij}\dot{\mathcal E}_{ij} + \dot{\mathcal B}_{ij}\dot{\mathcal B}_{ij})$, with $\nu = Mr_s^5/90c^3$ for a hole that does not turn. The same number fixes the hole''s absorption of long gravitational waves, and with the hole''s noise it gives back the Hawking temperature (section 13.7).'
     chapter: '11.4'
     anchor: a-changing-tide-loses-energy-through-the-horizon
   - term: tidal heating
@@ -4344,7 +4344,7 @@ terms:
     chapter: '11.4'
     anchor: a-changing-tide-loses-energy-through-the-horizon
   - term: "the hole's quadrupole"
-    definition: 'Section XIV''s quadrupole $Q_{ij}$, defined by its energy $Q_{ij}\mathcal E_{ij}$ in a tide: half Newton''s trace-free moment and a sixth of chapter 2.3''s. A black hole''s follows the tide''s rate of change, $Q_{ij} = \nu\dot{\mathcal E}_{ij}$.'
+    definition: 'Section XIV''s quadrupole $Q_{ij}$, defined by its energy $Q_{ij}\mathcal E_{ij}$ in a tide: half Newton''s trace-free moment and a sixth of section 2.3''s. A black hole''s follows the tide''s rate of change, $Q_{ij} = \nu\dot{\mathcal E}_{ij}$.'
     role: matter
     chapter: '11.4'
     anchor: the-holes-quadrupole-answers-a-tide-with-friction-alone
@@ -4357,18 +4357,18 @@ terms:
     chapter: '11.4'
     anchor: the-friction-trembles-at-the-holes-temperature
   - term: flat spectrum
-    definition: 'A spectrum that is the same at every frequency, as of chapter 3.2''s white noise. A black hole''s quadrupole noise is flat because its friction grows in proportion to the frequency.'
+    definition: 'A spectrum that is the same at every frequency, as of section 3.2''s white noise. A black hole''s quadrupole noise is flat because its friction grows in proportion to the frequency.'
     chapter: '11.4'
     anchor: the-friction-trembles-at-the-holes-temperature
 
   - term: optical constants of matter
     definition: 'How much a material slows, reflects and absorbs a gravitational wave: its refractive index, its reflection amplitude and its optical depth. For a body each is its compactness times factors below one, so matter makes no useful lens, mirror or shadow.'
     chapter: 'R11'
-    anchor: every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one
+    anchor: every-optical-constant-of-a-body-is-set-by-its-compactness
   - term: mirror condition
     definition: 'Press''s condition for a body larger than its own Schwarzschild radius to reflect gravitational waves well: a shear modulus above $\rho c^2$, which means shear sound faster than light, so no material meets it.'
     chapter: 'R11'
-    anchor: every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one
+    anchor: every-optical-constant-of-a-body-is-set-by-its-compactness
   - term: point-lens gain
     definition: 'The factor $\pi w/(1 - e^{-\pi w})$, with $w = 4\pi r_s/\lambda$, by which a point mass raises the intensity of a wave on its axis (stated in the paper''s Section XI). It is $4\pi^2r_s/\lambda$ for short waves, 795 for the hole of the equilibrium mass at 10 µm, still 3.3 at the cut-off $\lambda = 4\pi r_s$, and near 1 only for much longer waves.'
     chapter: 'R11'
@@ -4500,7 +4500,7 @@ terms:
     chapter: '12.1'
     anchor: in-waves-the-galaxy-shows-where-its-stars-are
   - term: interstellar dust
-    definition: 'Grains of rock and carbon between the stars, which dim and redden light but leave gravitational waves untouched. In the paper''s model it dims the Galactic centre by 31 magnitudes.'
+    definition: 'Grains of rock and carbon between the stars, which dim and redden light but leave gravitational waves untouched. In the paper''s model it dims the Galactic centre by 36 magnitudes.'
     role: matter
     chapter: '12.1'
     anchor: in-waves-the-galaxy-shows-where-its-stars-are
@@ -4714,7 +4714,7 @@ terms:
     chapter: R12b
     anchor: the-transparent-sun-focuses-only-waves-above-8-khz
   - term: tail (of a wave)
-    definition: 'The part of a burst that arrives after it, inside the light cone, because waves scatter off the curvature they cross. In curved space Huygens''s principle fails, and the tail records the mass between the source and the camera.'
+    definition: 'The part of a burst that arrives after it, inside the light cone, because waves scatter off the curvature they cross. In curved space Huygens''s principle fails, and the tail is set by the mass whose curvature scatters the wave.'
     chapter: R12b
     anchor: matter-scatters-almost-nothing-so-every-picture-is-emitted-pulled-or-yielded
 
@@ -4777,7 +4777,7 @@ terms:
     chapter: '13.2'
     anchor: this-is-calderóns-problem-made-linear-and-in-newtons-gravity-the-linear-form-is-exact
   - term: conductivity
-    definition: 'How easily electric current flows at a point of a material, in siemens per metre. In chapter 13.2 it is written $\sigma$, not to be confused with a surface density.'
+    definition: 'How easily electric current flows at a point of a material, in siemens per metre. In section 13.2 it is written $\sigma$, not to be confused with a surface density.'
     chapter: '13.2'
     anchor: this-is-calderóns-problem-made-linear-and-in-newtons-gravity-the-linear-form-is-exact
   - term: scene transform
@@ -4835,7 +4835,7 @@ terms:
     anchor: the-field-of-a-particle-without-mass-is-an-impulsive-wave
 
   - term: tide of degree m
-    definition: 'An impulsive tide whose profile $g$ is a harmonic polynomial of degree at most $m$. A distant mass makes one of degree two, and nearer masses add higher degrees. Whatever is read after it, it reaches in every angular pattern the radial moments $\int\rho\,r^{\ell+2j}Y_\ell\,\mathrm dV$ with $j < m$, and no others.'
+    definition: 'An impulsive tide whose profile $g$ is a harmonic polynomial of degree at most $m$. A distant mass makes one of degree two, and nearer masses add higher degrees. A reading made at once, before the forces inside the body have had time to act, reaches in every angular pattern the radial moments $\int\rho\,r^{\ell+2j}Y_\ell\,\mathrm dV$ with $j < m$, and no others.'
     chapter: '13.3'
     anchor: inside-a-body-a-tide-is-a-sum-of-harmonic-polynomials-of-rising-degree
   - term: polyharmonic polynomial
@@ -4863,7 +4863,7 @@ terms:
     chapter: '13.3'
     anchor: polynomials-killed-by-repeated-laplacians-are-harmonic-ones-times-even-powers-of-the-radius
   - term: rung
-    definition: 'The number $j$ of a radial moment $\int\rho\,r^{\ell+2j}Y_\ell\,\mathrm dV$: the step of the paper''s ladder on which it stands. A reading at one time holds the rung $j = 0$, and a tide of degree $m$ reaches the rungs $j < m$.'
+    definition: 'The number $j$ of a radial moment $\int\rho\,r^{\ell+2j}Y_\ell\,\mathrm dV$: the step of the paper''s ladder on which it stands. A reading at one time holds the rung $j = 0$, and an impulsive tide of degree $m$ reaches the rungs $j < m$.'
     chapter: '13.3'
     anchor: polynomials-killed-by-repeated-laplacians-are-harmonic-ones-times-even-powers-of-the-radius
   - term: Gegenbauer polynomial
@@ -4908,7 +4908,7 @@ terms:
     chapter: '13.4'
     anchor: octupolar-tides-read-the-hidden-swirl
   - term: hidden swirl
-    definition: 'A uniform sphere whose inner ball, out to $2^{-1/5}R = 0.871R$, turns one way and the rest the other way at the same rate, with no angular momentum and no magnetic part outside. Two octupolar tides read it: their bracket is $0.221\,M\Omega R^4$, with $\Omega$ the rate of the inner ball (chapter 13.4).'
+    definition: 'A uniform sphere whose inner ball, out to $2^{-1/5}R = 0.871R$, turns one way and the rest the other way at the same rate, with no angular momentum and no magnetic part outside. Two octupolar tides read it: their bracket is $0.221\,M\Omega R^4$, with $\Omega$ the rate of the inner ball (section 13.4).'
     chapter: '2.8'
     anchor: a-swirl-shows-through-its-angular-momentum-and-two-swirls-can-cancel
   - term: vortex
@@ -4916,12 +4916,12 @@ terms:
     chapter: '13.4'
     anchor: a-vortex-splits-the-quadrupole-modes-of-a-trapped-gas
   - term: quadrupole mode
-    definition: 'A normal mode of a body or a trapped gas in which its cross-section oscillates as an ellipse. A vortex splits the two whose ellipses turn in opposite senses, by the bracket of two rates divided by the sum rule of chapter 4.5.'
+    definition: 'A normal mode of a body or a trapped gas in which its cross-section oscillates as an ellipse. A vortex splits the two whose ellipses turn in opposite senses, by the bracket of two rates divided by the sum rule of section 4.5.'
     chapter: '13.4'
     anchor: a-vortex-splits-the-quadrupole-modes-of-a-trapped-gas
 
   - term: bracket as a response
-    definition: 'The Poisson bracket read as a measurement made by pushing: the motion that a quantity $A$ generates, run for a small amount $\epsilon$, changes any quantity $B$ by $\epsilon\{B, A\}$. Chapter 13.4''s symmetric and antisymmetric parts of a response are such changes, with brief tides as the pushes.'
+    definition: 'The Poisson bracket read as a measurement made by pushing: the motion that a quantity $A$ generates, run for a small amount $\epsilon$, changes any quantity $B$ by $\epsilon\{B, A\}$. Section 13.4''s symmetric and antisymmetric parts of a response are such changes, with brief tides as the pushes.'
     chapter: '13.6'
     anchor: looking-gives-values-pushing-gives-brackets
   - term: moment of the energy
@@ -4953,7 +4953,7 @@ terms:
     chapter: '13.6'
     anchor: in-general-relativity-the-moments-are-charges-of-motions-that-do-not-close
   - term: charge of a transformation
-    definition: 'The quantity that Noether''s construction attaches to a transformation, read on a sphere outside the body; it need not be conserved. For a field of directions $\boldsymbol\xi$ in space it is the momentum carried along it, $\int\vect J\cdot\boldsymbol\xi\,\mathrm dV$; in general relativity the mass moments are the charges of the fields $(f/c)\,\partial_t + ct\,\nabla f\cdot\nabla$, written $f\,\partial_t + t\,\nabla f\cdot\nabla$ when $c = 1$ (not the electric charge of chapter 6.6).'
+    definition: 'The quantity that Noether''s construction attaches to a transformation, read on a sphere outside the body; it need not be conserved. For a field of directions $\boldsymbol\xi$ in space it is the momentum carried along it, $\int\vect J\cdot\boldsymbol\xi\,\mathrm dV$; in general relativity the mass moments are the charges of the fields $(f/c)\,\partial_t + ct\,\nabla f\cdot\nabla$, written $f\,\partial_t + t\,\nabla f\cdot\nabla$ when $c = 1$ (not the electric charge of section 6.6).'
     chapter: '13.6'
     anchor: in-general-relativity-the-moments-are-charges-of-motions-that-do-not-close
   - term: boundary observable
@@ -4970,11 +4970,11 @@ terms:
     anchor: marolfs-boundary-algebra-holds-the-interior-but-watching-cannot-read-it
 
   - term: tidal inertia
-    definition: 'The sum $\tfrac2\pi\int_0^\infty\omega\,\mathrm{Im}\,\chi\,\mathrm d\omega$ of a body''s response to a tide, read as the mass the tide must move: $\int\rho\,|\nabla h|^2\,\mathrm dV$, or $\tfrac13\int\rho\,r^2\,\mathrm dV$ for a round body and Section XIV''s quadrupole. A black hole''s is $0.345\,Mr_s^2$, a thin shell''s of its own mass at $1.02\,r_s$.'
+    definition: 'The sum $\tfrac2\pi\int_0^\infty\omega\,\mathrm{Im}\,\chi\,\mathrm d\omega$ of a body''s response to a tide, read as the mass the tide must move: $\int\rho\,|\nabla h|^2\,\mathrm dV$, or $\tfrac13\int\rho\,r^2\,\mathrm dV$ for a round body and Section XIV''s quadrupole. A black hole''s, taken from its absorption, is $0.345\,Mr_s^2$, the same number as for a thin shell of its own mass at $1.02\,r_s$. This is an equality of two integrals: it does not place any matter there.'
     chapter: '13.7'
     anchor: a-holes-response-has-the-weight-of-a-shell-a-little-outside-its-horizon
   - term: shell radius of a sum
-    definition: 'The radius $R_\ell$ of the thin shell of a body''s mass whose sum under a tide of degree $\ell$ is the body''s own: $\int\rho\,r^{2\ell-2}\,\mathrm dV = MR_\ell^{2\ell-2}$. For a black hole it climbs from $1.02\,r_s$ at $\ell = 2$ toward $(3\sqrt3/e)\,r_s = 1.91\,r_s$.'
+    definition: 'The radius $R_\ell$ of the thin shell of a body''s mass whose sum under a tide of degree $\ell$ is the body''s own: $\int\rho\,r^{2\ell-2}\,\mathrm dV = MR_\ell^{2\ell-2}$. For a black hole it climbs from $1.02\,r_s$ at $\ell = 2$ toward $(3\sqrt3/e)\,r_s = 1.91\,r_s$, counted one spherical degree at a time. It compares two integrals and places no matter at that radius.'
     chapter: '13.7'
     anchor: every-degree-of-tide-gives-its-own-shell-and-finer-tides-give-shells-farther-out
   - term: step absorber
@@ -4982,7 +4982,7 @@ terms:
     chapter: '13.7'
     anchor: every-degree-of-tide-gives-its-own-shell-and-finer-tides-give-shells-farther-out
   - term: positivity test
-    definition: 'The inequality $m_2^2 \le m_1m_3$ for the means $m_k$ of $r^{2k}$ over any mass that is nowhere negative, from $\int\rho\,r^2(r^2 - a)^2\,\mathrm dV \ge 0$ for every $a$: a Hankel test of order two (chapter 3.9). Equality needs a thin shell. A black hole''s sums for the tides of degree two, three and four give 1.117 and fail it.'
+    definition: 'The inequality $m_2^2 \le m_1m_3$ for the means $m_k$ of $r^{2k}$ over any mass that is nowhere negative, from $\int\rho\,r^2(r^2 - a)^2\,\mathrm dV \ge 0$ for every $a$: a Hankel test of order two (section 3.9). Equality needs a thin shell. A black hole''s sums for the tides of degree two, three and four give 1.117 and fail it.'
     chapter: '13.7'
     anchor: no-distribution-of-positive-mass-has-the-holes-first-three-sums
   - term: positive measure
@@ -5015,7 +5015,7 @@ terms:
     chapter: '13.8'
     anchor: the-speed-of-light-does-not-add-the-third-dimension
   - term: cell
-    definition: 'In a count of what a field reveals, the smallest volume of a body whose mean density the data fix, of size $d$. From three radii, masses held in pairs and weighings at $\mathrm{SNR} = 10^{70}$ resolve about $2.5\times10^5$ cells of a stone, each 0.026 of its radius.'
+    definition: 'In a count of what a field reveals, the smallest volume of a body whose mean density the data fix, of size $d$. From three radii, masses held in pairs and weighings at $\mathrm{SNR} = 10^{70}$, a rough upper estimate for any camera, would resolve about $2.5\times10^5$ cells of a stone, each 0.026 of its radius.'
     chapter: '13.8'
     anchor: pushing-reads-the-volume-but-only-to-a-number-of-cells-set-by-the-logarithm
   - term: causal diamond
@@ -5027,7 +5027,7 @@ terms:
     chapter: '13.8'
     anchor: quantum-mechanics-caps-the-sensitivity-by-the-area-of-the-region
   - term: holographic sparseness
-    definition: 'The tutorial''s name for its own count: read through its field, ordinary matter in a region shows at most about $0.073\,[\ln(S_{\rm BH}/2\pi)/\Lambda]^3$ cells, a power of the logarithm of the region''s area, from $2.4\times10^5$ for a metre to $1.3\times10^6$ for the Hubble radius. It is about what can be read, not what is there.'
+    definition: 'The tutorial''s name for its own count: read through its field, ordinary matter in a region shows at most about $0.073\,[\ln(S_{\rm BH}/2\pi)/\Lambda]^3$ cells, a power of the logarithm of the region''s area, where $\Lambda = \ln3$ is the logarithm of the camera''s distance over the body''s radius. Counted directly, the cells number $2.4\times10^5$ for a metre and $1.3\times10^6$ for the Hubble radius. It is about what can be read, not what is there.'
     chapter: '13.8'
     anchor: ordinary-matter-is-holographically-sparse-and-a-black-hole-shows-seven-numbers
   - term: holography of information

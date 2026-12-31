@@ -452,11 +452,10 @@ $$\boxed{\;\Delta t = \frac{2G\matter M}{c^3}\,\ln\frac{4L_1L_2}{b^2}\;} .$$
 M \to 0$ there is no delay. The delay depends on $b$ only through $\ln b$: a ray at $b$ arrives later than one at
 $e\,b$ by exactly $4G\matter M/c^3$, which is $19.7\,\mu$s for the Sun. **Number:** a radar pulse from the Earth that
 grazes the Sun on its way to Venus and back, with $L_1 = 1.50\times10^{11}$ m, $L_2 = 1.08\times10^{11}$ m and $b =
-6.96\times10^8$ m, has $\ln(4L_1L_2/b^2) = 11.8$, so it returns $2\times116 = 233\,\mu$s late. Irwin Shapiro proposed
-this test in 1964, and radar echoes from Venus and Mercury confirmed it (the GR course's section 16.5).
+6.96\times10^8$ m, has $\ln(4L_1L_2/b^2) = 11.8$, so it returns $2\times116 = 233\,\mu$s late. This is the **Shapiro delay**: Irwin Shapiro proposed the test in 1964, and radar echoes from Venus and Mercury confirmed it (the GR course's section 16.5).
 
 **When geometric optics holds.** A mass delays the waves that pass near it by about $4G\matter M/c^3$ more than those
-far away, $19.7\,\mu$s for the Sun: this is the **Shapiro delay**. A lens
+that pass a few times farther out, $19.7\,\mu$s for the Sun. A lens
 focuses only if the delay spans a radian of the wave's phase, $2\pi f\times4G\matter M/c^3 > 1$, that is for
 frequencies $f > c^3/8\pi G\matter M$, or wavelengths $c/f$ shorter than $4\pi r_s$.[^freq] This **wave-optics
 cut-off** is 8.1 kHz for the Sun, and for the hole of $1.356\times10^{23}$ kg it is $4\pi r_s = 2.53$ mm, or 118 GHz.
@@ -585,11 +584,11 @@ M)^{1/3} = 26.3$ km, where the ring is $25.5''$ and $b_E = 3.25$ m.
   and Schneider, Ehlers and Falco's *Gravitational Lenses* (1992) treats a point lens's waves in chapter 7.
 :::
 
-[^lens]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens), where the hole's
+[^lens]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens), where the hole's
     compactness is its equation [](/paper/#eq:lens-compactness), and [Sec. XI](/paper/#sec:vistas), which puts the camera
     at rest $40\,G\matter M/c^2$ from the hole and adds the falling camera and the exploding star below.
 
-[^mass]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
+[^mass]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
 
 [^f]: In this section only, $\field f(r)$ is this entry of the metric, not a focal length or a frequency.
 
@@ -597,8 +596,7 @@ M)^{1/3} = 26.3$ km, where the ring is $25.5''$ and $b_E = 3.25$ m.
     star, weighed where they sit, add up to more than $\matter M$; the difference is the energy that binds them.
 
 [^buchdahl]: A static round star whose density does not grow outward has $R >
-    \tfrac98r_s$, Buchdahl's bound (the GR course's section 17.8). For any shape, Thorne's hoop conjecture says a mass
-    becomes a black hole when a hoop of circumference $2\pi r_s$ fits round it in every direction.
+    \tfrac98r_s$, Buchdahl's bound (the GR course's section 17.8).
 
 [^iso]: Isotropic coordinates label the radius differently from the circumference radius $r$, so that the space part
     is the same in every direction.

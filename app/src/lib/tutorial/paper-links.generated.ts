@@ -308,9 +308,9 @@ export const paperLinks: PaperLink[] = [
 	},
 	{
 		anchor: 'eq:shear-zeros',
-		chapter: '1.5b',
+		chapter: '3.9',
 		label: 'Derivation',
-		section: 'where-the-shear-vanishes-its-axes-make-half-a-turn-round-the-zero'
+		section: 'the-zeros-of-the-shear-survive-the-blur'
 	},
 	{
 		anchor: 'fig:buried-ruler',
@@ -534,13 +534,13 @@ export const paperLinks: PaperLink[] = [
 		chapter: '7.8',
 		label: 'Derivation',
 		section:
-			'the-pull-of-matter-slows-a-wave-very-slightly-and-its-stiffness-reflects-almost-nothing'
+			'the-pull-of-matter-slows-a-wave-very-slightly-and-a-face-of-matter-reflects-almost-nothing'
 	},
 	{
 		anchor: 'eq:optics-bound',
 		chapter: 'R11',
 		label: 'Derivation',
-		section: 'every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one'
+		section: 'every-optical-constant-of-a-body-is-set-by-its-compactness'
 	},
 	{ anchor: 'par:a-black-hole-as-the-lens', chapter: '5.5', label: 'Background' },
 	{
@@ -662,6 +662,7 @@ export const paperLinks: PaperLink[] = [
 		label: 'Derivation',
 		section: 'one-pixel-reads-the-whole-state-of-a-moving-body'
 	},
+	{ anchor: 'par:four-invariants-as-two-complex-times', chapter: 'R9', label: 'Reading' },
 	{ anchor: 'par:separating-waves-at-one-point', chapter: 'R9b', label: 'Reading' },
 	{
 		anchor: 'eq:pencil',
@@ -905,7 +906,7 @@ export const paperLinks: PaperLink[] = [
 	{
 		anchor: 'eq:multipole',
 		chapter: '7.7',
-		label: 'Derivation',
+		label: 'Background',
 		section: 'one-solution-runs-from-newtons-pull-near-the-source-to-the-wave-far-away'
 	},
 	{
@@ -1188,7 +1189,7 @@ export const paperLinks: PaperLink[] = [
 	{
 		anchor: 'eq:horizon-friction',
 		chapter: '11.4',
-		label: 'Derivation',
+		label: 'Background',
 		section: 'a-changing-tide-loses-energy-through-the-horizon'
 	},
 	{ anchor: 'fig:hole-tide', chapter: '11.4', label: 'Background' },
@@ -1324,5 +1325,6 @@ export const paperLinks: PaperLink[] = [
 		chapter: '6.4',
 		label: 'Derivation',
 		section: 'a-bodys-rest-mass-in-light-cone-form-is-a-sum-and-a-weighted-variance'
-	}
+	},
+	{ anchor: 'par:the-energy-cost-of-a-reading', chapter: '1.7', label: 'Background' }
 ];

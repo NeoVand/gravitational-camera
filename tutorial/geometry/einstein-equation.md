@@ -204,7 +204,7 @@ trace is less by $2\Omega^2$. We call $\matter\rho + \Sigma\matter p/c^2$ the **
 pixel inside the matter reads. For dust it is [](#eq:newton-ricci).
 
 **The source of section 6.5, derived.** In a static weak field $c^2\curv R_{00} = \nabla^2\field\Phi$, so the display
-above becomes the [source](/tutorial/relativity/stress-energy/#what-gravitates-is-the-energy-plus-the-sum-of-the-stresses) of 6.5,
+above becomes the [source](/tutorial/relativity/stress-energy/#what-gravitates-is-the-energy-plus-the-sum-of-the-stresses) of section 6.5,
 $\nabla^2\field\Phi = (4\pi G/c^2)(\matter T^{00} + \matter T^{11} + \matter T^{22} + \matter T^{33})$. The trace
 [](#eq:active) itself holds in any field.
 
@@ -212,7 +212,7 @@ $\nabla^2\field\Phi = (4\pi G/c^2)(\matter T^{00} + \matter T^{11} + \matter T^{
 one atmosphere, $9.3\times10^{-10}$ at the Earth's centre ($\matter p = 364\unit{GPa}$, $\matter\rho =
 13\,100\unit{kg\,m^{-3}}$) and $5.6\times10^{-6}$ at the Sun's. A gas of light of energy density $\matter{\mathcal U}$
 has $\Sigma\matter p = \matter{\mathcal U}$, so $\mathrm{tr}\,\curv\tE = 8\pi G\matter{\mathcal U}/c^2$, twice what its
-energy alone gives. A beam of energy flux $F$, in $\mathrm{W\,m^{-2}}$, is the **null dust** of 6.5, with $\matter T^{00}
+energy alone gives. A beam of energy flux $F$, in $\mathrm{W\,m^{-2}}$, is the **null dust** of section 6.5, with $\matter T^{00}
 = \matter T^{zz} = F/c$ along $z$, so it gives $8\pi GF/c^3$: $8.5\times10^{-32}\unit{s^{-2}}$ in sunlight at the Earth,
 $1361\unit{W\,m^{-2}}$.
 
@@ -223,7 +223,7 @@ gas's pressure over the whole box (von Laue's theorem, section
 **Dark matter and the Casimir gap.** The dark matter round the Sun, $0.4\unit{GeV\,cm^{-3}} =
 6.4\times10^{-5}\unit{J\,m^{-3}}$, is a mass density of $7.1\times10^{-22}\unit{kg\,m^{-3}}$ with negligible pressure,
 so $\mathrm{tr}\,\curv\tE = 6.0\times10^{-31}\unit{s^{-2}}$. Between plates a micrometre apart, the Casimir energy
-density of 6.5 is $\sym{casimir-energy-density}{u} = -4.3\times10^{-4}\unit{J\,m^{-3}}$, with the momentum flux $3u$
+density of section 6.5 is $\sym{casimir-energy-density}{u} = -4.3\times10^{-4}\unit{J\,m^{-3}}$, with the momentum flux $3u$
 across the plates and $-u$ along each of the other two directions. So $\Sigma\matter p = u$, and $\mathrm{tr}\,\curv\tE =
 8\pi Gu/c^2 = -8.1\times10^{-30}\unit{s^{-2}}$: negative, so a ball of free dust there would swell.[^matter]
 
@@ -503,17 +503,17 @@ G/c^3)F_k$. The vector $\mathbf w$ points against the flux, back to the star. At
   requirements and from an action.
 :::
 
-[^pa]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, where the trace is written $\mathrm{tr}\,\tE
-    = c^2R_{00} = 4\pi G\rho$; Sec. VIII, *Matter at the pixel*, adds that the pixel reads the density locally,
-    whatever the matter is.
+[^pa]: The Newtonian limit is a standard result (Carroll, *Spacetime and Geometry*, chapter 4). Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. II, where the trace is written $\mathrm{tr}\,\tE = c^2R_{00} = 4\pi
+    G\rho$; Sec. VIII, *Matter at the pixel*, adds that the pixel reads the density locally, whatever the matter is.
 
-[^matter]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, *Matter at the pixel*, with the
+[^matter]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, *Matter at the pixel*, with the
     formula for the trace and its pressure term, the term in $2\Omega^2$ for a turning frame, and these numbers.
 
-[^star]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, *An exploding star*; section 6.5 stated
+[^star]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, *An exploding star*; section 6.5 stated
     the source of this tide.
 
-[^sky]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, whose [](/paper/#fig:sky-integral) draws
+[^sky]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, whose [](/paper/#fig:sky-integral) draws
     the weight over the sky.
 
 [^T]: A bare $\matter T$ in this section is the trace of the stress–energy tensor, in $\mathrm{J\,m^{-3}}$; in section

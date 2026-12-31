@@ -33,7 +33,7 @@ const HEAD_W = 40, HEAD_H = 20;                 // the row heads' column, the co
 const GRID = 0.4, ICON_W = 0.5, ARROW_W = 0.45;
 const BODY = 7.8, SRC = 6.8, HEAD = 8.5, NOTE = 7.2;
 const PAD = 5, ICON = 16;                       // the cells' padding, the icons' box
-const caption = 'Look first at the left column: watching, with or without the speed of light, leaves a null space. The entries are stated results, sourced in the text.';
+const caption = 'Look first at the left column: watching the field, with or without the speed of light, leaves a null space. A warm body is an exception, because its heat pushes its parts, and the size of its tremor holds the interior (section 4.2). The entries are stated results, sourced in the text.';
 
 // ---- the icons: line drawings in ink, in a box of 16 points, origin at its top left --------------------------------
 const stroke = (d, w = ICON_W) => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;

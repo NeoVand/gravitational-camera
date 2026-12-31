@@ -498,13 +498,13 @@ William Thomson, later Lord Kelvin, introduced the method of images in the 1840s
 sphere, each sweep being this section's ball kernel, until the mass lay on the boundary.
 :::
 
-[^balayage]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, whose Fig. [](/paper/#fig:same-outside)
+[^balayage]: The construction is Poincaré's (1887 and 1890; see the history box). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, whose Fig. [](/paper/#fig:same-outside)
     draws the nugget, the ball and the skin.
 
-[^row]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^row]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:resolution); its Fig. [](/paper/#fig:nearfield) draws line masses.
 
-[^evanescent]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^evanescent]: A standard result (Blakely, *Potential Theory in Gravity and Magnetic Applications*). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:evanescent).
 
 [^script]: The plain $G$ is Newton's constant. The unit $\mathrm{m^{-1}}$ follows because the Laplacian divides by a

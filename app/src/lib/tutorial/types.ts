@@ -18,7 +18,7 @@ export interface SymbolEntry {
 	/** the symbol typeset */
 	html: string;
 	role: Role | 'none';
-	kind: string;
+	kindHtml: string;
 	meaningHtml: string;
 	chapter: string;
 	anchor: string;

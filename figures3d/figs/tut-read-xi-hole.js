@@ -60,7 +60,7 @@ const MU = 10;                              // the hole's mass in equilibrium ma
 const R = 40;                               // the camera's distance, GM/c^2
 const ZETA3 = 1.2020569031595942;
 const MOON = 7.342e22;                      // kg (tut-hawking-lib's BODIES)
-const CHI = 0.998, GAIN = 0.91, XSPIN = 0.92;  // (g): the spin, the stated peak gain of l = m = 2, the frequency chosen
+const CHI = 0.998, GAIN = 0.909, XSPIN = 0.92;  // (g): the spin, the peak gain of l = m = 2, which the chapter rounds to 0.91, the frequency chosen
 
 // ---- the drawing (figure points, y down) ------------------------------------------------------------------------
 const SIZE = 9.6;                           // every label and number: R11's capstone's
@@ -179,14 +179,13 @@ of $7.27°$ at $40\,G\matter M/c^2$, where $\obs v = 0.224c$`, 'the falling shad
 	// (g) with spin: the threshold, the temperature, the gain at x = 0.92, 43.6 GHz
 	const rp = 1 + Math.sqrt(1 - CHI * CHI), omegaH = CHI / (2 * rp), kappa = Math.sqrt(1 - CHI * CHI) / (2 * rp);
 	check(omegaH.toFixed(3) === '0.469' && kappa.toFixed(4) === '0.0297' && (kappa / 0.25).toFixed(3) === '0.119' && (2 * omegaH).toFixed(3) === '0.939', `the spinning hole ${omegaH} ${kappa}`);
-	// the exponent as the chapter's equation reads it, with the threshold and kappa rounded to 0.939 and 0.0297 (unrounded
-	// it is -3.94, and n_H -1.020)
-	const expo = (2 * Math.PI * (XSPIN - Number((2 * omegaH).toFixed(3)))) / Number(kappa.toFixed(4)), nH = 1 / Math.expm1(expo);
+	// the exponent as the chapter gives it, from the unrounded threshold and kappa
+	const expo = (2 * Math.PI * (XSPIN - 2 * omegaH)) / kappa, nH = 1 / Math.expm1(expo);
 	const ghz = (XSPIN * C ** 3) / GM / (2 * Math.PI) / 1e9;
 	const nbg = 1 / Math.expm1((2 * Math.PI * HBAR * ghz * 1e9) / (KB * T)), out = nbg + GAIN * (nbg - nH);
-	check(expo.toFixed(1) === '-4.0' && nH.toFixed(3) === '-1.018' && ghz.toFixed(1) === '43.6' && nbg.toFixed(3) === '0.110' && (nbg - nH).toFixed(3) === '1.128' && out.toFixed(2) === '1.14' && (out / nbg).toFixed(1) === '10.3', `the mode ${expo} ${nH} ${ghz} ${nbg} ${out}`);
-	has(r`There the exponent is $-4.0$ and $n_H = 1/(e^{-4.0} - 1) = -1.018$. For ten equilibrium masses $x = 0.92$ is
-43.6 GHz, where the 0.905 K sky holds $n_{\rm bg} = 0.110$, so the mode returns $0.110 + 0.91\times1.128 = 1.14$,
+	check(expo.toFixed(2) === '-3.94' && nH.toFixed(3) === '-1.020' && ghz.toFixed(1) === '43.6' && nbg.toFixed(3) === '0.110' && (nbg - nH).toFixed(3) === '1.130' && out.toFixed(2) === '1.14' && (out / nbg).toFixed(1) === '10.3', `the mode ${expo} ${nH} ${ghz} ${nbg} ${out}`);
+	has(r`There the exponent, from the unrounded values, is $-3.94$ and $n_H = 1/(e^{-3.94} - 1) = -1.020$. For ten equilibrium masses $x = 0.92$ is
+43.6 GHz, where the 0.905 K sky holds $n_{\rm bg} = 0.110$, so the mode returns $0.110 + 0.91\times1.130 = 1.14$,
 10.3 times the sky.`, 'the bright mode');
 	has(r`| (g) with spin | (a)'s sky at $\chi = 0.998$, $\ell = m = 2$, $x = 0.92$: 43.6 GHz | 10.3 times the sky | 11.2, 11.3 |`, '(g)');
 
@@ -196,8 +195,8 @@ of $7.27°$ at $40\,G\matter M/c^2$, where $\obs v = 0.224c$`, 'the falling shad
 	has(r`| (h) how deep | (a) read backwards: $1 - 2G\matter M/c^2r = (T_g/T_{\rm seen})^2$ | $r = 40\,G\matter M/c^2$ from 2.6% | 11.1 |`, '(h)');
 
 	// (i) counting
-	has(r`| (i) counting | (a)'s thermal sky: $g^{(2)}$ per mode; opposite directions | 2; $2 + 1/\bar n$ only if born in inflation | 8.5, R8 |`, '(i)');
-	has('a thermal sky gives 2 per mode, and inflation\'s pairs $2 + 1/\\bar n$ in opposite directions', 'the coincidences');
+	has(r`| (i) counting | (a)'s thermal sky: $g^{(2)}$ per mode; opposite directions | 2; 1, since they are independent | 8.5, R8 |`, '(i)');
+	has('sky gives 2 per mode[^g2] and 1 between opposite directions.', 'the coincidences');
 
 	// the caption and the pointer, once drawn
 	const drawn = flat.includes(`](${name}){#fig:read-xi-hole}`);
@@ -486,7 +485,7 @@ const NUMS_SITE = {
 	f: ['93\\%\\text{ by energy;}', '82\\%\\text{ by count}'],
 	g: ['10.3\\text{ times the sky}', '\\text{at }43.6\\ \\mathrm{GHz}'],
 	h: ['r = 40\\,GM/c^2\\text{, read}', '\\text{from the sky}', '\\text{seen }2.6\\%\\text{ warmer}'],
-	i: ['g^{(2)} = 2\\text{ if thermal;}', '2 + 1/\\bar n\\text{ only if}', '\\text{born in inflation}']
+	i: ['g^{(2)} = 2\\text{ per mode;}', '1\\text{ between opposite}', '\\text{directions}']
 };
 // the book's wider panels: the same words in fewer lines
 const NUMS = !BOOK ? NUMS_SITE : {
@@ -495,5 +494,5 @@ const NUMS = !BOOK ? NUMS_SITE : {
 	d: ['7.27^\\circ\\text{; }5.80^\\circ\\text{ falling}'],
 	f: ['93\\%\\text{ by energy; }82\\%\\text{ by count}'],
 	h: ['r = 40\\,GM/c^2\\text{, read from}', '\\text{the sky seen }2.6\\%\\text{ warmer}'],
-	i: ['g^{(2)} = 2\\text{ if thermal; }2 + 1/\\bar n', '\\text{only if born in inflation}']
+	i: ['g^{(2)} = 2\\text{ per mode;}', '1\\text{ between opposite directions}']
 };

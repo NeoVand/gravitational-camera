@@ -239,7 +239,7 @@ export async function chapter(check) {
 	has(r`is flattened to 0.6 of its width in height`, 'the bulge\'s flattening');
 	has(r`Adding up each column in steps of 0.15 pc out to 60 kpc gives`, 'the steps');
 	has(r`$$\boxed{\;\frac{N_{\rm centre}}{N_{\rm anticentre}} = 102\;}$$`, 'the column ratio');
-	has(r`Along the 8.2 kpc to the centre the model's dust adds up to 31 magnitudes`, 'the extinction to the centre');
+	has(r`On the level line of the figure it is 31.`, 'the extinction along the level line');
 	const toward = sight(1), away = sight(-1);
 	const ratio = toward.column / away.column, centre = toward.extinction(R_SUN);
 	check(rel(ratio, PY.ratio, 1e-6) && Math.round(ratio) === 102, `the column ratio ${ratio}`);

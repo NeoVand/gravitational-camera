@@ -101,8 +101,8 @@ with $\matter\eta_0$ its everyday viscosity
 ([section 4.4](/tutorial/response/viscosity/#maxwells-model-is-a-liquid-when-slow-and-a-solid-when-fast)). Its stiffness
 against a sudden shear, in pascals, is $\sym{unrelaxed-modulus}{\matter\mu_\infty} = \matter\eta_0/\tau$, so the tail
 $\matter\eta_0/(\omega\tau)^2$ is $\matter\mu_\infty^2/\matter\eta_0\omega^2$. At one stiffness the more viscous liquid has the less friction at high frequency: honey, with $\matter\eta_0 \approx 10\unit{Pa\,s}$ and 1 GPa, has $8.5\times10^{-12}\unit{Pa\,s}$ at the glow's
-peak, ten thousand times below a Maxwell liquid with water's $10^{-3}\unit{Pa\,s}$. We take it as the **placeholder**
-against which each material's glow is measured.
+peak, ten thousand times below a Maxwell liquid with water's $10^{-3}\unit{Pa\,s}$. We take the constant friction
+$10^{-3}\unit{Pa\,s}$ as the **placeholder** against which each material's glow is measured.
 
 A wave's wavenumber is $c_T/c = 1.0\times10^{-5}$ of that of shear sound, at $c_T = 3000\unit{m\,s^{-1}}$, so it
 cannot make a single sound quantum
@@ -168,7 +168,8 @@ here the atoms per cubic metre, which at 293 K is 0.40 GPa for silicon, 0.69 for
 gigapascal (section 10.3). Diamond, whose Debye temperature is 2200 K, holds at 293 K only 0.16 of its classical heat
 capacity, so its quantum occupations matter
 ([section 10.2](/tutorial/glow/kirchhoff/#heat-capacity-says-how-a-bodys-energy-follows-its-temperature)).
-Anharmonicity adds corrections of order one, an eighth of diamond's glow.[^anharmonic]
+Anharmonicity changes the pairs' weight by a factor of order one. The pairs make an eighth of diamond's
+glow.[^anharmonic]
 
 ## Real materials glow at one to sixty per cent of the placeholder
 
@@ -306,11 +307,12 @@ other. Predict first: in the glow, will the cold block show through its steel at
 lies behind it or add to it? Then drag the divider to the left and compare the two blocks.
 :::
 
-The two furnaces weigh the same to within the mass of their heat, $\Delta U/c^2 = 1.11\times10^{-11}$ kg per megajoule,
-so that heating a kilogram of iron from 293 K to 1500 K, which takes 0.82 MJ, adds $9.1\times10^{-12}$ kg
+The two furnaces weigh the same to within the mass of their heat, $\Delta U/c^2 = 1.11\times10^{-11}$ kg per
+megajoule, so that heating a kilogram of iron from 293 K to 1500 K, which takes 0.82 MJ, adds $9.1\times10^{-12}$ kg
 ([section 6.4](/tutorial/relativity/energy-and-momentum/#a-bodys-mass-is-its-total-energy-so-heat-has-weight))
-[@Tolman1930]. Yet the hot one sends many more gravitons. A friction the same at every temperature would make the
-count grow as $T^3$, and $(1500/293)^3 = 134$ ([section
+[@Tolman1930]. The hot iron has also expanded and stands a few millimetres taller. A wide near-field array could
+notice only that, at a signal-to-noise ratio of a few thousand. Yet the hot block sends many more gravitons. A
+friction the same at every temperature would make the count grow as $T^3$, and $(1500/293)^3 = 134$ ([section
 10.1](/tutorial/glow/black-body/#three-integrals-of-one-kind-give-the-power-the-count-and-the-mean-energy)); a metal's
 friction at the glow's peak falls as $1/T$, so its count grows as $T^2$: $(1500/293)^2 = 26.2$.
 
@@ -429,7 +431,7 @@ $R = 0.1$ m and $\matter\rho = 7800\unit{kg\,m^{-3}}$ the surface glow is $6.3\t
 - W. Dehnen, F. B. Romero and G. Schäfer, *Classical and Quantum Gravity* 1 (1984) 305: the surface glow.
 :::
 
-[^sixth]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VI](/paper/#sec:thermal).
+[^sixth]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VI](/paper/#sec:thermal).
 
 [^hawking]: Hawking (1966). In *The gravitational camera* (Mohsenvand 2026) the equations are [](/paper/#eq:damped)
     and [](/paper/#eq:alpha), in [*Absorption*](/paper/#par:absorption), and [](/paper/#eq:kirchhoff), in
@@ -442,7 +444,7 @@ $R = 0.1$ m and $\matter\rho = 7800\unit{kg\,m^{-3}}$ the surface glow is $6.3\t
 [^column]: Section 5.5 derives the sum; it is equation [](/paper/#eq:column) of *The gravitational camera* (Mohsenvand
     2026), Sec. IX.
 
-[^sum]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equations [](/paper/#eq:maxwell) and
+[^sum]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its equations [](/paper/#eq:maxwell) and
     [](/paper/#eq:friction-sum), in [*Friction at the frequencies of
     heat*](/paper/#par:friction-at-the-frequencies-of-heat).
 
@@ -454,12 +456,12 @@ $R = 0.1$ m and $\matter\rho = 7800\unit{kg\,m^{-3}}$ the surface glow is $6.3\t
 [^caveats]: These caveats and the two predictions are those of *The gravitational camera* (Mohsenvand 2026), in
     [*Friction at the frequencies of heat*](/paper/#par:friction-at-the-frequencies-of-heat).
 
-[^bound]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:glow-bound), in
+[^bound]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:glow-bound), in
     [*A bound on the glow*](/paper/#par:a-bound-on-the-glow).
 
 [^shares]: Integrating to every frequency gives 38.2% and 39.1%.
 
-[^volume]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equations [](/paper/#eq:surface-glow)
+[^volume]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its equations [](/paper/#eq:surface-glow)
     and [](/paper/#eq:volume-surface), in [*Volume and surface
     emission*](/paper/#par:volume-and-surface-emission), where the coefficient is derived from the traction at the
     surface and Kirchhoff's law, as in section 10.3. The $R^2T^2$ law is from [@DehnenRomeroSchaefer1984], whose sum
@@ -468,4 +470,5 @@ $R = 0.1$ m and $\matter\rho = 7800\unit{kg\,m^{-3}}$ the surface glow is $6.3\t
 [^thirty]: With diamond's own sound speeds, $c_T = 12.35$ and $c_L = 18.15\unit{km\,s^{-1}}$.
 
 [^count]: It is almost twice the effective friction, $5.9\times10^{-4}\unit{Pa\,s}$, because a friction that falls as
-    $1/\omega$ is largest at low frequencies, where gravitons are many and cheap.
+    $1/\omega$ is largest at low frequencies, where each graviton carries little energy, so that a given power is many
+    gravitons.

@@ -67,7 +67,10 @@ size* compares the waves with the pair. Predict first: at two-thirds of the spee
 than its waves? Drag the speed to the top, then down to 1 m/s.
 :::
 
-In the boxes scene the slowed light makes the waves 10 cm long, so an array 1.5 m across shows each pair as a spot.
+In the boxes scene the slowed light makes the waves 10 cm long, and an array 1.5 m across shows each pair as a spot. The
+scene is a cartoon. The balls are 0.44 m apart and move at 1.4 m/s, seven times the speed of the slowed light, so by the
+formula above each pair would be 4.4 wavelengths wide and not a point. The figure keeps the single spot and the
+polarization that the pair has at the true speed of light.
 
 ::: try {#scene-which-way}
 Predict first: will the still pair show at all, and will the two turning pairs take the same colour? Drag the divider
@@ -92,13 +95,15 @@ of the body glows a little, and the glow escapes because almost nothing absorbs 
 {{paper fig:line-integral}}
 
 Nothing casts a shadow in the glow. A pixel receives the glow of every metre along its line of sight, near and far,
-added together.[^column] The picture is an X-ray in which every object is its own lamp.
+added together.[^column] Like an X-ray, the picture shows the inside of things, but here each
+object gives off the radiation itself.
 
 ## The glow shows what light and weight cannot, but it is faint
 
 Two closed steel furnaces hold the same block of iron, one at room temperature, 293 K, and the other at 1500 K. They
 look the same. They also weigh the same to within the weight of the heat, less than one part in $10^{11}$ of the
-iron, far too little for the near field to tell them apart.[^weight]
+iron. The hot iron has expanded and stands a few millimetres taller, and that is all that the near field could notice, if
+its signal were a few thousand times the noise of the pixels.[^weight]
 
 ::: try {#scene-closed-furnace}
 Predict first: will the steel hide the blocks, and how many times brighter will the hot block, five times as hot,
@@ -119,14 +124,14 @@ $10^{-36}$ W of it, against about a kilowatt of infrared light, which is one gra
 Put a camera on the night side of the Earth, looking down. Model the Earth as five shells, from a crust at 700 K to an
 inner core at 5500 K, each with the most friction its stiffness allows, so that every brightness is an upper
 limit.[^bound] Beyond the Earth, shining straight through it, is the core of the Sun. The Sun sends out about
-$10^8$ W in gravitational waves [@GarciaCelyRingwald2025], about one graviton per square metre per second at the
+$10^8$ W in gravitational waves [@GarciaCelyRingwald2025], at least about one graviton per square metre per second at the
 Earth,[^sun] from a patch of sky a tenth of a degree across. The whole Earth below sends one square metre at most one
 graviton every twenty hours.
 
-In eighty years one square metre collects about 35,000 gravitons from the Earth below. A count of random arrivals varies
+In eighty years one square metre collects about 36,000 gravitons from the Earth below. A count of random arrivals varies
 from one exposure to the next by about its own square root.[^sqrt] Suppose one part of a picture is ten per cent
 brighter than a level known in advance. To be sure of it at five standard deviations, its extra tenth must be five
-times that spread. This happens at 2500 gravitons: their tenth, 250, is five times their square root, 50. Each part told apart in this way is a **picture element**, and a lifetime gives $35{,}000 / 2500 = 14$
+times that spread. This happens at 2500 gravitons: their tenth, 250, is five times their square root, 50. Each part told apart in this way is a **picture element**, and a lifetime gives $36{,}000 / 2500 \approx 14$
 of them. The limit is the count, not the sharpness.[^first]
 
 ::: try {#graviton-count}
@@ -183,14 +188,15 @@ The near-field scenes. A static field is not radiation, so its picture is limite
 :::
 
 ::: deeper
-- Sections 5.3 to 5.6, 7.6 to 7.8 and Part 10 derive the waves, the glow and the first image.
+- Sections 5.3 to 5.6, 7.6 to 7.8 and 10.1 to 10.3 derive the waves, the glow and the first image.
 :::
 
-[^sections]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves), whose pictures
+[^sections]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves), whose pictures
     imagine light slowed in this way, [Sec. VI](/paper/#sec:thermal) and [Sec. IX](/paper/#sec:first-image).
 
-[^quadrupole]: Section 7.7 derives the quadrupole formulas of *The gravitational camera* (Mohsenvand 2026), its
-    equations [](/paper/#eq:quadrupole) and [](/paper/#eq:dumbbell), and shows which motions send out none; section
+[^quadrupole]: Section 7.7 derives Einstein's quadrupole formula (1918) and shows which motions send out none. The
+    formula and the pair's power are equations [](/paper/#eq:quadrupole) and [](/paper/#eq:dumbbell) of *The
+    gravitational camera* (Mohsenvand 2026). Section
     [7.6](/tutorial/geometry/gravitational-waves/#a-body-in-steady-motion-sends-no-wave-and-neither-does-an-even-pressure)
     shows it for steady motion and an even pressure.
 
@@ -204,7 +210,7 @@ The near-field scenes. A static field is not radiation, so its picture is limite
     derives it.
 
 [^unresolved]: Section 7.7 derives it: in half a turn the wave travels one wavelength while each mass goes half way
-    round its circle, a distance $\pi d/2$. First shown in *The gravitational camera*
+    round its circle, a distance $\pi d/2$. Discussed in *The gravitational camera*
     (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:unresolved).
 
 [^polarization]: [1.5b](/tutorial/newton/complex-numbers/) defines polarization. Section
@@ -213,13 +219,13 @@ The near-field scenes. A static field is not radiation, so its picture is limite
     [](/paper/#eq:rotor-amplitudes) and [](/paper/#eq:circular)).
 
 [^absorption]: Section 7.8 derives the absorption, $1.2 \times 10^{-37}$ per metre for water's viscosity,
-    $10^{-3}$ Pa s; first shown in *The gravitational camera* (Mohsenvand 2026) as its equation
-    [](/paper/#eq:alpha).
+    $10^{-3}$ Pa s. The result is Hawking's (1966) [@Hawking1966]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026) as its equation [](/paper/#eq:alpha).
 
-[^kirchhoff]: Section 10.2 derives it; first shown in *The gravitational camera* (Mohsenvand 2026) as its equation
+[^kirchhoff]: Section 10.2 derives it. Discussed in *The gravitational camera* (Mohsenvand 2026) as its equation
     [](/paper/#eq:kirchhoff).
 
-[^column]: Section 5.5 derives this sum; first shown in *The gravitational camera* (Mohsenvand 2026) as its equation
+[^column]: Section 5.5 derives this sum. Discussed in *The gravitational camera* (Mohsenvand 2026) as its equation
     [](/paper/#eq:column).
 
 [^weight]: An energy weighs that energy over $c^2$ (section
@@ -233,15 +239,16 @@ The near-field scenes. A static field is not radiation, so its picture is limite
     ([table of materials](/paper/#tab:materials)): $9 \times 10^{-37}$ W. A graviton at $10^{13}$ vibrations a second
     carries $7 \times 10^{-21}$ J.
 
-[^bound]: Causality caps a material's friction summed over all frequencies (section 10.3; first shown in *The
-    gravitational camera* (Mohsenvand 2026) as its equation [](/paper/#eq:glow-bound)).
+[^bound]: Causality caps a material's friction summed over all frequencies (section 10.3). Discussed in *The
+    gravitational camera* (Mohsenvand 2026) as its equation [](/paper/#eq:glow-bound).
 
 [^sun]: $4 \times 10^{-16}\unit{W\,m^{-2}}$ at the Earth, over $5 \times 10^{-16}$ J per graviton from a core at about
-    $1.3 \times 10^7$ K (section 10.1).
+    $1.3 \times 10^7$ K (section 10.1). This count is a low value, because the friction of the Sun's plasma falls with
+    frequency, which lowers the mean energy of a graviton. The true count is several times larger.
 
 [^sqrt]: Section 3.1 derives this square-root law.
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IX](/paper/#sec:first-image).
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IX](/paper/#sec:first-image).
 
 [^abel]: The peeling inverts an Abel transform, taught in section
     [5.6](/tutorial/waves/abel-transform/#the-transform-can-be-undone). *The gravitational camera* (Mohsenvand 2026)

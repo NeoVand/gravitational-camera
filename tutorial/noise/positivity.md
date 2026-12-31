@@ -1,7 +1,7 @@
 ---
 id: '3.9'
 title: 'Positivity, super-resolution, and the geometry of the near field'
-question: 'From the same data, the best image that only adds and multiplies the readings weighs the gold in the locked safe to within ±730 kg, while an image that assumes only that mass is never negative finds 315 ± 20 kg. How does that one fact beat the blur, which other features of a scene survive the blur, and what geometry lies beneath them?'
+question: 'A bar of 324 kg of gold lies in one of two locked safes, at a known distance. Over many draws of the noise, the best image that only adds and multiplies the readings puts 228 ± 177 kg in its safe, while an image that also uses the fact that mass is never negative puts 315 ± 20 kg there. How does that one fact beat the blur, which other features of a scene survive the blur, and what geometry lies beneath them?'
 part: '3'
 requires: ['1.5b', '2.1', '2.3', '2.5', '3.3', '3.4', '3.5', '3.6', '3.7', '3.8']
 paper: [sec:near-field, app:benchmarks, eq:shear-zeros, fig:buried-ruler, eq:hyperbolic, fig:near-field-geometry, sec:hole]
@@ -14,12 +14,15 @@ An array of $11\times11$ pixels, a metre across, points at two safes 3.5 m away,
 themselves subtracted. What remains is a bar of gold, 30 by 14 by 40 cm and 324 kg, in the right-hand safe. At a
 signal-to-noise ratio of $10^3$, the best image that only adds and multiplies the readings weighs that safe to within
 $\pm730$ kg, more than twice the gold (section [3.5](/tutorial/noise/wiener-filter/#many-unknowns-are-guessed-together-with-the-same-formula)). One more fact changes this: mass
-is never negative. With that fact and nothing else, the same data put $315 \pm 20$ kg in the right-hand safe and almost
-nothing in the left.[^positive]
+is never negative. With that fact, and the depth of the safes, which both images are given, the same data put $315 \pm
+20$ kg in the right-hand safe and almost nothing in the left.[^positive] The $\pm20$ kg is the scatter over the noise for
+this one scene. The first image scatters by $\pm177$ kg over the same noise, and the rest of its $\pm730$ kg is doubt about
+patterns of mass that the data do not reach.
 
 How can one fact beat the blur, which other features of a scene survive the blur, and what geometry lies beneath them?
 In short, positivity forbids the mixtures of signed mass that the camera cannot see, the places where the shear of the
-tide vanishes give a thin layer's size with no image, and beneath both lies a geometry in which every depth looks alike.
+tide vanishes give a thin layer's size with no image, and the blur is a fixed angle because a scene at one depth, with
+every length measured in units of that depth, is a scaled copy of a scene at another.
 
 ::: plain
 An image that only adds and multiplies the readings must allow every scene that fits them, including scenes with
@@ -56,7 +59,7 @@ minus the image of $\mathbf y$, so it must draw negative mass for some data.
 
 ## Non-negative least squares keeps only the masses the data need
 
-We want an image that uses the sign of mass and assumes nothing else. We keep the whitened readings $\mathbf y$, the
+We want an image that uses the sign of mass and is told, like the Gaussian image, only the plane in which the mass lies. We keep the whitened readings $\mathbf y$, the
 design matrix $A$ and the list $\matter{\mathbf m}$ of cell masses $\matter m_j$, in kilograms (section 3.4). The
 **misfit**
 
@@ -70,7 +73,8 @@ $$\text{minimize } |\mathbf y - A\matter{\mathbf m}|^2 \quad\text{over all } \ma
 \matter m_j \ge 0 .$$
 
 Its answer is the most likely scene among those with no negative mass, the positive image. Unlike the Gaussian image, it
-has no prior: nothing says how much mass a cell is expected to hold.
+has no prior on the size of the masses: nothing says how much mass a cell is expected to hold. Both images assume that the
+mass lies in the cells, which are all at the depth of the safes.
 
 **The two conditions at the answer.** Differentiating the square with the chain rule gives the slopes of the misfit,
 
@@ -105,10 +109,17 @@ section needs negative mass round the safe, so the constraint forbids it, and th
 
 **Numbers.** Over many draws of the noise, the positive image puts $315\pm20$ kg in the right-hand safe and $0.35\pm1.9$
 kg in the left at $\SNR = 10^3$ (the mean and the spread over the noise), and $327.6\pm0.7$ kg in the right at
-$10^4$.[^draws] The Gaussian image puts 228 kg there on average, with a spread of 729 kg. At $10^3$ the positive image
+$10^4$.[^draws] Over the same draws at $10^3$ the Gaussian image puts $228\pm177$ kg there; its posterior, which adds the
+prior's doubt about the patterns that the data do not reach, is 729 kg wide. At $10^3$ the positive image
 holds about 340 kg in all, more than the 324 kg of gold: noise that would push a cell below zero is cut off, while noise
 that pushes a cell up is kept, so the cutting only adds mass. At $10^4$ the safe holds 3.3 kg more than the bar, mostly
 because the bar's centre falls between the points of the grid.[^grid]
+
+**What the depth is worth.** The positive image gains much from being told the depth. We replace the one plane of cells at
+3.5 m by five planes 10 cm apart, from 3.3 to 3.7 m, which leaves the depth free by only the bar's own 40 cm, and repeat
+the fit over a thousand draws at $\SNR = 10^3$. Added over the five depths, the right-hand safe then holds $247\pm36$ kg:
+the mean falls 77 kg short of the gold, and the spread nearly doubles. The figures depend on the grid. With three planes 25
+cm apart they are $233\pm44$ kg.
 
 ::: derivation
 ### How the draws of the noise are made
@@ -130,8 +141,9 @@ conditions of the answer hold in every cell. The mass of a safe is the sum over 
 
 **The count.** Three thousand draws give the mean and the spread quoted above. The mean is then fixed to about
 $20\unit{kg}/\sqrt{3000} = 0.4$ kg, by the square-root law of section 3.1. As a check by hand, the Cramér–Rao bounds for
-a gold known to be one point are $\pm25$ kg with its depth unknown and $\pm2.2$ kg with it known (R3), and the positive
-image's $\pm20$ kg lies between them. Appendix [A.1](/tutorial/appendices/numerical-methods/) follows the draws further.
+a gold known to be one point are $\pm25$ kg with its depth unknown and $\pm2.2$ kg with it known (R3). The positive image is
+confined to the plane of the safes, so the bound to compare is $\pm2.2$ kg: the image, which is not told that the gold is
+one point, spreads nine times wider. Appendix [A.1](/tutorial/appendices/numerical-methods/) follows the draws further.
 :::
 
 **What it cannot do.** Positivity removes only the scenes that need negative mass somewhere. An invisible positive
@@ -245,7 +257,8 @@ the parabola have their own vertical scales.](tut-pos-moments){#fig:moments}
 We want the separation at which two masses can be told from one when the camera knows only that mass is positive, and we
 compare it with the blur. Section 3.3 answered a narrower question, for a camera told that the scene held one mass or two. Two equal masses $d$ apart and one mass at their centre predict readings $D = \kappa\mathcal R\,d^2/z^2$ apart, with
 $\kappa = 0.34$, $\sym{pattern-snr}{\mathcal R} = 0.767\,\SNR$ the signal-to-noise ratio of the whole pattern, and $z$
-the depth. Asking for $D = 2$, which is wrong one time in six, gives $d = \sqrt{2/\kappa}\;z/\sqrt{\mathcal R} =
+the depth. One noise standard deviation, $D = 1$, takes $d = z/\sqrt{\kappa\mathcal R} = 1.7\,z/\sqrt{\mathcal R}$, which is
+6.2 cm at 1 m and $\SNR = 10^3$. Asking for $D = 2$, which is wrong one time in six, gives $d = \sqrt{2/\kappa}\;z/\sqrt{\mathcal R} =
 2.4\,z/\sqrt{\mathcal R}$: 8.8 cm at 1 m and $\SNR = 10^3$, and 2.8 mm at $10^6$, against blurs of 42 and 25 cm (section
 [3.7](/tutorial/noise/blur-law/#what-the-law-means)). A thousandfold gain in sensitivity shrinks this separation by $\sqrt{1000} = 32$.
 
@@ -257,8 +270,8 @@ their quadrupole (section 2.3), and $D$ grows in proportion to it: a spread of $
 least $\matter m_it^2$ to the spread, so the share of the mass beyond $t$ is at most the spread divided by $\matter
 Mt^2$. This is **Chebyshev's inequality**, applied to mass instead of probability. With signed masses the spread bounds
 nothing, as the masses $+1$, $-3$, $+3$, $-1$ showed. So, among positive scenes, readings whose spread is zero within its
-noise guarantee that the mass lies within a distance of order $z/\sqrt{\mathcal R}$ of one point, and readings whose
-spread stands well above the noise rule out a single compact mass. The readings can therefore decide between one compact
+noise guarantee that most of the mass lies within a few times $z/\sqrt{\mathcal R}$ of one point (with a spread of
+$0.74\,\matter Mz^2/\mathcal R$, at most 8% of it lies beyond $3z/\sqrt{\mathcal R}$), and readings whose spread stands well above the noise rule out a single compact mass. The readings can therefore decide between one compact
 mass and something wider at a separation that scales as
 
 $$\boxed{d \propto \frac{z}{\sqrt{\mathcal R}}} ,$$
@@ -269,8 +282,8 @@ measured as well as that of section 3.3's pair.
 
 **Drawing the two masses takes more.** To draw two separate peaks in the right places, the positive image needs more of
 the pair's shape than its spread, and higher moments are measured less well (section 2.3). On a simple model, a row of
-cells under a row of sensors that read the tide, the positive image draws two equal masses as two peaks down to a
-separation of $0.14z$ at $\SNR = 10^3$ and $0.016z$ at $10^6$.[^merge] A thousandfold gain in sensitivity shrinks this
+cells under a row of sensors that read the tide, the positive image draws two equal masses as two peaks, in half the draws
+of the noise, at a separation of $0.14z$ at $\SNR = 10^3$ and $0.016z$ at $10^6$.[^merge] A thousandfold gain in sensitivity shrinks this
 separation 8.6-fold, about as the cube root of the sensitivity, while the Gaussian image's blur shrinks only 1.7-fold,
 from $0.36z$ to $0.21z$, as in section 3.7. Both the decision and the drawing improve as powers of the sensitivity, and
 as $\SNR$ grows without bound a power always overtakes a logarithm.
@@ -417,8 +430,8 @@ axis (dashed). Turned by 40° about its centre (faint), the layer has its $\matt
 multiplied by $e^{2i\beta}$, and its zeros turn by the same 40°.](tut-pos-layer){#fig:layer}
 
 **How precisely noise places a zero.** Noise moves each zero by a distance of the order of $z^2/2\mathcal Rd$ (the box
-below sketches why), so the zeros, $d$ apart, are told apart once $d > z/\sqrt{2\mathcal R}$: about 2.6 cm at 1 m and
-$\SNR = 10^3$, and a pair 10 cm apart has its zeros placed to about 6.5 mm. This is the scaling at which the readings
+below sketches why). Each zero lies $d/2$ from the midpoint of the pair, so the two stand clear of it once $d >
+z/\sqrt{\mathcal R}$: about 3.6 cm at 1 m and $\SNR = 10^3$, and a pair 10 cm apart has its zeros placed to about 6.5 mm. This is the scaling at which the readings
 decide between one mass and two, now reached by inspection.
 
 :::: derivation
@@ -927,13 +940,13 @@ the number resolved under an area of the camera depends only on that area divide
 - J. W. Cannon and others, "Hyperbolic geometry", in *Flavors of Geometry* (MSRI, 1997): the upper half-space.
 :::
 
-[^positive]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in its paragraphs on the worked case
+[^positive]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in its paragraphs on the worked case
     and the positivity of mass.
 
 [^weierstrass]: K. Weierstrass, *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin*,
     633 and 789 (1885). The proof by the mean of $f(K/n)$ is S. Bernstein's (1912).
 
-[^sphere]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+[^sphere]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*The geometry of the near field*](/paper/#par:the-geometry-of-the-near-field), which states both metrics, their
     limit at the sensors and the harmonic measure.
 
@@ -953,12 +966,14 @@ the number resolved under an area of the camera depends only on that area divide
 
 [^merge]: Cells a sixth of the separation wide, and 400 draws of the noise. Two masses count as drawn apart when each has
     its own run of filled cells, holding at least a quarter of a mass and centred within $d/4$ of it; other reasonable
-    criteria give 7.9- to 8.6-fold.
+    criteria give 7.9- to 8.6-fold. The separations given are those at which about half the draws show two peaks.
 
-[^zeros]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^zeros]: For two equal masses the quadratic is the one that places the secondary critical curves of a double lens
+    [@Bozza2000]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:shear-zeros), with the precision $z^2/2\mathcal Rd$ and its Fig. [](/paper/#fig:buried-ruler).
 
-[^geometry]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^geometry]: The substitution that gives the equation is the first step of a known method for Calderón's problem
+    [@Isozaki2004]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:hyperbolic) and Fig. [](/paper/#fig:near-field-geometry), which cuts the ground into such cells.
 
 [^inversion]: The other isometries of hyperbolic space include inversion in a sphere centred on the camera's plane, and it

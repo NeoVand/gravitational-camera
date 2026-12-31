@@ -115,7 +115,7 @@ We measure how slowly an oscillator rings down by its **quality factor**,
 
 $$\boxed{\;\sym{quality-factor}{Q} = \frac{\omega_0}{\Gamma}\;} . \label{eq:quality}$$
 
-It is a pure number that counts the swinging the energy lasts for: in the time $1/\Gamma$, while the energy falls by
+It is a pure number that says for how many radians of swing the energy lasts: in the time $1/\Gamma$, while the energy falls by
 $e$, the phase advances by $\omega_0/\Gamma = Q$ radians, which is $Q/2\pi$ swings. It can be measured by counting
 the swings of a ring-down or by the width of a line, defined below.
 
@@ -338,7 +338,7 @@ only 6% as far as under a slow push ($\chi_{11} = 0.0133\unit{m\,N^{-1}}$). With
 and $|\chi_{11}| = 0.0029\unit{m\,N^{-1}}$, 21% of the slow push's answer.
 
 The two weights add up to $1/\matter m$. Far above both lines, $\chi_{11} \to -(1/2\matter m)(2/\omega^2) =
--1/\matter m\omega^2$, a push faster than both springs moves only the mass it touches, as a free mass.
+-1/\matter m\omega^2$: a push faster than both springs moves only the mass it touches.
 
 For any body of masses and springs, the same holds, with one oscillator for each normal mode $n$:
 
@@ -525,7 +525,7 @@ $\omega r/c = 9.42\times10^4 \times 1/3.00\times10^8 = 3.1\times10^{-4}$.
 :::
 
 [^ball]: The 15 kHz is Rayleigh's estimate. Section 4.3 derives it and states Lamb's exact result, 12.6 kHz; here 15 kHz
-    only serves as a frequency to compute with. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+    only serves as a frequency to compute with. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
 
 [^letters]: Part 4 gives some letters new meanings: $k$ is a stiffness, not a wavenumber; $q$ a coordinate in metres;
     $\chi$ a response function; $\bar P$ a power; $J$ an impulse. The damping rate is $\Gamma$ because $\gamma$ is kept
@@ -535,13 +535,13 @@ $\omega r/c = 9.42\times10^4 \times 1/3.00\times10^8 = 3.1\times10^{-4}$.
     $\mathrm{m\,N^{-1}}$, a length per force.
 
 [^dust]: Section [4.5](/tutorial/response/causality/#driven-faster-than-its-bonds-every-body-answers-as-dust) makes this
-    free-mass limit the key to the sum rules. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII,
+    free-mass limit the key to the sum rules. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII,
     as its equation [](/paper/#eq:dust): driven faster than its bonds can act, a whole body answers as a cloud of free
     mass.
 
-[^materials]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its Fig. [](/paper/#fig:materials).
+[^materials]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its Fig. [](/paper/#fig:materials).
 
-[^tremor]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV and Appendix A, Fig.
+[^tremor]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV and Appendix A, Fig.
     [](/paper/#fig:tremor). The 85% is computed on the lattice of section 4.3.
 
 [^eta]: Section 4.4 defines the viscosity at a frequency, a complex number like $\chi$. The shear pushes the atoms with

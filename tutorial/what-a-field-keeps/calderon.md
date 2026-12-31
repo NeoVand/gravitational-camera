@@ -607,8 +607,9 @@ masses held together tell them apart by their directions (sections
 and
 [13.3](/tutorial/what-a-field-keeps/ladder/#a-mass-held-for-an-instant-is-a-tide-of-every-degree-so-it-climbs-the-whole-ladder)).
 If a passing tonne makes the second reading of the steel ball, its ratio is $4.6 \times 10^{-17}$ times the first's
-(section 13.1). A first reading at $10^6$ then leaves nothing of the second to count, and one at $10^{70}$ leaves $4.6
-\times 10^{53}$, for which the sum gives $1.1 \times 10^7$ bits.
+(section 13.1). When the first ratio is $10^6$, the second is far below one, so the second reading gives no bits. When the first
+is $10^{70}$, a rough estimate of the most that a camera could have (section [8.6](/tutorial/quantum/quantum-limit/)), the
+second is $4.6 \times 10^{53}$, for which the sum gives $1.1 \times 10^7$ bits.
 
 {{paper fig:hair}}
 
@@ -685,7 +686,7 @@ density invisible?
 
 ::: solution
 Both on the cone $\kappa = K$: a null density's transform, $(\kappa^2 - K^2)\tilde\psi/4\pi G$, vanishes there
-whatever $\field\psi$ is, and nowhere inside it.
+whatever $\field\psi$ is. Inside the cone it vanishes only at points where $\tilde\psi$ itself happens to vanish.
 :::
 
 **[13.2]** For the steel ball of radius 0.5 m, by what factor do the two exponentials span the ball when they read
@@ -756,7 +757,7 @@ four real integrals.
   geophysicists use it.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, which also treats the quantum form
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, which also treats the quantum form
     of the bracket, its equation [](/paper/#eq:hair-commutator); see
     [*The field at two times*](/paper/#par:the-field-at-two-times).
 
@@ -766,9 +767,11 @@ four real integrals.
 
 [^letters]: Here $\vect\xi$ is not the separation of section 1.4, and $\vect\eta$ is not a rapidity.
 
-[^push]: This is equation [](/paper/#eq:calderon) of *The gravitational camera* (Mohsenvand 2026), Sec. XIII. A push is
-    an applied tide or heat at a known temperature; a cold body at rest with nothing applied has
-    $\matter{\dot Q_g} = 0$, so a second reading of its field repeats the first.
+[^push]: The argument is Calderón's (1980) [@Calderon1980]. This is equation [](/paper/#eq:calderon) of *The gravitational camera* (Mohsenvand 2026), Sec. XIII. A push is
+    an applied tide or heat at a known temperature; a cold classical body at rest with nothing applied has
+    $\matter{\dot Q_g} = 0$, so a second reading of its field repeats the first. In quantum mechanics the first reading
+    itself gives the body a push (section
+    [R13b](/tutorial/what-a-field-keeps/reading-sections-xiv-and-xv/#the-table-row-by-row-the-stones-column-reads-the-interior-and-the-holes-returns-its-mass)).
 
 [^sigma]: This $\sigma$ is local to this section.
 
@@ -790,6 +793,6 @@ four real integrals.
 
 [^Lambda]: This $\Lambda$ is the logarithm of section 3.8; $H_2$ is the second reading's bits, as $H$ is the first's.
 
-[^bits]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII; see
+[^bits]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII; see
     [*The bits of a second reading*](/paper/#par:the-bits-of-a-second-reading) and its equation
     [](/paper/#eq:hair-bits).

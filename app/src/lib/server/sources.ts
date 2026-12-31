@@ -266,9 +266,14 @@ export function loadChapter(chapter: Chapter): RenderedChapter {
 
 // ---- symbols and glossary -----------------------------------------------------------------------------------------
 
-/** Text with $...$ mathematics, as HTML. */
+/** Text with $...$ mathematics, as HTML. A paper label in it, as eq:abel, becomes the equation's number. */
 export function textHtml(text: string): string {
 	return text
+		.replace(/\beq:[A-Za-z][\w:-]*\w/g, (label) => {
+			const number = paperIndex().labels.get(label);
+			if (!number) throw new Error(`"${label}" is not an equation of the paper: ${text}`);
+			return `Eq. (${number})`;
+		})
 		.split(/(\$[^$]+\$)/)
 		.map((part) =>
 			part.startsWith('$') && part.endsWith('$') && part.length > 2
@@ -306,7 +311,7 @@ export function symbols(): SymbolEntry[] {
 				tex,
 				html: tutorialMath(tex, false, false, katexMacros()),
 				role,
-				kind: String(s.kind ?? ''),
+				kindHtml: textHtml(String(s.kind ?? '')),
 				meaningHtml: textHtml(String(s.meaning ?? '')),
 				chapter: String(s.chapter ?? ''),
 				anchor: String(s.anchor ?? '')

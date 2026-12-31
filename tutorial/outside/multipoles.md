@@ -10,7 +10,7 @@ live: [multipoles]
 depth: A
 ---
 
-How much of a body's inside does its gravity show from outside? The answer is a list of numbers that ends in noise. A
+How much of a body's inside does its gravity show from outside? A
 camera three of a stone's radii away reads the stone's field. Which numbers of the stone does that field carry, in what
 order, and how much weaker is each than the one before? The answer also settles a point that section 1.5 left open:
 what happens when matter touches the camera itself.
@@ -20,8 +20,10 @@ Outside a body, its gravity depends on its mass only through a list of totals, t
 mass with a weight that depends on where each piece lies. The first is the mass; the next three give the centre of
 mass; the next five say how far the mass is drawn out along some direction, like a rugby ball; then come seven, nine,
 and more. Each step has a ceiling, the largest share of the field it could give, and from one step to the next the
-ceiling falls by the body's size over its distance: threefold from three radii away. A camera that reads the mass to
-one part in a million reads at most thirteen steps, 169 numbers, before the rest sink into its noise.
+ceiling falls by the body's size over its distance: threefold from three radii away. A sensor that reads the potential,
+such as a clock, and reads the mass to one part in a million, reads at most thirteen steps, 169 numbers, before the rest
+sink into its noise. A camera that reads the tide, to the same one part in a million, reaches five steps further, to 324
+numbers.
 :::
 
 ## Outside a body, the potential is a list of moments
@@ -115,8 +117,8 @@ $$\boxed{\;\begin{aligned}
 
 The second term uses $\int\matter\rho\,\vect y\,\dd V = \matter M\vect x_{\rm cm}$, the mass times the
 [centre of mass](/tutorial/newton/motion/#force-changes-momentum-and-forces-inside-a-body-cancel) of section 1.6,
-which is the dipole. With the origin at the centre of mass the dipole is zero, and the field outside has no term in
-$1/r^2$. The table $\matter Q_{ij}$ is the **quadrupole tensor**, in $\mathrm{kg\,m^2}$.[^letters] It is symmetric and
+which is the dipole. With the origin at the centre of mass the dipole is zero, and the potential outside has no
+term in $1/r^2$. The table $\matter Q_{ij}$ is the **quadrupole tensor**, in $\mathrm{kg\,m^2}$.[^letters] It is symmetric and
 trace-free, so it holds the five numbers of degree two.
 
 For a body unchanged when turned about the $z$ axis, a half turn changes the signs of $xz$ and $yz$, and a quarter turn
@@ -137,8 +139,8 @@ $\matter m\,d^2\,\mathrm{diag}(1, -\tfrac12, -\tfrac12)$, against zero. On the $
 changes the potential by $-G\matter m\,d^2/2r^3$, a fraction $d^2/4r^2$ of the monopole's $2G\matter m/r$. For two
 masses of 1 kg, 10 cm apart, $\matter Q_{xx} = 0.01\unit{kg\,m^2}$, and at 1 m the fraction is $2.5 \times 10^{-3}$.
 The same size, about $\matter m d^2$, separates the two versions of a scene in which one mass $\matter m$ sits in a
-superposition of two places a distance $d$ apart, once the rest of the system recoils so that the centre of mass stays
-put.[^quantum]
+superposition of two places a distance $d$ apart. The rest of the system recoils so that the centre of mass stays put,
+and this size is right when the body that recoils is centred on the mass.[^quantum]
 
 ## Each degree has a ceiling, lower than the last by the size over the distance
 
@@ -165,15 +167,20 @@ derivatives give the tide $-(\ell + 1)(\ell + 2)\,G\matter MR^\ell/r^{\ell+3}$, 
 $\tfrac12(\ell + 1)(\ell + 2)(R/r)^\ell$ of the monopole's tide $-2G\matter M/r^3$: at degree 12, 91 times the
 potential's share.
 
-**A number.** From three radii away the ceiling of degree $\ell$ is $3^{-\ell}$ of the monopole. Suppose that the
-camera reads the monopole with a signal-to-noise ratio $\SNR$, the signal divided by the typical size of the noise
-(section 0.2).[^snr] Degree $\ell$ can stand above the noise only while $3^\ell < \SNR$, that is, while
+**A number.** From three radii away the ceiling of degree $\ell$ is $3^{-\ell}$ of the monopole. Suppose first that the
+camera reads the potential, as an array of clocks does, and that it reads the monopole's potential with a signal-to-noise
+ratio $\SNR$, the signal divided by the typical size of the noise (section 0.2).[^snr] Degree $\ell$ can stand above the noise only while $3^\ell < \SNR$, that is, while
 $\ell < \ln\SNR/\ln 3$. For $\SNR = 10^6$ this is $13.8/1.10 = 12.6$, so at most degrees 0 to 12 stand above the noise
 (Figure [](#fig:ceilings)), and they hold $1 + 3 + \dots + 25 = 13^2 = 169$ numbers, the rows of Figure [](/paper/#fig:hair).
-This is a ceiling on what the camera reads, which section 3.8 turns into about 1200 bits. At $\SNR = 10^{70}$, the
-rough quantum limit of [section 0.2](/tutorial/evening/through-walls/#the-blur-shrinks-only-with-the-number-of-digits-of-the-sensitivity),
-the same rule reaches degree 146. A count made on the tide, with its factor $\tfrac12(\ell + 1)(\ell + 2)$, runs a few
-degrees further: for the point mass at $\SNR = 10^6$, to degree 17.
+This is a ceiling on what such a camera reads, which section 3.8 turns into about 1200 bits. At $\SNR = 10^{70}$, a rough
+quantum estimate of the most that any camera could reach
+([section 0.2](/tutorial/evening/through-walls/#the-blur-shrinks-only-with-the-number-of-digits-of-the-sensitivity)),
+the same rule reaches degree 146.
+
+A camera whose pixels read the tide, as this book's do, gains the factor $\tfrac12(\ell + 1)(\ell + 2)$. If it reads the
+monopole's tide with $\SNR = 10^6$, degree $\ell$ can stand above the noise while
+$\tfrac12(\ell + 1)(\ell + 2)\,3^{-\ell} > 10^{-6}$. At degree 17 the left side is $1.3 \times 10^{-6}$ and at degree 18 it is
+$4.9 \times 10^{-7}$, so this camera reaches degree 17, and $18^2 = 324$ numbers, about 2600 bits.
 
 {{paper fig:hair}}
 
@@ -362,12 +369,14 @@ $$\field\Phi \approx -\frac{4G\matter m}{z} + \frac{4G\matter ma^2}{z^3} = -\fra
 The exact potential is $-(4G\matter m/z)(1 + 2a^2/z^2)^{-1/2} = -(4G\matter m/z)(1 - a^2/z^2 + \dots)$, the same.
 :::
 
-**[2.3]** A camera four radii from a stone reads the monopole with $\SNR = 10^6$. Up to which degree can it read the
-moments?
+**[2.3]** A camera four radii from a stone reads the monopole's potential with $\SNR = 10^6$. Up to which degree can it
+read the moments? How far does a camera reach that reads the tide, with the same ratio for the monopole's tide?
 
 ::: solution
 While $4^\ell < 10^6$, that is $\ell < 13.8/1.39 = 9.97$: up to degree 9 at most. The ceiling of degree 10 falls below
-the noise, by 5 per cent.
+the noise, by 5 per cent. In the tide degree $\ell$ gains the factor $\tfrac12(\ell + 1)(\ell + 2)$. At degree 13 this is
+105, and $105/4^{13} = 1.6 \times 10^{-6}$ is above the noise; at degree 14 it is 120, and $120/4^{14} = 4.5 \times 10^{-7}$ is
+below. So the camera that reads the tide reaches degree 13.
 :::
 
 **[2.3]** A pixel inside water reads a trace of $4\pi G\matter\rho = 8.4 \times 10^{-7}\unit{s^{-2}}$. Where does it
@@ -420,22 +429,23 @@ orthonormality. Only the mass is left, and the field outside is $-G\matter M/r$.
   this section.
 :::
 
-[^conjugate]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XII, with $h = r^\ell Y_{\ell m}$ and no
+[^conjugate]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XII, with $h = r^\ell Y_{\ell m}$ and no
     complex conjugate; for a real density its moment is $(-1)^m\matter Q_{\ell,-m}$.
 
 [^hamilton]: Section 1.7 shows that $\matter Q_h$ also
     [generates the motion of an impulsive tide](/tutorial/newton/hamilton/#an-impulsive-tide-is-the-motion-generated-by-a-moment-of-the-mass).
 
-[^letters]: A black hole's quadrupole (section 11.4) is a sixth of this one.
+[^letters]: A black hole's quadrupole (section 11.4) is a sixth of this one, and the moment of a rotor in section A.1 is a
+    third.
 
-[^quantum]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+[^quantum]: Belenchia and others analysed this thought experiment (2018) [@Belenchia2018]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
 
 [^snr]: Here it is the ratio of the monopole; the small camera [below](#round-the-camera-distant-matter-makes-a-sum-of-growing-harmonics)
     uses that of the uniform tide.
 
 [^person]: The ball model of the person is that of *The gravitational camera* (Mohsenvand 2026), Sec. II.
 
-[^handheld]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^handheld]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:handheld).
 
 [^shape]: This assumes that the region cut out round the pixel is a ball, or as symmetric as a cube.

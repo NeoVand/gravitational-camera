@@ -129,7 +129,7 @@ async function chapter(n) {
 	// (e)
 	check(n.waveSize.toExponential(2) === '2.79e-16' && Math.round(n.steady / 1e5) / 10 === 1.5, `(e) ${n.waveSize} ${n.steady}`);
 	has('The rotor\'s changes at 100 Hz, at 99 times the wave\'s', '(e)');
-	has('a wave 35 times the true one for a wave from $(-0.45, -0.35, 0.82)$, with the rotor turning in the $xy$ plane and the pixel in it at 30° from $\\hat x$', '(e)');
+	has('a wave 35 times the true one for a wave from $(-0.45, -0.35, 0.82)$, with the rotor turning in the $xy$ plane, the pixel in that plane, and the rotor at 30° from $\\hat x$ as seen from the pixel', '(e)');
 	// (f), (g)
 	check((n.amp[0] * 100).toFixed(1) === '11.8' && Math.round(n.amp[0] * 100) === 12 && (n.amp[1] * 100).toFixed(1) === '8.3', `(f) ${n.amp}`);
 	check(n.dir[0].toFixed(1) === '4.8' && n.dir[1].toFixed(1) === '6.8', `(g) ${n.dir}`);

@@ -18,9 +18,9 @@ comes.[^first]
 
 {{paper fig:same-outside}}
 
-Which part of a body's density does the field outside fix, and which part can it never see? Section 2.3 found that many interiors
-[share every moment](/tutorial/outside/multipoles/#at-the-cameras-own-place-the-tide-stays-finite-while-the-tidal-column-grows-without-limit)
-of the mass and so the same field outside. Here we build such interiors, find the part they share, and show why the
+Which part of a body's density does the field outside fix, and which part can it never see? Section 2.3 found that a uniform ball and a uniform shell of one mass
+[share every moment](/tutorial/outside/multipoles/#outside-a-body-the-potential-is-a-list-of-moments)
+and so the same field outside. Here we build such interiors, find the part they share, and show why the
 picture that assumes least can never show a core.
 
 ::: plain
@@ -299,9 +299,11 @@ drawing.](tut-null-split){#fig:null-split}
 ## The least assuming interior is the harmonic part, and it never shows a core
 
 We want the interior that assumes least about what the camera cannot see. Section 2.1 described the **least assuming
-picture** as built in proportion to the readings, treating every point inside alike and independently. Both halves
-point to $\matter\rho_h$. The readings are the moments $\langle\matter\rho, h\rangle$, so a picture built in proportion
-to them is a sum of harmonic functions, and it lies in $\mathcal H$; only $\matter\rho_h$ in $\mathcal H$ has the right
+picture** as one whose value at every point is a sum of the readings, each multiplied by a fixed weight, and which treats
+every point inside alike and independently. Both halves point to $\matter\rho_h$. The readings are the moments
+$\langle\matter\rho, h\rangle$ against harmonic functions $h$. When no
+point inside is favoured, the fixed weights of the readings are themselves made of these functions $h$ (section 3.5
+derives this), so the picture is a sum of harmonic functions and lies in $\mathcal H$; only $\matter\rho_h$ in $\mathcal H$ has the right
 readings, since two such members would differ by a member of $\mathcal H$ orthogonal to all of $\mathcal H$. Treating
 every point alike and independently means measuring a picture by $\int\matter\rho^2\,\dd V$.
 
@@ -620,7 +622,7 @@ a little below zero.
 - Ulvi Yurtsever, Caren Marzban and Marina Meilă, "On the gravitational inverse problem" (2010, arXiv:1004.4939).
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, with the flush, the skin and the
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, with the flush, the skin and the
     nugget in its Fig. [](/paper/#fig:same-outside).
 
 [^jump]: Poisson's equation holds across a jump of the density in an integrated sense (section 2.4), which is all the
@@ -635,12 +637,16 @@ a little below zero.
 
 [^layer]: Such a layer makes the pull jump by $4\pi G$ times its surface density (the pillbox of section 1.3).
 
-[^np]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation [](/paper/#eq:split);
+[^np]: The split rests on Hermann Weyl's method of orthogonal projection (1940), and Isakov's book applies it to
+    sources [@Isakov1990]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation [](/paper/#eq:split);
     the nugget's flush is its equation [](/paper/#eq:harmonic-point).
 
-[^likely]: With finitely many pixels the noiseless best guess is harmonic but not $\matter\rho_h$; section 3.5 derives it, first shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equation [](/paper/#eq:wiener).
+[^likely]: With finitely many pixels the noiseless best guess is harmonic but not $\matter\rho_h$; section 3.5
+    derives it. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equation [](/paper/#eq:wiener).
 
-[^later]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII; sections 13.2 and 13.3 treat it.
+[^later]: Sections 13.2 and 13.3 treat readings at two times. Discussed in *The gravitational camera* (Mohsenvand 2026),
+    Sec. XIII.
 
-[^array]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^array]: The factor $e^{-kz}$ for each ripple of a layer is standard in geophysics [@Parker1973]; the tide's second
+    derivative brings the $k$. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:array-data).

@@ -47,7 +47,7 @@ at the rate $\tfrac12\dot{\field h}_{ij}$. That rate has no trace, because the s
 rate of shear itself, $\dot{\tilde u}_{ij} = \tfrac12\dot{\field h}_{ij}$.
 
 **The stress.** The viscous stress of section 4.4, the force per area across a face, is $2\matter\eta\,\dot{\tilde
-u}_{ij} = \matter\eta\,\dot{\field h}_{ij}$, which 4.4 called $\matter T_{ij}$, counting a pull as positive. Einstein's
+u}_{ij} = \matter\eta\,\dot{\field h}_{ij}$, which section 4.4 called $\matter T_{ij}$, counting a pull as positive. Einstein's
 equation reads instead the $\sym{stress-energy-tensor}{\matter T}_{ij}$ of
 [section 6.5](/tutorial/relativity/stress-energy/#in-the-stresses-the-sign-is-that-of-a-flow-of-momentum), the flow of
 momentum, which counts a push as positive and so is minus 4.4's stress for matter at rest. With 6.5's sign, used from
@@ -189,7 +189,7 @@ sends out or how it pulls. A warm body does send out a faint glow, set by the sa
 [Kirchhoff's law](/tutorial/waves/radiance/#a-warm-bodys-glow-over-its-absorption-is-the-radiance-of-an-enclosure-at-its-temperature)
 a body that absorbs also emits; section 10.3 bounds this glow of a closed furnace.[^scatter]
 
-## The pull of matter slows a wave very slightly, and its stiffness reflects almost nothing
+## The pull of matter slows a wave very slightly, and a face of matter reflects almost nothing
 
 A glass lens bends light because light is slower in glass, and a mirror returns it because the speed changes sharply at
 its face. Both are set by the [refractive
@@ -283,31 +283,46 @@ The second, divided by $\omega/c$, is the refractive index of the matter itself:
 $$\boxed{\;n - 1 = \frac{2\pi G\matter\rho}{\omega^2} ,\;} \label{eq:peters}$$
 
 found by P. C. Peters [@Peters1974], who added the waves scattered by the masses of a thin sheet; he found no such term
-for light. The units agree, since $G\matter\rho$ is in $\mathrm{s^{-2}}$. The index is half the trace of the tide inside
-matter, $4\pi G\matter\rho$ (section [7.3](/tutorial/geometry/einstein-equation/#inside-matter-the-tide-has-a-part-fixed-by-the-matter-at-that-point)),
-over $\omega^2$, and it tends to one as $\matter\rho \to 0$ or $\omega \to \infty$. For steel ($7850\unit{kg\,m^{-3}}$)
-at 1 kHz it is $8.3\times10^{-14}$, where glass slows light by 0.5. The stiffness term is smaller still, by $4\matter\mu
+for light. The units agree, since $G\matter\rho$ is in $\mathrm{s^{-2}}$. The excess $n - 1$ is half the trace of the tide inside matter, $4\pi G\matter\rho$ (section [7.3](/tutorial/geometry/einstein-equation/#inside-matter-the-tide-has-a-part-fixed-by-the-matter-at-that-point)),
+over $\omega^2$, and it vanishes as $\matter\rho \to 0$ or $\omega \to \infty$. For steel ($7850\unit{kg\,m^{-3}}$)
+at 1 kHz $n - 1 = 8.3\times10^{-14}$, where glass has 0.5 for light. The stiffness term is smaller still, by $4\matter\mu
 /\matter\rho c^2 = 4(c_T/c)^2 = 4\times10^{-10}$. For a body of finite width the potential also varies across the ray,
 which adds terms of the same order, so applied to a ball the index gives the phase to within a factor of order one.
 
-**Reflection.** At a sharp face from empty space, where $k_1 = \omega/c$, into a solid with $k_2$ from [](#eq:press),
-the wave is $e^{ik_1z} + r\,e^{-ik_1z}$ for $z < 0$, with $r$ the **reflection amplitude**, a pure number. The field
-equation has no source concentrated on the face, so the strain and its slope are continuous there. The first makes the
-wave $(1 + r)\,e^{ik_2z}$ for $z > 0$, and the second gives $k_1(1 - r) = k_2(1 + r)$, so $r = (k_1 - k_2)/(k_1 +
-k_2)$, and
-with $k_2 \approx k_1(1 - 8\pi G\matter\mu/c^2\omega^2)$,
+**Reflection.** The wave now passes from empty space into the slab through a sharp face, and we want the part that comes
+back. We assume that **the slab is wider and thicker than the wave is long**. The density jumps at the face, so by
+Poisson's equation $\field\Phi''$ jumps there, from zero outside to $4\pi G\matter\rho$ inside. The potential
+$\field\Phi$ and its slope are continuous, and so are $K$ and $K'$. Of the three parts of the local wavenumber $q = K +
+q_1 + q_2$, therefore, only $q_2$ steps at the face, from zero outside to $2\pi G\matter\rho/c\,\omega$ inside.
 
-$$\boxed{\;r = \frac{4\pi G\matter\mu}{c^2\omega^2} .\;}$$
+On the inner side of the face the wave has the wavenumber $K + q_1 + q_2$. On the outer side there are two waves: the arriving one, of
+wavenumber $K + q_1$ and amplitude 1, and the one that travels back. Its wavenumber is $-K + q_1$, because the step
+$2Kq_1 = iK'$ is unchanged when $K$ becomes $-K$. Its amplitude $r$ is the **reflection amplitude**, a pure number. The
+equation $\psi'' + K^2\psi = 0$ has no source concentrated on the face, so $\psi$ and its slope are continuous there. The
+first makes the amplitude inside $1 + r$, and the second gives
 
-It vanishes with the stiffness. Steel reflects $1.7\times10^{-23}$ of a 1 kHz wave's amplitude, and $r^2 =
-2.8\times10^{-46}$ of its energy. The far face of a wall reflects $-r$, so a wall of any thickness returns at most twice
-this.
+$$(K + q_1) + r\,(-K + q_1) = (1 + r)(K + q_1 + q_2) .$$
 
-**Press's mirror.** A mirror must reflect strongly, which needs $16\pi G\matter\mu/c^2\omega^2 \gtrsim 1$. It must also
-be wider than the reduced wavelength $\bar\lambda = c/\omega$, or the wave goes round it, and larger than its own
-Schwarzschild radius $r_s = 2G\matter M/c^2$ (section 5.5), or it is a black hole. For a ball of radius $R$, $R > r_s$
-means $R^2 < 3c^2/8\pi G\matter\rho$, and with $R > c/\omega$ this needs $\omega^2 > 8\pi G\matter\rho/3$. With the first
-condition, $\matter\mu > \matter\rho c^2/6$. A friction acts in the same way with $\omega\matter\eta$ in the place of
+The terms in $q_1$ cancel and leave $-2Kr = (1 + r)\,q_2$. Since $q_2$ is tiny beside $K$, $r = -q_2/2K$, which is
+
+$$\boxed{\;r = -\frac{n - 1}2 = -\frac{\pi G\matter\rho}{\omega^2} .\;} \label{eq:face}$$
+
+A face reflects half the step of the index, as it does for light (section
+[5.1](/tutorial/waves/wave-equation/#a-sharp-change-of-index-sends-part-of-a-wave-back)), and the minus sign says that
+the strain comes back reversed. Steel reflects $4.2\times10^{-14}$ of a 1 kHz wave's amplitude, and $r^2 =
+1.7\times10^{-27}$ of its energy.
+
+Stiffness adds a much smaller term. By [](#eq:press) it changes the index by $-8\pi G\matter\mu/c^2\omega^2$, and half of
+this step, with the sign reversed, adds $+4\pi G\matter\mu/c^2\omega^2$ to $r$. For steel at 1 kHz that is
+$1.7\times10^{-23}$, smaller than the first term by $4\matter\mu/\matter\rho c^2 = 4(c_T/c)^2 = 4\times10^{-10}$. The far
+face of a wall reflects $-r$, so a wall of any thickness returns at most twice what one face does.
+
+**Press's mirror.** A mirror must reflect strongly. It must also be wider than the reduced wavelength $\bar\lambda =
+c/\omega$, or the wave goes round it, and larger than its own Schwarzschild radius $r_s = 2G\matter M/c^2$ (section 5.5),
+or it is a black hole. For a ball of radius $R$, $R > r_s$ means $R^2 < 3c^2/8\pi G\matter\rho$, and with $R > c/\omega$
+this needs $\omega^2 > 8\pi G\matter\rho/3$. So the density alone makes no mirror: [](#eq:face) then stays below
+$\tfrac38$, and comes near it only for a ball that is almost a black hole. Strong reflection by stiffness needs $16\pi
+G\matter\mu/c^2\omega^2 \gtrsim 1$, and with the same condition on $\omega$, $\matter\mu > \matter\rho c^2/6$. A friction acts in the same way with $\omega\matter\eta$ in the place of
 $\matter\mu$, since the stress $-\matter\eta\dot{\field h}$ is $i\omega\matter\eta\field h$. Up to a number of order
 one, a gravitational mirror needs $\matter\mu > \matter\rho c^2$ or $\omega\matter\eta > \matter\rho c^2$, as Press
 found [@Press1979]. Since $\matter\mu = \matter\rho c_T^2$, stiffness would need shear sound about as fast as light; steel
@@ -319,20 +334,21 @@ and density $\matter\rho = 3\matter M/4\pi R^3$, crossed by a wave of reduced wa
 
 - the index delays the wave across a diameter by $(n - 1)(\omega/c)\,2R = 4\pi G\matter\rho R/c\omega$, which is
   $3\mathcal C\bar\lambda/R$;
-- with $\matter\mu = \matter\rho c_T^2$, the face reflects $r = 3\mathcal C(c_T/c)^2(\bar\lambda/R)^2$;
+- a sharp face of its matter reflects $|r| = \pi G\matter\rho/\omega^2 = \tfrac34\mathcal C(\bar\lambda/R)^2$, to which
+  stiffness, with $\matter\mu = \matter\rho c_T^2$, adds the fraction $4(c_T/c)^2$;
 - with the friction $\mathrm{Re}\,\matter\eta = \matter\rho c_T^2/\omega Q$ of a solid of quality factor $Q$ (section
   [4.4](/tutorial/response/viscosity/#a-ringing-solids-friction-is-its-quality-factor)), the first section's $\alpha$
   gives the optical depth $2R\alpha = (24\mathcal C/Q)(c_T/c)^2(\bar\lambda/R)$;
 - as a gravitational lens it has the focal ratio $N = 1/8\mathcal C$ (section 5.5).
 
-After $\mathcal C$, every factor is below one for a body that can act on the wave at all: shear sound is slower than
-light, and a body smaller than $\bar\lambda$ diffracts the wave instead of bending, reflecting or shadowing it.
+The first three are $\mathcal C$ times a number, 3, $\tfrac34$ or $24/Q$, times ratios that are below one for a body that
+can act on the wave at all: shear sound is slower than light, and a body smaller than $\bar\lambda$ diffracts the wave
+instead of bending, reflecting or shadowing it. The number $24/Q$ is itself below one unless $Q$ is less than 24.
 
 **Absorption by an elastic body.** In a uniform solid the push of the wave on the matter, the divergence of the stress
 $\matter\mu\field h_{ij}$, is zero, because the strain has no divergence; it survives only where $\matter\mu$ changes,
 at the surface. F. J. Dyson used this to find the energy an elastic body takes from a wave [@Dyson1969], and L. Smolin
-wrote the absorption of a body of length $L$ and mass $\matter M$ as $(G\matter M/Lc^2)(\lambda/L)^2(c_T/c)^3$, every
-factor again below one [@Smolin1984; @Smolin1985]. He concluded that no stable matter absorbs or confines gravitational
+wrote the absorption of a body of length $L$ and mass $\matter M$ as $(G\matter M/Lc^2)(\lambda/L)^2(c_T/c)^3$, every factor below one [@Smolin1984; @Smolin1985]. He concluded that no stable matter absorbs or confines gravitational
 waves over a broad band.
 
 ::: derivation
@@ -437,12 +453,15 @@ number, as it should be.
 
 **At the camera.** The camera is at $\vect x = r\hat N$, outside every particle's path. At $t_{\rm p}$ the particle is
 $vt_{\rm p}$ from the source, and its news arrives at $t \approx t_{\rm p} + r/c - (vt_{\rm p}/c)\,\hat N\cdot\hat n'$,
-so $t - r/c \approx t_{\rm p}(1 - \hat N\cdot\vect v/c)$. As long as $t - r/c$ is much shorter than $r/c$, the
-particle is still far nearer the source than the camera, so $R = r$ and $\hat n_R = \hat N$ to that accuracy, and
+so $t - r/c \approx t_{\rm p}(1 - \hat N\cdot\vect v/c)$. As long as $t - r/c$ is much shorter than $(1 - \hat
+N\cdot\vect v/c)\,r/c$, the particle is still far nearer the source than the camera, so $R = r$ and $\hat n_R = \hat N$
+to that accuracy, and
 
 $$\field{\bar h}_{kl} = \frac{4G\matter E}{c^6r}\,\frac{v_kv_l}{1 - \hat N\cdot\vect v/c} ,$$
 
-a constant switched on at $t = r/c$. For a star 10 kpc away, $r/c$ is 33,000 years. **A limit.** For slow particles,
+a constant switched on at $t = r/c$. For a star 10 kpc away, $r/c$ is 33,000 years, so a particle sent across the line
+of sight at nearly $c$ holds the step for thousands of years. A particle sent only 5° from the line of sight follows its
+own signal closely, and for it the limit $(1 - \cos5°)\,r/c$ is 124 years. **A limit.** For slow particles,
 $v \ll c$, the denominator is one, and with $\matter E = mc^2$ the step is $(4G/c^4r)\,mv_kv_l$, the step that
 [section 7.7](/tutorial/geometry/quadrupole-formula/#a-compact-source-is-read-at-zero-wavevector-where-its-stress-is-half-the-acceleration-of-its-quadrupole)'s
 quadrupole formula gives for a mass sent off at the speed $v$, whose quadrupole $mx_kx_l$ then has the second
@@ -619,8 +638,8 @@ orbits and the merger do not keep the pattern of a slow pair.
 
 **What the two results rest on.** The burst's memory, $(qG\matter E/2c^4r)\sin^2\theta$, rests on linear theory
 outside the source, with $\matter E$ the energy that reaches far away; on particles that leave one small region on
-straight lines at nearly $c$, with the pattern $1 + qP_2$; on a camera that none of them hits, read for a time much
-shorter than $r/c$ after the step; and on a remnant whose recoil is neglected. The merger's memory rests on all of
+straight lines at nearly $c$, with the pattern $1 + qP_2$; on a camera that none of them hits, read for a time much shorter than $r/c$ after the step, and shorter still, by $1 -
+\cos\beta$, for a jet at a small angle $\beta$ from the line of sight; and on a remnant whose recoil is neglected. The merger's memory rests on all of
 these and on two more premises: Isaacson's result, which makes the waves a source, and the pattern of a slow circular
 pair for the whole of $\matter{\Delta E}$, which the last orbits and the merger do not keep.
 
@@ -737,8 +756,10 @@ keep the value of [](#eq:memory-sum), and why does the formula fail for a camera
 through?
 
 ::: solution
-The step was derived for times after its arrival much shorter than $r/c$, while the particles are still far nearer the
-source than the camera: here $r/c = 33{,}000$ years. A camera in a jet's path has $\hat n' = \hat N$ for some
+The step was derived for times after its arrival much shorter than $(1 - \cos\beta)\,r/c$, with $\beta$ the angle between
+the particles' path and the line of sight, while the particles are still far nearer the source than the camera. Here
+$r/c = 33{,}000$ years, so the step of a burst that is spread over the sky lasts for thousands of years, and that of a
+narrow jet 5° from the line of sight fades within about a century. A camera in a jet's path has $\hat n' = \hat N$ for some
 particles, where the denominator $1 - \hat n'\cdot\hat N$ vanishes; those particles reach the camera, and the field
 there is not a wave arriving from the source.
 :::
@@ -759,21 +780,24 @@ $P_3$ is odd, brighter toward one pole, so the memory changes sign with $\cos\th
 the $\cos^2\psi$ part that a dipole lacks.
 :::
 
-**[7.8]** A steel wall of thickness $d$ stands in a 1 kHz wave. Show that it reflects the amplitude $r(1 -
-e^{2ik_2d})$, to first order in $r$, and find its largest value. How many walls, spaced so that their reflections add
-in step, would reflect half the amplitude, and how thick would the stack be if each wall and each gap were a quarter of
-a wavelength?
+**[7.8]** A steel wall of thickness $d$, much wider than the wave is long, stands in a 1 kHz wave. Show that it reflects
+the amplitude $r(1 - e^{2ikd})$, to first order in $r$, with $r$ from [](#eq:face) and $k$ the wavenumber, and find its
+largest size. How many walls, spaced so that their reflections add in step, would reflect half the amplitude, and how
+thick would the stack be if each wall and each gap were a quarter of a wavelength? Could such a stack exist?
 
 ::: solution
-The front face reflects $r$; the back face reflects $-r$, delayed by the round trip $2k_2d$ through the wall, so the
-sum is $r(1 - e^{2ik_2d})$, of size $2r|\sin k_2d|$, at most $2r = 3.4\times10^{-23}$. Each wall then adds $2r$ in
-step, so half the amplitude needs about $1/4r = 1.5\times10^{22}$ walls. Each wall and gap together are half a
-wavelength, 150 km, so the stack is $2.2\times10^{27}$ m long, about $2\times10^{11}$ light-years.
+The front face reflects $r$; the back face reflects $-r$, delayed by the phase $2kd$ of the round trip through the wall,
+so the sum is $r(1 - e^{2ikd})$, of size $2|r||\sin kd|$. It is largest, $2|r| = 8.3\times10^{-14}$, for a wall a quarter
+of a wavelength thick, 75 km. Each such wall then adds $2|r|$ in step, so half the amplitude needs about $1/4|r| =
+6\times10^{12}$ walls. Each wall and gap together are half a wavelength, 150 km, so the stack is $9\times10^{17}$ m
+long, about 95 light-years. It could not exist. The steps above need a weak field, and between the middle of a slab of steel of thickness $L$ and its face the potential
+differs by $\tfrac12\pi G\matter\rho L^2$, which reaches $c^2$ already at $L = 3.3\times10^{11}$ m, about twice the
+distance to the Sun. A stack far thicker than that would collapse under its own gravity.
 :::
 
 **[7.8]** A wave arrives at a ball of radius $R$ and density $\matter\rho$. Using only that a mirror must be wider than
-$c/\omega$, larger than its Schwarzschild radius, and reflect strongly, show that a gravitational mirror needs
-$\matter\mu > \matter\rho c^2/6$, and say what this asks of the speed of shear sound.
+$c/\omega$ and larger than its Schwarzschild radius, and that its stiffness must reflect strongly, show that such a
+gravitational mirror needs $\matter\mu > \matter\rho c^2/6$, and say what this asks of the speed of shear sound.
 
 ::: solution
 Strong reflection needs $16\pi G\matter\mu/c^2 \gtrsim \omega^2$. A ball larger than its Schwarzschild radius has
@@ -801,7 +825,7 @@ $4.0\times10^{-21}$ for $3\times10^{46}$ J at 10 kpc.
   [](/paper/#eq:alpha), "the result found by Hawking", $10^{-37}\unit{m^{-1}}$ and $10^{21}$ light-years.
 - [Section V](/paper/#sec:waves): the power and the paper's [](/paper/#eq:dumbbell), through section 7.7.
 - [Section VII](/paper/#sec:no-lens): [*The optical constants of matter*](/paper/#par:the-optical-constants-of-matter),
-  with the paper's [](/paper/#eq:index), Press's stiffness, mirror and reflection, and [](/paper/#eq:optics-bound).
+  with the paper's [](/paper/#eq:index), the reflection of a face, Press's stiffness and mirror, and [](/paper/#eq:optics-bound).
 - [Section XI](/paper/#sec:vistas): [*Memory*](/paper/#par:memory), with the paper's [](/paper/#eq:memory) and
   [](/paper/#eq:merger-memory) and the spin memory; [*An exploding star*](/paper/#par:an-exploding-star), with the jets,
   the paper's [](/paper/#eq:burst-memory) and $4\times10^{-21}$; Figure [](/paper/#fig:memory); and [*Scattering,
@@ -818,8 +842,9 @@ $4.0\times10^{-21}$ for $3\times10^{46}$ J at 10 kpc.
 - M. Favata, "The gravitational-wave memory effect" [@Favata2009]: a review, with the memory of mergers.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, in
-    [*Absorption*](/paper/#par:absorption), as its equations [](/paper/#eq:damped) and [](/paper/#eq:alpha), and in
+[^first]: Hawking (1966) found the damping by viscosity, and Ya. B. Zel'dovich and A. G. Polnarev (1974) the lasting
+    change [@Hawking1966; @ZeldovichPolnarev1974]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI,
+    in [*Absorption*](/paper/#par:absorption), as its equations [](/paper/#eq:damped) and [](/paper/#eq:alpha), and in
     Sec. XI, in [*Memory*](/paper/#par:memory).
 
 [^press]: A shear modulus $\matter\mu$ changes the square of the wave's wavenumber by the fraction $16\pi
@@ -836,17 +861,20 @@ $4.0\times10^{-21}$ for $3\times10^{46}$ J at 10 kpc.
 [^u]: Sections 6.5 and 7.3 use this letter, in this colour, for the energy density of light; here it is the wave's. The
     matter colour fits because an energy density is a source of gravity.
 
-[^peters]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in [*Scattering, earthquakes and
+[^peters]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in [*Scattering, earthquakes and
     tails*](/paper/#par:scattering-earthquakes-and-tails), as $3\times10^{-51}\unit{m^2\,sr^{-1}}$ for a person.
 
 [^scatter]: Figure [](/paper/#fig:closed-furnace) of the paper shows the closed furnace.
 
-[^optics]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VII, in [*The optical constants of
+[^optics]: The index is Peters's (1974) and the effect of stiffness Press's (1979) [@Peters1974; @Press1979].
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VII, in [*The optical constants of
     matter*](/paper/#par:the-optical-constants-of-matter), with the index as its equation [](/paper/#eq:index) and the
     four constants of a ball as its equation [](/paper/#eq:optics-bound).
 
-[^memory]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:memory) [@Thorne1992], with the jets and the
-    burst of an exploding star, its equation [](/paper/#eq:burst-memory).
+[^memory]: The formula is given by Thorne (1992), and for the neutrinos of a collapsing star by Epstein (1978) and
+    Turner (1978) [@Thorne1992; @Epstein1978; @Turner1978]. Discussed in *The gravitational camera* (Mohsenvand 2026),
+    Sec. XI, as its equation [](/paper/#eq:memory), with the jets and the burst of an exploding star, its equation
+    [](/paper/#eq:burst-memory).
 
 [^turn]: By section [5.4](/tutorial/waves/polarization/#a-wave-across-the-line-of-sight-has-two-patterns-of-stretch),
     turning the axes by an angle $\varphi$ about $\hat N$ turns $\field h_+ + i\field h_\times$ by the angle $2\varphi$
@@ -854,5 +882,5 @@ $4.0\times10^{-21}$ for $3\times10^{46}$ J at 10 kpc.
 
 [^q]: Not the $q = kz$ of section 3.7.
 
-[^merger]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:merger-memory), with the memory against
+[^merger]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:merger-memory), with the memory against
     direction in its Figure [](/paper/#fig:memory).

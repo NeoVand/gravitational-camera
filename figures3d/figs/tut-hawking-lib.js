@@ -267,8 +267,8 @@ export async function chapter(check) {
 	has(r`$$\boxed{\;\Gamma_2 \to \frac{256}{225}\,x^6\;} \qquad (x \to 0) .$$`, 'Page\'s limit');
 	has(r`At $x = 0.1$, $\Gamma_2 = 3.1\times10^{-6}$.`, 'Gamma_2 at 0.1');
 	has(r`with $\Gamma_2(0.3) = 0.055$`, 'Gamma_2 at 0.3');
-	has(r`Solved by numbers, $\sigma_{\rm abs}$ reaches the capture cross-section near $x = 1$ and then swings about it by a few
-per cent`, 'the cross-section');
+	has(r`Solved by numbers, $\sigma_{\rm abs}$ comes within about 7 per cent of the capture cross-section near $x = 1$ and then
+approaches it, swinging mostly below it by a few per cent`, 'the cross-section');
 	has(r`\sum_{\ell\ge2}(2\ell + 1)\,\Gamma_\ell`, 'the partial-wave sum');
 	has(r`$\pi b_c^2 = 27\pi G^2\matter M^2/c^4$`, 'the capture area');
 	check(sci(gamma(2, index(0.1)), 1) === '3.1e-6' && gamma(2, index(0.3)).toFixed(3) === '0.055', 'Gamma_2 at 0.1 and 0.3');

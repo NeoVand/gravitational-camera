@@ -231,7 +231,7 @@ $$\boxed{\;\matter Q_{ij} = \tfrac12\int\matter\rho\,\bigl(x_ix_j - \tfrac13r^2\
 | The hole's quadrupole | $\tfrac12\int\matter\rho\,(x_ix_j - \tfrac13r^2\delta_{ij})\,\dd V$ | 1 |
 
 So the hole's quadrupole is half of Newton's and a sixth of 2.3's, and from here on we use only it. **Why
-this one:** a moment defined by its energy comes with its push, so Part 4's formulas for power and noise apply to it
+this one:** a moment defined by its energy comes with its push, so the formulas of Part 4 for power and noise apply to it
 with no extra factor. **How it would be measured:** by the extra potential far away, $-3G\matter Q_{ij}x_ix_j/r^5$.
 **An example:** two masses $m$ at $z = \pm a$ have $\matter Q_{zz} = \tfrac23ma^2$. **A non-example:** a round body
 has $\matter Q_{ij} = 0$, though its $\int\matter\rho\,x_ix_j\,\dd V$ is not zero.
@@ -278,8 +278,7 @@ $f = -\curv\tE_{ij}$ works at 4.1's rate $f\dot y = -\curv\tE_{ij}\dot{\matter Q
 rate of change of $\curv\tE_{ij}\matter Q_{ij}$, so the two agree on average. **A number:** in
 the pair, each tide's turning entry $\curv\tE_{xx}$ swings by $\tfrac32G \matter M/d^3 = 561\unit{s^{-2}}$ at
 $2\Omega$, so each hole's quadrupole swings by $\nu\cdot2\Omega\cdot561\unit{s^{-2}} = 4\times10^{33}\unit{kg\,m^2}$,
-nine billionths of $\matter Mr_s^2$. **Meaning:** the hole's shape follows the tide's rate of change, so it stores
-none of the tide's work and keeps all of it.
+nine billionths of $\matter Mr_s^2$. **Meaning:** the hole's shape follows the tide's rate of change, so it gives none of the tide's work back.
 
 **A turning hole** (a sketch). A tide that is steady far away but not symmetric about the spin axis, with the pattern
 $e^{im\varphi}$ and $m \ne 0$, turns backward at $\Omega_H$ as seen from the turning horizon, which therefore meets it
@@ -369,7 +368,7 @@ of each.
 
 **The same number.** Section [11.3](/tutorial/black-holes/hawking/#mode-by-mode-a-hole-is-a-grey-body) found $\Gamma_2$
 another way, by solving the Regge–Wheeler equation for a wave scattered off the hole. With $x = G\matter M\omega/c^3$
-(local, as in 11.3)[^x], its $\Gamma_2$ is 1.013 times Page's form at $x = 0.002$ and 1.070 times at $x = 0.01$, and the
+(local, as in section 11.3)[^x], its $\Gamma_2$ is 1.013 times Page's form at $x = 0.002$ and 1.070 times at $x = 0.01$, and the
 excess shrinks in proportion to $x$, as about $2\pi x$. So the friction found from the growth of the horizon and the
 absorption found from scattering are one number (Figure [](#fig:friction-to-gamma)). **Number:** at
 $x = 0.01$ the hole absorbs about $1.2\times10^{-12}$ of the quadrupole part of a wave. Long waves pass a hole almost
@@ -404,7 +403,7 @@ $\tilde{\curv\tE}_{ij}\tilde{\curv\tE}^*_{ij} + \tilde{\curv\tB}_{ij}\tilde {\cu
 or $\tfrac12\omega^5\field h^2\,\mathrm{Im}\,\chi$. The degree two absorbs
 $(5\pi c^2/\omega^2)\Gamma_2F = 5c^5\Gamma_2\field h^2/32G$. Setting the two equal gives
 
-$$\boxed{\;\mathrm{Im}\,\chi(\omega) = \frac{5c^5\,\Gamma_2(\omega)}{16\,G\omega^5}\;} ,$$
+$$\boxed{\;\mathrm{Im}\,\chi(\omega) = \frac{5c^5\,\Gamma_2(\omega)}{16\,G\omega^5}\;} .$$
 
 **Limit:** with Page's $\Gamma_2$ it is
 $(5c^5/16G\omega^5)(16G\nu\omega^6/5c^5) = \nu\omega$, the
@@ -441,7 +440,7 @@ its mass and spin again, and nothing of what fell in.
 
 ## The friction trembles at the hole's temperature
 
-We want the trembling of the hole's quadrupole . Section
+We want the trembling of the hole's quadrupole. Section
 [4.6](/tutorial/response/fluctuation-dissipation/#the-theorem-holds-for-every-linear-body-at-every-frequency)'s
 theorem says that a reading $y$ of a body at temperature $T$, with its conjugate push, trembles with the spectrum
 $S_{yy} = (2\kB T/\omega)\,\mathrm{Im}\,\chi_{yy}$. We assume that **the hole is at its Hawking temperature**
@@ -460,7 +459,7 @@ five independent trace-free combinations of $\matter Q_{ij}$ tremble alike and i
 
 $$\begin{gathered}
 \langle\matter Q_{ij}(t)\,\matter Q_{kl}(0)\rangle = \Pi_{ijkl}\int S_Q\,e^{-i\omega t}\,\frac{\dd\omega}{2\pi},\\
-S_Q = \frac{\hbar\,r_s^5}{360\pi G} ,
+S_Q = \frac{\hbar\,r_s^5}{360\pi G} .
 \end{gathered}$$
 
 **Units:** $\hbar r_s^5/G$ is $\mathrm{J\,s\,m^5}$ over $\mathrm{m^3\,kg^{-1}\,s^{-2}}$, or $\mathrm{kg^2\,m^4\,s}$, a
@@ -486,7 +485,7 @@ the trembling holds no new fact about the hole. Read the other way, section
 [4.6](/tutorial/response/fluctuation-dissipation/#a-push-shaped-like-the-reading-makes-a-thermometer-that-needs-no-model-of-the-body)'s
 thermometer divides the noise by the friction and returns $T_H$:
 
-$$T_H = \frac{S_Q}{2\kB\,\nu} = \frac{\hbar c^3}{8\pi G\matter M\kB} ,$$
+$$T_H = \frac{S_Q}{2\kB\,\nu} = \frac{\hbar c^3}{8\pi G\matter M\kB} .$$
 
 What it confirms is the [long-wave result](#the-same-friction-absorbs-long-gravitational-waves): the friction and the
 absorption are one number. A camera beside the hole reads that temperature without absorbing
@@ -615,17 +614,18 @@ $\Gamma_2 = 16G\nu\omega^6/5c^5$.
 
 [^nu]: Here $\nu$ is not a frequency, which stays $\omega$; the letter $f$ is the push.
 
-[^table]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair), whose Table
+[^table]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair), whose Table
     [](/paper/#tab:hair) sets a stone against a hole, and [Sec. XIV](/paper/#sec:hole).
 
-[^fric]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), as its equation
+[^fric]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), as its equation
     [](/paper/#eq:horizon-friction); the pair of holes is from [Sec. XI](/paper/#sec:vistas).
 
-[^weight]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), under *The weight
+[^weight]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), under *The weight
     of a black hole's response*.
 
-[^noise]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), as its equations
-    [](/paper/#eq:hole-noise) and [](/paper/#eq:hole-thermometer).
+[^noise]: W. D. Goldberger and I. Z. Rothstein (2020) found this noise by matching to Hawking's radiation
+    [@GoldbergerRothstein2020]. Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec.
+    XIV](/paper/#sec:hole), as its equations [](/paper/#eq:hole-noise) and [](/paper/#eq:hole-thermometer).
 
 [^sigma]: Never a bare $\sigma$, which in Part 3 is a surface density.
 

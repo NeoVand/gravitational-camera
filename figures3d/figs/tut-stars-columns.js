@@ -44,7 +44,7 @@ const EXT = { h: 52, y1: 70 };               // magnitudes
 const MAIN = 0.75, SIGHT = 0.6, HALO = 0.7;
 const SUN = 2.1;                             // the Sun's mark, its radius
 const INSIDE = 5;                            // a strip's name, in from its axis at its top
-const caption = 'Look first at the density strip: along the line toward the centre the density of stars rises into the bulge, and its column is 102 times the anticentre\'s. Below it, the dust\'s extinction climbs to 31 magnitudes along the same line, which hides that centre from light. Curves from the model.';
+const caption = 'Look first at the density strip: along a level line 20 pc above the mid-plane the density of stars rises toward the centre into the bulge, and its column is 102 times the anticentre\'s. Below it, the dust\'s extinction climbs to 31 magnitudes along the same line, which hides that part of the sky from light. On the line that ends at the centre itself it climbs to 36. Curves from the model.';
 
 export default async function () {
 	const { state, toward, away, ratio, centre } = await chapter(check);

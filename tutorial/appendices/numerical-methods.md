@@ -3,7 +3,7 @@ id: 'A.1'
 title: 'Numerical methods and the worked examples'
 question: 'When a number in this book comes from a computation too long to do by hand, how is it computed, and how close does an estimate by hand come?'
 part: 'A'
-requires: []
+requires: ['1.4', '1.5', '3.3', '3.4', '3.5', 'R3', '7.5', '9.7']
 paper: [app:benchmarks, eq:depth-bound, fig:separation-noise]
 figures: []
 live: []
@@ -24,7 +24,8 @@ Each example has a list of unknowns $\theta_1, \dots, \theta_P$ (amplitudes, mom
 readings $y_k = f_k(\theta) + n_k$, each with independent Gaussian noise $n_k$ of standard deviation $\sigma_n$. The
 readings of a pixel are the coefficients of $\curv\tE$, and of $\curv\tB$ where it is read, in the orthonormal basis of
 [section 1.5](/tutorial/newton/five-numbers/), so that $|\curv\tE|^2 = \curv\tE_{ij}\curv\tE_{ij}$; $\sigma_n$ is in
-$\mathrm{s^{-2}}$. The **Jacobian** $J$ is the table of derivatives $J_{ka} = \partial f_k/\partial\theta_a$, one row
+$\mathrm{s^{-2}}$. The worked inversion of the locked safe is the one exception: its pixels read five entries of the
+tide's table, each with the noise $\sigma_n$. The **Jacobian** $J$ is the table of derivatives $J_{ka} = \partial f_k/\partial\theta_a$, one row
 per reading and one column per unknown. By [section 3.3](/tutorial/noise/measuring-a-number/) the Fisher matrix and
 the Cramér–Rao bound are
 
@@ -93,7 +94,8 @@ magnetic part is $2.0\times10^{-6}$ of its tide.
 reading $\curv\tE$, and in some cases $\curv\tB$, at the wave's frequency.
 
 **The model of the rotor** is a **point quadrupole**, the field of a moment $Q_{kl}$ (complex, symmetric and
-trace-free, five complex numbers) at an unknown position $\vect x_s$:
+trace-free, five complex numbers; it is a third of section 2.3's quadrupole tensor) at an unknown position
+$\vect x_s$:
 $\field\Phi = -\tfrac12GQ_{kl}\,\partial_k\partial_l(1/R)$, with $\vect R = \vect x - \vect x_s$ and $\hat n = \vect
 R/R$. Its tide needs four derivatives of $1/R$. Differentiating $\partial_i(1/R) = -R_i/R^3$ three more times, with
 $\partial_iR = n_i$ at each step, gives
@@ -134,8 +136,10 @@ $$\bigl(1 - \tfrac12P\bigr)(1 + P) = 1 + P - \tfrac12P - \tfrac12P^2 = 1 , \qqua
 Alone, $\mathbf N$ is read with the covariance $\sigma_n^2$ times the identity. With the wave fitted, the variance
 doubles in the two directions of $P$ and is unchanged in the other three:
 
-$$\boxed{\;\text{the near field's error grows by}\ \sqrt2\ \text{in the two components across}\ \hat k,\ \text{and not at
-all in the other three.}\;}$$
+$$\boxed{\;\begin{gathered}
+\text{the near field's error grows by}\ \sqrt2\ \text{in the two components across}\ \hat k,\\
+\text{and not at all in the other three.}
+\end{gathered}\;}$$
 
 The wave and the near field share the tide's two transverse numbers, and each pays for the other. The result is exact,
 for any wave direction and any near field.
@@ -265,7 +269,7 @@ At $\rho = 10^6$ the person is ranged to 3.5 µm.
 the stencil. The full model fits the four unknowns $(\ln\matter M, \ln r, \vartheta, \varphi)$, with
 $\vartheta$ and $\varphi$ the angles of $\hat n$, to the 35 readings of the exact tides at the seven pixels. Its bound
 on $\sigma_r/r$, over two hundred random directions, lies between $0.90/\rho$ and $1.08/\rho$, against the closed
-form's $1.16/\rho$; at one typical direction it is $1.07/\rho$ for the range and $3.33/\rho$ for the mass. A wider stencil
+form's $1.16/\rho$; for a typical direction it is about $1.01/\rho$ for the range and $3.2/\rho$ for the mass. A wider stencil
 gains from the curvature of the field across it, by an amount that depends on how the stencil's axes lie against the
 direction of the mass. As $b/r \to 0$ the full model's bounds tend to the
 closed form.[^depth]
@@ -372,7 +376,8 @@ $$\boxed{\;\rho_H = \rho\Bigl(\frac br\Bigr)^2\sqrt{43.5 + 67.5\sum_an_a^4}\;}$$
 
 since $522/12 = 43.5$ and $810/12 = 67.5$. The sum $\sum_an_a^4$ runs from $1/3$, for a mass along a diagonal of the
 stencil, to 1, along an axis, so $\rho_H$ lies between $8.1$ and $10.5$ times $\rho\,(b/r)^2$. The full model of two masses
-agrees with this to 2%.
+agrees with this to 2% for $b/r$ up to 0.01. At $b/r = 1/6$ it gives a $\rho_H$ larger by 4 to 9%, depending on the
+direction.
 
 **Two from one.** Two equal masses at $r \pm \Delta/2$ have $v = \Delta^2/4r^2$, read to $1/\rho_H$. They are told
 from one mass at one standard deviation when $\Delta^2/4r^2 > 1/\rho_H$, that is when $\Delta > 2r/\rho_H^{1/2}$.
@@ -387,7 +392,8 @@ square root of the sensitivity is the law that
 ## The Gaussian image is computed through the singular values of the design matrix
 
 The worked inversion is set out in [R3](/tutorial/noise/reading-section-iv-2/): $11\times11$ pixels $b = 10$ cm
-apart, each reading five components of the tide; 324 kg of gold, a box of $0.3\times0.14\times0.4$ m, 1.1 m right of
+apart, each reading the five entries $\curv\tE_{xx}$, $\curv\tE_{yy}$, $\curv\tE_{xy}$, $\curv\tE_{xz}$ and
+$\curv\tE_{yz}$, with $z$ toward the safes, each entry with the same independent noise $\sigma_n$; 324 kg of gold, a box of $0.3\times0.14\times0.4$ m, 1.1 m right of
 the array's centre, 1.37 m below it and 3.5 m in front, 3.92 m away; noise set by $\SNR = 2G\matter
 m/z^2\sigma_nb$ with $\matter m = 324$ kg and $z = 3.5$ m; and 231 point masses on a grid 25 cm apart, 5 m wide and
 2.5 m tall from the floor, in the upright plane of the safes, each with a Gaussian prior of mean zero and standard
@@ -401,10 +407,11 @@ $$C = V\,\mathrm{diag}\Bigl(\frac{1}{S_k^2 + 1/s^2}\Bigr)V^{\mathsf T}, \qquad \
 V\,\mathrm{diag}\Bigl(\frac{S_k}{S_k^2 + 1/s^2}\Bigr)U^{\mathsf T}\,\frac{\vect y}{\sigma_n} ,$$
 
 with $C$ the covariance of the cell masses and $\hat{\vect m}$ their mean: each pattern $\vect V_k$ is kept with the
-weight $S_k^2/(S_k^2 + 1/s^2)$, and one the data do not reach keeps its prior. The singular values of $A$ span a ratio of
-$9\times10^{16}$. Inverting $A^{\mathsf T}A/\sigma_n^2 + 1/s^2$ directly would square that ratio, far beyond the sixteen
-digits of the arithmetic; the decomposition meets it once, and the weakest patterns, lost in round-off, are those far
-below the noise, which keep their prior whatever their computed values. So the posterior is exact at any noise.
+weight $S_k^2/(S_k^2 + 1/s^2)$, and one the data do not reach keeps its prior. The true singular values of $A$ span a ratio
+of about $10^{25}$, more than the sixteen digits of the arithmetic can hold. Inverting
+$A^{\mathsf T}A/\sigma_n^2 + 1/s^2$ directly would square that ratio. The decomposition meets it once, and loses only the
+weakest patterns in round-off. At every sensitivity used here these lie far below the noise, and keep their prior
+whatever their computed values, so the posterior is accurate to rounding.
 
 **A safe's mass** is the sum over the cells of its footprint, 0.9 m wide and up to 0.6 m above the bar's centre:
 twelve cells, four across and three up. Its standard deviation is $\sqrt{\vect w^{\mathsf T}C\vect w}$, with $\vect
@@ -416,7 +423,8 @@ and $\pm352$ kg at $10^6$ for an array six metres across, $11\times11$ pixels 60
 The prior alone allows $324\unit{kg}\times\sqrt{12} = 1120$ kg; section 3.5 splits the 729 kg into the noise let in and
 the prior's doubt left behind. The patterns above the noise, $S_k > 1/s$, number 17 at $10^3$, 39 at $10^6$ and 92 for
 the wide array, which is why a thousandfold gain in sensitivity narrows the spread by only a third. These spreads
-belong to the array and the noise: $C$ does not contain the readings.
+are set by the array, the noise and the prior, and not by the readings, which $C$ does not contain. They grow nearly in
+proportion to the prior: with $s = 648$ kg in place of 324 the 729 kg becomes about 1400 kg.
 
 ## Gold farther back and heavier is told apart mostly by the turn of the line to it
 
@@ -430,7 +438,8 @@ across the array. When the bar moves straight back, the line from the array to i
 n\hat n^{\mathsf T})$ by $-3A(\delta\hat n\,\hat n^{\mathsf T} + \hat n\,\delta\hat n^{\mathsf T})$, of length
 $3\sqrt2A\delta$, which is $\sqrt3\,\delta$ of the tide's length $\sqrt6A$. The gold alone stands 177 noise standard
 deviations above the empty room at $10^3$, so the turn alone should give about $\sqrt3\times0.0219\times177 = 6.7$,
-close to the 6.3. A bar moved 0.2 m along the line of sight instead, with its mass raised by 1.161, raises the same
+close to the 6.3. The estimate is rough, because $\sqrt3\,\delta$ is a ratio of lengths over all nine entries of the
+table and the 177 counts the five entries that the pixels read. A bar moved 0.2 m along the line of sight instead, with its mass raised by 1.161, raises the same
 tide at the centre in every component, and the variation across the array then separates it by only 1.9 standard
 deviations at $10^3$.
 
@@ -453,16 +462,17 @@ exact readings of the bar, a uniform box, and solves the problem once. Over thre
 
 $$315.4 \pm 19.9\unit{kg}\ \text{at}\ \SNR = 10^3, \qquad 327.6 \pm 0.7\unit{kg}\ \text{at}\ 10^4 ,$$
 
-the mean and the standard deviation over the draws; the left safe holds $0.3 \pm 2.0$ kg at $10^3$. The spread at
+the mean and the standard deviation over the draws; the left safe holds $0.35 \pm 1.9$ kg at $10^3$. The spread at
 $10^4$ differs by about a tenth between sets of three thousand draws, from 0.60 to 0.73 kg, because it is set by a few
 rare draws far below the truth. By hand: for a gold known to be one point, the Cramér–Rao bounds at $10^3$ are
-$\pm25$ kg with its depth unknown and $\pm2.2$ kg with it known (R3), and the positive image lies between, at $\pm20$
-kg. At $10^4$ both bounds fall tenfold, to 2.5 and 0.22 kg, and 0.7 kg again lies
-between. The excess of 3.3 kg over the bar's 324.2 kg at $10^4$ comes mostly from the bar's centre falling between the
+$\pm25$ kg with its depth unknown and $\pm2.2$ kg with it known (R3). The positive image is confined to the plane of the
+safes, so the bound to compare is the second. The image is not told that the gold is one point, and its spread of
+$\pm20$ kg is about nine times that bound. At $10^4$ the bound falls tenfold, to 0.22 kg, and the spread of 0.7 kg is about
+three times as large. The excess of 3.3 kg over the bar's 324.2 kg at $10^4$ comes mostly from the bar's centre falling between the
 points of the grid (section 3.9).
 
 **The idea to keep: every number of the worked examples is a Fisher matrix inverted, a least-squares fit or a
-singular-value decomposition, set up from data that a reader can write down; and each has a hand estimate (Euler's
+singular-value decomposition, set up from data that a reader can write down; and most have a hand estimate (Euler's
 relation for the array, added informations for the magnetic part, the turn of a line, the cube of a distance) that
 comes within a factor of two, and usually much closer.**
 
@@ -505,11 +515,11 @@ the curvature, which the stencil sees only at second order in $b/r$.
 :::
 :::
 
-[^sep]: First shown in *The gravitational camera* (Mohsenvand 2026), [App. A](/paper/#app:benchmarks), whose
+[^sep]: Discussed in *The gravitational camera* (Mohsenvand 2026), [App. A](/paper/#app:benchmarks), whose
     Fig. [](/paper/#fig:separation-noise) draws these bounds against $b/r$ with the spread of simulated fits.
 
-[^depth]: First shown in *The gravitational camera* (Mohsenvand 2026),
+[^depth]: Discussed in *The gravitational camera* (Mohsenvand 2026),
     [*Depth with noise*](/paper/#par:depth-with-noise), with the closed form as its equation [](/paper/#eq:depth-bound).
 
-[^inv]: First shown in *The gravitational camera* (Mohsenvand 2026),
+[^inv]: Discussed in *The gravitational camera* (Mohsenvand 2026),
     [*The worked inversion*](/paper/#par:the-worked-inversion).

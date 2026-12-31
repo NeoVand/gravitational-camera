@@ -157,7 +157,8 @@ quantum costs far more than heat can supply, so they almost never hold one, and 
 
 **Number.** The classical law fails over most of the glow (Figure [](#fig:planck-curves)). Only 3.5% of the energy
 lies below $\hbar\omega = \kB T$,[^share] and at $\hbar\omega = \kB T$ itself the Rayleigh–Jeans law overstates the
-radiance by $e - 1$, or 72%. Both numbers depend on $x$ alone, so they are the same at every temperature.
+radiance by the factor $e - 1 = 1.72$, or 72%. Both numbers depend on $x$ alone, so they are the same at every
+temperature.
 
 ![Look first at the dashed line: the classical law follows the 1500 K curve only at the lowest frequencies, then
 climbs without limit, while the true glow turns over and dies away. Filled dots mark where the energy per unit
@@ -465,7 +466,7 @@ x_0^3/6 = 0.048$ is 2.0% of $2\zeta(3)$, so 98.0% pass.
   gas, derived the same way.
 :::
 
-[^p]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, which gives the Planck radiance
+[^p]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, which gives the Planck radiance
     (its equation [](/paper/#eq:kirchhoff)) and the bound of section 10.3, and Sec. XI, which gives the graviton sky.
 
 [^name]: A body that absorbs every wave looks black when cold, hence the name. The letter $B$ is not the magnetic
@@ -495,5 +496,5 @@ x_0^3/6 = 0.048$ is 2.0% of $2\zeta(3)$, so 98.0% pass.
 [^sigma]: The units: $\kB^4/\hbar^3c^2$ is $\mathrm{J^4\,K^{-4}}/(\mathrm{J^3\,s^3\,m^2\,s^{-2}}) =
     \mathrm{J\,s^{-1}\,m^{-2}\,K^{-4}}$, which is $\mathrm{W\,m^{-2}\,K^{-4}}$, the unit measured for light.
 
-[^bound]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
+[^bound]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
     [](/paper/#eq:glow-bound).

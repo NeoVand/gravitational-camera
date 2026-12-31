@@ -58,8 +58,8 @@ export const notes: SideNote[] = [
 	{
 		anchor: 'par:the-milky-way',
 		text:
-			'Five magnitudes of dimming are a factor of 100, so the model’s 31.4 magnitudes is more than $10^{12}$ ' +
-			'in light, while dust leaves waves alone and the centre is 102 times the opposite sky. A wave of ' +
+			'Five magnitudes of dimming are a factor of 100, so the model’s 36 magnitudes is more than $10^{14}$ ' +
+			'in light, while dust leaves waves alone and the centre is about 100 times the opposite sky. A wave of ' +
 			'3 mHz is $c/f = 0.668$ AU long, so a camera 50 AU wide resolves $0.668/50$ of a radian, $0.77°$.',
 		chapter: '12.1',
 		section: 'in-waves-the-galaxy-shows-where-its-stars-are'
@@ -146,8 +146,8 @@ export const notes: SideNote[] = [
 		text:
 			'The ratio $g^{(2)}$ of coincident counts to the rate if arrivals were independent is 1 for a ' +
 			'coherent source and 2 for thermal gravitons, which bunch. Inflation’s pairs give ' +
-			'$2 + 1/\\bar n$ between opposite directions: 3 when each mode holds one graviton, more than any ' +
-			'thermal classical wave allows.',
+			'$2 + 1/\\bar n$ between opposite directions, but the two gravitons of a pair fly apart, so seeing it would ' +
+			'take a record as long as the age of the universe.',
 		chapter: '8.5',
 		section: 'pairs-in-two-modes-coincide-more-than-thermal-classical-waves-can'
 	},

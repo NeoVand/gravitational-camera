@@ -86,7 +86,7 @@ Predict first: if the mass moves twice as far away, how much weaker does the str
 the ring stays stretched when a second mass on the other side cancels the first one's pull at the centre.
 :::
 
-## The pull of a person swamps the waves LIGO was built for
+## The pull of a person makes a far larger strain than the waves LIGO was built for
 
 Take a person of 70 kg standing one metre from the pixel. The person makes a tide of
 $9.3 \times 10^{-9}\unit{s^{-2}}$.[^person] Small as that is, it is 54,000 times the tide that the Moon raises on the
@@ -97,13 +97,16 @@ known, so the camera subtracts it.
 Now let the person stand a metre beyond one of LIGO's end mirrors and sway by 5 cm, once a second. The far mirror of
 that arm is 4 km away and feels nothing, so the pull on the near mirror changes by about a tenth, and the free mirror
 swings by $1.2 \times 10^{-11}\unit{m}$, a hundred-millionth of a millimetre. The strain is $3 \times 10^{-15}$, three million times the strain of the waves that LIGO was built to
-detect, and this is why people and vehicles are kept away from its mirrors.[^sway]
+detect. LIGO does not record it, because it listens only to changes faster than about ten a second, and the sway is
+slower. The sudden jerks of a person's footsteps do reach that range, and this is why people are kept some 10 m, and
+vehicles some 30 m, from its mirrors.[^sway]
 
 {{paper fig:tidal-field}}
 
 The figure maps the tide around one mass (a), between two masses (b) and in a wave (c). In every panel each small
-ring is stretched one way and squeezed another, so LIGO's one number cannot tell a passing lorry from a distant
-collision of black holes. LIGO must remove what the camera records.
+ring is stretched one way and squeezed another, so one reading of LIGO's one number, at one instant, cannot tell a
+passing lorry from a distant collision of black holes. LIGO must avoid the pull of nearby things, which is what the
+camera records.
 
 ## Near a source a pixel feels its pull, and far away its waves
 
@@ -176,12 +179,14 @@ About 38 m. The person's tide at 1 m is 54,000 times the Moon's, and the cube ro
 
 ### The camera
 
-**[0.1]** A detector a thousand times more sensitive narrows the blur, the angle over which the picture of a small
-object is smeared (section [0.2](/tutorial/evening/through-walls/)). What are the two angles, and what does the first
-look like?
+**[0.1]** The signal-to-noise ratio of a camera is the size of its signal divided by the typical size of its noise. The
+blur is the angle over which the picture of a small object is smeared, and section
+[0.2](/tutorial/evening/through-walls/) finds that at the ratio $s$ it is about $\pi/\ln s$ radians. How large is it at a
+ratio of a thousand, and at a ratio of a million?
 
 ::: solution
-From about 24° to about 14°. An angle of 24° is about the width of an outstretched hand at arm's length.
+At a thousand it is $\pi/6.91 = 0.45$ radians, or 26°, which is a little more than the width of an outstretched hand at
+arm's length. At a million it is $\pi/13.8 = 0.23$ radians, or 13°. The exact values of section 0.2 are 24° and 14°.
 :::
 :::
 
@@ -200,10 +205,10 @@ From about 24° to about 14°. An angle of 24° is about the width of an outstre
   releases two pebbles instead of one to show what falling cannot remove.
 :::
 
-[^coarse]: Section 0.3 counts the gravitons: a lifetime gives a picture of about fourteen points. First shown in
+[^coarse]: Section 0.3 counts the gravitons: a lifetime gives a picture of about fourteen points. Discussed in
     *The gravitational camera* (Mohsenvand 2026), [Sec. IX](/paper/#sec:first-image).
 
-[^room]: Section 0.2 tours this picture. First shown in
+[^room]: Section 0.2 tours this picture. Discussed in
     *The gravitational camera* (Mohsenvand 2026), [Sec. I](/paper/#sec:introduction).
 
 [^linear]: Section [7.4](/tutorial/geometry/linearized-gravity/) teaches linearized gravity, and
@@ -220,7 +225,7 @@ From about 24° to about 14°. An angle of 24° is about the width of an outstre
     Section [0.4](/tutorial/evening/one-pixel/) shows what the ten numbers can tell.
 
 [^deviation]: Derived in section [1.4](/tutorial/newton/tides/), where section
-    [1.1](/tutorial/newton/vectors-and-indices/) supplies the labels and the rule for summing. First shown in *The
+    [1.1](/tutorial/newton/vectors-and-indices/) supplies the labels and the rule for summing. Discussed in *The
     gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:deviation).
 
 [^person]: Computed in section [1.4](/tutorial/newton/tides/), with the comparison with the Moon.
@@ -231,10 +236,11 @@ From about 24° to about 14°. An angle of 24° is about the width of an outstre
 
 [^sway]: Section [1.4](/tutorial/newton/tides/) works out the swing and the strain for both readings:
     $7 \times 10^{-11}$ for a detector small compared with its distance from the person, $3 \times 10^{-15}$ beside
-    one of LIGO's mirrors.
+    one of LIGO's mirrors. Thorne and Winstein computed the noise that footsteps make in LIGO, and the distances to
+    keep [@ThorneWinstein1999].
 
 [^zones]: Section [5.2](/tutorial/waves/retarded-waves/#beside-an-oscillating-source-the-slope-of-the-field-has-a-near-part-and-a-wave-part-equal-at-kr-1)
-    derives both regions and the boundary between them, with its $2\pi$. First shown in *The gravitational camera*
+    derives both regions and the boundary between them, with its $2\pi$. Discussed in *The gravitational camera*
     (Mohsenvand 2026), Sec. III, as its equation [](/paper/#eq:nearzone).
 
 [^table]: The three ways of seeing are tabulated in *The gravitational camera* (Mohsenvand 2026), Table

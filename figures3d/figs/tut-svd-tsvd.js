@@ -121,7 +121,7 @@ export default async function () {
 	L.push(await S.clear(`${Math.round(noise[kept - 1])}\\ \\text{kg}`, at17[0] + 4, at17[1] + 2, 0, 0, [1, 0], { color: ACCENT2 }));
 	// ---- why the noise stops at k = 111: right of its last dot, level with it
 	const atLast = [Q.X(last), Q.Y(Math.log10(noise[last - 1]))];
-	const why = await S.clear(`\\text{gains past ${last}: lost in rounding}`, atLast[0] + DOTR + LABEL_GAP + 0.3, atLast[1], 0, 0.5, [1, 0], { color: DIM });
+	const why = await S.clear(`\\text{gains past ${last}: below tolerance}`, atLast[0] + DOTR + LABEL_GAP + 0.3, atLast[1], 0, 0.5, [1, 0], { color: DIM });
 	check(why.box.r <= Q.right, 'the note runs past the chart');
 	L.push(why);
 

@@ -215,9 +215,9 @@ export async function chapter(check) {
 
 	// ---- the speedometer
 	has('$$\\boxed{\\;\\sigma_v = \\frac{c\\,\\sigma_n}{\\sqrt2\\,|\\curv\\lambda_b - \\curv\\lambda_c|} .\\;} \\label{eq:precision}$$', 'the precision');
-	has('A tide whose eigenvalues are $10^{-8}\\unit{s^{-2}}$ apart, read to one part in $10^8$, so $\\sigma_n = 10^{-16}\\unit{s^{-2}}$, gives $\\sigma_v = 3.00 \\times 10^8 \\times 10^{-16}/(1.414 \\times 10^{-8}) = 2.1\\unit{m\\,s^{-1}}$', 'the walking pace');
+	has('A tide with two eigenvalues $10^{-8}\\unit{s^{-2}}$ apart, read to one part in $10^8$, so $\\sigma_n = 10^{-16}\\unit{s^{-2}}$, gives $\\sigma_v = 3.00 \\times 10^8 \\times 10^{-16}/(1.414 \\times 10^{-8}) = 2.1\\unit{m\\,s^{-1}}$', 'the walking pace');
 	has('Beside the person a metre away the eigenvalues are $-2\\curv w$, $\\curv w$ and $\\curv w$, with $\\curv w = G\\matter M/r^3 = 4.67 \\times 10^{-9}\\unit{s^{-2}}$', 'the person\'s eigenvalues');
-	has('The two components across the line to the person face the gap $3\\curv w = 1.40 \\times 10^{-8}\\unit{s^{-2}}$ and are read to $1.5\\unit{m\\,s^{-1}}$. The component along the line faces the gap between the two equal squeezes, zero.', 'the person\'s gaps');
+	has('The two components across the line to the person are controlled by the gap $3\\curv w = 1.40 \\times 10^{-8}\\unit{s^{-2}}$ and are read to $1.5\\unit{m\\,s^{-1}}$. The gap that controls the component along the line is the one between the two equal squeezes. It is zero, so that component is not read.', 'the person\'s gaps');
 	has('For the person of 70 kg a metre away', 'the person');
 	const w = (G * PERSON) / PERSON_R ** 3;
 	const person = { w, stretch: -2 * w, squeeze: w, gap: 3 * w, along: 0 };

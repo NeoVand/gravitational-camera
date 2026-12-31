@@ -252,11 +252,12 @@
 		<header class="head">
 			<h2 id="equations">Equations covered by the tutorial</h2>
 			<p>
-				Each tile carries an equation number from the paper and opens the chapter that explains it.
+				The tutorial covers Sections I to XV of the paper. Each tile carries the number of an
+				equation from them and opens the chapter that explains it.
 				<strong
-					>{data.equations.derived} of {data.equations.total} are derived in the tutorial</strong
-				>. For the other {data.equations.total - data.equations.derived}, the chapter takes the
-				result from the paper and shows how to read it.
+					>{data.equations.derived} of these {data.equations.total} are derived in the tutorial</strong
+				>. For the other {data.equations.total - data.equations.derived}, the chapter states the
+				result and shows how to read it.
 			</p>
 		</header>
 		<EquationWall tiles={data.equations.tiles} />
@@ -264,9 +265,7 @@
 			<span class="item"
 				><span class="sample derived" aria-hidden="true"></span> derived in the tutorial</span
 			>
-			<span class="item"
-				><span class="sample" aria-hidden="true"></span> stated in the paper and read</span
-			>
+			<span class="item"><span class="sample" aria-hidden="true"></span> stated and explained</span>
 			<span class="item"
 				><span class="ramp" aria-hidden="true"></span> toned by part, from Part 0 to Part 13</span
 			>

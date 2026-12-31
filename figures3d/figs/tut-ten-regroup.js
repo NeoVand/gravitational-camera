@@ -115,7 +115,7 @@ export default async function () {
 	const WORDS = [
 		[['\\text{eigenvalues }w_1, w_2, w_3', INK], ['{\\textstyle\\sum} w_a = 0\\text{: the same}', INK], ['\\text{for every observer}', INK], ['\\mathrm{tr}\\,\\mathcal W^2,\\ \\mathrm{tr}\\,\\mathcal W^3', DIM]],
 		[['R_0\\text{: the field’s own}', INK], ['\\text{axes, three angles}', INK]],
-		[['\\eta\\hat u\\text{: the velocity of}', OBS], ['\\text{the principal observer,}', OBS], ['\\boldsymbol v = c\\tanh\\eta\\,R_0\\hat u', OBS]]
+		[['\\eta\\hat u\\text{: the pixel’s velocity}', OBS], ['\\text{past the principal observer,}', OBS], ['\\boldsymbol v = c\\tanh\\eta\\,R_0\\hat u', OBS]]
 	];
 	let lowest = 0;
 	for (const [k, lines] of WORDS.entries()) {

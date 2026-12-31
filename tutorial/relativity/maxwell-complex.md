@@ -787,7 +787,8 @@ A pixel of gravity reads $\Lambda\curv{\mathcal W}\Lambda^{\mathsf T}$, the same
 Each factor grows as $e^{\obs\eta}/2$ and turns its index toward the null vector of the wave along $-\hat u$, so both
 parts of the tide grow in proportion to $e^{2\obs\eta}$ and $|\curv{\tB}'|/|\curv{\tE}'| \to 1$, while the invariants
 stay fixed. A pixel flown through a still room at nearly the speed of light reads the room as a strong gravitational
-wave coming at it, and only its invariants show that the scene is still.[^p-fast]
+wave coming at it. Only the invariants tell the two apart: they are zero for a single wave, and those of the room
+have not changed.[^p-fast]
 
 **The idea to keep: light's six numbers are three complex ones, $\light{\vect F} = \light{\vect E} + ic\light{\vect B}$.
 A turn and a boost both act on $\light{\vect F}$ as a rotation, real for the turn and imaginary for the boost, so
@@ -965,24 +966,29 @@ Wigner placed it in the theory of the Lorentz group in 1939 (*Annals of Mathemat
 [^wigner]: The product of the two $4\times4$ boosts of section 6.2 gives the same velocity, $(0.6, 0.48, 0)\,c$, and the
     same turn, $12.680°$.
 
-[^p-fast]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in the paragraph
+[^p-fast]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in the paragraph
     [*Through a room at nearly the speed of light*](/paper/#par:through-a-room-at-nearly-the-speed-of-light).
 
-[^p-one]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in the paragraphs *What every observer agrees on* and
-    [*One complex matrix*](/paper/#par:one-complex-matrix).
+[^p-one]: The complex field of light is Weber's (1901) and Silberstein's (1907), and for gravity's curvature the same
+    step underlies the classifications of Petrov and Penrose [@Petrov2000; @Penrose1960]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. VIII, in the paragraphs *What every observer agrees on* and [*One
+    complex matrix*](/paper/#par:one-complex-matrix).
 
-[^p-square]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^p-square]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:square).
 
-[^p-dir]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
-    [](/paper/#eq:one-wave).
+[^p-dir]: For gravity this is the direction of the super-Poynting vector [@MaartensBassett1998]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:one-wave).
 
-[^p-matrix]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:W).
+[^p-matrix]: A standard result (Penrose and Rindler, *Spinors and Space-Time*). Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:W).
 
-[^p-ten]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*Ten numbers*](/paper/#par:ten-numbers-four-invariants-an-orientation-a-velocity).
+[^p-ten]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*Ten
+    numbers*](/paper/#par:ten-numbers-four-invariants-an-orientation-a-velocity).
 
-[^p-stars]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*Principal null directions*](/paper/#par:principal-null-directions), as its equation
-    [](/paper/#eq:stars), with Fig. [](/paper/#fig:stars), bottom row, for light.
+[^p-stars]: For gravity the four directions are Penrose's (1960) [@Penrose1960]. Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. VIII, [*Principal null directions*](/paper/#par:principal-null-directions), as its
+    equation [](/paper/#eq:stars), with Fig. [](/paper/#fig:stars), bottom row, for light.
 
-[^p-polar]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^p-polar]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:polar).

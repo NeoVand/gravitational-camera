@@ -248,7 +248,7 @@ only in steps of $\hbar\omega$, and it keeps a zero-point energy $\tfrac12\hbar\
 $\kB T$ when $\hbar\omega \ll \kB T$. At 300 K, $\kB T/\hbar = 3.9\times10^{13}\unit{s^{-1}}$ (section 0.6). For the
 steel ball's mode at 15 kHz, $\hbar\omega/\kB T = 2.4\times10^{-9}$, so the slow motions that change a body's shape
 are classical. Silicon's line at 15.6 THz (section 4.1) has the ratio 2.5 and holds $0.22\,\kB T$; the stretching
-vibration of a nitrogen molecule, at $7.0\times10^{13}\unit{Hz}$, has the ratio 11 and holds $1.6\times10^{-4}\,\kB T$.
+vibration of a nitrogen molecule, at $7.0\times10^{13}\unit{Hz}$, has the ratio 11 and holds $1.5\times10^{-4}\,\kB T$.
 
 ## The mean square rate of change of a warm body's moments is fixed by its temperature and density
 
@@ -443,12 +443,12 @@ at 15 kHz.
     instead of momenta, the energy is $\sum_a\tfrac12\matter m_av_a^2 + V$, with no magnetic field in it. So a body in
     classical equilibrium has no magnetization (Bohr, thesis, 1911; van Leeuwen, *J. Phys. Radium* 2, 361, 1921).
 
-[^units]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^units]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:thermal-moment). Units, for quadratic $h$ and $g$ in square metres: on the left, a moment's rate is
     in $\mathrm{kg\,m^2\,s^{-1}}$, so the product is in $\mathrm{kg^2\,m^4\,s^{-2}}$; on the right,
     $\mathrm{J} \times \mathrm{kg\,m^{-3}} \times \mathrm{m^2} \times \mathrm{m^3}$ is the same.
 
-[^jitter]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV; Appendix A bounds the quantum form of
+[^jitter]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV; Appendix A bounds the quantum form of
     the rule, as its equation [](/paper/#eq:jitter-bounds).
 
 [^multipole]: The sum over degrees is the equation [](/paper/#eq:thermal-multipole) of *The gravitational camera*

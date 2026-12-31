@@ -52,12 +52,17 @@ H \approx \frac{1}{\ln 2}\left[\frac{L^3}{3\Lambda^2} + \frac{L^2}{2\Lambda}\rig
 L = \ln\SNR, \qquad \Lambda = \ln\frac{R_c}{R},
 \end{gathered}$$
 
-with $L$ and $\Lambda$ pure numbers.[^H] For a camera at the height $z$, in metres, above the surface,
+with $L$ and $\Lambda$ pure numbers.[^H] This is the count for a reading of the potential. In the tide the degree $\ell$ is
+stronger beside the monopole by the factor $(\ell + 1)(\ell + 2)/2$, so a camera that reads the tide reaches more degrees
+(section 2.3). For a camera at the height $z$, in metres, above the surface,
 $\Lambda = \ln(1 + z/R) \approx z/R$. The count is an **$\varepsilon$-entropy**, the bits that fix a harmonic function
 between the spheres to the accuracy $\varepsilon = 1/\SNR$ [@KolmogorovTikhomirov1959; @SkibaZahariuta2000].
 
-From three radii, $\Lambda = \ln3 = 1.099$. At $\SNR = 10^6$, $L = 13.82$ and $H = 1176$ bits. At the ceiling of
-$10^{70}$ that section 8.6 sets for any camera, $L = 161.2$ and $H = 1.685 \times 10^6$ bits, or 211 kB. A black hole's
+From three radii, $\Lambda = \ln3 = 1.099$. At $\SNR = 10^6$, $L = 13.82$ and $H = 1176$ bits. A camera that reads the tide
+at this ratio reaches degree 17, 324 numbers and about 2600 bits. At $10^{70}$, a rough estimate from the energy of the
+camera (section [8.6](/tutorial/quantum/quantum-limit/)), $L = 161.2$ and $H = 1.685 \times 10^6$ bits, or 211 kB. The recoil
+that a reading leaves in the scene gives a lower ceiling, about $2\times10^{44}$, where the body holds $4.3\times10^5$
+bits.[^recoil] A black hole's
 moments are fixed by its mass and spin [@Hansen1974], so with its place it holds seven numbers and at most
 $7\log_2\SNR$ bits: 139.5 at $10^6$ and 1628 at $10^{70}$. The ratios are 8.4 and 1035.
 
@@ -136,7 +141,7 @@ $e^{31.4} = 4.4 \times 10^{13}$. This is the logarithmic stability of Calderón'
 conductivities bounded beforehand [@Alessandrini1988; @Mandache2001]. Readings at two times remove the ambiguity and
 keep the blur.
 
-## Sixteen weighings read one ripple, and the weight changes by five parts in 10⁴¹
+## Sixteen weighings read one ripple, and the weight changes by a few parts in 10⁴¹ {#sixteen-weighings-read-one-ripple-and-the-weight-changes-by-five-parts-in-10⁴¹}
 
 Masses outside make, for an instant, the potential $-\epsilon g\,\delta(t)$, with $g$ harmonic in the body and in
 square metres, and $\sym{impulse-strength}{\epsilon}$ its strength in $\mathrm{s^{-1}}$. The body gains the energy
@@ -150,9 +155,12 @@ part, $\tfrac12\epsilon^2\int\matter\rho\,|\nabla g|^2\,\dd V$, and the odd part
 h_+\cdot\nabla h_-$, each from two squares by the polarization identity, each square from two copies kicked both ways
 (section 13.2). That enough impulses give every moment is shown in section 13.6.
 
-The measurement is far beyond reach. An impulse of $\Delta v = 3 \times 10^{-12}\unit{m\,s^{-1}}$ raises the weight by
-$\tfrac12(\Delta v/c)^2 = 5.0 \times 10^{-41}$ of itself. A tonne held a metre from the edge for 50 µs gives the edge
-$G \times 1000\unit{kg}/(1\unit m)^2 \times 50\unit{\mu s} = 3.3 \times 10^{-12}\unit{m\,s^{-1}}$.[^dv] The impulse must
+The measurement is far beyond reach. If an impulse gives every part of a body $\Delta v = 3 \times
+10^{-12}\unit{m\,s^{-1}}$, it raises the weight by $\tfrac12(\Delta v/c)^2 = 5.0 \times 10^{-41}$ of itself. A tonne held a
+metre from the edge of section 13.1's steel ball for 50 µs gives the edge about this much,
+$G \times 1000\unit{kg}/(1\unit m)^2 \times 50\unit{\mu s} = 3.3 \times 10^{-12}\unit{m\,s^{-1}}$.[^dv] The parts farther
+away receive less, so the ball's weight rises by $1.4 \times 10^{-41}$ of itself, and by $2.4 \times 10^{-41}$ when the tonne
+flies past instead (section 13.1). The impulse must
 be over before the body responds, the body's motions slow beside light, and the result is the first order in $1/c^2$
 (section 13.1). Section 13.5 removes the restriction to slow matter and to order $1/c^2$.
 
@@ -180,7 +188,7 @@ V/b^4 + \tfrac{8}{15}\int\matter\rho\,r^4\,\dd V/b^6 + \cdots$, whose first term
 $r$ has $F = (\matter M/rq)\arctan(r/q)$ with $q = \sqrt{b^2 - r^2}$; at $r = 0.3b$ the three terms match it to 3 parts
 in $10^4$. Take two bodies of one mass $\matter M$ and radius $R$: **body A**, a thin shell of radius $R/\sqrt2$, and
 **body B**, half the mass at the centre of a shell of radius $R$ that holds the other half. Both have
-$\int\matter\rho\,r^2\,\dd V = \tfrac12\matter MR^2$, so every quadrupolar tide treats them alike (section 13.3). They
+$\int\matter\rho\,r^2\,\dd V = \tfrac12\matter MR^2$, so every impulsive quadrupolar tide treats them alike (section 13.3). They
 agree in the first two terms, and the third gives B more than A by $\tfrac{C^2}{2}\cdot\tfrac{8}{15}\cdot\tfrac{\matter
 MR^4}{4b^6} = \matter MC^2R^4/15b^6$. At $b = 1.5R$ the full sums leave 0.0803 inside A and 0.1041 inside B, in units
 of $\matter MC^2/2R^2$, a ratio of 1.296: B keeps 30 per cent more.[^thirty] For a tonne passing at 44 km/s the slowing
@@ -212,8 +220,9 @@ $$E_+ + E_- - 2E_0 = \tfrac14\int|\nabla H|^2\,\matter{\mathcal N}\,\dd^2x_\perp
 
 with $\sym{crossing-energy}{\matter{\mathcal N}}$ the energy less $c$ times the momentum along the wave that crosses each
 square metre of the front, in $\mathrm{J\,m^{-2}}$ (section 13.5). The
-stresses $(\partial_\mu\partial_\nu - \eta_{\mu\nu}\Box)\phi$ give zero along every ray, and in ordinary matter they
-would change the energy density by about a part in $10^{12}$ (section 6.5).
+stresses $(\partial_\mu\partial_\nu - \eta_{\mu\nu}\Box)\phi$ give zero along every ray. In a laboratory solid they would
+change the energy density by a few parts in $10^{12}$ at most, and in the Earth's core by at most about one in $10^9$ (sections 6.5
+and 13.5).
 
 The particle without mass has $H = -(8Gp/c^3)\ln|\vect x_\perp - \vect b|$, with $p$ its momentum, and a body at rest
 gains
@@ -236,10 +245,10 @@ bits at $\SNR = 10^6$ and $9.6\times10^6$ at $10^{70}$, against 2580 and $3.19 \
 For a pass, the second reading's ratio is smaller by $2G\matter\mu/bV^2$, $4.6 \times 10^{-17}$ for the tonne at 1.5 m
 and 44 km/s (section 13.1).
 
-## A tide of degree m reaches m rungs of the ladder
+## An impulsive tide of degree m reaches m rungs of the ladder {#a-tide-of-degree-m-reaches-m-rungs-of-the-ladder}
 
 Inside a body a tide is a sum of harmonic polynomials, of degree two from far away and higher as its masses come near.
-For an applied profile $g$ of degree at most $\sym{tide-degree}{m}$, the functions $\nabla h\cdot\nabla g$ and the
+For an impulsive tide with a profile $g$ of degree at most $\sym{tide-degree}{m}$, the functions $\nabla h\cdot\nabla g$ and the
 harmonic polynomials span exactly the polynomials $P$ with[^ladder]
 
 $$\nabla^{2m}P = 0 ,$$
@@ -248,10 +257,12 @@ the radial moments $\int\matter\rho\,r^{\ell+2j}Y_\ell\,\dd V$ with $j < m$, bec
 
 $$\nabla^{2m}(\nabla h\cdot\nabla g) = 2^m\,(\partial_{i_1}\!\cdots\partial_{i_{m+1}}h)\,(\partial_{i_1}\!\cdots\partial_{i_{m+1}}g) .$$
 
-No tide reaches beyond these rungs, and every rung below $m$ is reached (section 13.3). Two densities that differ by
+Before the forces inside the body have had time to act, no tide of degree $m$ reaches beyond these rungs, whichever moment is
+read, and every rung below $m$ is reached (section 13.3). Two densities that differ by
 $\nabla^{2m}\field\psi$, with $\field\psi$ and its derivatives to order $2m - 1$ vanishing on the body's surface, have
-the same exterior field and the same response to every tide of degree up to $m$, and in general differ under a tide of
-degree $m + 1$.[^strong] Their transforms differ by $(\kappa^2 - K^2)^m\tilde\psi$, and their second readings by half
+the same exterior field and the same response to every impulsive tide of degree up to $m$, and in general differ under one of
+degree $m + 1$.[^strong] A tide that lasts, or a later reading, also tests the forces inside, and can tell the two apart
+sooner. Their transforms differ by $(\kappa^2 - K^2)^m\tilde\psi$, and their second readings by half
 of $(\kappa^2 - K^2)^{m+1}\tilde\psi$.
 
 The pair A and B shows it. The profile $\tfrac12(x^2 - y^2)$ has $|\nabla g|^2 = x^2 + y^2$, averaging $\tfrac23r^2$,
@@ -315,7 +326,7 @@ push separate them by three to five. Each tag gives the ball's number before the
 bands, bars and paths are to scale, and the arrows are schematic.](tut-read-ball-shell){#fig:read-ball-shell}
 
 The capstone follows section 13.1's steel ball, 1 m across and 4110 kg, and a thin shell of the same mass and radius,
-$R = 0.5$ m, through Part 13's readings (Figure [](#fig:read-ball-shell)). Each row can be recomputed from the table
+$R = 0.5$ m, through the readings of Part 13 (Figure [](#fig:read-ball-shell)). Each row can be recomputed from the table
 with $G$ and $c$, and row (e) with the pass's series.
 
 | Step | Formula | Ball | Shell | Section |
@@ -402,7 +413,7 @@ $\tfrac12C^2F/\matter\mu V^2 = 4.5 \times 10^{-33}$ of the speed.
   and Figure [](/paper/#fig:hair).
 - [Section XIII](/paper/#sec:second-order) in full: its fifteen equations and Figures [](/paper/#fig:two-readings),
   [](/paper/#fig:passing), [](/paper/#fig:ladder) and [](/paper/#fig:hidden-flow).
-- The Introduction's last bullet, whose "under a known push" the margin note on the impulses spells out.
+- The Introduction's bullet on gravitational hair, whose "under a known push" the first margin note spells out.
 :::
 
 ::: deeper
@@ -410,17 +421,20 @@ $\tfrac12C^2F/\matter\mu V^2 = 4.5 \times 10^{-33}$ of the speed.
   used above.
 :::
 
-[^open]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair) for one reading and
+[^open]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair) for one reading and
     [Sec. XIII](/paper/#sec:second-order) for a push. The paper's Introduction calls the push "known": it is whatever
     supplies the impulses, a tide, heat at a known temperature or a quantum state's zero point.
 
-[^bits]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#par:the-number-of-bits), as its
-    equation [](/paper/#eq:hair-bits).
+[^bits]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#par:the-number-of-bits), as its
+    equation [](/paper/#eq:hair-bits). The count is Kolmogorov and Tikhomirov's $\varepsilon$-entropy (1959).
 
 [^H]: This $H$ is the bits, not section 1.7's energy, section 3.5's Wiener filter, or the wave's profile below. Here
-    $\Lambda$ is not Part 7's projector.
+    $\Lambda$ is not the projector of Part 7.
 
-[^two]: First shown in *The gravitational camera* (Mohsenvand 2026),
+[^recoil]: Discussed in *The gravitational camera* (Mohsenvand 2026), in the section [*The energy cost of a
+    reading*](/paper/#sec:cost).
+
+[^two]: Discussed in *The gravitational camera* (Mohsenvand 2026),
     [Sec. XIII](/paper/#par:the-field-at-two-times), as its equations [](/paper/#eq:hair-commutator) and
     [](/paper/#eq:dust); the Calderón pair is its [](/paper/#eq:calderon), and the transform of the scene its
     [](/paper/#eq:scene-transform) and [](/paper/#eq:cone) ([the two readings as one
@@ -429,12 +443,13 @@ $\tfrac12C^2F/\matter\mu V^2 = 4.5 \times 10^{-33}$ of the speed.
 [^twotimes]: A classical body at rest, read at any number of times, shows only the harmonic moments of $\matter\rho$; a
     known rate of turning (section 13.4) and the passive ladder of a moving body (section 13.8) add a little.
 
-[^push]: First shown in *The gravitational camera* (Mohsenvand 2026),
+[^push]: The energy of an impulsive kick is standard in stellar dynamics, where Spitzer (1958) used it for star clusters
+    [@Spitzer1958]. Discussed in *The gravitational camera* (Mohsenvand 2026),
     [Sec. XIII](/paper/#par:an-impulsive-tide-and-a-weighing), as its equation [](/paper/#eq:push).
 
-[^pass]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIII](/paper/#par:a-mass-that-passes), as
-    its equation [](/paper/#eq:pass). Spitzer's impulse approximation [@Spitzer1958; @BanikVanDenBosch2021] is the same
-    calculation.
+[^pass]: This is Spitzer's impulse approximation (1958), which gives the heating of a star cluster by a passing mass
+    [@Spitzer1958; @BanikVanDenBosch2021]. Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec.
+    XIII](/paper/#par:a-mass-that-passes), as its equation [](/paper/#eq:pass).
 
 [^thirty]: The 30 per cent is the energy left inside. With the recoil, which both share, the totals differ by 4.5 per
     cent.
@@ -442,19 +457,19 @@ $\tfrac12C^2F/\matter\mu V^2 = 4.5 \times 10^{-33}$ of the speed.
 [^frozen]: The pass lasts $b/V = 34\unit{\mu s}$, half a radian of the ball's slowest ringing, so the parts of the body do not quite stay still meanwhile; the internal energy changes by 10 to 15 per cent
     (section 1.8).
 
-[^price]: The 1300 and $9.6\times10^6$ were first counted in *The gravitational camera* (Mohsenvand 2026),
-    [Sec. XIII](/paper/#par:the-bits-of-a-second-reading).
+[^price]: The 1300 and $9.6\times10^6$ are counted in *The gravitational camera* (Mohsenvand 2026),
+    [Sec. XIII](/paper/#par:the-bits-of-a-second-reading), and in section 13.8.
 
-[^ladder]: First shown in *The gravitational camera* (Mohsenvand 2026),
+[^ladder]: Discussed in *The gravitational camera* (Mohsenvand 2026),
     [Sec. XIII](/paper/#par:what-a-tide-of-a-given-degree-reaches), as its equations [](/paper/#eq:ladder) and
     [](/paper/#eq:ladder-identity). Linearized impedance tomography has the same triangular structure [@GardeHirvensalo2025; @GardeHyvonen2024].
 
 [^strong]: The surface condition matters for $m \ge 2$: $\psi = (R^2 - r^2)^2$ inside and zero outside vanishes outside
     with its gradient, yet as a smooth function inside its $\nabla^4\psi$ is 120 and has a mass, because $\nabla^2\psi$
     jumps at $R$. The words "in general" except a $\psi$ that is itself the Laplacian of such a function, as for A and B,
-    whom every tide of degree two treats alike (section 13.3).
+    whom every impulsive tide of degree two treats alike (section 13.3).
 
-[^moments]: First shown in *The gravitational camera* (Mohsenvand 2026),
+[^moments]: Discussed in *The gravitational camera* (Mohsenvand 2026),
     [Sec. XIII](/paper/#par:the-algebra-of-the-moments-and-the-energy), as its equation [](/paper/#eq:moment-bracket);
     its flow brackets are its [](/paper/#eq:flow-bracket) and [](/paper/#eq:hidden-spin)
     ([the flow](/paper/#par:the-flow)).

@@ -300,10 +300,10 @@ gone, but $V/I$ has fallen by only 0.3 per cent: its size measures the tilt fine
   physics at full length.
 :::
 
-[^waves]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves).
+[^waves]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves).
 
-[^quad]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equations
-    [](/paper/#eq:quadrupole) and [](/paper/#eq:dumbbell), which rounds the power to $4.6\times10^{-41}$ W.
+[^quad]: The formula is Einstein's (1918). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its
+    equations [](/paper/#eq:quadrupole) and [](/paper/#eq:dumbbell), which rounds the power to $4.6\times10^{-41}$ W.
 
 [^unres]: Equation [](/paper/#eq:unresolved) of *The gravitational camera* (Mohsenvand 2026), Sec. V,
     [*A compact body is a point*](/paper/#par:a-compact-body-is-a-point).
@@ -311,14 +311,14 @@ gone, but $V/I$ has fallen by only 0.3 per cent: its size measures the tilt fine
 [^zone]: Equation [](/paper/#eq:wave-zone) of *The gravitational camera* (Mohsenvand 2026), Sec. V,
     [*A source larger than its wave*](/paper/#par:a-source-larger-than-its-wave).
 
-[^amp]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
+[^amp]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
     [](/paper/#eq:rotor-amplitudes) and, for the ratio $V/I$, [](/paper/#eq:circular),
     [*The sense of turning*](/paper/#par:the-sense-of-turning).
 
-[^silent]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V,
+[^silent]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V,
     [*What does not radiate*](/paper/#par:what-does-not-radiate).
 
-[^slow]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, Fig. [](/paper/#fig:which-way).
+[^slow]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, Fig. [](/paper/#fig:which-way).
 
 [^kr]: Between the whole tables, measured by their sizes, the ratio $|\curv\tB|/|\curv\tE|$ is $0.31\,kr$ in the plane
     and $kr$ on the axis.

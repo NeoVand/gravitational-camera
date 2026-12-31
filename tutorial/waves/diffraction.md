@@ -1,7 +1,7 @@
 ---
 id: '5.3'
 title: 'Diffraction, resolution and arrays of sensors'
-question: 'A camera can make its image by undoing the delays between its pixels and adding, with the sharpness $\Delta\theta \approx \lambda/D$ of any aperture. How does adding delayed records make a picture, and why can no array do better than its width in wavelengths?'
+question: 'A camera can make its image by undoing the delays between its pixels and adding, with the sharpness $\Delta\theta \approx \lambda/D$ of any aperture. How does adding delayed records make a picture, and why is that picture no sharper than the array''s width in wavelengths allows?'
 part: '5'
 requires: ['2.6', '3.2', '3.6', '3.8', '5.1', '5.2']
 paper: [sec:no-lens, eq:beam, eq:diffraction, fig:array, sec:waves, fig:which-way, sec:near-field, sec:one-pixel, sec:introduction, sec:vistas]
@@ -13,11 +13,12 @@ depth: A
 Can anything focus gravitational waves as glass focuses light? Nothing practical can, and a camera does not need it. A
 light sensor registers only the energy that arrives, but a gravitational pixel registers the field itself, with its
 phase. A wave from one direction reaches the pixels at slightly different times, and the camera makes its image by
-undoing those delays and adding.[^beam] Its sharpness is that of any aperture of width $D$, about the wavelength divided
-by $D$ (Figure [](/paper/#fig:array), for arrays 2, 5 and 30 wavelengths wide). How does adding delayed records make a
-picture, and why can no array do better than its width in wavelengths? The answer also derives what section
-[3.6](/tutorial/noise/bessel-and-airy/#a-lens-draws-a-star-as-the-square-of-that-pattern) assumed, Fraunhofer
-diffraction with the factor that sets the brightness, and the count of resolved directions that section
+undoing those delays and adding.[^beam] Its sharpness is that of any aperture of width $D$, about the wavelength
+divided by $D$ (Figure [](/paper/#fig:array), for arrays 2, 5 and 30 wavelengths wide). How does adding delayed
+records make a picture, and why is that picture no sharper than the array's width in wavelengths allows? The answer
+also derives what section [3.6](/tutorial/noise/bessel-and-airy/#a-lens-draws-a-star-as-the-square-of-that-pattern)
+assumed, Fraunhofer diffraction with the factor that sets the brightness, and the count of resolved directions that
+section
 [3.8](/tutorial/noise/bits/#sensitivity-buys-more-patterns-and-more-bits-in-each-so-the-bits-grow-as-the-cube-of-its-logarithm)
 used.
 
@@ -28,8 +29,9 @@ To make the picture for that direction, the camera shifts each pixel's record ba
 direction, and then adds the records. A wave from that direction adds up in step at every pixel; a wave from another
 direction arrives with other delays, and its shifted records largely cancel.
 
-The result has the same shape as the picture a lens makes. Two directions can be told apart when they differ by more
-than about the wavelength divided by the width of the array, whatever the sensitivity of the pixels. Gaps between
+The result has the same shape as the picture a lens makes. In it two directions can be told apart when they differ by
+more than about the wavelength divided by the width of the array, whatever the sensitivity of the pixels. A few strong
+sources can be placed more finely, from the way the records of the pixels vary together. Gaps between
 pixels wider than half a wavelength make false copies, and a source close to the array needs delays measured from each
 of its points.
 :::
@@ -121,8 +123,8 @@ the far-field distance, where only the full sum [](#eq:huygens) holds.
 
 **A check: the energy is kept.** The power through the opening is the arriving intensity times $A$. Far beyond it, the
 central spot has an area of about $\lambda^2r^2/A$, and by [](#eq:axis) its intensity is $A^2/\lambda^2r^2$ times the
-arriving one, so the power that crosses it is about the arriving intensity times $A$. Every watt that passed the
-opening arrives.[^parseval]
+arriving one, so the power that crosses it is about the arriving intensity times $A$. Added over all directions, the
+power beyond the opening equals the power that passed through it.[^parseval]
 
 ## Behind a point mass a wave is brightened on the axis by a factor set by one number
 
@@ -387,7 +389,7 @@ bits in each steradian. At $\SNR = 10^3$, $\log_2\SNR = 10.0$, and the array 1.5
 steradian. The width in wavelengths fixes the number of directions, and sensitivity only adds bits to each; the near
 field's bits grow faster, as $(\ln\SNR)^3$ (section 3.8), because there sensitivity sets the number of patterns too.
 
-## An array of M sensors separates up to M − 1 sources that are out of step
+## MUSIC with M sensors separates up to M − 1 sources that are out of step
 
 Delay and sum blurs every source over $\lambda/D$. When the sources are few and out of step, the correlations between
 the records hold more. We take one frequency and collect the complex amplitudes of the $M$ pixels' records in a list
@@ -422,9 +424,11 @@ fails at the grating lobes of the section on gaps, and for a row it fails for di
 in both cases two directions have the same steering vector. Its picture is not limited to the width $\lambda/D$, because a zero is sharp; only the noise in the estimate of
 $\mathbf R$ widens it.
 
-**The count.** The noise subspace must hold at least one vector, so $K \le M - 1$: an array of $M$ sensors that each
-record one number separates at most $M - 1$ sources out of step. Two pixels separate one source, and the sixteen pixels
-of the section on gaps separate fifteen. A pixel of the tide records several numbers for each wave, so its steering
+**The count.** The noise subspace must hold at least one vector, so $K \le M - 1$: with $M$ sensors that each
+record one number, this method separates at most $M - 1$ sources out of step. Two pixels separate one source, and the
+sixteen pixels of the section on gaps separate fifteen. A row of unevenly spaced pixels can do better, because its
+records hold more different separations than it has pixels: four pixels at 0, 1, 4 and 6 half wavelengths can separate
+five sources out of step.[^uneven] A pixel of the tide records several numbers for each wave, so its steering
 vectors are longer, and section 9.7 counts how many sources $N$ such pixels separate.[^music]
 
 ## A near source needs the delays from a point
@@ -461,18 +465,22 @@ phase. So the figure's Airy spots need an array focused at the shelf's distance,
 
 {{paper fig:which-way}}
 
-In panel (b) of Figure [](/paper/#fig:which-way), each turning pair of balls is a spot of the width that the second section computes, 3.9°, and the still
-pair is dark.
+In panel (b) of Figure [](/paper/#fig:which-way), each turning pair of balls is a spot 3.9° wide at half height, which
+is $1.03\lambda/D$ for an array 15 wavelengths wide, and the still pair is dark.
 
-**A source larger than its wave.** An aperture wide enough to resolve a source of radius $L$ larger than its wave lies
-in the source's Fresnel zone, $D^2 \gg \lambda r$, which is the zone defined above.[^larger] The argument takes two
-lines. The far-field formula of section
-[5.2](/tutorial/waves/retarded-waves/#far-away-each-direction-carries-one-ripple-of-the-source) holds at
-$r \gg L^2/\lambda$. To show detail on the source, the detail $\lambda r/D$ must be smaller than $L$, so $D > \lambda r/L$. Then
+**A source larger than its wave.** Let a source have a radius $L$ larger than its wave, and let the camera be in the
+source's far field, $r \gg L^2/\lambda$. An aperture wide enough to resolve the source then lies in the source's
+Fresnel zone, $D^2 \gg \lambda r$, which is the zone defined above.[^larger] The argument takes two lines. The
+far-field formula of section
+[5.2](/tutorial/waves/retarded-waves/#far-away-each-direction-carries-one-ripple-of-the-source) holds at $r \gg
+L^2/\lambda$. To show detail on the source, the detail $\lambda r/D$ must be smaller than $L$, so $D > \lambda r/L$.
+Then
 
 $$\frac{D^2}{\lambda r} > \frac{\lambda r}{L^2} \gg 1 .$$
 
-So any array that shows detail on a source larger than its wave must be focused on it.
+So in the source's far field an array that shows detail on the source must be focused on it. Closer in this need not
+hold. The Moon, with $L = 1.7 \times 10^6$ m, is $3.8 \times 10^8$ m away, far inside $L^2/\lambda = 6 \times 10^{18}$ m
+for light of 0.5 µm, and a telescope shows detail on it while focused at infinity.
 
 **Range beyond the Fresnel zone.** Far beyond $D^2/\lambda$ the fronts are nearly flat, but not quite, and their
 curvature still gives the distance. At the rim the curvature adds the phase $\phi_c = \pi D^2/4\lambda r$, which changes
@@ -492,7 +500,7 @@ to 13%, and the shelf at 4.5 m to 0.25%.[^range]
 **The two cases.** Two equal sources lie a distance $\sym{source-separation}{\Delta y}$ apart, in metres, at the
 distance $r$, so that they are $\Delta y/r$ apart in angle. Each alone, with its phase taken as zero, makes an
 amplitude pattern across the image, $a_1$ or $a_2$, a real number at each steered direction. If the second source runs
-ahead of the first by the phase $\phi$, in radians, its pattern is $e^{i\phi}a_2$, and the image of the pair is in
+behind the first by the phase $\phi$, in radians, its pattern is $e^{i\phi}a_2$, and the image of the pair is in
 proportion to
 
 $$|a_1 + e^{i\phi}a_2|^2 = a_1^2 + a_2^2 + 2a_1a_2\cos\phi .$$
@@ -617,8 +625,10 @@ $$\frac{\sin^2\alpha}{2(1 - \cos\alpha)}\cos2\varphi = \cos^2\tfrac{\alpha}{2}\,
 
 The response changes sign twice as $\varphi$ goes once round the source, the pattern of a stretch along one axis and a
 squeeze across it: this is the wave's spin two seen on the sky. It is largest for pulsars near the source and zero for
-a pulsar opposite it. The pattern alone places a source only to within the spacing of the pulsars on the sky, tens of
-degrees.
+a pulsar opposite it. A wave stretches nothing along its own direction, but the pulses of a pulsar near the source
+travel with the wave and stay nearly in step with it, so the small stretch along their path builds up over a long
+distance. That is the factor $1/(1 - \cos\alpha)$. The pattern alone places a source only to within the spacing of the
+pulsars on the sky, tens of degrees.
 
 **The resolution.** The pulsar term runs behind the Earth term by the phase $kL(1 - \cos\alpha)$, with $k$ the
 wavenumber. A small change $\delta\alpha$ of the source's direction changes it by $kL\sin\alpha\,\delta\alpha$. If the
@@ -647,7 +657,8 @@ and 1960s; Ryle shared the Nobel Prize in Physics of 1974 for it.
 
 **The idea to keep: an array forms a picture by shifting each pixel's record by the delay for a chosen direction and
 adding, so that waves from that direction add in step and others cancel. The result is the transform of the array's
-layout, so its sharpness is its width in wavelengths, $\lambda/D$, whatever its sensitivity. Gaps wider than half a
+layout, so the sharpness of this picture is $\lambda/D$, set by the array's width in wavelengths, whatever its
+sensitivity; only a few strong sources can be placed more finely. Gaps wider than half a
 wavelength make copies, near sources need focusing, and sources in step blur more.**
 
 ::: problems
@@ -685,7 +696,8 @@ what of a pulsar directly behind the Earth as seen from the source?
 ::: solution
 $\sigma_r/r \approx (4/\pi)\,\lambda r/\rho D^2 = 1.27 \times 0.1 \times 225/(1000 \times 2.25) = 1.3\%$. At $\alpha =
 90°$ the weight is $\cos^245° = \tfrac12$ times $\cos2\varphi$. A pulsar opposite the source has $\alpha = 180°$ and
-weight zero: the wave runs along the line to it, and a wave moves nothing along its own direction.
+weight zero: the wave runs along the line to it and stretches nothing along its own direction, and the pulses meet the
+wave head-on, so nothing builds up along their path.
 :::
 
 ### Stretch
@@ -745,24 +757,31 @@ $\hbar/\kB T = 1.055 \times 10^{-34}/(1.381 \times 10^{-23} \times 293) = 2.6 \t
   sections 8.3 to 8.5 and 10.1: delay and sum, aperture synthesis and coherence, and the Huygens–Kirchhoff integral.
 :::
 
-[^point-lens]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in
-    [*The transparent Sun as a lens*](/paper/#par:the-transparent-sun-as-a-lens).
+[^point-lens]: The wave behind a point mass is Peters's result (1974) [@Peters1974]. Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. XI, in [*The transparent Sun as a
+    lens*](/paper/#par:the-transparent-sun-as-a-lens).
 
-[^music]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in
+[^uneven]: The entries of $\mathbf R$ depend only on the separations of the pixels, and these four have every separation
+    from 0 to 6. The entries can be set out again as the table of an even row of seven, and MUSIC applied to that
+    (Pal and Vaidyanathan, *IEEE Transactions on Signal Processing* 58, 4167, 2010).
+
+[^music]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in
     [*One pixel and many*](/paper/#par:one-pixel-and-many), which counts $5N - 1$ sources for $N$ pixels of the tide.
 
-[^range]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*Depth*](/paper/#par:depth).
+[^range]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*Depth*](/paper/#par:depth).
 
 [^parseval]: [Parseval's theorem](/tutorial/outside/fourier/#the-power-of-a-pattern-is-the-same-counted-point-by-point-or-ripple-by-ripple)
     of section 2.6, applied to the transform of the opening, makes this exact for an opening of any shape.
 
-[^beam]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VII, as its equation
+[^beam]: Arrays of radio telescopes form their images in this way (Thompson, Moran and Swenson, *Interferometry and
+    Synthesis in Radio Astronomy*). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VII, as its equation
     [](/paper/#eq:beam) and the sharpness [](/paper/#eq:diffraction), with its Fig. [](/paper/#fig:array).
 
-[^larger]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, in its paragraph on a source larger
+[^larger]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, in its paragraph on a source larger
     than its wave.
 
-[^coherent]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, in the same paragraph.
+[^coherent]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, in its paragraph on a source
+    larger than its wave.
 
 [^I]: This $I$ is not the Stokes $I$ of section
     [5.4](/tutorial/waves/polarization/#four-numbers-describe-a-polarization-and-two-of-them-do-not-depend-on-the-axes).

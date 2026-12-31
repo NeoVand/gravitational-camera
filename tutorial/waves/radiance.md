@@ -17,9 +17,9 @@ along it.
 {{paper fig:line-integral}}
 
 What does a pixel of a glow camera measure, and why can no body cast a shadow in it? The answer needs one quantity, the
-radiance, and one equation, which says how matter changes the radiance along a ray. It gives a rule: against a
-background of radiance $I_{\mathrm{bg}}$, a body of optical depth $\tau$ changes what a pixel receives by $(B_\omega -
-I_{\mathrm{bg}})(1 - e^{-\tau})$, where $B_\omega$ is the radiance of an enclosure at the body's temperature. A last
+radiance, and one equation, which says how matter changes the radiance along a ray. It gives a rule: a
+body exactly as warm as its background is invisible, and any other body changes what a pixel receives in proportion to
+the share of the passing radiation that it absorbs. A last
 part shows why matter makes no useful lens or mirror for these waves, and how gravity itself focuses them.
 
 ::: plain
@@ -327,7 +327,7 @@ one graviton every $2.8 \times 10^8$ years; at 310 K, about $9 \times 10^{-37}$ 
 **The closed furnace.** A friction that stayed the same at every temperature would make the 1500 K block send
 $(1500/293)^3 = 134$ times as many gravitons as the 293 K one. But the friction that counts is the one at the frequencies
 of the glow, and a hotter body glows at higher frequencies: the peak, 17 THz at 293 K (section 4.4), moves up in
-proportion to the temperature, to 87 THz at 1500 K. Iron's friction is limited by a ceiling that falls as $1/\omega$
+proportion to the temperature, to 88 THz at 1500 K. Iron's friction is limited by a ceiling that falls as $1/\omega$
 (section
 [4.4](/tutorial/response/viscosity/#a-metals-electrons-relax-like-a-maxwell-liquid-and-their-friction-has-a-ceiling)),
 and a metal's electrons collide more often in proportion to the temperature, so the friction at the glow's peak stays the
@@ -349,11 +349,12 @@ then the count gives the friction. If it is not, the temperature trades off agai
 
 ## Matter makes no useful lens or mirror, and gravity focuses well only when it is very compact
 
-Section [R11](/tutorial/black-holes/reading-section-vii/) treats lenses and black holes at length; here we are brief. A
-glass lens focuses light because it delays the wave more at its centre, where it is thick, than at its edge, where it is
-thin. We want the focal length of such a lens. Take a lens of radius $R$, in metres, whose thickness falls from $h$ on
-its axis to zero at its rim along a parabola: at the distance $a$ from the axis it is $h(1 - a^2/R^2)$ thick (Figure
-[](#fig:rad-lenses)).[^h] We assume that **the lens is thin**, so that every ray crosses it nearly parallel to the axis.
+Section [R11](/tutorial/black-holes/reading-section-vii/) treats lenses and black holes at length; here we are brief.
+A glass lens focuses light because it delays the wave more at its centre, where it is thick, than at its edge, where
+it is thin. We want the focal length of such a lens. Take a lens of radius $R$, in metres, whose thickness falls from
+$h$ on its axis to zero at its rim along a parabola: at the distance $a$ from the axis it is $h(1 - a^2/R^2)$ thick
+(Figure [](#fig:rad-lenses)).[^h] We assume that **the lens is thin**, so that every ray crosses it nearly parallel to
+the axis, and that **it is many wavelengths wide**, so that diffraction (section 5.3) does not blur away its focus.
 
 By section [5.1](/tutorial/waves/wave-equation/#a-medium-can-slow-a-wave-and-its-refractive-index-measures-how-much), a
 slab of thickness $L$ holds a wave back by the phase $(n - 1)\,\omega L/c$, with $\sym{refractive-index}{n}$ its
@@ -376,15 +377,23 @@ This $f$ is the **focal length**, the distance behind a lens at which rays that 
 4 mm thick gives $f = 10$ cm, as it should. As $n \to 1$ the focus moves to infinity.
 
 **A steel lens.** For a gravitational wave of 1 kHz in steel, Peters's index (section 5.1) gives $n - 1 = 8.3 \times
-10^{-14}$. A lens 1 m in radius (2 m across) and 1 m thick focuses at $6.0 \times 10^{12}$ m, 40 AU, about Pluto's mean
-distance from the Sun.[^lens]
+10^{-14}$. For a lens 1 m in radius (2 m across) and 1 m thick the box gives $6.0 \times 10^{12}$ m, 40 AU, about
+Pluto's mean distance from the Sun.[^lens] The number only shows how weak the bending is. The wave is 300 km long, so a
+lens 2 m wide would not focus it at all
+([section 5.3](/tutorial/waves/diffraction/#delaying-and-adding-the-records-of-many-pixels-points-the-array)), and a
+lens able to act on it would have to be far wider than 300 km.
 
-**A mirror.** Reflection needs stiffness. W. H. Press [@Press1979] found that a shear modulus $\matter\mu$ changes the
-square of the wavenumber by the fraction $16\pi G\matter\mu/c^2\omega^2$. A sharp face reflects half the fractional change
-in the wavenumber, which is half that in its square, so its **reflection amplitude**, the reflected amplitude over the
-arriving one, is a quarter of it, $4\pi G\matter\mu/c^2\omega^2$ (section R11), a pure number. Steel, with
-$\matter\mu = 71$ GPa, reflects $1.7 \times 10^{-23}$ of a 1 kHz wave's amplitude and $2.8 \times 10^{-46}$ of its
-energy.[^steel]
+**A mirror.** A sharp face reflects half the step of the index
+([section 5.1](/tutorial/waves/wave-equation/#a-sharp-change-of-index-sends-part-of-a-wave-back)). We assume that **the
+wall is wider and thicker than the wave**. Its **reflection amplitude**, the reflected amplitude over the arriving one,
+a pure number, is then $(n - 1)/2 = \pi G\matter\rho/\omega^2$. Steel returns $4.2 \times 10^{-14}$ of a 1 kHz wave's
+amplitude and $1.7 \times 10^{-27}$ of its energy.
+
+Stiffness adds far less. W. H. Press [@Press1979] found that a shear modulus $\matter\mu$ changes the square of the
+wavenumber by the fraction $16\pi G\matter\mu/c^2\omega^2$. The wavenumber itself then changes by half of that fraction,
+and the face reflects half of the change, so stiffness adds $4\pi G\matter\mu/c^2\omega^2$ to the amplitude. For steel,
+with $\matter\mu = 71$ GPa, this is $1.7 \times 10^{-23}$, smaller than the part from the density by the factor
+$4(c_T/c)^2 = 4 \times 10^{-10}$.[^steel]
 
 **Gravity as a lens.** A mass $\matter M$ bends a ray that passes it at the impact parameter $b$ (section
 [1.8](/tutorial/newton/orbits-and-kicks/#a-fast-passing-mass-gives-every-part-of-a-body-a-sideways-kick)) by the angle
@@ -502,7 +511,12 @@ times the nuclear density, $2.3 \times 10^{17}\unit{kg\,m^{-3}}$.
     [5.3](/tutorial/waves/diffraction/#an-array-resolves-as-many-directions-as-its-area-holds-square-wavelengths)), so
     $\dd A\,\dd\Omega$ is at least about one square wavelength.
 
-[^sun]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX.
+[^sun]: The model spreads the Sun's $10^8$ W of gravitational waves [@GarciaCelyRingwald2025; @Steane2024;
+    @Weinberg1965] over the core and gives each graviton $2.70\,\kB T$, the mean energy for a friction that is the same
+    at every frequency. The friction of the Sun's plasma falls with frequency, so its gravitons are softer and the true
+    count is several times larger (section
+    [R10b](/tutorial/glow/reading-section-ix/#at-midnight-the-suns-core-outshines-the-ground-ten-billion-times)).
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IX.
 
 [^index]: Inside a medium of refractive index $n$ the radiance in equilibrium is $n^2B_\omega$, not $B_\omega$. For
     gravitational waves in matter $n - 1$ is about $10^{-13}$ (section 5.1), so the difference is harmless here.
@@ -510,14 +524,15 @@ times the nuclear density, $2.3 \times 10^{17}\unit{kg\,m^{-3}}$.
 [^net]: Here $\alpha$ is the net absorption coefficient, the absorption less the emission that passing radiation
     stimulates (section 10.2), and $j_\omega$ is the emission that happens on its own.
 
-[^kirch]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
-    [](/paper/#eq:kirchhoff), with the rule for a body against a background.
+[^kirch]: The law is Kirchhoff's (1860). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its
+    equation [](/paper/#eq:kirchhoff), with the rule for a body against a background.
 
-[^column]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, as its equation
-    [](/paper/#eq:column).
+[^column]: A standard result (Rybicki and Lightman, *Radiative Processes in Astrophysics*). Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. IX, as its equation [](/paper/#eq:column).
 
-[^alpha]: The result below was first shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, as its equation
-    [](/paper/#eq:jN-friction); the friction law for $\alpha$ is its equation [](/paper/#eq:alpha).
+[^alpha]: The friction law for $\alpha$ is Hawking's (1966) [@Hawking1966]. The result below is discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. IX, as its equation [](/paper/#eq:jN-friction), and the friction law
+    as its equation [](/paper/#eq:alpha).
 
 [^sigma]: The value is the same as for light, because light also has two polarizations.
 
@@ -532,7 +547,7 @@ times the nuclear density, $2.3 \times 10^{17}\unit{kg\,m^{-3}}$.
 
 [^lens]: A lens 1.3 m in radius would focus at $10^{13}$ m, since $f$ grows as $R^2$.
 
-[^bh]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VII, as its equation
+[^bh]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VII, as its equation
     [](/paper/#eq:lens-compactness), with the steel lens and the Earth's focal ratio as its equations
     [](/paper/#eq:index) and [](/paper/#eq:optics-bound); its [](/paper/#fig:black-hole-camera) puts a black hole in front
     of the camera.

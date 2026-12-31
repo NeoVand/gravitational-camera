@@ -28,14 +28,13 @@ describe('the counts of the paper’s budget', () => {
 		expect(Math.sqrt(COUNTS_PER_ELEMENT) / COUNTS_PER_ELEMENT).toBeCloseTo(0.02, 12);
 	});
 
-	it('gives about 35,000 counts from the Earth below in a lifetime, and fourteen picture elements', () => {
+	it('gives about 36,000 counts from the Earth below in a lifetime, and fourteen picture elements', () => {
 		const mu = expectedCount(SOURCES.earth, 1, LIFETIME);
-		expect(mu).toBeCloseTo(35064, 0);
-		// the chapter's 35,000 and the paper's 3.6 × 10⁴, to their figures
-		expect(Math.abs(mu - 35000) / 35000).toBeLessThan(0.01);
-		expect(Math.round(mu / 1e3)).toBe(35);
+		expect(mu).toBeCloseTo(35780, -1);
+		// the chapter's 36,000 and the paper's 3.6 × 10⁴, to their figures
+		expect(Math.round(mu / 1e3)).toBe(36);
 		expect(pictureElements(mu)).toBe(14);
-		expect(Math.sqrt(mu)).toBeCloseTo(187.3, 1);
+		expect(Math.sqrt(mu)).toBeCloseTo(189.2, 1);
 	});
 
 	it('collects 2500 from the Sun’s core on one square metre in about 42 minutes', () => {
@@ -154,7 +153,7 @@ describe('one exposure', () => {
 		expect(shot.tiles).toHaveLength(14);
 		expect(shot.tiles.reduce((s, t) => s + t.mean, 0)).toBeCloseTo(mu, 6);
 		expect(shot.tiles.reduce((s, t) => s + t.counts[STEPS], 0)).toBe(shot.total);
-		// one draw of 35,000 lies within a few spreads of 187
+		// one draw of 36,000 lies within a few spreads of 189
 		expect(Math.abs(shot.total - mu)).toBeLessThan(5 * Math.sqrt(mu));
 		for (let j = 1; j <= STEPS; j++)
 			expect(shot.counts[j]).toBeGreaterThanOrEqual(shot.counts[j - 1]);

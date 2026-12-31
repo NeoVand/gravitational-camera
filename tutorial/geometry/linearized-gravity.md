@@ -473,8 +473,7 @@ Since $\field{\bar h}_{00} = -4\field\Phi/c^2$, this is Poisson's equation. The 
 $\field\Phi = -G\matter M(3R^2 - r^2)/2R^3$ inside and $-G\matter M/r$ outside, so $\field\Phi(0) = -\tfrac32G\matter
 M/R$ and $\field g_{00} = -(1 + 2\field\Phi/c^2) = -(1 - 3G\matter M/Rc^2)$. The clock's rate is $\sqrt{-\field g_{00}}
 \approx 1 - \tfrac32G\matter M/Rc^2$, so with $G\matter M = 3.986\times10^{14}\unit{m^3\,s^{-2}}$ and $R =
-6.371\times10^6\unit{m}$ it runs slow by $1.04\times10^{-9}$. The real Earth's dense core makes it about
-$1.22\times10^{-9}$, some 17 per cent more.
+6.371\times10^6\unit{m}$ it runs slow by $1.04\times10^{-9}$. The real Earth's dense core makes it about $1.24\times10^{-9}$, some 19 per cent more.
 :::
 
 ### The camera
@@ -524,17 +523,19 @@ Raising one time index changes the sign, so $\field{\bar h}^{0i} = 2G(\vect L\ti
   conventions used here.
 :::
 
-[^pa]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. I, which says that gravity is simple where it
+[^pa]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. I, which says that gravity is simple where it
     is weak.
 
 [^binary]: The pair of black holes is that of *The gravitational camera* (Mohsenvand 2026), [](/paper/#fig:binary-field),
     whose caption calls its linear solution a guide to the full solution.
 
-[^multipole]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation
-    [](/paper/#eq:multipole), the trace-reversed perturbation in harmonic gauge outside a compact source.
+[^multipole]: The expansion is K. S. Thorne's (1980) [@Thorne1980]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:multipole), the trace-reversed perturbation in harmonic
+    gauge outside a compact source.
 
-[^aberration]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in the paragraph on the absence of
-    gravitational aberration, and, for the wave zone, as its equation [](/paper/#eq:wave-zone) in Sec. V.
+[^aberration]: S. Carlip (2000) shows how the terms cancel in general relativity [@Carlip2000]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. VIII, in the paragraph on the absence of gravitational aberration,
+    and, for the wave zone, as its equation [](/paper/#eq:wave-zone) in Sec. V.
 
 [^letters]: Three letters look alike. With two indices, $\field h_{\mu\nu}$ is the metric perturbation, and $\field
     h^\alpha{}_\alpha$, always written with its indices, is its trace. A bare $h$ is the strain of a wave, and in Parts 2

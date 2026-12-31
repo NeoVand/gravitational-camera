@@ -89,7 +89,7 @@ $\field a_{00} = \field a_{33}$. Six amplitudes $\field a_{ij}$ are left.
 **The leftover freedom removes four more.** Section
 [7.4](/tutorial/geometry/linearized-gravity/#trace-reversal-and-harmonic-gauge-tidy-the-equation)'s gap box found that a
 gauge shift $\zeta^\mu$ with $\Box\zeta_\nu = 0$ keeps harmonic gauge. We take $\zeta_\nu = c\,b_\nu F(u)$, with
-four pure numbers $b_\nu$ and $F' = f$, so that $\Box\zeta_\nu = 0$ as above. By 7.4 it changes $\field{\bar h}_{\mu\nu}$ by $-\partial_\mu\zeta_\nu - \partial_\nu\zeta_\mu +
+four pure numbers $b_\nu$ and $F' = f$, so that $\Box\zeta_\nu = 0$ as above. By section 7.4 it changes $\field{\bar h}_{\mu\nu}$ by $-\partial_\mu\zeta_\nu - \partial_\nu\zeta_\mu +
 \field\eta_{\mu\nu}\partial^\alpha\zeta_\alpha$. Here $\partial_0\zeta_\nu = b_\nu f$ and $\partial_3\zeta_\nu = -b_\nu
 f$, and raising the index 0 again changes a sign, so
 
@@ -543,18 +543,19 @@ $\curv\tE$'s turned by 45°. Any other factor would make the sizes differ.
 [^letters]: This $\Lambda_{ij,kl}$, always with its four indices, is not the cosmological constant of section 7.3,
     the logarithm $\Lambda$ of section 3.8, or section 6.2's boost table $\Lambda^\mu{}_\nu$.
 
-[^wave]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), as its equations
-    [](/paper/#eq:wave) and [](/paper/#eq:magnetic).
+[^wave]: The tide of a wave is a standard result (Maggiore, *Gravitational Waves*, chapter 1). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), as its equations [](/paper/#eq:wave) and [](/paper/#eq:magnetic).
 
 [^proj]: The paper uses this projector in its equations [](/paper/#eq:wave-zone) (Sec. V) and [](/paper/#eq:beam)
     (Sec. VII).
 
-[^tide]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:wave).
+[^tide]: A standard result (Maggiore, *Gravitational Waves*, chapter 1). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:wave).
 
-[^mag]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
+[^mag]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
     [](/paper/#eq:magnetic).
 
-[^ratio]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^ratio]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:magnetic-ratio).
 
 [^light]: For light the same construction makes the complex field $\light{\vect E} + ic\light{\vect B}$ a complex

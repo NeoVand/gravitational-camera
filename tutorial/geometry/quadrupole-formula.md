@@ -493,22 +493,24 @@ and the turning table gives $4.55\times10^{-41}$ W at $\Omega = 100.5\unit{s^{-1
 - M. Maggiore, *Gravitational Waves*, vol. 1 (Oxford, 2008), chapter 3: the formula, the sky integrals and the rotor.
 :::
 
-[^power]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equations
-    [](/paper/#eq:quadrupole) and [](/paper/#eq:dumbbell); the paper rounds the power to $4.6\times10^{-41}$ W.
+[^power]: The power follows from Einstein's quadrupole formula (1918). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. V, as its equations [](/paper/#eq:quadrupole) and [](/paper/#eq:dumbbell); the paper
+    rounds the power to $4.6\times10^{-41}$ W.
 
 [^units]: With $\matter{\tilde T}_{kl}$ in $\mathrm{N\,m\,s}$ and $4G/c^4$ in $\mathrm{N^{-1}}$, the left side is in
     seconds, as the transform of a pure number must be.
 
-[^wavezone]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:wave-zone).
+[^wavezone]: A standard result (Maggiore, *Gravitational Waves*, chapter 3). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:wave-zone).
 
 [^selfgravity]: Gravity is not part of $\matter T_{\mu\nu}$ (section 7.4's note), so a pair held by its own gravity
     needs more. Newton's field carries the momentum flux $(g_kg_l - \tfrac12\delta_{kl}g^2)/4\pi G$, whose divergence
-    is the force $-\matter\rho\vect g$ on the matter, so the identity holds for matter and field together. For the
+    is $-\matter\rho\vect g$, minus the force on the matter, so the identity holds for matter and field together. For the
     rotor's masses in orbit the field's flux is $-(G\matter m^2/d)\hat u_k\hat u_l$, the rod's $-Fd\,\hat u_k\hat u_l$.
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
-    [](/paper/#eq:quadrupole), for the wave zone, $r \gg \lambda/2\pi$. Near $r = \lambda/2\pi$ the terms in $1/r^2$
-    and $1/r^3$ of [the all-zone
+[^first]: The formula is Einstein's (1918). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its
+    equation [](/paper/#eq:quadrupole), for the wave zone, $r \gg \lambda/2\pi$. Near $r = \lambda/2\pi$ the terms in
+    $1/r^2$ and $1/r^3$ of [the all-zone
     solution](#one-solution-runs-from-newtons-pull-near-the-source-to-the-wave-far-away) are as large as the term in
     $1/r$.
 
@@ -521,12 +523,14 @@ and the turning table gives $4.55\times10^{-41}$ W at $\Omega = 100.5\unit{s^{-1
 [^sky]: Maggiore (2008, chapter 3) gives the same integral in the form $\oint\Lambda_{ij,kl}\,\dd\Omega =
     \tfrac{2\pi}{15}(6\delta_{ik}\delta_{jl} + 6\delta_{il}\delta_{jk} - 4\delta_{ij}\delta_{kl})$.
 
-[^amp]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:rotor-amplitudes).
+[^amp]: A standard result (Maggiore, *Gravitational Waves*, chapter 3). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:rotor-amplitudes).
 
-[^unresolved]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:unresolved); its Sec. III has the
+[^unresolved]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:unresolved); its Sec. III has the
     estimate in [*Spin, speed and compactness*](/paper/#par:spin-speed-and-compactness).
 
-[^present]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*The absence of gravitational
+[^present]: S. Carlip (2000) explains why general relativity has no aberration at this order [@Carlip2000]. Discussed
+    in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*The absence of gravitational
     aberration*](/paper/#par:the-absence-of-gravitational-aberration), with Figure [](/paper/#fig:present).
 
 [^gauge]: With $\partial_ju = -\hat n_j/c$, $\partial_j[f(u)/r] = -\hat n_j[f/r^2 + \dot f/cr]$, so the quadrupole
@@ -535,8 +539,9 @@ and the turning table gives $4.55\times10^{-41}$ W at $\Omega = 100.5\unit{s^{-1
     \partial_i\partial_j(\dot{\matter I}_{ij}/r)$, and $\partial_0\field{\bar h}^{0i}$ and $\partial_j\field{\bar h}^{ji}$
     are $\mp(2G/c^4)\partial_j(\ddot{\matter I}_{ij}/r)$: each pair cancels.
 
-[^allzone]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:multipole) and Figure
-    [](/paper/#fig:binary-field). For a source whose trace varies, $\matter I_{ij}$ should be its trace-free part.
+[^allzone]: The solution is K. S. Thorne's (1980). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI,
+    as its equation [](/paper/#eq:multipole) and Figure [](/paper/#fig:binary-field). For a source whose trace varies,
+    $\matter I_{ij}$ should be its trace-free part.
 
-[^section-xi]: The crossover at $0.3\lambda$ was first shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, for $\curv\tE_{zz}$ in the plane
+[^section-xi]: The crossover at $0.3\lambda$ is discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, for $\curv\tE_{zz}$ in the plane
     of the orbit.

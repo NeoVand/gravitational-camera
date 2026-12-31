@@ -87,7 +87,7 @@ turns give opposite factors:
 
 | What is turned by $\psi$ about $\hat k$ | Each component $\curv c_m$ is multiplied by |
 |---|---|
-| the field, in fixed axes (this section and 8.4) | $e^{-im\psi}$ |
+| the field, in fixed axes (this section and section 8.4) | $e^{-im\psi}$ |
 | the axes, with the field fixed (section 1.5b) | $e^{+im\psi}$ |
 
 Section 1.5b turned the axes, so its shear, which such a turn multiplies by $e^{-2i\psi}$, has the weight $-2$: it is
@@ -199,7 +199,7 @@ $$\boxed{\;\hat n_i = -\frac{\epsilon_{ijk}\curv\tE_{jl}\curv\tB_{kl}}{\curv\tE_
 **A number.** For a wave along $z$ with $\curv\tE_+ = 1$ and $\curv\tE_\times = 0$, in any unit of tide, $\curv\tE =
 \mathrm{diag}(1, -1, 0)$ and $\curv\tB$ has 1 in the places $12$ and $21$ (section 7.6). Then $P_3 = \curv\tE_{11}\curv\tB_{21}
 - \curv\tE_{22}\curv\tB_{12} = 2 = |\curv\tE|^2$, the other two components vanish, and $\hat n = -\hat z$. Nothing in the derivation used $\curv\tE_+$ or $\curv\tE_\times$, so one reading points back to a single wave's source
-for every polarization and at every instant.[^onewave]
+for every polarization, at every instant at which the tide is not zero.[^onewave]
 
 ## The sign of the frequency gives the helicity
 
@@ -232,10 +232,10 @@ Section
 [5.4](/tutorial/waves/polarization/#four-numbers-describe-a-polarization-and-two-of-them-do-not-depend-on-the-axes)
 gave the part that turns anticlockwise, as the camera sees it, the helicity $+2$. So the **helicity** of a wave is the
 spin weight, about its direction of travel, of its positive-frequency part: $+2$ for $\vect m\vect m^{\mathsf T}$ and
-$-2$ for $\vect m^*\vect m^{*\mathsf T}$: the spin two of section 1.5b counted along the direction of travel, the
-helicity of the
-[graviton](/tutorial/quantum/quanta/#each-mode-of-a-wave-is-an-oscillator-and-its-quanta-are-photons-or-gravitons) of
-section 8.3.
+$-2$ for $\vect m^*\vect m^{*\mathsf T}$. This is the spin two of section 1.5b, counted along the direction of travel, and it
+is the helicity of the
+[graviton](/tutorial/quantum/quanta/#each-mode-of-a-wave-is-an-oscillator-and-its-quanta-are-photons-or-gravitons) (section
+8.3).
 
 ## Two squares overlap less than two vectors
 
@@ -421,13 +421,14 @@ length 0.71: a direction between the two sources, and not a unit vector.
 - R. Penrose and W. Rindler, *Spinors and Space-Time*, vol. 1 (Cambridge, 1984), chapter 3: null vectors and spinors.
 :::
 
-[^square]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^square]: In Penrose's spinors (1960) this says that a plane wave's curvature is the fourth power of one spinor
+    [@Penrose1960]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:square): $\curv{\mathcal W} = 2(\curv\tE_+ - i\curv\tE_\times)\,\vect m\vect m^{\mathsf T}$.
 
-[^onewave]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
-    [](/paper/#eq:one-wave).
+[^onewave]: The super-Poynting vector of the curvature is described by Maartens and Bassett (1998) [@MaartensBassett1998].
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:one-wave).
 
-[^pixels]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in the paragraph
+[^pixels]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in the paragraph
     [*One pixel and many*](/paper/#par:one-pixel-and-many).
 
 [^khat]: Section 5.4 called this direction $\hat n$; here $\hat n = -\hat k$ points back to the rotor.

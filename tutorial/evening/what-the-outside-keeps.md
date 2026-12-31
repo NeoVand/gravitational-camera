@@ -32,23 +32,26 @@ is drawn out along some direction, like a rugby ball. Each degree holds two more
 
 Any rearrangement of the inside that keeps the whole list keeps everything outside the same.[^split] The shell theorem
 is the simplest case: a ball and a shell of the same mass are both perfectly round, so every moment after the mass is
-zero for both.[^shell] Each degree reaches a camera weaker than the one before by the body's size over its distance, so from three body radii
-away each degree is three times weaker.[^moments]
+zero for both.[^shell] The field of each degree fades faster with distance than that of the one before. The potential of
+gravity, an energy per unit mass whose slope is the pull, weakens from one degree to the next by about the body's size
+over its distance, so from three body radii away each degree is about three times weaker.[^moments]
 
 ## The list is short, and a black hole's is the shortest
 
 We count what the moments hold in bits, answers to yes-or-no questions. A number known to one part in a
-million is worth about 20 bits, because a million is about $2^{20}$. A camera three body radii away, whose
-signal-to-noise ratio (the signal over the typical size of the noise) for the total mass is a million, reads 169
-moments before the rest sink below its noise. The finer ones are read less precisely, so together they hold about 1200 bits.[^bits] At about $10^{70}$, the rough
-quantum limit of section
-[0.2](/tutorial/evening/through-walls/#the-blur-shrinks-only-with-the-number-of-digits-of-the-sensitivity), the count
-is still only $1.7 \times 10^6$ bits, about 200 kilobytes.
+million is worth about 20 bits, because a million is about $2^{20}$. Take a camera three body radii away that
+reads the potential, as an array of clocks does, and whose signal-to-noise ratio (the signal over the typical size of
+the noise) for the total mass is a million. It reads 169 moments before the rest sink below its noise. The finer ones
+are read less precisely, so together they hold about 1200 bits.[^bits] A camera that reads the tide with the same ratio
+reaches a few degrees further, to 324 numbers and about 2600 bits. At a ratio of $10^{70}$, which section
+[0.2](/tutorial/evening/through-walls/#the-blur-shrinks-only-with-the-number-of-digits-of-the-sensitivity) gave as a
+rough quantum estimate of the most that a camera could reach, the potential still holds only $1.7 \times 10^6$ bits,
+about 200 kilobytes. At the lower ceiling that the recoil of the body sets, it holds a quarter of that.
 
 Any detail of a body that the field outside could show, beyond its mass, its spin and its electric charge, is
 **hair**. By the no-hair theorem, a black hole has none.[^nohair] An uncharged hole at rest gives seven numbers: one
 for its mass, three for its spin (its rate and the direction of its axis) and three for its position. At 20 bits
-each the hole gives about 140 bits, and the ordinary body more than eight times as much.
+each the hole gives about 140 bits, and the potential of the ordinary body more than eight times as much.
 
 ## The body's reply to a pull reveals its inside
 
@@ -110,11 +113,12 @@ A warm body needs no tonne. The random motion of its atoms makes its shape tremb
 depends on the same weighted total as a kick's energy, so a camera that only watches can read the inside.[^tremor]
 
 The next figure draws two more bodies of one mass. The upper one is a thin shell. The lower one holds half its mass at
-the centre of a larger shell that holds the rest, sized so that every quadrupolar tide leaves the same energy in
-both. A nearer mass stretches the side of a body that faces it more than the far side. This uneven part is the
+the centre of a larger shell that holds the rest, sized so that every impulsive quadrupolar tide leaves the same energy
+in both. A nearer mass stretches the side of a body that faces it more than the far side. This uneven part is the
 **octupolar tide**, a tide of degree three, one more than the quadrupolar tide. In a round body it weighs each piece
 by the fourth power of its distance from the centre, so it leaves twice as much energy in the lower body. Each higher
-degree reaches one more weighted total.[^ladder]
+degree of an impulsive tide reaches one more weighted total. A tide that lasts also tests the forces inside a body, and
+can tell the two apart sooner.[^ladder]
 
 {{paper fig:ladder}}
 
@@ -132,15 +136,18 @@ Hawking temperature, the temperature that quantum mechanics gives a hole.[^hawki
 Take a hole of $1.356 \times 10^{23}\unit{kg}$, about twice the mass of the Moon, whose temperature is
 $0.905\unit{K}$. A camera one metre away, watching for one second, would see a trembling tide of about
 $4 \times 10^{-32}\unit{s^{-2}}$, against a steady tide of about $2 \times 10^{13}\unit{s^{-2}}$, which is about
-$5 \times 10^{44}$ times larger.[^numbers] A stone's trembling holds its whole interior, but a hole's holds only its
-temperature, which its mass sets.
+$5 \times 10^{44}$ times larger.[^numbers] The trembling of a stone would reveal its whole interior. The trembling of
+a hole reveals only its temperature, which is fixed by its mass.
 
 A tide can also rise and fall at any rate. Feed a round body tides of one strength at every
 rate and add up the power it absorbs, every rate counted alike. The total depends only on how far out its mass
 lies, not on its stiffness or friction.[^sums] At degree two it adds each piece's mass times the square of its
-distance from the centre, and higher degrees weigh the outer mass more. The hole's total at degree two is that of
-a thin shell of its own mass at 1.02 times the radius of its horizon, and at degrees three and four that of shells at
-1.46 and 1.61 times it. No arrangement of positive mass gives all three.
+distance from the centre, and higher degrees weigh the outer mass more. For a hole the totals are defined by how much of
+each wave it absorbs, one degree at a time. Its total at degree two equals that of a thin shell of its own mass at 1.02
+times the radius of its horizon, and its totals at degrees three and four equal those of shells at 1.46 and 1.61 times
+it. These radii only compare totals, and nothing need lie there. No arrangement of positive mass gives all three totals,
+but this result depends on how they are defined, and failing the test does not by itself show that a body is a black
+hole.
 
 ::: try {#hole-response}
 Predict first: as the degree of the tide keeps rising, do the matching shells move out without end, or toward a limit?
@@ -149,7 +156,8 @@ the hole's three totals, it does.
 :::
 
 The **holographic principle** is the idea that everything inside a region can be learnt at its boundary. Without
-quantum mechanics, looking gives a surface's worth of numbers and acting with tides gives the rest. A black hole is the
+quantum mechanics, readings of the field at one time give about as many numbers as a surface could hold, and applying
+tides gives the rest of the inside. A black hole is the
 exception, because it takes energy from a tide by its mass and spin alone.[^holography]
 
 **The idea to keep: the field outside a body at one time keeps only a short list of weighted totals of its mass,
@@ -183,12 +191,17 @@ $7 \times \log_2 10^{70} = 7 \times 70 \times 3.32 \approx 1630$ bits, a thousan
 
 ### The camera
 
-**[0.5]** For a camera three body radii away, at a signal-to-noise ratio of a million and at $10^{70}$, how many numbers
-does the field carry, and how many cells of the body do the kicks reach?
+**[0.5]** For a camera three body radii away, section [13.8](/tutorial/what-a-field-keeps/holography/) finds that readings
+made with kicks tell 270 separate numbers about the inside of a body at a signal-to-noise ratio of a million, and about a
+quarter of a million numbers at $10^{70}$. How many numbers does the potential carry at each ratio, if degree $\ell$ can
+be read as long as $3^\ell$ is smaller than the ratio and there are $2\ell + 1$ numbers of each degree? By what factor do
+the kicks add to them?
 
 ::: solution
-About 170 numbers against 270 cells at a million, and about twenty thousand against a quarter of a million at
-$10^{70}$. The numbers grow as the square of $R/d$ and the cells as its cube.
+At a million, degrees 0 to 12 can be read, and they hold $13^2 = 169$ numbers. At $10^{70}$ the last degree is
+$70/\log_{10}3 = 146.7$ rounded down, 146, and the degrees hold $147^2 = 21{,}609$ numbers. The kicks give 1.6 times as many
+at a million and about twelve times as many at $10^{70}$, because the numbers of the potential grow as the square of the
+last degree read, and those of the kicks as its cube.
 :::
 :::
 
@@ -210,7 +223,7 @@ $10^{70}$. The numbers grow as the square of $R/d$ and the cells as its cube.
   horizon is warm.
 :::
 
-[^sections]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair) to
+[^sections]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair) to
     [Sec. XV](/paper/#sec:holography).
 
 [^blind]: Section [0.2](/tutorial/evening/through-walls/#the-outside-of-a-body-does-not-settle-its-inside) calls
@@ -219,13 +232,13 @@ $10^{70}$. The numbers grow as the square of $R/d$ and the cells as its cube.
 
 [^moments]: Defined in section 2.3.
 
-[^split]: Proved in section 2.5. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its
+[^split]: Proved in section 2.5; the result is in Victor Isakov's *Inverse Source Problems* [@Isakov1990]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its
     equation [](/paper/#eq:split).
 
 [^shell]: Proved in section [1.3](/tutorial/newton/gauss-and-poisson/#outside-a-round-body-only-its-mass-counts).
 
 [^bits]: As $3^{12}$ is about half a million, degrees 0 to 12 survive: $1 + 3 + \dots + 25 = 169$ numbers. The sum is
-    derived in section 3.8; first shown in *The
+    derived in section 3.8. Discussed in *The
     gravitational camera* (Mohsenvand 2026), Sec. XII, as its equation [](/paper/#eq:hair-bits).
 
 [^nohair]: Stated, with its conditions, in section 11.2.
@@ -238,7 +251,7 @@ $10^{70}$. The numbers grow as the square of $R/d$ and the cells as its cube.
 
 [^push]: Derived in [1.7](/tutorial/newton/hamilton/#the-energy-of-an-impulsive-tide), interpreted in
     [13.1](/tutorial/what-a-field-keeps/push-and-pass/#a-probe-reads-the-field-at-first-order-and-the-bodys-reply-at-second).
-    First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation [](/paper/#eq:push).
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation [](/paper/#eq:push).
 
 [^ratio]: Derived in [1.7](/tutorial/newton/hamilton/#a-ball-and-a-shell-gain-in-the-ratio-three-to-five).
 
@@ -249,7 +262,8 @@ $10^{70}$. The numbers grow as the square of $R/d$ and the cells as its cube.
     [1.8](/tutorial/newton/orbits-and-kicks/#what-a-pass-leaves-inside-a-body-is-a-weighted-sum-of-its-projected-mass);
     section
     [13.1](/tutorial/what-a-field-keeps/push-and-pass/#passes-along-one-great-circle-of-directions-give-the-density)
-    shows that the losses fix the density. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as
+    shows that the losses fix the density. Lyman Spitzer found the energy that a passing cloud leaves in a star cluster in
+    the same way (1958) [@Spitzer1958]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as
     its equation [](/paper/#eq:pass).
 
 [^tonne]: All computed in section
@@ -258,27 +272,28 @@ $10^{70}$. The numbers grow as the square of $R/d$ and the cells as its cube.
 [^tremor]: Derived in section 4.6.
 
 [^ladder]: Proved in section
-    [13.3](/tutorial/what-a-field-keeps/ladder/#no-tide-reaches-beyond-the-rungs-below-its-degree-whatever-is-read);
-    first shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation [](/paper/#eq:ladder).
+    [13.3](/tutorial/what-a-field-keeps/ladder/#no-tide-reaches-beyond-the-rungs-below-its-degree-whatever-is-read).
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation [](/paper/#eq:ladder).
 
-[^friction]: Explained in section 11.4; first shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIV, as its
+[^friction]: Explained in section 11.4. The rate at which a slow tide heats a hole is Eric Poisson's (2004)
+    [@Poisson2004]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIV, as its
     equation [](/paper/#eq:horizon-friction).
 
-[^hawking]: The theorem is in section 4.6, the temperature in 11.3, and the thermometer formula in 11.4 and
-    [13.7](/tutorial/what-a-field-keeps/thermometer/#beside-a-hole-a-camera-can-read-its-temperature-without-catching-a-graviton)
-    (first shown in *The gravitational camera* (Mohsenvand 2026) as its equation [](/paper/#eq:hole-thermometer)).
+[^hawking]: The theorem is in section 4.6, the temperature in section 11.3, and the thermometer formula in section 11.4 and
+    [13.7](/tutorial/what-a-field-keeps/thermometer/#beside-a-hole-a-camera-can-read-its-temperature-without-catching-a-graviton).
+    Discussed in *The gravitational camera* (Mohsenvand 2026) as its equation [](/paper/#eq:hole-thermometer).
 
 [^numbers]: Section 11.3 gives the mass and its steady tide,
     [12.2](/tutorial/sky/universe/#gravitons-parted-first-and-kept-a-colder-share-of-the-heat) the temperature and
     [11.4](/tutorial/black-holes/under-tides/#the-friction-trembles-at-the-holes-temperature)
     the trembling tide.
 
-[^holography]: Section [13.8](/tutorial/what-a-field-keeps/holography/); first shown in *The gravitational camera*
+[^holography]: Section [13.8](/tutorial/what-a-field-keeps/holography/) treats it. Discussed in *The gravitational camera*
     (Mohsenvand 2026), [Sec. XV](/paper/#sec:holography).
 
 [^sums]: Section
     [4.5](/tutorial/response/causality/#a-blow-holds-every-frequency-and-the-energy-it-leaves-is-the-same-total)
     explains such sums, and section
     [13.7](/tutorial/what-a-field-keeps/thermometer/#no-distribution-of-positive-mass-has-the-holes-first-three-sums)
-    the test. First shown in *The gravitational camera* (Mohsenvand 2026) as its equation
+    the test. Discussed in *The gravitational camera* (Mohsenvand 2026) as its equation
     [](/paper/#eq:hole-sum-rule).

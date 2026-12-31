@@ -250,7 +250,7 @@ $\mathrm{m^{-2}}$, so by [](#eq:transform-plane)
 
 $$\tilde{\matter\sigma}(\vect k) = \matter m\,e^{-i\vect k\cdot\vect a_0} .$$
 
-The modulus is 1 at every $\vect k$: the gold of the locked safe, $\matter m = 324\unit{kg}$, holds 324 kg of every
+The modulus is $\matter m$ at every $\vect k$: the gold of the locked safe, $\matter m = 324\unit{kg}$, holds 324 kg of every
 ripple wherever it lies, and moving it changes only the phases. By the same substitution, any pattern moved by
 $\vect a_0$ has the transform $e^{-i\vect k\cdot\vect a_0}\tilde f(\vect k)$. Section 3.7 uses
 $\tilde{\matter\sigma} = \matter m$ to find the camera's picture of a point.
@@ -324,7 +324,7 @@ scene multiplied by $\tilde g_z(\vect k)$, plus noise:
 $$\tilde{\curv d}(\vect k) = 2\pi G\,k\,e^{-kz}\,\tilde{\matter\sigma}(\vect k) + \tilde n(\vect k) .$$
 
 Here $\tilde{\curv d}$, $\tilde{\matter\sigma}$ and $\tilde n$ are the transforms of the data, the surface density and
-the noise (Part 3), and $k = |\vect k|$.[^data] The factor $2\pi G\,k\,e^{-kz}$ is $\tilde g_z$, which section 2.7
+the noise (sections 3.1 and 3.2), and $k = |\vect k|$.[^data] The factor $2\pi G\,k\,e^{-kz}$ is $\tilde g_z$, which section 2.7
 derives; it vanishes at $k = 0$, as the area of $g_z$ requires. Its unit, $\mathrm{m^2\,kg^{-1}\,s^{-2}}$, times the
 kilograms of $\tilde{\matter\sigma}$ gives the $\mathrm{m^2\,s^{-2}}$ of $\tilde{\curv d}$.
 
@@ -523,7 +523,7 @@ J. Willard Gibbs described it again in *Nature* in 1898 and 1899, and Maxime Bô
 physics in 1927 (*Proc. R. Soc. A* 113, 621).
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which images the safe with this array and
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which images the safe with this array and
     counts its ripples.
 
 [^gibbs]: The limit is $(2/\pi)\int_0^\pi(\sin t/t)\,\dd t = 1.179$.
@@ -533,11 +533,12 @@ physics in 1927 (*Proc. R. Soc. A* 113, 621).
 [^sinc]: Section [3.2](/tutorial/noise/random-signals/#the-spectrum-says-how-the-noise-is-shared-among-frequencies)
     reaches the same result in time through a record of finite length.
 
-[^data]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^data]: The factor $e^{-kz}$ for each ripple of a layer is standard in geophysics [@Parker1973]; the tide's second
+    derivative brings the $k$. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:array-data).
 
-[^wavezone]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
+[^wavezone]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
     [](/paper/#eq:wave-zone), for the transform of a source's stress over space and time.
 
-[^count]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as the count
+[^count]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as the count
     $A\,\dd^2k/(2\pi)^2$ of its equation [](/paper/#eq:capacity-integral).

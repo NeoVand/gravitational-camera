@@ -9,12 +9,12 @@ figures: [fig:stars, fig:speedometer]
 live: [stars, speedometer]
 ---
 
-A pixel reads ten numbers, six more than a wave needs. What can one reading tell it? We write the ten as one complex table, find four directions on the sky in every reading, and read from them the pixel's own velocity and the state of a moving body.
+A pixel reads ten numbers, six more than a wave needs. What can one reading tell it? We write the ten as one complex table and read from it the pixel's own velocity. We then find four directions on the sky in every reading, and from them, and from how the reading changes in time, we get the state of a moving body.
 
 ::: plain
 A pixel's ten numbers fit into one table of five complex numbers. An observer who turns, or moves, reads that table turned, by an ordinary angle or by an imaginary one, so its eigenvalues are the same for everyone at that place. Three more numbers give the orientation of the field's own axes, and the last three a velocity.
 
-So a pixel moving through a room of masses at rest can read its own velocity from one reading. Every reading also picks out four directions on the sky, whose pattern tells a single wave from a single body and gives a moving body's position, velocity and mass.
+So a pixel moving through a room of masses at rest can read its own velocity from one reading. Every reading also picks out four directions on the sky, whose pattern tells a single wave from a single body. Together with how the reading changes in time, these directions give a moving body's position, velocity and mass.
 :::
 
 ## Ten numbers are six more than a wave needs
@@ -101,13 +101,13 @@ $$\curv{\mathcal W} = P\,\mathrm{diag}(\curv w_1, \curv w_2, \curv w_3)\,P^{\mat
 
 where $\sym{complex-rotation}{P}$ is a **complex rotation**, $P^{\mathsf T}P = 1$, split into a real turn $\sym{polar-turn}{R_0}$ and $e^{iK_0}$, with $\sym{polar-boost}{K_0}$ real and antisymmetric (section [9.2](/tutorial/one-point/complex-symmetric/#every-complex-rotation-is-a-boost-followed-by-a-turn)).[^K0] Since $(iK_0)^\dagger = iK_0$ and $R_0^{\mathsf T}R_0 = 1$, $P^\dagger P = e^{iK_0}R_0^{\mathsf T}R_0e^{iK_0} = e^{2iK_0}$.
 
-The eigenvalues $\sym{weyl-eigenvalue}{\curv w_a}$ give four numbers, $R_0$ three angles and $K_0$ the velocity of the field's **principal observer**, the one observer who reads $\curv\tE$ and $\curv\tB$ along shared axes, unique for type I [@CostaWyllemanNatario2021]. It reads the least $|\curv\tE|^2 + |\curv\tB|^2$ of all observers, $\sum_a|\curv w_a|^2$, by Schur's theorem: every square table is $UTU^\dagger$ with $U$ unitary and $T$ triangular, the eigenvalues on its diagonal (section [9.3](/tutorial/one-point/the-matrix-w/#ten-numbers-are-four-invariants-three-angles-and-a-velocity)). Among the two masses of Figure [](/paper/#fig:stars), a pixel at $0.6c$ along $(0.30, 0.80, -0.52)$ reads $|\curv\tE|^2 + |\curv\tB|^2 = 2.27$ in the figure's units, and the room, the principal observer, reads $0.468 = I$, because with real eigenvalues $\sum_a|\curv w_a|^2 = \mathrm{tr}\,\curv{\mathcal W}^2$. The polar split returns $\obs\eta = 0.693147 = \ln2$ and the pixel's velocity $(0.180, 0.480, -0.312)\,c$.
+The eigenvalues $\sym{weyl-eigenvalue}{\curv w_a}$ give four numbers, $R_0$ three angles and $K_0$ the velocity of the field's **principal observer**, the one observer who reads $\curv\tE$ and $\curv\tB$ along shared axes, unique for type I [@CostaWyllemanNatario2021]. It is at rest with the matter when every part of the matter is at rest in one frame (section 9.3). It reads the least $|\curv\tE|^2 + |\curv\tB|^2$ of all observers, $\sum_a|\curv w_a|^2$, by Schur's theorem: every square table is $UTU^\dagger$ with $U$ unitary and $T$ triangular, the eigenvalues on its diagonal (section [9.3](/tutorial/one-point/the-matrix-w/#ten-numbers-are-four-invariants-three-angles-and-a-velocity)). Among the two masses of Figure [](/paper/#fig:stars), a pixel at $0.6c$ along $(0.30, 0.80, -0.52)$ reads $|\curv\tE|^2 + |\curv\tB|^2 = 2.27$ in the figure's units, and the room, the principal observer, reads $0.468 = I$, because with real eigenvalues $\sum_a|\curv w_a|^2 = \mathrm{tr}\,\curv{\mathcal W}^2$. The polar split returns $\obs\eta = 0.693147 = \ln2$ and the pixel's velocity $(0.180, 0.480, -0.312)\,c$.
 
 For a scene of masses at rest, $\curv\tB = 0$ in the scene's frame, so every observer finds real eigenvalues, and $P$ holds the pixel's velocity through the room at any speed. To first order in the speed, in right-handed principal axes of $\curv\tE$ with its eigenvalues $\sym{tide-eigenvalue}{\curv\lambda_a}$ in $\mathrm{s^{-2}}$,
 
 $$\curv\tB_{bc} = \frac{\obs v_a}{c}\,(\curv\lambda_c - \curv\lambda_b)\quad((a,b,c)\ \text{cyclic}),$$
 
-with $\obs v_a$ the components of the pixel's own velocity, and the diagonal of $\curv\tB$ vanishes.[^v] With noise of standard deviation $\sigma_n$ on each of the five coefficients of $\curv\tB$, each component is read to $c\,\sigma_n/(\sqrt2\,|\curv\lambda_b - \curv\lambda_c|)$ (section [9.3](/tutorial/one-point/the-matrix-w/#in-a-room-at-rest-a-pixel-reads-its-own-velocity)). With $\sigma_n = 10^{-16}\unit{s^{-2}}$, one part in $10^8$ of $10^{-8}\unit{s^{-2}}$, eigenvalues $10^{-8}\unit{s^{-2}}$ apart give
+with $\obs v_a$ the components of the pixel's own velocity, and the diagonal of $\curv\tB$ vanishes.[^v] With noise of standard deviation $\sigma_n$ on each of the five coefficients of $\curv\tB$, each component is read to $c\,\sigma_n/(\sqrt2\,|\curv\lambda_b - \curv\lambda_c|)$ (section [9.3](/tutorial/one-point/the-matrix-w/#in-a-room-at-rest-a-pixel-reads-its-own-velocity)). With $\sigma_n = 10^{-16}\unit{s^{-2}}$, one part in $10^8$ of $10^{-8}\unit{s^{-2}}$, two eigenvalues $10^{-8}\unit{s^{-2}}$ apart give
 
 $$\frac{3.00\times10^8\unit{m\,s^{-1}}\times10^{-16}}{\sqrt2\times10^{-8}} = 2.1\unit{m\,s^{-1}}.$$
 
@@ -115,7 +115,9 @@ Beside the person a metre away the gap across the line is $3G\matter M/r^3 = 1.4
 
 ## Complex eigenvalues show motion in the scene, and light reads less
 
-If the eigenvalues are complex, something in the scene moves relative to the rest of it, or turns (section [9.3](/tutorial/one-point/the-matrix-w/#complex-eigenvalues-mean-that-something-in-the-room-moves-or-turns)). Outside a spinning body they go, to first order in $a$, as $(r - ia\cos\vartheta)^{-3}$, Kerr's result [@Kerr1963]; section 9.3 derived the phase $3a/r$ on the axis. Here $\sym{kerr-parameter}{a}$ is the angular momentum over $\matter Mc$, a length, and $\vartheta$ the angle from the spin axis. For the Earth $a = 5.86\times10^{33}/(5.97\times10^{24}\times2.998\times10^8) = 3.27\unit{m}$, and at the polar surface, $r = 6.357\times10^6\unit{m}$, the phase is $1.54\times10^{-6}$.[^kerr]
+If the eigenvalues are complex, something in the scene moves relative to the rest of it, or turns (section [9.3](/tutorial/one-point/the-matrix-w/#complex-eigenvalues-mean-that-something-in-the-room-moves-or-turns)). The test works in one direction only. If the masses and their velocities all lie in one plane that contains the pixel, reflection in that plane makes $I$ and $J$ real, and at everyday speeds the eigenvalues are then real however the masses move (section 9.3). A pixel that takes such a scene to be at rest reads a wrong velocity for itself.
+
+Outside a spinning body they go, to first order in $a$, as $(r - ia\cos\vartheta)^{-3}$, Kerr's result [@Kerr1963]; section 9.3 derived the phase $3a/r$ on the axis. Here $\sym{kerr-parameter}{a}$ is the angular momentum over $\matter Mc$, a length, and $\vartheta$ the angle from the spin axis. For the Earth $a = 5.86\times10^{33}/(5.97\times10^{24}\times2.998\times10^8) = 3.27\unit{m}$, and at the polar surface, $r = 6.357\times10^6\unit{m}$, the phase is $1.54\times10^{-6}$.[^kerr]
 
 On the equator the eigenvalues stay real at first order, and the velocity read is
 
@@ -156,12 +158,12 @@ $$-\frac r{\dot r} = \frac{3\curv\tE_\parallel}{\dot{\curv\tE}_\parallel},\qquad
 
 For a body coasting straight in at $0.5c$ from 3 units, finite differences of $\curv\tE_\parallel = -2G\matter M/\obs\gamma^3r^3$ give $3\curv\tE_\parallel/\dot{\curv\tE}_\parallel = 6.000 = -r/\dot r$, the time to arrival, and the second ratio $1.3333 = \tfrac43$.[^contact]
 
-**The idea to keep: a pixel's ten numbers are one complex table that every observer reads turned, so its eigenvalues are four numbers all agree on, and the rest is the field's axes and a velocity. Its four principal null directions sort fields into types and give a moving body's position, velocity and mass.**
+**The idea to keep: a pixel's ten numbers are one complex table that every observer reads turned, so its eigenvalues are four numbers all agree on, and the rest is the field's axes and a velocity. Its four principal null directions sort fields into types and, with how the reading changes in time, give a moving body's position, velocity and mass.**
 
 ::: problems
 ### Practice
 
-**[R9]** Rerun the speedometer's chain for R1's lorry, 20 tonnes at 10 m, read with noise $10^{-16}\unit{s^{-2}}$: its repeated eigenvalue $\curv w$, the invariants $I$ and $J$, and the precision of each velocity component that the lorry alone lets a pixel read.
+**[R9]** Repeat the steps of the velocity reading for R1's lorry, 20 tonnes at 10 m, read with noise $10^{-16}\unit{s^{-2}}$: its repeated eigenvalue $\curv w$, the invariants $I$ and $J$, and the precision of each velocity component that the lorry alone lets a pixel read.
 
 ::: solution
 $\curv w = G\matter M/r^3 = 1.33\times10^{-9}\unit{s^{-2}}$, so $I = 6\curv w^2 = 1.07\times10^{-17}\unit{s^{-4}}$ and $J = -6\curv w^3 = -1.43\times10^{-26}\unit{s^{-6}}$. The gap across the line is $3\curv w = 4.00\times10^{-9}\unit{s^{-2}}$, so the two components across it are read to $5.3\unit{m\,s^{-1}}$, and the one along it not at all.
@@ -207,7 +209,7 @@ Waves along $\hat z$ and $\hat x$ of amplitudes $s$ and $s'$, in $\mathrm{s^{-2}
 - The GR course's [section 10.7](https://neovand.github.io/general-relativity/chapter-10.html#10-7-scalar-invariants-are-powerful-but-spacetime-has-a-loophole) builds curvature invariants like $I$ and $J$ and shows what they miss.
 :::
 
-[^W]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations [](/paper/#eq:W), [](/paper/#eq:invariants), [](/paper/#eq:square), [](/paper/#eq:one-wave), [](/paper/#eq:stars) and [](/paper/#eq:one-spin).
+[^W]: The complex table is the object that Petrov (1954) and Penrose (1960) classified, and the four directions are Penrose's [@Petrov2000; @Penrose1960]; the super-Poynting vector is described by Maartens and Bassett (1998) [@MaartensBassett1998]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations [](/paper/#eq:W), [](/paper/#eq:invariants), [](/paper/#eq:square), [](/paper/#eq:one-wave), [](/paper/#eq:stars) and [](/paper/#eq:one-spin).
 
 [^echo]: Matter neither reflects nor absorbs gravitational waves, so echoes do not spoil a direction (section [5.5](/tutorial/waves/radiance/); argued in *The gravitational camera* (Mohsenvand 2026), Sec. VII).
 
@@ -215,14 +217,14 @@ Waves along $\hat z$ and $\hat x$ of amplitudes $s$ and $s'$, in $\mathrm{s^{-2}
 
 [^convention]: With $\curv{\mathcal W}$ itself the state, a plus wave along $\hat z$ has $\mathbf P/u = (0, 0, 1)$ (8.4).
 
-[^kr]: For a body swaying with the amplitude $d$, the changing tide goes as $G\matter Md/r^4$ and its magnetic part as $G\matter M\omega d/cr^3$, so the ratio is $\omega r/c = kr = (v/c)(r/d)$, with $v = \omega d$ (7.5). First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:magnetic-ratio).
+[^kr]: For a body swaying with the amplitude $d$, the changing tide goes as $G\matter Md/r^4$ and its magnetic part as $G\matter M\omega d/cr^3$, so the ratio is $\omega r/c = kr = (v/c)(r/d)$, with $v = \omega d$ (7.5). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:magnetic-ratio).
 
-[^K0]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:polar).
+[^K0]: The principal observer is the work of Costa, Wylleman and Natário (2021) [@CostaWyllemanNatario2021]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:polar).
 
-[^v]: The velocity here is the pixel's through the room, opposite to the scene's velocity that $P$ holds. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:speedometer).
+[^v]: The scene's velocity relative to the pixel is the opposite. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:speedometer).
 
-[^kerr]: For the Earth the first order in $a$ is enough, because $a/r = 5.2\times10^{-7}$.
+[^kerr]: For the Earth the first order in $a$ is enough, because $a/r = 5.1\times10^{-7}$.
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations [](/paper/#eq:star-velocity), [](/paper/#eq:moving-state) and [](/paper/#eq:contact), with Appendix C's proofs [](/paper/#eq:proof-stars) and [](/paper/#eq:proof-midpoint).
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations [](/paper/#eq:star-velocity), [](/paper/#eq:moving-state) and [](/paper/#eq:contact), with Appendix C's proofs [](/paper/#eq:proof-stars) and [](/paper/#eq:proof-midpoint).
 
 [^contact]: The $r^{-3}$ law needs $\obs\gamma$ to stay fixed, which holds while $\obs\gamma^2r|\ddot r| \ll c^2$.

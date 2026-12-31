@@ -12,7 +12,7 @@ depth: A
 
 ![Look first at the thin bright disc and the dark lane along its middle: this is the section's model of the Galaxy, seen
 edge-on from far away, and the lane is its dust. The pale line runs from the Sun to the centre inside that dust, through
-31 magnitudes of it. The inset, magnified 40 times, shows the Sun with its camera 20 parsecs above the mid-plane. The
+36 magnitudes of it. The inset, magnified 40 times, shows the Sun with its camera 20 parsecs above the mid-plane. The
 disc's light and the dust's dimming are computed from the model; the pairs of white dwarfs, the camera, and the black
 disc in the 0.905 K glow of gravitons of section [12.2](/tutorial/sky/universe/) are schematic.](tut-sky-hero){#fig:sky-hero}
 
@@ -148,7 +148,7 @@ for $\bar m = 0.6$. Solar models fitted to the Sun's measured properties put its
 (stated), between five and six times hotter, because the theorem gives an average over the mass, and the centre is
 the hottest part.
 
-**For a fluid star**, the case that the von Laue theorem leaves open, we multiply hydrostatic balance by $4\pi r^3$ and
+**For a fluid star** we multiply hydrostatic balance by $4\pi r^3$ and
 integrate over the star:
 
 $$\int_0^R4\pi r^3\,\frac{\dd\matter p}{\dd r}\,\dd r = -\int_0^R\frac{G\matter m}{r}\,4\pi r^2\matter\rho\,\dd r .$$
@@ -418,7 +418,7 @@ We multiply by $d^3$ and integrate from the separation $d$ now to zero, over the
 
 $$\boxed{\;\sym{merger-time}{\tau} = \frac5{256}\,\frac{c^5d^4}{G^3\matter m_1\matter m_2\matter M}\;} \label{eq:inspiral}$$
 
-This is the time to merger of the **inspiral**, the slow spiral of a pair toward its **merger**.[^tau] Its unit is
+This is the time to merger of the **inspiral**, the slow spiral of a pair toward its **merger**, a result of P. C. Peters (1964).[^tau] Its unit is
 $\mathrm{(m^5s^{-5})\,m^4/(m^9s^{-6})}$, a second. Halving the separation shortens it sixteen times (Figure
 [](#fig:stars-inspiral)). As $d$ shrinks, $\Omega$ grows as $d^{-3/2}$, so the waves' frequency rises ever faster: the
 chirp whose rate section 9.5 used.
@@ -439,8 +439,7 @@ own steady frequency. Two neutron stars of $1.4\,M_\odot$ touch at about 24 km, 
 waves have 1.7 kHz, and merge near 2 kHz (section
 [R5](/tutorial/waves/reading-section-iii/#every-body-that-moves-as-a-whole-lies-deep-inside-its-near-zone)).
 
-**Limits.** The white dwarfs, at $0.002\,c$, are far inside the formula's range, and the black holes' corrections of
-order $(v/c)^2$ nearly cancel. The formula fails near the merger, when the holes, each of $r_s = 89$ km, come within a
+**Limits.** The white dwarfs, at $0.002\,c$, are far inside the formula's range, and the black holes' corrections of orders $(v/c)^2$ and $(v/c)^3$ nearly cancel. The formula fails near the merger, when the holes, each of $r_s = 89$ km, come within a
 few times their size.
 
 **A tail.** The waves leave through the field of the pair's own mass, which focuses them as a mass focuses a passing
@@ -487,9 +486,9 @@ line integral of the number emissivity $j_N$,
 $$N(\hat n) = \int_0^\infty j_N\bigl(s\,\hat n\bigr)\,\dd s $$
 
 with $s$ the distance from the Sun, and $j_N$ is in proportion to the density $\matter\rho_\star$ of the model's stars.
-So $N$ is in proportion to the column of stellar mass along the line, $\int\matter\rho_\star\,\dd s$.[^dark] Toward
-the centre the line runs 8.2 kpc into rising density and through the bulge (Figure [](#fig:stars-columns)). Toward the
-opposite side, the **anticentre**, the density falls away from its value at the Sun. Adding up each column in steps of
+So $N$ is in proportion to the column of stellar mass along the line, $\int\matter\rho_\star\,\dd s$.[^dark] We take the line that
+stays level, 20 pc above the mid-plane. Toward the centre it runs 8.2 kpc into rising density and through the bulge (Figure
+[](#fig:stars-columns)). Toward the opposite side, the **anticentre**, the density falls away from its value at the Sun. Adding up each column in steps of
 0.15 pc out to 60 kpc gives (to three figures)
 
 $$\boxed{\;\frac{N_{\rm centre}}{N_{\rm anticentre}} = 102\;}$$
@@ -500,8 +499,9 @@ in the model: the centre is about a hundred times brighter.[^galaxy]
 with a scale length of 3.2 kpc and a scale height of 0.1 kpc. It dims visible light by one magnitude per kiloparsec
 in the mid-plane at the Sun's distance from the centre, and by 0.82 at the Sun's height: **extinction**. The
 **magnitudes** of section 0.6 count brightness so that five magnitudes are a factor of 100, and so 30 magnitudes are
-$100^6 = 10^{12}$, a million million. Along the 8.2 kpc to the centre the model's dust adds up to 31 magnitudes, while
-gravitational waves cross it untouched (section 7.8). So in light the centre is only 1.33 times as bright as the
+$100^6 = 10^{12}$, a million million. On the line that ends at the centre itself, which sinks from the Sun's height
+toward the mid-plane, the model's dust adds up to 36 magnitudes over the 8.2 kpc. On the level line of the figure it is 31. Gravitational waves cross
+the dust untouched (section 7.8). So in light the centre is only 1.31 times as bright as the
 anticentre: we see only the nearest few kiloparsecs of stars in that direction.
 
 **Reddening.** Most dust grains are smaller than a micrometre, close to the wavelengths of visible light, and grains of
@@ -509,11 +509,12 @@ that size block short waves more than long ones, so extinction rises toward the 
 wavelength across the visible band (stated). Light that crosses the dust comes out dimmed and reddened, and at
 infrared wavelengths of about two micrometres the same column dims the centre by only a few magnitudes, which is why
 the stars there are studied in the infrared. Measured that way, the dimming toward the centre is thirty to fifty
-visible magnitudes [@Fritz2011], so the model's 31 lies at the low end.
+visible magnitudes [@Fritz2011], and the model's 36 lies in that range.
 
-![Look first at the density strip: along the line toward the centre the density of stars rises into the bulge,
-and its column is 102 times the anticentre's. Below it, the dust's extinction climbs to 31 magnitudes along the same
-line, which hides that centre from light. Curves from the model.](tut-stars-columns){#fig:stars-columns}
+![Look first at the density strip: along a level line 20 pc above the mid-plane the density of stars rises toward the
+centre into the bulge, and its column is 102 times the anticentre's. Below it, the dust's extinction climbs to 31
+magnitudes along the same line, which hides that part of the sky from light. On the line that ends at the centre itself it
+climbs to 36. Curves from the model.](tut-stars-columns){#fig:stars-columns}
 
 **Seeing the glow.** At 3 mHz the waves are 0.67 AU long, and an aperture resolves about the wavelength over its
 width, in radians, so a camera 50 AU across sees the glow to $0.77°$, as in Figure [](/paper/#fig:milky-way). The pairs are not a smooth glow, though. A year's record tells apart frequencies
@@ -630,17 +631,19 @@ corrections of order $(v/c)^2$.
 
 [^tau]: A time, not the optical depth of section 5.5.
 
-[^ten]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas), rounded to ten
+[^ten]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas), rounded to ten
     seconds and 35,000 km; for exactly ten seconds the formula gives 2270 km. The next two post-Newtonian corrections
     change the time left at 8.7 Hz by $+16\%$ and $-16\%$, under 1% together (stated; Blanchet, *Living Reviews in
     Relativity*, 2014).
 
-[^galaxy]: A model's number, not the sky's. With the Sun in the mid-plane the model gives 99 and 1.24 in light.
+[^galaxy]: A model's number, not the sky's. On the line that ends at the centre itself the model gives 104. With the Sun in
+    the mid-plane it gives 99, and 1.24 in light.
 
-[^sky]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas).
+[^sky]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas).
 
-[^lens]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas); the denser standard
-    model of the Sun gives a focus at 23.5 AU (Patla and Nemiroff).
+[^lens]: B. R. Patla and R. J. Nemiroff (2008) worked out the transparent Sun as a lens [@PatlaNemiroff2008]; with the
+    denser standard model of the Sun they found a focus at 23.5 AU. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas).
 
 [^hair]: The relations bear on how bald a neutron star is: *The gravitational camera* (Mohsenvand 2026),
     [Sec. XII](/paper/#sec:hair).

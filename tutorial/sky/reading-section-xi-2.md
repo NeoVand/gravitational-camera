@@ -10,8 +10,8 @@ live: [shadow-and-ring, hole-against-sky]
 ---
 
 Suppose the hot early universe left a sky of gravitons, as it left the microwave sky of light. What temperature would
-it have, and what would a camera see of a black hole against it, of a pixel that falls or flies past at nearly the
-speed of light, of a cosmic string, and of the Sun as a lens?
+it have? What would a camera see against it of a black hole, of a cosmic string, and of the Sun as a lens, and what would it
+see while falling, or while flying past at nearly the speed of light?
 
 ::: plain
 If it exists, a sky of gravitons left from the hot early universe is a uniform glow at 0.905 kelvin, a third of the
@@ -67,7 +67,7 @@ $\ell$ has features $\pi/\ell$ wide, so $\ell \approx 160$.
 
 *Lensing leaves its uniform part unchanged*, because bending keeps every mode's occupation (12.2). *Only black holes
 cast shadows on it*, since nothing else absorbs across a broad band (section 11.3 and the
-[optical constants of a body](/tutorial/black-holes/reading-section-vii/#every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one)).
+[optical constants of a body](/tutorial/black-holes/reading-section-vii/#every-optical-constant-of-a-body-is-set-by-its-compactness)).
 
 ## Seen from rest near the hole, the shadow is 7.3° in radius and the sky 2.6% warmer
 
@@ -122,8 +122,8 @@ $m = 2$, the exponent of $n_H$ is
 $$\begin{aligned}\frac{\hbar(\omega - 2\Omega_H)}{\kB T_H} &= \frac{2\pi c(\omega - 2\Omega_H)}{\kappa}\\
 &= \frac{2\pi(x - 0.939)}{0.0297} ,\end{aligned}$$
 
-for any mass. The gain is largest immediately below the threshold $x = 0.939$, at $x = 0.92$. There the exponent is $-4.0$ and $n_H = 1/(e^{-4.0} - 1) = -1.018$. For ten equilibrium masses $x = 0.92$ is 43.6 GHz, where the 0.905 K sky holds
-$n_{\rm bg} = 0.110$, so the mode returns $0.110 + 0.91\times1.128 = 1.14$, 10.3 times the sky. This is the most the mode can return there.
+for any mass. The gain is largest immediately below the threshold $x = 0.939$, at $x = 0.92$. There the exponent, from the unrounded values, is $-3.94$ and $n_H = 1/(e^{-3.94} - 1) = -1.020$. For ten equilibrium masses $x = 0.92$ is 43.6 GHz, where the 0.905 K sky holds
+$n_{\rm bg} = 0.110$, so the mode returns $0.110 + 0.91\times1.130 = 1.14$, 10.3 times the sky. This is the most the mode can return there.
 
 For a hole that does not spin, $\Gamma_\ell$ comes from the Regge–Wheeler equation (section 11.3), and its long-wave limit
 $\Gamma_2 \to (256/225)x^6$ from the friction of section
@@ -189,17 +189,17 @@ $$\boxed{\;\cos\vartheta = -\obs\beta\;} ,$$
 
 one cone of half-angle $\arccos\obs\beta$ about the direction behind. **Number:** at $\obs\eta = 0.5$, $\obs\beta =
 0.462$ and the half-angle is $62.5°$. **Limit:** at $\obs\beta = 0$ the cone is the plane; as $\obs\beta \to 1$ the
-sine of its half-angle, $\sqrt{1 - \obs\beta^2} = 1/\obs\gamma$, shrinks as $1/\obs\gamma$. So all furniture looks to
-the pixel like a wave from in front, a shock like Aichelburg and Sexl's for a mass at the speed of light
+sine of its half-angle, $\sqrt{1 - \obs\beta^2} = 1/\obs\gamma$, shrinks as $1/\obs\gamma$. So, to a fast pixel, every scene at rest looks like a wave coming from in front, a shock like Aichelburg and Sexl's for a mass at the speed of light
 [@AichelburgSexl1971], whose profile section
 [13.5](/tutorial/what-a-field-keeps/impulsive-waves/#the-field-of-a-particle-without-mass-is-an-impulsive-wave)
 derives.
 
-Whether the sky was born hot or in inflation shows in the coincidences of its gravitons (section
-[8.5](/tutorial/quantum/reading-the-quantum-limits/#read-ahead-coincidences-tell-a-sky-born-hot-from-one-born-in-inflation)):
-with $\sym{second-order-coherence}{g^{(2)}}$ the rate of coincident counts over that of independent arrivals, a thermal
-sky gives 2 per mode, and inflation's pairs $2 + 1/\bar n$ in opposite directions, $\bar n$ the mean count per
-mode.[^g2]
+Whether the sky was born hot or in inflation shows, in principle, in the coincidences of its gravitons (section
+[8.5](/tutorial/quantum/counting-quanta/#pairs-in-two-modes-coincide-more-than-thermal-classical-waves-can)).
+With $\sym{second-order-coherence}{g^{(2)}}$ the rate of coincident counts over that of independent arrivals, a thermal
+sky gives 2 per mode[^g2] and 1 between opposite directions. Inflation's pairs give $2 + 1/\bar n$ between opposite directions,
+with $\bar n$ the mean count per mode. No pixel can use this in practice, because the two gravitons of a pair fly apart, and a
+record would have to last about the age of the universe to show the tie between them [@AllenFlanaganPapa2000].
 
 ## A cosmic string is invisible to every pixel and shows only against what lies behind
 
@@ -422,7 +422,7 @@ is schematic.](tut-read-xi-hole){#fig:read-xi-hole}
 | (f) how dark | (c)'s 0.0905 K against (a), (b)'s wavelength against (c)'s disc: depth by energy; by count | 93%; 82% | 11.3, here |
 | (g) with spin | (a)'s sky at $\chi = 0.998$, $\ell = m = 2$, $x = 0.92$: 43.6 GHz | 10.3 times the sky | 11.2, 11.3 |
 | (h) how deep | (a) read backwards: $1 - 2G\matter M/c^2r = (T_g/T_{\rm seen})^2$ | $r = 40\,G\matter M/c^2$ from 2.6% | 11.1 |
-| (i) counting | (a)'s thermal sky: $g^{(2)}$ per mode; opposite directions | 2; $2 + 1/\bar n$ only if born in inflation | 8.5, R8 |
+| (i) counting | (a)'s thermal sky: $g^{(2)}$ per mode; opposite directions | 2; 1, since they are independent | 8.5, R8 |
 
 In (b) the sky is seen 2.6% warmer, so the count rises as $T^3$, 8.0% above the far $3.59\times10^{14}$, and the
 wavelength falls as $1/T$, 2.5% below the far 5.89 mm.
@@ -529,14 +529,15 @@ with $b_*m' = 0.627$ at $b_* = 0.209R_\odot$.
   falling camera's aberration in full.
 :::
 
-[^T]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation
-    [](/paper/#eq:graviton-temperature), with $T_\gamma$ from Fixsen (2009).
+[^T]: The argument is given by Kolb and Turner (1990) [@KolbTurner1990]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:graviton-temperature). $T_\gamma$ is from
+    Fixsen (2009).
 
 [^omega]: For $H_0 = 67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$.
 
 [^g2]: Counts within one mode and one coherence time; a pixel gathering $K$ independent modes sees $1 + 1/K$.
 
-[^sun]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, with the Sun's lens in its Fig.
+[^sun]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, with the Sun's lens in its Fig.
     [](/paper/#fig:sun-lens).
 
 [^scatter]: The total cross-section is infinite, since distant waves are still turned through small angles.

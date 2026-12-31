@@ -248,7 +248,7 @@ commutator is in the unit of the product, and quantum mechanics has one constant
 
 The **degree** of a quantity is the largest number of positions and momenta multiplied together in one of its terms,
 two for the kinetic energy $p^2/2\matter m$. Dirac's rule is exact in two cases, if each product of positions and
-momenta is written in the symmetric order, the average of its two orders:[^order] when one quantity has degree at most
+momenta is written in the symmetric order, the average over all the orders of its factors:[^order] when one quantity has degree at most
 two, and when one depends on the positions alone and the other has degree at most two in the momenta. These are the
 cases of a moment against the kinetic energy and of a moment against such a rate; the [last section](#two-moments-of-a-body-do-not-commute) computes them directly. For higher powers the rule fails by terms of order $\hbar^2$ (Groenewold, 1946; stated without proof).
 
@@ -450,17 +450,19 @@ together. The bracket of section 1.7 gives the same sums without $i\hbar$.
 :::
 
 [^hats]: Hats mark unit vectors here, so an operator carries no hat. This
-    $\langle A\rangle$ is the mean over runs of section 3.1, not the average over time of 3.2.
+    $\langle A\rangle$ is the mean over runs of section 3.1, not the average over time of section 3.2.
 
 [^G]: This $G$ is a generator, as in section 1.7, not the gravitational constant.
 
 [^sigma]: A standard deviation carries its quantity as subscript, the Pauli matrices carry numbers, and a bare
     $\sigma$ is a surface density.
 
-[^commutator]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII,
+[^commutator]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII,
     [*The field at two times*](/paper/#par:the-field-at-two-times), equation [](/paper/#eq:hair-commutator); the
     impulse and the energy are in
     [*An impulsive tide and a weighing*](/paper/#par:an-impulsive-tide-and-a-weighing), equation [](/paper/#eq:push).
 
 [^order]: For example $[x^2, p^2] = 2i\hbar(xp + px)$, while $i\hbar\{x^2, p^2\} = 4i\hbar\,xp$. The two agree when
-    $xp$ is read in the symmetric order, $\tfrac12(xp + px)$.
+    $xp$ is read in the symmetric order, $\tfrac12(xp + px)$. A product that holds a single momentum, as $x^2p$ does, has
+    the same symmetric order, $\tfrac12(x^2p + px^2)$. With more momenta every order of the factors counts, and the average
+    is called **Weyl's order**.

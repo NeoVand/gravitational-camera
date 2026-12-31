@@ -23,7 +23,7 @@ other thing that a mass can do when it meets another: orbit it.
 A body in orbit is falling all the time: it moves sideways fast enough that the curved ground drops away beneath it as
 it falls, so it never comes closer. The time to go round is fixed by the tide where it runs.
 
-A body that comes in fast enough is not caught. It flies past and hardly bends, and each part of the body it passes is
+A body that comes in from far away is not caught. If it is fast, it flies past and hardly bends, and each part of the body it passes is
 tugged sideways, toward the path, by an amount that depends only on its distance from the path. Most of the energy
 goes into moving the body as a whole; the rest is left inside, and it depends on how the mass is spread out.
 :::
@@ -54,8 +54,8 @@ The International Space Station flies about 420 km above the ground, at $r = 679
 With $G\matter M = 3.986 \times 10^{14}\unit{m^3\,s^{-2}}$ for the Earth, equation [](#eq:circle) gives
 $v = 7.66\unit{km\,s^{-1}}$ and $T = 92.8$ minutes. The Earth pulls there with 0.88 of its strength on the ground,
 $8.6\unit{m\,s^{-2}}$. In one second the station moves 7.66 km sideways and falls 4.3 m toward the Earth
-(Figure [](#fig:falls)). Over 7.66 km, the curved surface of the Earth drops away from a straight line by the same
-4.3 m, so the station never comes closer. The crew float because they fall with it (section 1.4).
+(Figure [](#fig:falls)). Over 7.66 km, the circle of the orbit curves away from a straight line by the same
+4.3 m, so the station stays at the same height. The crew float because they fall with it (section 1.4).
 
 ![The space station's orbit seen face on, with the Earth cut through the plane of the orbit. From each place the
 station moves for one second along its velocity, on the dashed straight line, and falls back onto the circle along the
@@ -342,9 +342,9 @@ in A and in B.
 The two bodies differ at $\int\matter\rho\,r^4\,\dd V$: $\tfrac14\matter MR^4$ for A and $\tfrac12\matter MR^4$ for B. A
 pass at $b = 1.5R$ leaves the internal energies 0.080 and 0.104 in units of $\matter MC^2/2R^2$, 30 per cent apart. Far
 away the two series first differ at their third term, by $\tfrac{C^2}{2}\cdot\tfrac{8}{15}\cdot\tfrac{\matter
-MR^4}{4b^6} = \matter MC^2R^4/15b^6$, the number. The later terms differ too: they make the true gap 8 per cent
-larger at $b = 4R$ and 1.3 per cent larger at $b = 10R$. One pass tells apart two bodies that every steady reading and
-every quadrupolar kick confuse.
+MR^4}{4b^6} = \matter MC^2R^4/15b^6$. The later terms differ too: they make the true gap 9 per cent
+larger at $b = 4R$ and 1.3 per cent larger at $b = 10R$. One pass tells apart two bodies that no steady reading can
+tell apart, and no quadrupolar kick either, if the kick is read before the forces inside have had time to act.
 
 ::: try {#passing}
 Predict first: as the passing mass moves farther away, which body keeps more of its internal energy, A (the shell) or
@@ -458,10 +458,10 @@ approximation of this section to show how passing gas clouds heat star clusters 
 
 [^binary]: Newton's law is approximate here, with corrections of order $(v_{\rm rel}/c)^2 = 0.04$.
 
-[^p-pass]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIII](/paper/#sec:second-order), where
+[^p-pass]: The calculation is Spitzer's (1958), made for star clusters (see the history box) [@Spitzer1958]. Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XIII](/paper/#sec:second-order), where
     the kick, the energy and the tonne's pass are its equation [](/paper/#eq:pass) and Fig. [](/paper/#fig:passing).
 
-[^p-lens]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens).
+[^p-lens]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens).
 
 [^ring]: A steel ball of radius 0.5 m rings near 3 kHz (scaling the estimated 15 kHz of a 10 cm ball). The pass is then
     a seventh to a quarter of a period, so the parts are not quite frozen and the internal energy below is probably 10

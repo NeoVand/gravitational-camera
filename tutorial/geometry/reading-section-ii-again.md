@@ -32,8 +32,8 @@ Of its 100 second derivatives, 20 combinations survive: the **Riemann tensor**, 
 ([section 7.2](/tutorial/geometry/curvature-and-tides/#curvature-is-what-no-change-of-coordinates-removes)). So at one
 point a relabelling of events can change everything except the curvature (section 7.1, and
 [section 7.4](/tutorial/geometry/linearized-gravity/#relabelling-the-coordinates-changes-the-table-not-the-curvature)
-for weak fields), and the tide is the only effect of gravity that a freely falling detector can measure at one
-place.
+for weak fields). The curvature is therefore the only effect of gravity that a freely falling detector can measure at one
+place, and the tide is the part of it that balls at rest show.
 
 The tide is defined for an observer at rest relative to the masses, with the **proper time** $t$, the time on its own
 clock ([section 7.1](/tutorial/geometry/metric/#a-clocks-own-time-is-set-by-the-metric)), and $x^0 = ct$:
@@ -101,7 +101,8 @@ $\delta\curv\tE/\omega^2 = 3.55\times10^{-11}$ of its length ($\omega^2 = 39.5\u
 by $h/2$, so a wave that moved it as much has $h = 7.1\times10^{-11}$. LIGO's arms are far longer than the metre to the
 person, so only the near mirror moves, by $2G\matter M\,\delta r/r^3\omega^2 = 4.7\times10^{-10}/39.5 =
 1.2\times10^{-11}$ m ($\delta r = 0.05$ m), a strain over 4000 m of $3.0\times10^{-15}$, three million times the
-$10^{-21}$ of the waves it detects.
+$10^{-21}$ of the waves it detects. LIGO does not record this strain, because it listens above about 10 Hz and the sway is
+slower.
 
 ## The magnetic part is the curvature with one time index, small near slow matter and equal to the tide in a wave
 
@@ -109,7 +110,7 @@ An ideal pixel also records the **magnetic part** of the tide,
 $$\sym{magnetic-tide}{\curv\tB}_{ij} = \tfrac12c^2\epsilon_{ipq}R_{pqj0} ,$$
 in the units of the tide, where $\epsilon_{ipq}$ is the Levi-Civita symbol with $\epsilon_{123} = +1$. Section 7.2
 counts eight independent entries $R_{pqj0}$ with one time index, which
-[section 7.5](/tutorial/geometry/gravitomagnetism/#the-magnetic-part-is-the-curvature-with-one-time-index) packs them
+[section 7.5](/tutorial/geometry/gravitomagnetism/#the-magnetic-part-is-the-curvature-with-one-time-index) packs
 into this table.[^magnetic] Two gyroscopes a separation $\xi_j$ apart, in metres, turn relative to each other at
 $\delta\Omega_i = \curv\tB_{ij}\xi_j/c$ radians per second, with $c = 2.998\times10^8\unit{m\,s^{-1}}$
 ([section 7.5](/tutorial/geometry/gravitomagnetism/#neighbouring-gyroscopes-turn-relative-to-one-another-at-the-magnetic-part-times-their-separation)),
@@ -218,7 +219,7 @@ sum is $-(3G\matter M\Omega/cR^2)(1 - C/\matter MR^2)$, of size $4.785\times10^{
 - [*What the premise asks*](/paper/#par:what-the-premise-asks) and [*The Earth's own
   tide*](/paper/#par:the-earths-own-tide): the magnetic part's $v/c$ and the reading that weighs the core.
 - [Section IV](/paper/#sec:near-field), *The magnetic picture*: its equations [](/paper/#eq:magnetic-point) and
-  [](/paper/#eq:current-column), derived in 7.5.
+  [](/paper/#eq:current-column), derived in section 7.5.
 :::
 
 ::: deeper
@@ -227,7 +228,8 @@ sum is $-(3G\matter M\Omega/cR^2)(1 - C/\matter MR^2)$, of size $4.785\times10^{
   shows what a detector reads in the coordinates of a wave.
 :::
 
-[^pixel]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), as its equations
+[^pixel]: F. A. E. Pirani (1956) read the curvature by the relative acceleration of free bodies [@Pirani1956].
+    Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), as its equations
     [](/paper/#eq:tidal) and [](/paper/#eq:deviation).
 
 [^at-rest]: The observer at rest is held up; section 7.2 uses a free ball momentarily at rest beside it.
@@ -238,6 +240,6 @@ sum is $-(3G\matter M\Omega/cR^2)(1 - C/\matter MR^2)$, of size $4.785\times10^{
 
 [^magnetic]: It is equation [](/paper/#eq:magnetic) of *The gravitational camera* (Mohsenvand 2026), Sec. II.
 
-[^earth]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II,
+[^earth]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II,
     [*The Earth's own tide*](/paper/#par:the-earths-own-tide), with its equation [](/paper/#eq:magnetic-point). With
     $c = 3.00\times10^8\unit{m\,s^{-1}}$, as in the first reading chapter, the value is $4.78\times10^{-12}$.

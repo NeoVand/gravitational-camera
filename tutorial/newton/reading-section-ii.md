@@ -20,8 +20,9 @@ free balls a metre apart accelerate away from each other by about a billionth of
 apple.
 
 That is small, but it can be measured. The best gradiometer in a laboratory reads it about five hundred times above
-its noise in one second, and quantum mechanics would allow a reading a hundred thousand times finer. LIGO would see the
-same person swaying as a signal far larger than the waves it was built to detect.
+its noise in one second, and quantum mechanics would allow a reading a hundred thousand times finer. The
+same person, swaying beside one of LIGO's mirrors, would move it far more than the waves that LIGO was built to detect,
+but too slowly for LIGO to record.
 
 On the ground the Earth's own tide is three hundred times the person's, but it is steady, so it can be subtracted. A
 small part of it that comes from the Earth's spin tells whether the Earth has a heavy core.
@@ -52,7 +53,7 @@ A detector that reads one number of the tide cannot tell what made it. LIGO read
 $\sym{tidal-tensor}{\curv{\tE}}_{xx} - \curv{\tE}_{yy}$ of the tidal tensor, integrated twice in time, one combination
 of its five numbers
 ([section 1.5](/tutorial/newton/five-numbers/#the-five-numbers-are-the-components-of-a-vector-with-its-own-length)).
-So a lorry driving past and a distant collision of black holes can give it the same signal.
+So one reading, at one instant, cannot tell a lorry driving past from a distant collision of black holes.
 
 {{paper fig:tidal-field}}
 
@@ -98,17 +99,18 @@ matter, whatever lies nearby, so a pixel in empty space never sees them. In rela
 the curvature, the part that Einstein's equation ties to the matter at the point itself
 ([section 7.3](/tutorial/geometry/einstein-equation/)).
 
-The pixel must also not turn. A frame turning at the angular velocity $\sym{angular-velocity}{\obs\Omega}$, in radians
+The pixel must also not turn, or its turning must be known well enough to subtract. A frame turning at the angular velocity $\sym{angular-velocity}{\obs\Omega}$, in radians
 per second, feels a **pseudo-tide**, an apparent stretch of size $\obs\Omega^2$ across the axis
 ([section 1.6](/tutorial/newton/motion/#a-turning-pixel-feels-a-pseudo-tide)). The Earth turns once in 86,164 s, so
 
 $$\begin{aligned}\obs\Omega^2 &= \Bigl(\frac{2\pi}{86{,}164\unit{s}}\Bigr)^2 = (7.29 \times 10^{-5}\unit{s^{-1}})^2\\ &= 5.3 \times 10^{-9}\unit{s^{-2}},\end{aligned}$$
 
 which is 31,000 times the Moon's tide at the Earth, $1.73 \times 10^{-13}\unit{s^{-2}}$ (section 1.4), and 0.57 of the
-person's stretch. It is steady, so a pixel that knew its rate of turning to two parts in a thousand could subtract it,
-leaving an error in $\obs\Omega^2$ of four parts in a thousand, $2 \times 10^{-11}\unit{s^{-2}}$, the noise of the best
-gradiometer below. Turning is measured by gyroscopes, so the pixel needs them in either case, to measure its turning
-or to hold its axes still; the camera's pixels do the second
+person's stretch. To subtract it, a pixel must know its rate of turning to two parts in a thousand, which
+leaves an error in $\obs\Omega^2$ of four parts in a thousand, $2 \times 10^{-11}\unit{s^{-2}}$, the noise of the best
+gradiometer below. A pixel fixed to the ground knows it far better, because the Earth turns steadily at a rate and about
+an axis that are known to many figures. The camera's pixels are held still by gyroscopes instead, so that a pixel
+carried by hand reads the tide too
 ([section 1.6](/tutorial/newton/motion/#the-pixel-reads-the-tide-in-axes-that-gyroscopes-hold-still)).
 
 ::: try {#turning-pixel}
@@ -207,9 +209,11 @@ be counted in four ways:
 The gravitational waves that LIGO detects have strains near $10^{-21}$, which make its arms differ by
 $10^{-21} \times 4000\unit{m} = 4.0 \times 10^{-18}\unit{m}$, a 420th of the width of a proton
 ($1.68 \times 10^{-15}\unit{m}$, twice its measured charge radius). In the same order, the four strains of the sway
-are $3.55 \times 10^{10}$, $5.3 \times 10^{10}$, $7.1 \times 10^{10}$ and $3.0 \times 10^{6}$ times $10^{-21}$. This is
-why people and vehicles are kept away from LIGO's mirrors [@ThorneWinstein1999], and the signal that the observatory
-removes as contamination is the one that a camera close to the person records.[^sway]
+are $3.55 \times 10^{10}$, $5.3 \times 10^{10}$, $7.1 \times 10^{10}$ and $3.0 \times 10^{6}$ times $10^{-21}$. LIGO does
+not record the sway, because it listens only above about 10 Hz and the sway is slower. The sharp jerks at the start and
+the end of a footstep do disturb it, at up to about 25 Hz, so people are kept some 10 m, and vehicles some 30 m, from its
+mirrors [@ThorneWinstein1999]. The pull that the observatory avoids is the signal that a camera close to the person
+records.[^sway]
 
 ## Today's instruments read the person, and quantum mechanics allows far finer readings {#what-the-premise-asks-existing-instruments-nearly-supply}
 
@@ -219,7 +223,7 @@ reads the whole tide is an old idea: a **gravitational compass** of free masses 
 $\curv{\tE}$ [@Forward1971; @WagonerPaik1977; @MerkowitzJohnson1995], and a detector designed to read all of
 $\curv{\tE}$ [@Paik2016].
 
-Instruments of today come close to reading the person. An atom gradiometer carried over a buried tunnel reached 20 E
+Some instruments of today can already read the person. An atom gradiometer carried over a buried tunnel reached 20 E
 in ten minutes [@Stray2022], and a superconducting one in the laboratory reaches $0.02\unit{E\,Hz^{-1/2}}$
 [@MoodyPaikCanavan2002], which is a noise of $0.02\unit{E}$ for one second of averaging
 ([section 3.2](/tutorial/noise/random-signals/#the-variance-of-white-noise-falls-as-one-over-the-observing-time)).
@@ -333,7 +337,7 @@ strain of one free arm of a small detector, and the strain $h$ counted as for a 
 The stretch is $2G\matter M/r^3 = 2 \times 6.674 \times 10^{-11} \times 90/2^3\unit{s^{-2}} = 1.50 \times
 10^{-9}\unit{s^{-2}}$. Its relative change is $3\,\delta r/r = 3 \times 0.1/2 = 0.15$, as for the person at 1 m, so the
 change is $2.25 \times 10^{-10}\unit{s^{-2}}$. One arm changes by $2.25 \times 10^{-10}/39.5 = 5.7 \times 10^{-12}$,
-and $h$ is twice that, $1.1 \times 10^{-11}$: about five and eleven billion times $10^{-21}$.
+and $h$ is twice that, $1.1 \times 10^{-11}$: about six and eleven billion times $10^{-21}$.
 :::
 
 **[R1]** Of the swaying person's strains $7 \times 10^{-11}$ and $3 \times 10^{-15}$, which belongs to the real LIGO,
@@ -412,14 +416,14 @@ $6.54 \times 10^{-17}\unit{s^{-2}}$, and the ratio is 73,100.
   shows what a detector reads in the transverse traceless coordinates of a wave.
 :::
 
-[^pixel]: The pixel and the numbers of this section were first set out in *The gravitational camera* (Mohsenvand
-    2026), [Sec. II](/paper/#sec:pixel).
+[^pixel]: The pixel and the numbers of this section are those of *The gravitational camera* (Mohsenvand 2026),
+    [Sec. II](/paper/#sec:pixel).
 
 [^magnetic]: Section [7.5](/tutorial/geometry/gravitomagnetism/#the-magnetic-part-is-the-curvature-with-one-time-index)
     defines the magnetic part from the curvature of spacetime, $\curv{\tB}_{ij} = \tfrac12c^2\epsilon_{ipq}R_{pqj0}$,
     with $\epsilon_{ipq}$ the Levi-Civita symbol of
     [section 1.1](/tutorial/newton/vectors-and-indices/#the-cross-product-is-written-with-the-levi-civita-symbol), and
-    derives its properties [@Nichols2011]; it is equation [](/paper/#eq:magnetic) of *The gravitational camera*
+    derives its properties [@Nichols2011]. It is equation [](/paper/#eq:magnetic) of *The gravitational camera*
     (Mohsenvand 2026), Sec. II.
 
 [^turned]: Section [1.5b](/tutorial/newton/complex-numbers/#complex-vectors-a-direction-whose-square-is-zero) shows,
@@ -442,15 +446,15 @@ $6.54 \times 10^{-17}\unit{s^{-2}}$, and the ratio is 73,100.
 [^free]: LIGO's mirrors hang from pendulums whose own swings lie near 1 Hz, so at a sway of once a second a free mirror
     is an idealization (section 1.4).
 
-[^sway]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II.
+[^sway]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II.
 
-[^premise]: The instruments and the quantum limit of this section were first compared with the person's tide in *The
-    gravitational camera* (Mohsenvand 2026), Sec. II, [*What the premise asks*](/paper/#par:what-the-premise-asks).
+[^premise]: *The gravitational camera* (Mohsenvand 2026), Sec. II, also compares these instruments and the quantum limit
+    with the person's tide, in [*What the premise asks*](/paper/#par:what-the-premise-asks).
 
 [^sqrt]: The noise of an average falls as the square root of the reading time (section 3.1), so the atom gradiometer's
     20 E in ten minutes is about $20\sqrt{600} = 490\unit{E}$ in one second, 25,000 times the superconducting one's.
 
 [^point]: It is equation [](/paper/#eq:magnetic-point) of *The gravitational camera* (Mohsenvand 2026), Sec. IV.
 
-[^earth]: The Earth's magnetic part as a measure of its core was first shown in *The gravitational camera*
+[^earth]: The Earth's magnetic part as a measure of its core is discussed in *The gravitational camera*
     (Mohsenvand 2026), Sec. II, [*The Earth's own tide*](/paper/#par:the-earths-own-tide).

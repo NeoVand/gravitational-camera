@@ -87,7 +87,8 @@ same five numbers counted in the tide's own axes.
 When two eigenvalues are equal, as the person's two squeezes are, any pair of axes at right angles across the line to
 the person will do, so the third angle means nothing. The tide of a single point mass therefore uses only three of the
 five numbers: two angles for the line to the mass, which fix the line and not the side, and one strength,
-$G\matter M/r^3$. A tide whose eigenvalues do not stand in the ratio $-2 : 1 : 1$ cannot come from one mass alone.
+$G\matter M/r^3$. A tide whose eigenvalues do not stand in the ratio $-2 : 1 : 1$ cannot come from one point
+or round mass alone.
 
 ## Every symmetric table splits into a part that changes size and a part that changes shape
 
@@ -215,8 +216,8 @@ $c_5 = \tfrac{3}{\sqrt6} \times 1 = 1.22$. The sum of squares is $\tfrac92 + \tf
 nine entries give $\tfrac14 + \tfrac14 + \tfrac94 + \tfrac94 + 1 = 6$, the same.
 
 The entry $\curv{\tE}_{xy} = -\tfrac32$ and $c_1$ differ by $\sqrt2$, because $b^1$ spreads its coefficient over two
-entries. If a random error of the same size $\sigma$ falls on each coefficient, an entry off the diagonal carries
-$\sigma/\sqrt2$.[^p-noise] The person due east, $\mathrm{diag}(-2, 1, 1)$, has $c_4 = -3/\sqrt2$ and
+entries. If a random error of the same size $\sigma_n$ falls on each coefficient, an
+entry off the diagonal carries $\sigma_n/\sqrt2$.[^p-noise] The person due east, $\mathrm{diag}(-2, 1, 1)$, has $c_4 = -3/\sqrt2$ and
 $c_5 = 3/\sqrt6$. The move of 45° round the vertical carried $-3/\sqrt2$ from $b^4$ to $b^1$, as the last section
 shows.
 :::
@@ -515,22 +516,22 @@ moments of $S$. Patterns of degree 3 and higher give zero ([section 2.2](/tutori
   general.
 :::
 
-[^p-count]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel).
+[^p-count]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel).
 
-[^p-noise]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, after its equation
+[^p-noise]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, after its equation
     [](/paper/#eq:speedometer).
 
-[^p-thermo]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:thermometer).
+[^p-thermo]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:thermometer).
 
-[^p-hole]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:hole-noise).
+[^p-hole]: The spectrum was found by Goldberger and Rothstein (2020) [@GoldbergerRothstein2020]. Discussed in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:hole-noise).
 
-[^p-column]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^p-column]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:tidal-column), drawn in its Fig. [](/paper/#fig:sky-integral).
 
-[^p-sky]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^p-sky]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:sky-count); its Fig. [](/paper/#fig:hair) counts the 169 moments.
 
-[^p-mag]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^p-mag]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:magnetic-point).
 
 [^wave]: [Section 7.6](/tutorial/geometry/gravitational-waves/#the-tide-of-a-wave-is-minus-half-the-acceleration-of-its-strain)
@@ -546,11 +547,11 @@ moments of $S$. Patterns of degree 3 and higher give zero ([section 2.2](/tutori
 [^column]: Section 2.3 returns to the tidal column.
 
 [^lambda]: A projector $\Lambda_{ij,kl}(\hat n)$ keeps this symmetric trace-free part across the direction of travel
-    ([section 7.6](/tutorial/geometry/gravitational-waves/#one-projector-keeps-what-a-wave-can-carry)). First shown in
+    ([section 7.6](/tutorial/geometry/gravitational-waves/#one-projector-keeps-what-a-wave-can-carry)). Discussed in
     *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:wave-zone).
 
 [^strain]: The strains $h_+$ and $h_\times$ in the caption of Figure [](/paper/#fig:tidal) are pure numbers, proportional to the tides in a
     steady wave ([section 7.6](/tutorial/geometry/gravitational-waves/#the-tide-of-a-wave-is-minus-half-the-acceleration-of-its-strain)).
 
-[^spin]: Section 9.1 returns to spin. First shown in *The gravitational camera* (Mohsenvand 2026),
+[^spin]: Section 9.1 returns to spin. Discussed in *The gravitational camera* (Mohsenvand 2026),
     [Sec. III](/paper/#sec:regimes).

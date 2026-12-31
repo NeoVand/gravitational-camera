@@ -250,8 +250,8 @@ across the line to the centre, where the tide's eigenvalues are $\curv w$, $\cur
 G\matter M/r^3 = 1.16 \times 10^{-6}\unit{s^{-2}}$. By the imaginary part of [](#eq:small-boost), its own motion gives it
 a magnetic part of size $3\curv w\,\obs v/c = 8.7 \times 10^{-11}\unit{s^{-2}}$, about fifty times the $1.6 \times
 10^{-12}\unit{s^{-2}}$ that the Earth's spin makes there (section 7.2). By the real part, that spin changes its tide by
-only about $8 \times 10^{-17}\unit{s^{-2}}$. Near slow matter the two halves of one small boost differ by the factor
-$\obs v/c$ by which the magnetic part is the smaller field.
+only about $8 \times 10^{-17}\unit{s^{-2}}$. The two halves of this small boost differ by the ratio of the planet's own
+magnetic part to its tide, about $10^{-6}$, which the slow turning of the ground sets.
 
 ## The eigenvalues are the same for every observer
 
@@ -313,13 +313,20 @@ three numbers. So the ten numbers are four in the eigenvalues, three in $R_0$ an
 3$ (Figure [](#fig:ten-regroup)). The columns of $R_0$ must be taken right-handed, $\det R_0 = +1$, as for any turn.
 Left-handed columns would reverse the velocity.
 
-**Only one such observer.** Suppose a boost $\Lambda$ left the principal reading unchanged, $\Lambda D\Lambda^{\mathsf T} =
-D$. Since $\Lambda^{\mathsf T} = \Lambda^{-1}$, this says $\Lambda D = D\Lambda$, whose entry $bc$ is $\Lambda_{bc}(\curv
-w_c - \curv w_b) = 0$. With different eigenvalues every entry off the diagonal vanishes. A diagonal table with
-$\Lambda^{\mathsf T}\Lambda = 1$ and determinant one, as a boost has, has entries $\pm1$ with an even number of minus
-signs: no change or a half turn, never a boost. So for three different eigenvalues the principal observer is unique (up to
-the order of its axes), as Costa, Wylleman and Natário state [@CostaWyllemanNatario2021]. It is the rest frame of the
-matter only when the source is **stationary**, its field unchanging in time in some frame.
+**Only one such observer.** Suppose a boost $\Lambda$ led from one principal observer, whose axes we use, to another. The
+second one reads the same eigenvalues along axes of its own, $\Lambda D\Lambda^{\mathsf T} = QDQ^{\mathsf T}$, with $Q$
+(local) a real turn. Multiply by $Q^{\mathsf T}$ on the left and by $Q$ on the right. With $X = Q^{\mathsf T}\Lambda$ (local),
+this is $XDX^{\mathsf T} = D$, and $X^{\mathsf T} = X^{-1}$, so $XD = DX$, whose entry $bc$ is $X_{bc}(\curv w_c - \curv
+w_b) = 0$. With different eigenvalues every entry of $X$ off the diagonal vanishes. A diagonal table with $X^{\mathsf T}X =
+1$ has the entries $\pm1$, so $X$ is real, and $\Lambda = QX$ is real too. But a boost of rapidity $\obs\eta$ along $\hat
+u$ has the imaginary part $-\sinh\obs\eta\,\hat u\cdot\mathbf L$ (section 6.6), which vanishes only for $\obs\eta = 0$. So
+for three different eigenvalues the principal observer is unique (up to the order of its axes), as Costa, Wylleman and
+Natário state [@CostaWyllemanNatario2021].
+
+**When it is the frame of the matter.** The principal observer is at rest with the matter when the source is **static**,
+every part of it at rest in one frame. Outside a spinning body it is not, even though the field there is steady. On the
+Earth's equator, by the numbers of the section on complex eigenvalues, it moves east at $154\unit{m\,s^{-1}}$, which is the
+speed neither of the ground nor of the planet's centre.
 
 **The frame of the least reading.** The sum $|\curv\tE|^2 + |\curv\tB|^2 = \sum_{ij}|\curv{\mathcal W}_{ij}|^2$ is twice
 the super-energy $\sym{super-energy}{u}$ of section [8.4](/tutorial/quantum/spin/), in $\mathrm{s^{-4}}$. Schur's theorem, proved in
@@ -378,12 +385,13 @@ $$\boxed{\;\sigma_v = \frac{c\,\sigma_n}{\sqrt2\,|\curv\lambda_b - \curv\lambda_
 
 The unit is that of $c$, since $\sigma_n$ and the gap are both in $\mathrm{s^{-2}}$.
 
-**Numbers.** A tide whose eigenvalues are $10^{-8}\unit{s^{-2}}$ apart, read to one part in $10^8$, so $\sigma_n =
+**Numbers.** A tide with two eigenvalues $10^{-8}\unit{s^{-2}}$ apart, read to one part in $10^8$, so $\sigma_n =
 10^{-16}\unit{s^{-2}}$, gives $\sigma_v = 3.00 \times 10^8 \times 10^{-16}/(1.414 \times 10^{-8}) = 2.1\unit{m\,s^{-1}}$,
 about two metres per second, a walking pace. Beside the person a metre away the eigenvalues are $-2\curv w$, $\curv w$ and
 $\curv w$, with $\curv w = G\matter M/r^3 = 4.67 \times 10^{-9}\unit{s^{-2}}$. The two components across the line to the
-person face the gap $3\curv w = 1.40 \times 10^{-8}\unit{s^{-2}}$ and are read to $1.5\unit{m\,s^{-1}}$. The component
-along the line faces the gap between the two equal squeezes, zero.
+person are controlled by the gap $3\curv w = 1.40 \times 10^{-8}\unit{s^{-2}}$ and are read to $1.5\unit{m\,s^{-1}}$. The
+gap that controls the component along the line is the one between the two equal squeezes. It is zero, so that component is
+not read.
 
 **The blind spot of a round body.** For one round body along $\hat n$, a boost along $\hat n$ changes nothing at any speed.
 The table $\hat n\cdot\mathbf L$ commutes with $\hat n\hat n^{\mathsf T}$, because $[\hat n\cdot\mathbf L, \hat n\hat
@@ -391,8 +399,11 @@ n^{\mathsf T}] = (\hat n\times\hat n)\hat n^{\mathsf T} + \hat n(\hat n\times\ha
 $\Lambda$ commutes with $\curv{\mathcal W} = \curv w(1 - 3\hat n\hat n^{\mathsf T})$, and $\Lambda\curv{\mathcal
 W}\Lambda^{\mathsf T} = \Lambda\curv{\mathcal W}\Lambda^{-1} = \curv{\mathcal W}$. A pixel flying straight at the body at
 $0.3c$ reads exactly the same table as a pixel at rest, with no magnetic part. Its radial speed is unreadable: this is the
-**radial blind spot** (Figure [](#fig:speedometer-gap)). A second body gives three different eigenvalues and removes it
-everywhere off the line through the two bodies;[^line] so does a body that is not round, off any axis of symmetry.
+**radial blind spot** (Figure [](#fig:speedometer-gap)). A second body off the line to the first generally gives three
+different eigenvalues and removes the blind spot,[^line] and so, in general, does a body that is not round. The blind spot
+remains where the pulls of two bodies are equal and at right angles. There the reading is $\curv w\,\mathrm{diag}(-1, -1,
+2)$ (section [9.4](/tutorial/one-point/petrov/#the-pattern-of-the-four-directions-is-the-fields-petrov-type)), and the
+component that is not read is the one along the normal to the plane of the pixel and the two bodies.
 
 ![Look first at the dashed bracket: equal squeezes leave the speed along the line to a round body unreadable, while
 every gap between different eigenvalues reads a component of the velocity, more sharply the wider it is. Line
@@ -409,14 +420,27 @@ you raise the pixel's speed to $0.6c$ and turn its heading, will the motion test
 ## Complex eigenvalues mean that something in the room moves or turns
 
 We want what a reading with complex eigenvalues says. If any observer at the place reads no magnetic part, its table is
-real and symmetric, with real eigenvalues, and by the third section every observer finds those. So complex eigenvalues mean
+real and symmetric, with real eigenvalues, and by the section on the eigenvalues every observer finds those. So complex eigenvalues mean
 that no observer reads $\curv\tB = 0$: the masses are not all at rest in one frame, something turns, or a wave crosses the
 room. The pixel's own motion cannot make them complex. One body moving steadily has the real eigenvalues of its own rest
 frame, and a mass moving straight at the pixel adds no magnetic part at first order (section
 [7.5](/tutorial/geometry/gravitomagnetism/#a-moving-mass-makes-a-magnetic-part-only-by-moving-across-the-line-of-sight)).
 
-**Turning puts a phase on the eigenvalues.** Above a pole of a round body of mass $\matter M$
-spinning with the angular momentum $\matter Mca\,\hat z$, which defines $\sym{kerr-parameter}{a}$, Kerr's spin parameter,
+**Real eigenvalues do not show that the scene is at rest.** Let the masses and their velocities all lie in one plane that
+contains a pixel. Reflection in that plane leaves the scene as it is. It turns the tide into $S\curv\tE S$ and the magnetic
+part, which is built with $\epsilon_{ijk}$ and so changes sign in a mirror, into $-S\curv\tB S$, with $S$ (local) the
+diagonal table of the reflection and $S^2 = 1$. Since the reading is unchanged, $\curv\tE = S\curv\tE S$ and $\curv\tB =
+-S\curv\tB S$, so $S\curv{\mathcal W}S = \curv\tE - i\curv\tB$, the complex conjugate of $\curv{\mathcal W}$. The two tables
+have the same eigenvalues, so the invariants $I$ and $J$ are real. If the tide has three different eigenvalues and the
+speeds are small, the eigenvalues of $\curv{\mathcal W}$ lie close to three different real numbers, so no two of them can
+form a conjugate pair, and all three are real. A pixel that
+takes such a scene to be at rest reads a wrong velocity for itself. **A number.** Let the lighter of the two masses of
+Figure [](/paper/#fig:stars) move at $1.5\unit{m\,s^{-1}}$ in the plane of the pixel and the two masses, at right angles to
+the line to the heavier one. The eigenvalues stay real, and a pixel at rest reads for itself a velocity of
+$0.72\unit{m\,s^{-1}}$.
+
+**Turning puts a phase on the eigenvalues.** Take a pixel above a pole of a round body of mass $\matter M$ that spins with
+the angular momentum $\matter Mca\,\hat z$. This defines $\sym{kerr-parameter}{a}$, Kerr's spin parameter, which is
 a length. The pixel is on the axis at the distance $r$, so the unit vector toward the body is $\hat n = -\hat z$. Section
 7.5 found the magnetic part of such a [spin
 dipole](/tutorial/geometry/gravitomagnetism/#a-spinning-round-body-is-a-spin-dipole); with this angular momentum it is
@@ -478,8 +502,8 @@ $\light{\vect E}$ and $\light{\vect B}$ are parallel, $\light{\vect F} = w\hat n
 it changes nothing. Sensors that differ by such a boost read the same, so light's six numbers are two in the complex
 invariant, two angles for the direction $\hat n$, and two components of the sensor's velocity across $\hat n$: $6 = 2 + 2 +
 2$. For gravity with three different eigenvalues the section on ten numbers showed that no boost keeps the principal
-reading, so a pixel reads all three components: $10 = 4 + 3 + 3$. Only a reading with two equal eigenvalues, a round
-body's, has light's blind spot, along the line to the body.
+reading, so a pixel reads all three components: $10 = 4 + 3 + 3$. Only a reading with two equal eigenvalues, such as a
+round body's, has a blind spot like light's. For the round body it lies along the line to the body.
 
 ## How large the magnetic part is, and where the field points
 
@@ -563,11 +587,11 @@ that something in the scene moves.**
 ::: problems
 ### Practice
 
-**[9.3]** A pixel reads a tide whose eigenvalues differ by $10^{-8}\unit{s^{-2}}$, with noise $10^{-16}\unit{s^{-2}}$. How
-well does it know its speed?
+**[9.3]** A pixel reads a tide with two eigenvalues $10^{-8}\unit{s^{-2}}$ apart, with noise $10^{-16}\unit{s^{-2}}$. How
+well does it know the component of its velocity that this gap controls?
 
 ::: solution
-To about $2\unit{m\,s^{-1}}$ for each component, by [](#eq:precision).
+To about $2\unit{m\,s^{-1}}$, by [](#eq:precision).
 :::
 
 **[9.3]** A pixel moves at $0.6c$ along $x$ past one mass on its $y$ axis, where at rest $\curv{\mathcal W} = \curv w\,
@@ -642,11 +666,12 @@ blind spot, and the reason [](#eq:velocity), derived for different eigenvalues, 
 :::
 
 ::: paper
-- Section VIII's plain words, *What every observer agrees on*: the regrouping, the speedometer and the test for motion.
+- Section VIII's plain words, *What every observer agrees on*: the regrouping, the reading of the pixel's own velocity and
+  the test for motion.
 - Section VIII's [*One complex matrix*](/paper/#par:one-complex-matrix) and
   [*The magnetic part*](/paper/#par:the-magnetic-part): the table, its invariants, the ratio and the standing wave.
 - Section VIII's [*Ten numbers*](/paper/#par:ten-numbers-four-invariants-an-orientation-a-velocity): the polar form, the
-  speedometer, Kerr's phase, the $311\unit{m\,s^{-1}}$, light's two components and the blind spot of a round body.
+  velocity reading, Kerr's phase, the $311\unit{m\,s^{-1}}$, light's two components and the blind spot of a round body.
 - Section VIII's [*The absence of gravitational
   aberration*](/paper/#par:the-absence-of-gravitational-aberration): the stretch axis at the present position.
 - Section II's [*The Earth's own tide*](/paper/#par:the-earths-own-tide): the equator's magnetic part, which here becomes
@@ -664,33 +689,36 @@ blind spot, and the reason [](#eq:velocity), derived for different eigenvalues, 
 - R. Penrose and W. Rindler, *Spinors and Space-Time*, vol. 1 (Cambridge, 1984): the spinors that prove the boost rule.
 :::
 
-[^speed]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its Fig. [](/paper/#fig:speedometer).
+[^speed]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its Fig. [](/paper/#fig:speedometer).
 
-[^W]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:W); its
-    invariants are the equation [](/paper/#eq:invariants).
+[^W]: This complex table is the object that Petrov (1954) and Penrose (1960) classified [@Petrov2000; @Penrose1960]. Discussed
+    in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:W); its invariants are the
+    equation [](/paper/#eq:invariants).
 
 [^five]: Section 9.5 finds the five squares for a given reading.
 
-[^polar]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:polar).
+[^polar]: The polar form of a complex orthogonal table is in Gantmacher's *The Theory of Matrices*, and the principal
+    observer is the work of Costa, Wylleman and Natário (2021) [@CostaWyllemanNatario2021]. Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:polar).
 
-[^speedometer]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^speedometer]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:speedometer).
 
-[^line]: On that line the field is symmetric about it, two eigenvalues stay equal, and a boost along it still leaves
-    $\curv\tB' = 0$.
+[^line]: On the line through the two bodies the field is symmetric about that line, two eigenvalues stay equal, and a boost
+    along it still leaves $\curv\tB' = 0$.
 
 [^shift]: To first order an eigenvalue $\curv\lambda_a$ with the unit axis $\mathbf u_a$ moves by $i\,\mathbf
     u_a\cdot\curv\tB\mathbf u_a$. Here that entry is zero, and so are the entries of $\curv\tB$ in the plane of the two
     equal squeezes.
 
-[^earth]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, in the paragraph
+[^earth]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, in the paragraph
     [*The Earth's own tide*](/paper/#par:the-earths-own-tide).
 
-[^ratio]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^ratio]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:magnetic-ratio).
 
-[^fast]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in the paragraph
+[^fast]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, in the paragraph
     [*Through a room at nearly the speed of light*](/paper/#par:through-a-room-at-nearly-the-speed-of-light).
 
-[^present]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, whose Fig. [](/paper/#fig:present)
-    draws it.
+[^present]: Carlip (2000) explains why gravity shows no aberration at this order [@Carlip2000]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. VIII, whose Fig. [](/paper/#fig:present) draws it.

@@ -409,8 +409,8 @@ centred nugget's dome. What do the nugget and the skin look like?
 
 ::: solution
 In units of $\matter m/4\pi R^2$ the flush's brightness is $0.80$, $3.80$, $12.0$ and $24.1$ at the four points; it
-peaks at $24.1$ near $z = 0.89R$, falls to zero at the rim on the nugget's side, and is very slightly negative,
-$-0.002$, near the opposite rim, where the flush dips below zero. The dome of the centred nugget is $5.20$, $6.00$,
+peaks at $24.1$ near $z = 0.89R$, falls to zero at the rim on the nugget's side, and is slightly negative near the
+opposite rim, where the flush dips below zero: it reaches $-0.026$ at $z = -0.965R$. The dome of the centred nugget is $5.20$, $6.00$,
 $5.20$ and $2.62$ there, the same on both sides. So the off-centre flush is a gradient, fifteen times brighter at
 $z = R/2$ than at $z = -R/2$, and not a dome. As a check, its brightness integrated over the disc is $4\pi$ in these
 units, so that it holds the mass $\matter m$. The nugget is a small spot at $z = R/2$, off the middle of the disc. The
@@ -467,14 +467,14 @@ one, both without knowing Radon's paper, and they shared the Nobel Prize in Phys
 [^units]: The units agree: $j_N$ is per cubic metre, $r\,\dd r/\sqrt{r^2 - b^2}$ is a length, and $N$ is per square
     metre.
 
-[^abel]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, as its equations [](/paper/#eq:abel) and
-    [](/paper/#eq:abel-inverse).
+[^abel]: The transform and its inversion are Abel's (1823 and 1826). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. IX, as its equations [](/paper/#eq:abel) and [](/paper/#eq:abel-inverse).
 
 [^units2]: The units agree: $\dd N/\dd b$ is per cubic metre, like $j_N$.
 
 
 
-[^fit]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, in its Fig.
+[^fit]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IX, in its Fig.
     [](/paper/#fig:earth-inverted).
 
 

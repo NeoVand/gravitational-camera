@@ -120,8 +120,8 @@ pointing to the right, $x_2$ straight ahead and $x_3$ up. The camera is at $(0, 
 steel boxes, 0.8 m wide, 0.8 m deep and 1.0 m tall, with their middles at $(\pm 1.1, 3.5, 0.5)\unit{m}$. The 3.5 m is
 therefore measured straight ahead. The middle of each safe is
 $\sqrt{1.1^2 + 3.5^2 + 1.0^2}\unit{m} = 3.8\unit{m}$ from the camera, which is the radius of the sphere in panel (e) of Figure [](/paper/#fig:locked-safe).
-The gold is a bar 0.30 m wide, 0.40 m deep and 0.14 m tall on the floor of the right-hand safe, with its middle at
-$(1.1, 3.5, 0.13)\unit{m}$. The floor and the walls are described in the margin.[^room] Figure [](#fig:room) draws
+The gold is a bar 0.30 m wide, 0.40 m deep and 0.14 m tall, 1 cm above the steel bottom of the right-hand safe, with its
+middle at $(1.1, 3.5, 0.13)\unit{m}$. The floor and the walls are described in the margin.[^room] Figure [](#fig:room) draws
 the whole room to scale.
 
 ![The room of the locked safe, to scale. Left, seen from above: the floor (tinted), the three walls, the two steel
@@ -475,12 +475,14 @@ came later, in the work of Lagrange (1773) and Laplace (1782).
 [^ground]: The measured value is $9.78$ to $9.83\unit{m\,s^{-2}}$, depending on latitude; we use $G\matter M/R^2 = 9.82$
     for a round Earth that does not turn.
 
-[^frame]: The field cannot be measured alone, because a freely falling laboratory falls with the ball (section 1.4);
-    a detector reads only how the field differs between nearby points.
+[^frame]: A freely falling laboratory cannot measure the field alone, because it falls with the ball (section 1.4). A
+    freely falling detector reads only how the field differs between nearby points.
 
-[^room]: The floor is concrete ($2400\unit{kg\,m^{-3}}$), 12 m wide, 14 m deep and 0.3 m thick, with its top at
-    $x_3 = 0$. The three walls are plaster ($1200\unit{kg\,m^{-3}}$), 5 m tall and 0.3 m thick, with their inner faces
-    at $x_2 = 8.0\unit{m}$ and $x_1 = \pm 6.0\unit{m}$. The safes' steel is 5 cm thick. The room has no ceiling and no
+[^room]: The floor is concrete ($2400\unit{kg\,m^{-3}}$), 12 m wide and 0.3 m thick, with its top at
+    $x_3 = 0$, and runs from $x_2 = -3\unit{m}$, behind the camera, to $x_2 = 11\unit{m}$, beyond the back wall. The three
+    walls are plaster ($1200\unit{kg\,m^{-3}}$), 5 m tall and 0.3 m thick. The back wall is 12.6 m wide, with its inner face
+    at $x_2 = 8.0\unit{m}$. The side walls run from $x_2 = 0$ to $8\unit{m}$, with their inner faces at
+    $x_1 = \pm 6.0\unit{m}$. The safes' steel is 5 cm thick. The room has no ceiling and no
     front wall.
 
 [^cubes]: Each box is cut into cubes 2 cm across (10 cm for the floor and walls) and summed as point masses by
@@ -497,7 +499,7 @@ came later, in the work of Lagrange (1773) and Laplace (1782).
 [^neglected]: The exact change in the pull for a step $s$ along the line is $G\matter M\,[1/(r + s)^2 - 1/r^2]
     = -(G\matter M/r^3)(2s - 3s^2/r + \dots)$; the second term is $3s/2r$ times the first.
 
-[^safe]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:locked-safe).
+[^safe]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:locked-safe).
 
-[^tide]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
+[^tide]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
     [](/paper/#eq:newton).

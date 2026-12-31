@@ -24,8 +24,8 @@ Waves that cross the pixel together add their squares, $\curv{\mathcal W} = \sum
 m_a^{\mathsf T}$ (section 9.1). Two waves give a reading of rank two, so $\det\curv{\mathcal W} = 0$, and the vector
 $\vect m_1\times\vect m_2$ that the reading sends to zero leads to both
 ([section 9.5](/tutorial/one-point/separating-waves/#two-waves-give-a-reading-of-rank-two-and-the-vector-it-sends-to-zero-leads-to-both);
-that every such reading has this form is Sylvester's converse). At one frequency, with the reading's two parts
-$\curv{\mathcal W}_\pm$ (the parts at $e^{\mp i\omega t}$), three waves are the roots $\lambda$ of
+that a reading of rank two generically has this form is Sylvester's converse, and the exception is the type III of section
+9.4). At one frequency, with the reading's two parts $\curv{\mathcal W}_\pm$ (the parts at $e^{\mp i\omega t}$), three waves are the roots $\lambda$ of
 
 $$\begin{aligned}\det(\curv{\mathcal W}_+ - \lambda\,\curv{\mathcal W}_-) ={}& \det[\vect m_1, \vect m_2, \vect m_3]^2\\
 &\times\prod_{a=1}^{3}(\curv\alpha^+_a - \lambda\,\curv\alpha^-_a)
@@ -446,7 +446,7 @@ times stronger at a price of $\sqrt2$: the amplitude to 12% instead of 8.3%, and
 -3.11\times10^{-29}\unit{s^{-6}}$, and the type is D.
 
 **(b) The pixel on a cart.** By the
-[speedometer](/tutorial/one-point/reading-section-viii/#ten-numbers-are-four-invariants-an-orientation-and-a-velocity),
+[velocity reading](/tutorial/one-point/reading-section-viii/#ten-numbers-are-four-invariants-an-orientation-and-a-velocity),
 each velocity component across the line is read to $c\sigma_n/(\sqrt2\times3G\matter M/r^3) =
 41\unit{m\,s^{-1}}$, and the one along it not at all.
 
@@ -461,7 +461,8 @@ two from one beyond $0.7(r^2/b)/\rho^{1/2} = 2.8$ cm, against their 50 cm.
 
 **(e) The wave against the room.** The person's tide is $1.5\times10^6$ times the wave's, but steady. The rotor's
 changes at 100 Hz, at 99 times the wave's. Ignored, it reads as a wave 35 times the true one for a wave from
-$(-0.45, -0.35, 0.82)$, with the rotor turning in the $xy$ plane and the pixel in it at 30° from $\hat x$ (section 9.7).
+$(-0.45, -0.35, 0.82)$, with the rotor turning in the $xy$ plane, the pixel in that plane, and the rotor at 30° from $\hat
+x$ as seen from the pixel (section 9.7).
 
 **(f) The wave under the rotor.** Fitting the rotor's tide as anything at all, the pixel reads the wave from
 $\curv\tB$: the amplitude's error is $\sqrt2/\rho = 11.8$ per cent instead of $1/\rho = 8.3$ per cent.
@@ -507,7 +508,7 @@ closed form only estimates the bound; the full model, which also reads the curva
 
 ### Stretch
 
-**[R9b]** Combine 9.2 and 9.4. One reading has $1 - 6J^2/I^3 = 0$ and $\det\curv{\mathcal W} \neq 0$. It may be one body at
+**[R9b]** Combine sections 9.2 and 9.4. One reading has $1 - 6J^2/I^3 = 0$ and $\det\curv{\mathcal W} \neq 0$. It may be one body at
 rest, or a body with a weak wave travelling along the line to it. Which product of tables decides?
 
 ::: solution
@@ -539,8 +540,14 @@ $S_\ell \propto 1 + \tfrac12(\ell + 1)(\ell + 2)\epsilon^2$. Then $S_4S_2/S_3^2 
 **[R9b]** Reproduce every number of the sections on variation across the array and on matter at the pixel.
 
 ::: solution
-$2\pi\times100/(2.998\times10^8) = 2.1\times10^{-6}$, $3\times1/3 = 1$, $2G\times70/27 =
+Across the array: $2\pi\times100/(2.998\times10^8) = 2.1\times10^{-6}$, $3\times1/3 = 1$, $2G\times70/27 =
 3.46\times10^{-10}\unit{s^{-2}}$, $\sqrt6\,G\times70/27 = 4.24\times10^{-10}\unit{s^{-2}}$ and the ratio $1.5\times10^6$.
+
+At the pixel: $0.4\unit{GeV\,cm^{-3}} = 6.41\times10^{-5}\unit{J\,m^{-3}}$, which divided by $c^2$ is
+$7.13\times10^{-22}\unit{kg\,m^{-3}}$, and $4\pi G\matter\rho = 5.98\times10^{-31}\unit{s^{-2}}$. The Casimir energy
+density $-\pi^2\hbar c/720d^4 = -4.33\times10^{-4}\unit{J\,m^{-3}}$ at $d = 1\unit{\mu m}$ gives $\matter\rho_{\rm cas} =
+-4.82\times10^{-21}\unit{kg\,m^{-3}}$ and $8\pi G\matter\rho_{\rm cas} = -8.09\times10^{-30}\unit{s^{-2}}$. The cosmological
+constant gives $-1.1\times10^{-52}\times(2.998\times10^8)^2 = -9.9\times10^{-36}\unit{s^{-2}}$.
 :::
 :::
 
@@ -550,44 +557,44 @@ $2\pi\times100/(2.998\times10^8) = 2.1\times10^{-6}$, $3\times1/3 = 1$, $2G\time
   [](/paper/#fig:present).
 - [*One pixel and many*](/paper/#par:one-pixel-and-many) to [*Precision of depth*](/paper/#par:precision-of-depth):
   [](/paper/#eq:one-pixel-range) to [](/paper/#eq:magnetic-range), Table [](/paper/#tab:one-pixel) and Figure
-  [](/paper/#fig:separation-noise), with Appendix B's bounds.
+  [](/paper/#fig:separation-noise), with Appendix A's bounds.
 :::
 
 ::: deeper
 - The GR course on [what a tidal instrument measures](https://neovand.github.io/general-relativity/chapter-10.html#what-a-tidal-instrument-measures).
 :::
 
-[^sec]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VIII](/paper/#sec:one-pixel), with its
+[^sec]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VIII](/paper/#sec:one-pixel), with its
     Table [](/paper/#tab:one-pixel).
 
-[^typical]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
-    [](/paper/#eq:pencil), [](/paper/#eq:four-waves) and [](/paper/#eq:wave-count). Over 200 records the median error is
-    $2\times10^{-5}$ rad, and the worst $2\times10^{-3}$ rad.
+[^typical]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
+    [](/paper/#eq:pencil), [](/paper/#eq:four-waves) and [](/paper/#eq:wave-count). Over many such records the median error
+    is $2\times10^{-5}$ rad, and about four records in five have all four directions within $10^{-4}$ rad.
 
-[^sky]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
+[^sky]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
     [](/paper/#eq:pixel-kernel), [](/paper/#eq:sky-count) and [](/paper/#eq:sky-witness).
 
-[^phase]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
+[^phase]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
     [](/paper/#eq:ranging-instant), [](/paper/#eq:ranging-C) and [](/paper/#eq:helicity-split). At the phase $\theta =
     0$ the formula for $C$ is within a few per cent at $kr = 80$; over the whole cycle the next order reaches 10 per cent
-    there, falling as $1/kr$.
+    there, falling as $1/kr$. Both hold except near $\cos^2\iota = \tfrac13$, where $C$ itself vanishes at $\theta = 0$.
 
 [^mass]: Conservation of mass cancels the first-order term, which would err by $kr$. Conservation of momentum removes a
     next-order term, $(kd)(kr)$ of the steady tide for an orbit of size $d < r$, under 1 per cent there.
 
-[^tests]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
-    [](/paper/#eq:bianchi-wave) and [](/paper/#eq:wave-vector); the polarizations are classified by Eardley, Lee and
+[^tests]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equations
+    [](/paper/#eq:bianchi-wave) and [](/paper/#eq:wave-vector). The polarizations were classified by Eardley, Lee and
     Lightman (1973).
 
 [^euler]: Euler's relation, $(\vect x_s - \vect x)\cdot\nabla f = Nf$ for a field falling as the power $-N$ of the
-    distance from its source at $\vect x_s$, gives geophysicists the depth of buried sources [@Thompson1982; @Reid1990]. The ranging equations were first shown in *The
+    distance from its source at $\vect x_s$, gives geophysicists the depth of buried sources [@Thompson1982; @Reid1990]. The ranging equations are discussed in *The
     gravitational camera* (Mohsenvand 2026), Sec. VIII, as [](/paper/#eq:one-pixel-range), [](/paper/#eq:depth-bound)
     and [](/paper/#eq:magnetic-range).
 
 [^rotor]: The ratio is 21 on the rotor's axis. Ignoring the rotor makes the wave at most 47 times the true one over all
     directions, within the bound $99/2$.
 
-[^bench]: First shown in *The gravitational camera* (Mohsenvand 2026), [App. A](/paper/#app:benchmarks): the
+[^bench]: Discussed in *The gravitational camera* (Mohsenvand 2026), [App. A](/paper/#app:benchmarks): the
     full-model bounds on depth, the rod and the depth spread read to $1/\rho_H$.
 
 [^million]: Without neighbours the range is worse by $1.07\times10^8$ at $b = r/6$, $2.3\times10^7$ at the desk's $b/r =

@@ -111,7 +111,7 @@ metre away, $G\matter M/r^3 = 4.67\times10^{-9}\unit{s^{-2}}$, $I = 1.31\times10
 
 ## One combination of the two numbers marks a repeated eigenvalue
 
-Two equal eigenvalues mark a single round body (section 1.5). To test for them without solving the cubic
+The reading of a single round body has two equal eigenvalues (section 1.5). To test for them without solving the cubic
 $f(\lambda) = \lambda^3 - \tfrac12I\lambda - \tfrac13J$, we use that a polynomial has a repeated root $\lambda_0$ exactly when
 $f(\lambda_0) = 0$ and $f'(\lambda_0) = 0$: if $f = (\lambda - \lambda_0)g$, then $f'(\lambda_0) = g(\lambda_0)$. The
 derivative vanishes where $3\lambda_0^2 = \tfrac12I$, so $\lambda_0^2 = I/6$ and $\lambda_0^3 = \lambda_0I/6$. Then
@@ -467,8 +467,8 @@ m_a\,\mathbf m_a\cdot(\mathbf m_2\times\mathbf m_3) = 0$, since a triple product
   for a diagonal form (result 5.62), the Cayley–Hamilton theorem (8.29) and the Jordan form (section 8C).
 :::
 
-[^invariants]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
-    [](/paper/#eq:invariants).
+[^invariants]: Petrov (1954) classified the reading by the eigenvalues that these two numbers fix [@Petrov2000]. Discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:invariants).
 
 [^letters]: $I$ and $J$ are not Stokes $I$ or the current $\mathbf J$; $\curv w_a$ is not the place $w$ of section 3.9; $P$
     is a complex rotation, not the super-Poynting vector $\mathbf P$.
@@ -485,15 +485,15 @@ m_a\,\mathbf m_a\cdot(\mathbf m_2\times\mathbf m_3) = 0$, since a triple product
 [^log]: A Hermitian $X$ with $e^X = H$ commutes with $H$, so it keeps each eigenspace of $H$. On the one of the
     eigenvalue $h$, $e^X = h$, so $X$ is $\ln h$ there, the real logarithm of a positive number being unique.
 
-[^polar]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
-    [](/paper/#eq:polar).
+[^polar]: The polar form of a complex orthogonal table is in Gantmacher's book, listed at the end of this section. Discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:polar).
 
 [^boost]: We use the rule $\curv{\mathcal W}' = \Lambda\curv{\mathcal W}\Lambda^{\mathsf T}$ now; section 9.3 derives it.
     With the mass on $\hat z$ and the motion along $\hat x$, $\Lambda = \exp(-i\obs\eta\,\hat x\cdot\mathbf L)$ with
     $\tanh\obs\eta = 0.6$, so $\obs\eta = \ln 2$.
 
-[^ranging]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^ranging]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:ranging-instant).
 
-[^pencil]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^pencil]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:pencil).

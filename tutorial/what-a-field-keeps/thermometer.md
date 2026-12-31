@@ -11,8 +11,9 @@ depth: A
 ---
 
 A camera beside a black hole can read its temperature from the pull of its field, without absorbing any quantum of the
-radiation it emits. And when the same hole absorbs a changing tide, it answers as the inertia of no distribution of
-positive mass: one tide lets it be drawn as a shell, and three allow no drawing. What does the thermometer read, and
+radiation it emits. The same hole absorbs a changing tide, and what it absorbs, added up one spherical degree at a time, can
+be read as the inertia of a body. A thin shell matches the first of these sums, but no positive density matches the first
+three. What does the thermometer read, and
 why can no body of ordinary matter, of any shape, answer tides as a hole does?[^first]
 
 ::: plain
@@ -21,9 +22,10 @@ absorbs, then watch how much its shape trembles on its own. The trembling divide
 temperature. A black hole has Hawking's temperature, a quantum glow of its horizon, and it is fixed by the mass, so
 the camera learns nothing new.
 
-Added up over every rate of change, a round body's absorption says how far out its mass lies. The hole's total is
-that of a thin shell a little outside its horizon, and finer tides give shells farther out. Each total alone fits some
-body, but the totals of the three broadest tides would need negative mass.
+Added up over every rate of change, a round body's absorption says how far out its mass lies. For the broadest tide, the
+hole's total equals that of a thin shell a little outside its horizon, and finer tides give shells farther out. This is an
+equality of two sums, and it does not mean that anything lies on such a shell. Each total alone fits some body, but the
+totals of the three broadest tides together would need negative mass.
 :::
 
 ## Beside a hole, a camera can read its temperature without catching a graviton
@@ -48,7 +50,8 @@ $$T = \frac{S_Q}{2\kB\,\nu} = \frac{\hbar c^3}{8\pi G\matter M\kB} ,\label{eq:ho
 the Hawking temperature.[^ht] The noise was fixed by matching to radiation at that temperature, so this confirms only that the friction, found from
 the growth of the horizon, and the absorption, found from the scattering of waves, are the same number.
 
-**How much the shape trembles** (an estimate of order of magnitude). Over the band up to $\omega \approx c/r_s$, where waves become as short as the hole. One entry, $\matter Q_{zz}$, takes the
+**How much the shape trembles** (an estimate of order of magnitude). We add the noise over the band up to $\omega \approx
+c/r_s$, where waves become as short as the hole. One entry, $\matter Q_{zz}$, takes the
 share $\Pi_{zzzz} = \tfrac23$ of the noise (1.5's projector), and the spectrum is two-sided, so
 
 $$\langle\matter Q_{zz}^2\rangle \approx \frac23\int_{-c/r_s}^{c/r_s}S_Q\,\frac{\dd\omega}{2\pi} = \frac{2S_Qc}{3\pi r_s} .$$
@@ -60,8 +63,8 @@ $$\boxed{\;\frac{\sqrt{\langle\matter Q_{zz}^2\rangle}}{\matter Mr_s^2} \propto 
 with $\sym{planck-mass}{m_P} = \sqrt{\hbar c/G} = 2.18\times10^{-8}$ kg the **Planck mass** (section 11.3), since $\hbar
 c/G$ is in $\mathrm{J\,s\,m\,s^{-1}}/\mathrm{m^3\,kg^{-1}\,s^{-2}} = \mathrm{kg^2}$. The flat band gives the factor
 $\sqrt{2/1080\pi^2} = 0.014$, but at its edge $\hbar\omega/\kB T_H = 8\pi x \approx 13$ and the classical theorem
-fails. With 8.7's quantum theorem and the exact greybody factor, the thermal part gives 0.008, and the zero-point part,
-which a body keeps even when cold, gives 0.25 and dominates. **Number:** a hole as warm as the graviton sky, 0.905 K, has $\matter M = 1.356\times10^{23}$ kg and $r_s = 0.20$ mm, so its shape trembles by about
+fails. With 8.7's quantum theorem and the exact greybody factor, the thermal part gives 0.008. The zero-point part, which a
+body keeps even when cold, gives 0.21 in this band (0.25 with no upper limit on the frequency) and dominates. **Number:** a hole as warm as the graviton sky, 0.905 K, has $\matter M = 1.356\times10^{23}$ kg and $r_s = 0.20$ mm, so its shape trembles by about
 $2\times10^{-16}\unit{kg\,m^2}$ in the time light takes to travel $r_s$, 0.67 ps. Section 11.4's one-second average is
 ten million times smaller, because averaging over a time $t$ keeps only frequencies below about $1/t$, where the
 thermal part shrinks as $1/\sqrt t$ and the zero-point part is nearly absent. **Meaning:** the tremor's square is of order
@@ -73,7 +76,7 @@ interior (4.6).[^hair] A spectrum compares readings at two times (13.2), so a ho
 [11.2](/tutorial/black-holes/spin/#a-hole-at-rest-shows-seven-numbers-and-nothing-of-what-fell-in)) and a temperature
 at two.
 
-## A hole's response has the weight of a shell a little outside its horizon
+## One degree at a time, a hole's response has the weight of a shell a little outside its horizon {#a-holes-response-has-the-weight-of-a-shell-a-little-outside-its-horizon}
 
 Chapter
 [4.5](/tutorial/response/causality/#at-the-two-ends-of-the-spectrum-the-relation-becomes-two-sums) showed that for any
@@ -88,7 +91,8 @@ We assume that **the hole does not turn** and that **at every frequency its quad
 is fixed by the greybody factor**, as section 11.4 defined it: $\mathrm{Im}\,\chi = 5c^5\Gamma_2/16G\omega^5$, with
 $\sym{greybody-factor}{\Gamma_2}(\omega)$ the share of a quadrupole wave that the hole absorbs. This defines the
 response by absorption [@GoldbergerRothstein2006; @GoldbergerRothstein2020]. Most of the sum comes from waves as
-short as the hole, which leave no near zone in which to read a response, so for them this is a convention.
+short as the hole, which leave no near zone in which to read a response, so for them this is a convention. It counts one
+spherical degree at a time, and every statement below about the hole's sums is made under this conversion.
 Then
 
 $$\frac2\pi\int_0^\infty\omega\,\mathrm{Im}\,\chi\,\dd\omega = \frac{5c^5}{8\pi G}\int_0^\infty\frac{\Gamma_2}{\omega^4}\,\dd\omega .$$
@@ -132,7 +136,7 @@ $0.345\,\matter Mr_s^2$.
 
 **Checks the reader can make.** For long waves the solution meets Page's limit: at $x = 0.01$, $\Gamma_2$ is 1.070
 times $\tfrac{256}{225}x^6$, and the excess vanishes as $x \to 0$ (11.4). For short waves the shares of all degrees
-fill the hole's shadow: the absorption cross-section of 11.3, $(\pi c^2/\omega^2)\sum_\ell(2\ell + 1)\Gamma_\ell$, is
+fill the hole's shadow: the absorption cross-section of section 11.3, $(\pi c^2/\omega^2)\sum_\ell(2\ell + 1)\Gamma_\ell$, is
 0.990 times $27\pi G^2\matter M^2/c^4$ at $x = 2$ and 1.003 times at $x = 4$. The integral itself can be estimated by
 hand. The barrier $V_2$ is highest at $r = 3.281$, or $1.640\,r_s$, where it is $0.1513$, so waves with $x$ above
 $x_{\rm top} = \sqrt{0.1513} = 0.389$ pass over it. Taking $\Gamma_2$ as a step there gives
@@ -150,14 +154,19 @@ A thin shell of mass $\matter M$ and radius $R$ has the sum $\tfrac13\matter MR^
 
 $$\boxed{\;R = \sqrt{3\times0.345}\;r_s = 1.02\,r_s\;} ,$$
 
-or $1.0175\,r_s$ to four places. To a changing quadrupolar tide a hole that does not turn has the inertia of a shell of
-its own mass <!-- lint-allow: just --> just outside its horizon. **Check:** a uniform ball of radius $r_s$ has $\tfrac13\times\tfrac35\matter Mr_s^2 = 0.200\,\matter Mr_s^2$, and a thin shell at $r_s$ has
+or $1.0175\,r_s$ to four places. Counted one spherical degree at a time, the quadrupole sum of a hole that does not turn
+equals that of a shell of its own mass at $1.02\,r_s$. The equality is between two integrals, and it places nothing at that
+radius. Another way of asking gives another number. A quadrupolar wave with a plane front holds every spherical degree, and
+sent as an impulse at the hole and in reverse (section [13.5](/tutorial/what-a-field-keeps/impulsive-waves/)) it reads the
+sum $N_1 = 2.8431\,\matter Mc^2r_s^2$, that of a shell at $2.07\,r_s$.[^front] **Check:** a uniform ball of radius $r_s$ has $\tfrac13\times\tfrac35\matter Mr_s^2 = 0.200\,\matter Mr_s^2$, and a thin shell at $r_s$ has
 $0.333\,\matter Mr_s^2$, the two lines of panel (b); the hole's sum is 3.5% above the shell's.
 
 Figure [](/paper/#fig:hole-response) shows this in four panels. Panel (a) is the hole's absorption at each rate of
 change, panel (b) its running total, which ends a little above a thin shell's and well above a uniform ball's,
 panel (c) the radii that finer tides give, from 1.02 to 1.73 times the horizon's, rising toward 1.91, and panel (d)
-the test of positive mass that those radii fail, worked out below. The steel ball of section 4.5 has the sum $0.13\unit{kg\,m^2}$, three fifths of a shell's.
+the test of positive mass that those radii fail, worked out below. The steel ball of section 4.5 has the sum
+$0.066\unit{kg\,m^2}$ in the normalization used here (half of that section's $0.13$, which is for the tide $h = xy$), three
+fifths of a shell's.
 
 {{paper fig:hole-response}}
 
@@ -308,7 +317,7 @@ to 2 per cent below the hole's, and $0.92\,r_s$ at $\ell = 2$. At large $\ell$ t
 sphere, where $V_\ell \approx \ell(\ell + 1)/27$, so $x_{\rm top} \to (\ell + \tfrac12)/3\sqrt3$, the step of the
 limit below.
 
-**The limit** (depth A). For large $\ell$ we assume that **the greybody factor is a step**. By 11.3 a wave of degree $\ell$ has the impact parameter $b \approx (\ell + \tfrac12)c/\omega$, and by
+**The limit** (depth A). For large $\ell$ we assume that **the greybody factor is a step**. By section 11.3 a wave of degree $\ell$ has the impact parameter $b \approx (\ell + \tfrac12)c/\omega$, and by
 section 11.1 the hole captures every ray with $b$ below the **critical impact parameter**
 $\sym{critical-impact-parameter}{b_c} = 3\sqrt3\,G\matter M/c^2 = 2.60\,r_s$. Multiplied by $\omega/3\sqrt3\,c$, the
 condition $(\ell + \tfrac12)c/\omega < 3\sqrt3\,G\matter M/c^2$ reads $x > (\ell + \tfrac12)/3\sqrt3 = x_\ell$. So
@@ -386,7 +395,7 @@ radii climb, as any body's must, but too slowly at the third step.
 
 **A body's shape does not help it.** Summed over the $2\ell + 1$ tides of a degree, any body's sums are fixed
 multiples of its own $m_1$, $m_2$ and $m_3$ (the sum over orders above), which pass the test. The hole answers every order alike, so its
-sums give the $m_k$ above, which no body of any shape has.
+sums give the $m_k$ above, which no body of any shape has under this conversion.
 
 **One tide is a positive measure.** For one degree the hole only absorbs, $\Gamma_\ell \ge 0$, so
 $\omega\,\mathrm{Im}\,\chi_\ell \ge 0$ at every frequency: a **positive measure**, a weighting nowhere negative. Its
@@ -402,7 +411,8 @@ body passes the test, no body absorbs like a step, and matter is indeed nearly t
 crossing the Earth loses about $10^{-30}$ of its energy (chapters
 [5.5](/tutorial/waves/radiance/#when-nothing-absorbs-a-pixel-adds-the-glow-along-its-line) and
 [10.3](/tutorial/glow/why-matter-barely-glows/#no-material-can-glow-brighter-than-its-weight-allows)). No matter does that
-to a gravitational wave. **Meaning:** one tide lets the hole be drawn as a shell, and three allow no drawing.
+to a gravitational wave. A step absorber has no horizon, so failing the test does not by itself show that there is one.
+**Meaning:** a shell can match one of the hole's sums, and no positive density matches the first three.
 
 ![Look first at the two dips into the shaded region: the hole's sums and the step absorber's fall below zero, which
 no positive mass can do; the ball's curve stays above. Curves exact, from the unrounded radii.](tut-hankel-test){#fig:hankel-test}
@@ -421,7 +431,7 @@ $$\chi(0) = \frac{5c^5}{8\pi G}\int_0^\infty\frac{\Gamma_2}{\omega^6}\,\dd\omega
 
 Section [4.6](/tutorial/response/fluctuation-dissipation/#the-static-end-of-the-response-is-the-love-number)'s
 **Love number** $\sym{love-number}{k_2}$ is fixed by $-k_2R^5\curv\tE_{ij}/G$, the quadrupole of section 2.3 that a
-steady tide raises on a round body of radius $R$. the hole's quadrupole is a sixth of 2.3's, and $\tilde{\matter
+steady tide raises on a round body of radius $R$. The hole's quadrupole is a sixth of the one in section 2.3, and $\tilde{\matter
 Q}_{ij} = -\chi\tilde{\curv\tE}_{ij}$, so $k_2 = 6G\chi(0)/R^5$. We take $R = r_s$, with $r_s^5 =
 32G^5\matter M^5/c^{10}$; since $k_2$ scales as $R^{-5}$, the shell radius $1.0175\,r_s$ would give 1.24. So
 
@@ -454,9 +464,10 @@ read where the curve enters and leaves the shaded region.
 :::
 
 **The idea to keep: a camera beside a black hole can read its temperature from the trembling of its pull, but the
-temperature gives only the mass. The hole answers each tide like a shell a little outside its horizon, finer tides
-like shells farther out, yet no positive mass has its first three sums, and matter's dispersion relation would give it
-the Love number 1.35 instead of zero.**
+temperature gives only the mass. Counted one spherical degree at a time, the hole's sum for the broadest tide equals that of
+a shell a little outside its horizon, and its sums for finer tides equal those of shells farther out. No positive density has
+the first three of these sums under this conversion, and matter's dispersion relation would give the hole the Love number
+1.35 instead of zero.**
 
 ::: problems
 ### Practice
@@ -474,7 +485,8 @@ $\omega\,\mathrm{Im}\,\chi$ falls as $\omega^{-4}$ and the integral converges.
 the slow-end relation for matter held without a subtraction?
 
 ::: solution
-No density that is nowhere negative has these moments, so no body of ordinary matter has these sums. The Love number
+No density that is nowhere negative has these moments, so no body of ordinary matter has these sums. This does not by itself
+show that there is a horizon, because a step absorber fails the test too. The Love number
 would be $k_2 = 1.35$, nearly a liquid ball's $\tfrac32$; the true one is zero.
 :::
 
@@ -558,22 +570,28 @@ $\sqrt{3\times0.345} = 1.02$. With $m_1 = 1.0175^2 = 1.0353$, $m_2 = 1.4555^4 = 
 - K. S. Thorne [@Thorne1980] gives the power of every multipole.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIV
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIV
     ([*The fluctuations of a black hole's quadrupole*](/paper/#par:the-fluctuations-of-a-black-holes-quadrupole)).
 
-[^ht]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:hole-thermometer).
-    At 0.905 K the signal is $4\times10^{-32}\unit{s^{-2}}$ in a second, a metre away.
+[^ht]: The temperature is Hawking's, and the noise was computed by Goldberger and Rothstein (2020)
+    [@GoldbergerRothstein2020]. Discussed in *The gravitational camera* (Mohsenvand 2026), as its equation
+    [](/paper/#eq:hole-thermometer). At 0.905 K the signal is $4\times10^{-32}\unit{s^{-2}}$ in a second, a metre away.
 
 [^hair]: Table [](/paper/#tab:hair) of *The gravitational camera* (Mohsenvand 2026), row *Its tremor*, compares the two.
 
-[^sr]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:hole-sum-rule).
+[^sr]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:hole-sum-rule).
 
-[^mult]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^front]: Here $N_1 = \int s^2\matter{\mathcal N}\,\dd^2s$, with $s$ the distance from the axis of the wave. For a round body
+    of slow matter it is $\tfrac23c^2\int\matter\rho\,r^2\,\dd V$, and for a shell of radius $R$ it is $\tfrac23\matter
+    Mc^2R^2$, so $R = \sqrt{1.5\times2.8431}\,r_s = 2.07\,r_s$. The number is from *The gravitational camera* (Mohsenvand 2026),
+    in the section [*A wave as a camera*](/paper/#sec:front-camera).
+
+[^mult]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:thermal-multipole).
 
 [^norm]: For a body it is half of Newton's trace-free moment and a sixth of 2.3's.
 
-[^chi]: Here $\chi$ is 4.5's response for this quadrupole, as in 11.4, never a spin.
+[^chi]: Here $\chi$ is 4.5's response for this quadrupole, as in section 11.4, never a spin.
 
 [^x]: Not 10.1's $\hbar\omega/\kB T$, which is $8\pi x$ at the hole's temperature, and not the coordinate $x$ of 4.5's
     tide $h = xy$.

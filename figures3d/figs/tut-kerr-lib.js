@@ -111,7 +111,8 @@ export async function chapter(check) {
 	// the paper's five spins, and the m = 2 thresholds
 	has('$0.41$ at $\\chi = 0.7$, $0.63$ at 0.9, $0.87$ at 0.99, $0.94$ at 0.998, and 1 at the greatest spin', 'the m = 2 thresholds');
 	check(SPINS.map((c) => (2 * omegaH(c)).toFixed(2)).join() === '0.41,0.63,0.87,0.94,1.00', 'twice Omega_H at the five spins');
-	has('$0.27\\%$ at $\\chi = 0.7$, $6.4\\%$ at 0.9, $56\\%$ at 0.99,\n$91\\%$ at 0.998 and $138\\%$ at the greatest spin'.replace(/\s+/g, ' '), 'the paper\'s five spins');
+	has('$138\\%$ at the greatest spin', 'the greatest spin');
+	has('$0.27\\%$ at $\\chi = 0.7$, $6.4\\%$ at 0.9, $56\\%$ at 0.99 and $91\\%$ at 0.998', 'the paper\'s other four spins');
 	for (let i = 1; i <= 1000; i++) {
 		const c = i / 1000, d = 1e-3;
 		check(horizon(c) < horizon(c - d) && omegaH(c) > omegaH(c - d), `r_+ does not fall, or Omega_H rise, at ${c}`);

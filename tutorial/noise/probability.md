@@ -131,7 +131,7 @@ Gaussian, each measured in its own standard deviations.
 | 12 numbers | 67.9% | $1.0\times10^{-3}$ |
 | Gaussian | 68.3% | $1.35\times10^{-3}$ |
 
-The middle is nearly Gaussian after a dozen terms; the far tail comes last.
+The middle is nearly Gaussian after a dozen terms; the far tail approaches the Gaussian more slowly.
 
 ## Averaging independent readings shrinks the noise as a square root
 
@@ -194,9 +194,10 @@ is as wide as the step, and the step stands out of the noise each time the perso
 Watching for the age of the universe, this gradiometer would reach $467\times\sqrt{4.35\times10^{17}} =
 3\times10^{11}$. A perfect instrument could reach far more, if quantum mechanics limits how fast a camera can tell two
 scenes apart to a rate set by its energy of interaction with the source, which is bounded because a camera too heavy
-for its size would be a black hole. The generous estimate is about $10^{70}$ for a person watched for the age of the
-universe, and about $10^{55}$ for a camera that pulls on the person no harder than the Earth does (section
-8.6).[^limits] These sensitivities are a premise about what gravity allows, not a forecast.
+for its size would be a black hole. A rough and generous estimate is about $10^{70}$ for a person watched for the age of
+the universe, and about $10^{55}$ for a camera that pulls on the person no harder than the Earth does. The recoil that a
+reading leaves in the person gives a lower ceiling, $2.3\times10^{44}$ at one metre whatever the exposure (section
+[8.6](/tutorial/quantum/quantum-limit/)).[^limits] These sensitivities are a premise about what gravity allows, not a forecast.
 
 ## Covariance describes noise that two readings share
 
@@ -324,7 +325,7 @@ $$N \approx \frac{k^2}{\epsilon^2}.$$
 
 A contrast of 10% at three standard deviations needs $(3/0.1)^2 = 900$ counts in each part. At five it needs
 $(5/0.1)^2 = 2500$, the rule we use for a **picture element** in the graviton budget.[^two-parts] So the
-[35,000 gravitons](/tutorial/evening/waves-and-heat/#a-first-image-the-sun-at-midnight-and-how-few-gravitons-arrive)
+[36,000 gravitons](/tutorial/evening/waves-and-heat/#a-first-image-the-sun-at-midnight-and-how-few-gravitons-arrive)
 that the Earth sends to a square metre in a lifetime give 14 elements.
 
 **A limit.** For a large mean the count is nearly Gaussian: cut the exposure into $\lambda$ pieces (take $\lambda$
@@ -341,10 +342,10 @@ where no count can lie; for $\lambda = 50$ it runs nearly through the bars' tops
 the blue line under each axis reaches one standard deviation of the counting noise on either side of it.](tut-prob-poisson){#fig:poisson}
 
 ::: try {#graviton-count}
-Predict first: the figure opens on a year of the Earth below, with $\lambda = 438$ gravitons expected on one square
-metre (the figure writes the mean as $\mu$). Of ten draws, how many will lie within 21, the square root of 438, of the
+Predict first: the figure opens on a year of the Earth below, with $\lambda = 447$ gravitons expected on one square
+metre (the figure writes the mean as $\mu$). Of ten draws, how many will lie within 21, the square root of 447, of the
 mean? Press *New draw* ten times and read the year's whole count. About seven should, because so large a count is
-nearly Gaussian. Then choose a lifetime, the third tick: the spread grows to 187 gravitons but falls from 4.8% to
+nearly Gaussian. Then choose a lifetime, the third tick: the spread grows to about 190 gravitons but falls from 4.7% to
 0.53% of the count.
 :::
 
@@ -419,8 +420,9 @@ tide, one part in 150,000.
   goes from probability to temperature and entropy.
 :::
 
-[^premise]: The 0.02 E figure and the five hundred first appear in *The gravitational camera* (Mohsenvand 2026), Sec. II.
-    The paper's table of the blur, from a thousand to $10^{60}$, is in Sec. IV.
+[^premise]: The 0.02 E is the figure of M. V. Moody, H. J. Paik and E. R. Canavan (2002) [@MoodyPaikCanavan2002]. Read
+    strictly, it gives 0.014 E after one second and a ratio of 660 (section 3.2). The ratio of five hundred is discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. II. The paper's table of the blur, from a thousand to $10^{60}$, is in Sec. IV.
 
 [^snr]: The signal-to-noise ratio of the blur law fixes two choices: the signal is the largest tide of a point mass,
     and the noise is averaged over a patch as wide as the mass is deep
@@ -433,10 +435,11 @@ tide, one part in 150,000.
 [^erfc]: $P(Z > x) = \tfrac12\,\mathrm{erfc}(x/\sqrt2)$, where $\mathrm{erfc}$ is the complementary error function of
     calculators and programming languages.
 
-[^safes]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its worked case of the two safes.
+[^safes]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its worked case of the two safes.
 
-[^limits]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+[^limits]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, and, for the recoil, in its section
+    [*The energy cost of a reading*](/paper/#sec:cost).
 
-[^two-parts]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX. The rule takes the fainter part's
+[^two-parts]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IX. The rule takes the fainter part's
     mean as known; if both counts are measured, their difference has the variance $2N$, by [](#eq:var-diff) with zero
     covariance, and about twice as many counts are needed, so 2500 is good to a factor of two.

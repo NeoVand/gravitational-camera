@@ -109,11 +109,11 @@ the diagonal promised in section 6.2. Here $\matter\rho$ is the mass density in 
 per cubic metre over $c^2$, heat included (section 6.4). Its trace with the metric, which every observer agrees on, is
 $\field\eta_{\mu\nu}\matter T^{\mu\nu} = -\matter\rho c^2 + 3\matter p$.
 
-**How much pressure adds.** The ratio $3\matter p/\matter\rho c^2$ is $3.4\times10^{-15}$ for water and
-$5.6\times10^{-6}$ at the Sun's centre ($\matter p = 2.5\times10^{16}\unit{Pa}$, $\matter\rho =
+**How much pressure adds.** The ratio $3\matter p/\matter\rho c^2$ is $3.4\times10^{-15}$ for water at atmospheric
+pressure and $5.6\times10^{-6}$ at the Sun's centre ($\matter p = 2.5\times10^{16}\unit{Pa}$, $\matter\rho =
 1.5\times10^5\unit{kg\,m^{-3}}$). Models of neutron stars put the pressure at their centres at a tenth or more of
-$\matter\rho c^2$, so there the ratio is about 0.4 to 0.5 (stated). So pressure matters to gravity only in the most compact
-bodies, and for light.
+$\matter\rho c^2$, so there the ratio is about 0.4 to 0.5 (stated). So pressure matters to gravity only in the most
+compact bodies, and for light.
 
 ## Dust, a fluid and a beam of light each fill the table
 
@@ -335,7 +335,7 @@ Summed over a body's particles, this is $\sym{crossing-energy}{\matter{\mathcal 
 matter $q_a \approx \matter m_ac$, so $\matter{\mathcal N} = \matter\Sigma c^2$, with
 $\sym{projected-density}{\matter\Sigma}$ the mass per square metre along the ray.
 
-![Look first at the crossing: a ray meets the particle once, and the faster the particle runs ahead of the ray, the
+![Look first at the crossing: a ray meets the particle once, and the faster the particle moves in the ray's direction, the
 longer the stretch of the ray its crossing takes. That is the factor $1/(1 - \obs v_z/c)$, which turns $(E -
 cp_z)^2/E$ into $E - cp_z$.](tut-stress-null-crossing){#fig:ray-crossing}
 
@@ -370,9 +370,11 @@ $\nabla^2\phi$ to the energy density, with the stresses $\partial_i\partial_j\ph
 \delta_{ij}\nabla^2\phi$, whose diagonal adds up to $\nabla^2\phi - 3\nabla^2\phi = -2\nabla^2\phi$. If two interiors
 differ by such a $\matter T_\phi$ and both have stresses below $S$, each added diagonal stress is below $2S$, their sum
 is below $6S$, and the energy densities differ by at most $3S$. Steel near its breaking strength has $S \approx
-10^9\unit{Pa}$, $1.4\times10^{-12}$ of its $\matter\rho c^2$ (with $\matter\rho = 7900\unit{kg\,m^{-3}}$). So in
-ordinary matter such a $\phi$ could change the energy density by only about a part in $10^{12}$: it is excluded
-whenever the stresses are small beside $\matter\rho c^2$.[^p-phi]
+10^9\unit{Pa}$, $1.4\times10^{-12}$ of its $\matter\rho c^2$ (with $\matter\rho = 7900\unit{kg\,m^{-3}}$). So in a
+laboratory solid such a $\phi$ changes the energy density by a few parts in $10^{12}$ at most. At the Earth's centre,
+where the pressure is $3.6\times10^{11}\unit{Pa}$ and the density $1.3\times10^4\unit{kg\,m^{-3}}$, the same bound allows
+about one part in $10^9$. The ambiguity is small wherever the stresses are small beside $\matter\rho c^2$, but it is not
+zero.[^p-phi]
 
 ::: try {#stress-energy-table}
 The table $\matter T^{\mu\nu}$ as a grid of sixteen cells, coloured by sign, with its blocks shaded. The selector
@@ -499,13 +501,19 @@ becomes $\Delta E = (8G^2p^2/c^4)\int\matter\Sigma/|\vect b - \vect s|^2\,\dd^2s
 [^casimir-nec]: A ray along the normal also crosses the plates, whose positive mass is far larger, so its
     $\matter{\mathcal N}$ stays positive.
 
-[^p-beam]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. X and Table [](/paper/#tab:affordances).
+[^p-beam]: The factor of two was found by Tolman, Ehrenfest and Podolsky (1931) [@TolmanEhrenfestPodolsky1931].
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. X and Table [](/paper/#tab:affordances).
 
-[^p-matter]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*Matter at the pixel*](/paper/#par:matter-at-the-pixel), which also treats dark matter, the Casimir gap and the cosmological constant.
+[^p-matter]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in [*Matter at the
+    pixel*](/paper/#par:matter-at-the-pixel), which also treats dark matter, the Casimir gap and the cosmological
+    constant.
 
-[^p-nu]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*An exploding star*](/paper/#par:an-exploding-star).
+[^p-nu]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*An exploding
+    star*](/paper/#par:an-exploding-star).
 
-[^p-N]: First shown in *The gravitational camera* (Mohsenvand 2026), Appendix C, and Sec. XIII, as its equation
+[^p-N]: Discussed in *The gravitational camera* (Mohsenvand 2026), Appendix C, and Sec. XIII, as its equation
     [](/paper/#eq:shock-even).
 
-[^p-phi]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, [*A mass that passes*](/paper/#par:a-mass-that-passes).
+[^p-phi]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, [*A mass that
+    passes*](/paper/#par:a-mass-that-passes), and in its section [*What the energy along a ray leaves
+    out*](/paper/#sec:null-camera).

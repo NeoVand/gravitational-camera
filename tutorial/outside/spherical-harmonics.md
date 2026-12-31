@@ -10,8 +10,8 @@ live: [sky-patterns]
 depth: A
 ---
 
-For four years the satellite GOCE carried a gradiometer, an instrument that measures the tide, around the Earth at a
-height of 254 km. Its final map of the Earth's gravity runs out of signal between spherical harmonic degrees
+For four years, three of them at a height of 254 km, the satellite GOCE carried a gradiometer, an instrument that
+measures the tide, around the Earth. Its final map of the Earth's gravity runs out of signal between spherical harmonic degrees
 $\ell = 280$ and $300$.[^goce] What is the degree of a pattern on a sphere, and how is any pattern on the sky split into
 degrees?
 
@@ -629,11 +629,11 @@ length $3/4\pi$, so the sum is $9/4\pi$, as the formula gives.
   Legendre polynomials and the spherical harmonics, the addition theorem and completeness.
 :::
 
-[^goce]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+[^goce]: The degrees are those of the mission's final models [@BrockmannSchubertSchuh2021; @Kvas2021]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
 
 [^sky-count]: Counted in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, equation [](/paper/#eq:sky-count).
 
-[^column]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^column]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:tidal-column).
 
 

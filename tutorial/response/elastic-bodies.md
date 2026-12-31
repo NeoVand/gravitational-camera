@@ -422,7 +422,8 @@ The same coupling holds for the exact modes. For any mode the energy is
 $\int\matter\rho\,\curv{\tE}_{ij}x_iu_j\,\dd V = \tfrac12\curv{\tE}_{ij}\,\delta I_{ij}$, where $\delta I_{ij}$ is the
 change of the second moment, $\int\matter\rho\,(u_ix_j + x_iu_j)\,\dd V$, computed in the previous section. So a tide drives a mode exactly in proportion to the
 quadrupole the mode makes when it rings. The twist at 11.9 kHz makes none and feels nothing; the five spheroidal
-quadrupole modes at 12.6 kHz feel it all.
+quadrupole modes at 12.6 kHz take nine tenths of it, counted by the square of the coupling, and their overtones, the
+first at 23.8 kHz, take the rest.
 
 **A number.** The person a metre away makes a tide of $9.3 \times 10^{-9}\unit{s^{-2}}$ along the line to them. It
 holds the steel ball out by $R|\curv{\tE}_{zz}|/\omega_1^2 = 0.10 \times 9.3 \times 10^{-9}/(9.49 \times 10^4)^2 = 1.0
@@ -481,7 +482,7 @@ steel ball out of round, and what would a ball 1 m in radius of the same steel d
 ::: solution
 $q = R|\curv{\tE}|/\omega_1^2 = R^3|\curv{\tE}|/10c_T^2$. For $R = 0.10\unit{m}$ this is $1.7 \times
 10^{-16}/(9 \times 10^7) = 1.9 \times 10^{-24}\unit{m}$; for $R = 1\unit{m}$ it is a thousand times more,
-$1.9 \times 10^{-21}\unit{m}$, because the stiffness falls as $1/R^2$ while the tidal force grows as $R$. The response
+$1.9 \times 10^{-21}\unit{m}$, because, for each kilogram, the stiffness falls as $1/R^2$ while the tidal force grows as $R$. The response
 grows as the cube of the size.
 :::
 
@@ -555,7 +556,7 @@ surface $3z^2 - R^2 = 2R^2P_2$, so the layer has $\matter Q_{zz} = \int\matter\r
     the sense of [](#eq:strain) is $\tfrac12\field h_{ij}$.
 
 [^sites]: The nearest neighbours of a site lie one cube edge away, along the axes, and the twelve next-nearest
-    $\sqrt2$ edges away, across a face diagonal. First shown in *The gravitational camera*
+    $\sqrt2$ edges away, across a face diagonal. Discussed in *The gravitational camera*
     (Mohsenvand 2026), Appendix A.
 
 [^cube]: Centre the cube on the origin. Its face at $x = a/2$ feels the force $\matter T_{yx}a^2$ along $y$ with the
@@ -588,10 +589,10 @@ surface $3z^2 - R^2 = 2R^2P_2$, so the layer has $\matter Q_{zz} = \int\matter\r
 
 [^lattice]: The lattice has 924 sites within six spacings of the centre, less the centre, and 668 beyond four; its
     stiffness matrix has exactly six zero eigenvalues. On it the trial shape lies 85% at one frequency (a pair of modes
-    of equal frequency), and its quotient is 14% above that frequency. First shown in
+    of equal frequency), and its quotient is 14% above that frequency. Discussed in
     *The gravitational camera* (Mohsenvand 2026), Sec. IV and Appendix A.
 
-[^tide]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+[^tide]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
 
 [^twist]: For $c_L/c_T = \sqrt3$ the quadrupole mode has $\omega R/c_T = 2.640$, so the ratio of the sounds hardly
     matters; in the twist $\omega R/c_T = 2.50$. The twist makes no Newtonian tide; it carries only a current

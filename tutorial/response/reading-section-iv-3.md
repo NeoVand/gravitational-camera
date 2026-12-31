@@ -68,7 +68,7 @@ $$\sum_m\langle|\matter{\dot Q}_{\ell m}|^2\rangle = \frac{\ell(2\ell+1)^2}{4\pi
 
 Here $r$ is the distance from the body's centre, in metres, and $Y_{\ell m}$ are the orthonormal spherical harmonics of
 [section 2.2](/tutorial/outside/spherical-harmonics/), of degree $\ell$ and order $m$. The
-addition theorem of 2.2 gives $\sum_m|\nabla(r^\ell Y_{\ell m})|^2 = \ell(2\ell + 1)^2r^{2\ell-2}/4\pi$ at every point
+addition theorem of section 2.2 gives $\sum_m|\nabla(r^\ell Y_{\ell m})|^2 = \ell(2\ell + 1)^2r^{2\ell-2}/4\pi$ at every point
 ([section 4.6](/tutorial/response/fluctuation-dissipation/#each-degree-of-the-tremor-holds-one-moment-of-the-density)),
 and the equation follows. The factor is 0.716 at $\ell = 1$, 3.979 at $\ell = 2$ and 11.70 at $\ell = 3$.[^norm]
 
@@ -156,7 +156,7 @@ e_{n,p}$ per unit of its mass-weighted amplitude, where $p$ numbers the masses a
 mode $n$ at mass $p$ (4.6). In equilibrium $\langle\matter{\dot Q}_h^2\rangle = \kB T\sum_nc_n^2$ and
 $\langle\delta\matter Q_h^2\rangle = \kB T\sum_nc_n^2/\omega_n^2$, with $\delta\matter Q_h$ the departure from the
 mean. The first holds by **equipartition**, the rule that heat gives every quadratic term of the energy the same mean
-share $\tfrac12\kB T$; the second is the static form of 4.6, mode by mode.
+share $\tfrac12\kB T$; the second is the static form of section 4.6, mode by mode.
 
 The first sum equals $\kB T\int\matter\rho\,|\nabla h|^2\,\dd V$ for any stiffnesses: the numbers $\sqrt{\matter
 m_p}\,\nabla h(\vect x_p)$, three for each mass, make one long list, the weights $c_n$ are its components along the
@@ -331,7 +331,7 @@ it ten times wider and ten times lower, and its area stays $q_{\rm rms}^2$
 **(h) The thermometer.** Push with the shell drive and read $y = D\!:\!\curv{\tE}$ at the pixel. At any frequency in the
 line, $\omega S_{yy}/2\kB\,\mathrm{Im}\,\chi_{yy}$ returns 300 K, and steps (b) to (g) are not needed.
 
-So the ball's atoms make its shape ring at about 13 kHz by $10^{-16}$ m. The ringing makes a tide too weak for any
+So the ball's atoms make its shape ring at about 13 kHz, with an amplitude of about $10^{-16}$ m. The ringing makes a tide too weak for any
 camera we can build, yet it holds $\int\matter\rho r^2\,\dd V$, which the steady pull can never show.
 
 **The idea to keep: a warm body's moments tremble at a rate fixed by its temperature and its density, whatever its
@@ -409,7 +409,7 @@ $3.4\times10^{-25}\unit{s^{-2}}$. Then $\omega r/c = 3.2\times10^{-4}$, $5^{20} 
 
 :::
 
-[^heat]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+[^heat]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*What heat reveals*](/paper/#par:what-heat-reveals), equations [](/paper/#eq:thermal-moment) and
     [](/paper/#eq:thermal-multipole).
 
@@ -421,13 +421,13 @@ $3.4\times10^{-25}\unit{s^{-2}}$. Then $\omega r/c = 3.2\times10^{-4}$, $5^{20} 
     \tfrac15\matter MRq\,\mathrm{diag}(-1, -1, 2)$ and each time derivative a factor $\omega$; the graviton rate divides
     it by $\hbar\omega$.
 
-[^lattice]: First shown in *The gravitational camera* (Mohsenvand 2026), Appendix A,
+[^lattice]: Discussed in *The gravitational camera* (Mohsenvand 2026), Appendix A,
     [*The trembling lattice*](/paper/#par:the-trembling-lattice).
 
 [^axis]: For $h = xy$ the ratio 1.2203 is unchanged, but the strongest note holds 0.90 of the tremor and lies 0.81 times
     as high.
 
-[^tide]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+[^tide]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*What an applied tide reveals*](/paper/#par:what-an-applied-tide-reveals), as its equation [](/paper/#eq:sum-rule).
 
 [^sign]: In terms of the tide, the rule reads $-\tfrac13k_2R^5\curv{\tE}_{ij}/G$; a stretch along $z$ has a negative
@@ -435,10 +435,10 @@ $3.4\times10^{-25}\unit{s^{-2}}$. Then $\omega r/c = 3.2\times10^{-4}$, $5^{20} 
 
 [^kelvin]: Steel is compressible, but allowing for that changes $k_2$ by only 0.3%.
 
-[^thermometer]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+[^thermometer]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*A model-independent thermometer*](/paper/#par:a-model-independent-thermometer), as its equation
     [](/paper/#eq:thermometer).
 
-[^twotimes]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII,
+[^twotimes]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII,
     [*The field at two times*](/paper/#par:the-field-at-two-times), as its equations [](/paper/#eq:hair-commutator) and
     [](/paper/#eq:dust).

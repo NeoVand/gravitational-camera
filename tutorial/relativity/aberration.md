@@ -84,7 +84,8 @@ $$\boxed{\begin{aligned}
 \end{aligned}} \label{eq:ray-boost}$$
 
 The ratio $\omega'/\omega$ is the **Doppler factor**, and the change from $\hat k$ to $\hat k'$ is the **aberration** of
-light. 
+light.
+
 **Check: $\hat k'$ has length one.** We write $\cos\theta = \hat\beta\cdot\hat k$, so that $|\hat k_\parallel| =
 |\cos\theta|$ and $|\hat k_\perp|^2 = 1 - \cos^2\theta$. The two parts of the numerator are at right angles, so its
 squared length is $1 - \cos^2\theta + \obs\gamma^2(\cos\theta - \obs\beta)^2$. The squared denominator minus this is
@@ -543,7 +544,8 @@ the line to the body, of length $1/\obs\gamma = 0.436 = (1 - 0.81)^{1/2}$.
   Doppler effect and the appearance of a moving sky.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*The absence of gravitational
+[^first]: Carlip (2000) showed why gravity shows no aberration although it travels at the speed of light
+    [@Carlip2000]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, [*The absence of gravitational
     aberration*](/paper/#par:the-absence-of-gravitational-aberration) and Fig. [](/paper/#fig:present).
 
 [^alpha]: The letter $\alpha$ is also the absorption coefficient of section 5.5 and the deflection angle of a ray
@@ -563,16 +565,16 @@ the line to the body, of length $1/\obs\gamma = 0.436 = (1 - 0.81)^{1/2}$.
     5.2](/tutorial/waves/retarded-waves/#inside-the-near-zone-the-field-is-the-static-field-of-the-source-as-it-is-now):
     inside the near zone the field is Newton's field of the present positions to order $(kr)^2$ (Fig. [](/paper/#fig:present)b of the paper).
 
-[^room]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*Through a room at nearly the speed of
+[^room]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*Through a room at nearly the speed of
     light*](/paper/#par:through-a-room-at-nearly-the-speed-of-light).
 
-[^falling]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*A freely falling
+[^falling]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*A freely falling
     camera*](/paper/#par:a-freely-falling-camera), as $5.8^\circ$ instead of $7.3^\circ$, with Fig. [](/paper/#fig:black-hole).
 
-[^dipole]: First shown in *The gravitational camera* (Mohsenvand 2026), [*A primordial graviton
+[^dipole]: Discussed in *The gravitational camera* (Mohsenvand 2026), [*A primordial graviton
     background*](/paper/#par:a-primordial-graviton-background).
 
-[^proof]: First shown in *The gravitational camera* (Mohsenvand 2026), Appendix C, [*The principal null directions of
+[^proof]: Discussed in *The gravitational camera* (Mohsenvand 2026), Appendix C, [*The principal null directions of
     a moving body*](/paper/#par:the-principal-null-directions-of-a-moving-body), as its equation [](/paper/#eq:proof-stars).
 
 [^midpoint]: The paper gives the half sum and half difference in full, equations [](/paper/#eq:star-velocity) and

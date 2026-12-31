@@ -14,8 +14,8 @@ A filter that keeps every ripple along a row up to a cut-off draws a point as $\
 ([section 3.5](/tutorial/noise/wiener-filter/)). A camera, however, is a plane, and the ripples that it keeps fill a
 disc. The finest ripple that survives the noise has a wavenumber $q_c/z$, where $z$ is the depth of a mass below the
 camera, in metres, and $q_c$ is a pure number found in section 3.7. What does a disc of ripples draw for a point? The
-answer, $2J_1(x)/x$, is the diffraction pattern of a round pupil of radius $q_c/z$, and it is also the Airy spot that the array of
-[section 5.3](/tutorial/waves/diffraction/) draws for a pair of turning balls.[^airy] So we ask: what is the function $2J_1(x)/x$, why
+answer, $2J_1(x)/x$, is the diffraction pattern of a round pupil of radius $q_c/z$, and its square is the Airy spot that
+the array of [section 5.3](/tutorial/waves/diffraction/) draws for a pair of turning balls.[^airy] So we ask: what is the function $2J_1(x)/x$, why
 does a round opening need it where a slit needs only $\sin x/x$, and how wide is its pattern? Section 3.7 uses the
 answer to find the blur of the near-field camera.
 
@@ -75,7 +75,7 @@ needs. The unit of $\tilde f$ is that of $f$ times a square metre, as in section
 inverse transform, with its $\dd^2k/(2\pi)^2$, give $f(a) = \frac1{2\pi}\int_0^\infty\tilde f(k)\,J_0(ka)\,k\,\dd k$: the
 pattern is a sum of circular ripples.
 
-**A number and a check.** At $u = 2.7$ the integral [](#eq:j0) gives $J_0(2.7) = -0.1424$: the averaged ripples have
+**A number and a check.** At $u = 2.7$ the integral [](#eq:j0) gives $J_0(2.7) = -0.1424$:[^quad] the averaged ripples have
 passed from their crest at the centre into a trough. As a check, take the round Gaussian $e^{-a^2/2}$, the product
 $e^{-a_1^2/2}\,e^{-a_2^2/2}$. By the [Gaussian pair](/tutorial/outside/fourier/) of section 2.6 with $\varepsilon = 1$,
 $e^{-a_1^2/2} = \sqrt{2\pi}\,\delta_1(a_1)$ transforms to $\sqrt{2\pi}\,e^{-k_1^2/2}$, so the product transforms to
@@ -544,7 +544,7 @@ first dark ring, $1.2197\lambda/2R$, and took two stars to be resolved when the 
 of the other, which for a round lens is the angle $1.22\lambda/D$.
 :::
 
-[^airy]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^airy]: The pattern of a round opening is G. B. Airy's (1834). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:resolution) for the image of a point, and Sec. V, where its Fig. [](/paper/#fig:which-way) draws each
     pair of balls as an Airy spot.
 

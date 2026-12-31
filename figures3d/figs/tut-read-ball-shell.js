@@ -83,7 +83,7 @@ const CARRY = { head: 3.4 };
 const PALE = 'light-dark(color-mix(in srgb, #f1dc86 72%, #fffffe), color-mix(in srgb, #f1dc86 20%, #fffffe))';   // matter's pale fill (figs/tut-glow-lib.js)
 const DEEP = 'light-dark(color-mix(in srgb, #533f03 55%, #fffffe), color-mix(in srgb, #f1dc86 40%, #fffffe))';   // (g): a deeper tone of matter's colour
 const CAPTION = 'Look first at panel (a), where the two bodies cannot be told apart, and then at (b) and (c), where heat and one push separate them by three to five. Each tag gives the ball\'s number before the shell\'s. The numbers are exact; the bands, bars and paths are to scale, and the arrows are schematic.';
-const POINTER = 'through Part 13\'s readings (Figure [](#fig:read-ball-shell)).';
+const POINTER = 'through the readings of Part 13 (Figure [](#fig:read-ball-shell)).';
 
 /** The numbers, computed and checked against the chapter's text. */
 async function numbers() {

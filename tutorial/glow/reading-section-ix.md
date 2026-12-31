@@ -17,7 +17,7 @@ lifetime, and what can it tell us?[^ninth]
 Nothing absorbs the glow, so each pixel adds up the glow along its line of sight, and the lines through the hot core are
 the brightest. Beyond the Earth the Sun's core shines straight through it, ten billion times brighter.
 
-The picture is faint. A square metre receives at most one graviton from the whole Earth every twenty hours, about 35,000
+The picture is faint. A square metre receives at most one graviton from the whole Earth every twenty hours, about 36,000
 in a lifetime: enough for a picture of fourteen parts, or to find the edge of a round planet's core to about 30 km. No
 detector made of matter could catch them, and one that records the wave would bury them in quantum noise. A camera that
 counts them one at a time could still find the Sun's core through the Earth in half an hour.
@@ -50,7 +50,9 @@ Earth's diameter, 12,742 km, and reads $N = 1.18\times10^{-5}$ (step (b) of the
 The Sun sends $10^8$ W in gravitational waves [@GarciaCelyRingwald2025; @Steane2024; @Weinberg1965]. Spread over a sphere
 of one astronomical unit, $1.496\times10^{11}$ m, it is $10^8/4\pi(1.496\times10^{11})^2 =
 3.6\times10^{-16}\unit{W\,m^{-2}}$. The Sun's core is at $1.3\times10^7$ K, where a graviton carries $2.70\,\kB T =
-4.85\times10^{-16}$ J, so 0.73 gravitons cross each square metre a second.
+4.85\times10^{-16}$ J, so 0.73 gravitons cross each square metre a second. This takes the mean energy of a friction that
+is the same at every frequency. The friction of the Sun's plasma falls with frequency, so its gravitons are softer and
+the true count is several times larger, as we show below. We keep 0.73 as a round, low value.
 
 We spread the Sun's glow over its inner fifth, a ball of radius $r_{\rm c} = 1.39\times10^8$ m, which is
 $2r_{\rm c}/1.496\times10^{11}$ rad $= 0.107°$ across. A uniform ball sending $\dot N$ gravitons a
@@ -100,6 +102,16 @@ for the glow per unit frequency and, adding over the band up to $\kB T/\hbar$, f
 collisions send light, by bremsstrahlung, at a rate per unit frequency that goes as $\matter n^2T^{-1/2}$; a
 quadrupole radiates two more powers of the speed than a dipole, and $v_e^2 \propto T$, which turns $T^{-1/2}$ into
 $T^{1/2}$, our law.
+
+**The count of the softer spectrum.** A count divides $j_\omega$ by $\hbar\omega$, so it adds up $1/(e^x - 1)$, with $x =
+\hbar\omega/\kB T$. This grows as $1/x$ toward low frequencies, until the collision rate, at $x$ near 0.01, where the
+friction levels off and the sum ends. From there up $\int\dd x/(e^x - 1) = 4.6$, while the energy adds up
+$\int x\,\dd x/(e^x - 1) = \pi^2/6 = 1.64$, so a graviton carries $1.64/4.6 = 0.36\,\kB T$ on average, not
+$2.70\,\kB T$, and the same power is 7.6 times as many gravitons. The Coulomb logarithm also grows toward low
+frequencies, and with [section
+10.3](/tutorial/glow/why-matter-barely-glows/#the-suns-core-glows-by-the-collisions-of-its-electrons-at-about-108-w)'s
+quantum factor in its place the ratio is 12 to 15. So the true count is about five to eleven gravitons a second on each
+square metre, and it depends on where the sum ends.
 
 In Eddington's model of the Sun (section 12.1) the density is $\matter\rho_c\theta^3$ and the pressure
 $\matter p_c\theta^4$, with $\theta$ the Lane–Emden function, so the temperature, in proportion to $\matter
@@ -169,8 +181,9 @@ rounded textbook values. Each shell glows at most as much as its stiffness allow
 [10.3](/tutorial/glow/why-matter-barely-glows/#no-material-can-glow-brighter-than-its-weight-allows), here with the
 shear stiffness at the shell's base and, for the core, the weight of two free electrons per atom.[^bound] PREM's shear
 moduli there are 44, 124 and 294 GPa for the crust and the two mantles, none for the liquid outer core and 176 GPa for
-the inner core. We add the electrons' 0.21 TPa ([below](#real-materials-may-hide-the-core-in-counts-but-not-in-colour))
-to each core and round to 44, 130, 293, 220 and 400 GPa: frictions of 1.58 to $3.38\times10^{-4}$ Pa s.
+the inner core. We add the electrons' 0.21 TPa
+([below](#real-materials-may-hide-the-core-in-counts-but-not-in-colour)) to each core and take 44, 130, 293, 220 and
+400 GPa, which lie within five per cent of these values: frictions of 1.58 to $3.38\times10^{-4}$ Pa s.
 
 The Moon has a mantle at 1200 K with 70 GPa, like the Earth's uppermost mantle, and a core 350 km in radius at 1700 K
 with 220 GPa. Its central line reads $1.41\times10^{-7}$, so the ground underfoot is 83 times brighter; its chord,
@@ -209,7 +222,7 @@ tick of *Exposure*. Then choose *Hot iron, 3.9 m*: does even the longest exposur
 
 How long does a square metre that collects from every direction wait for one graviton?[^budget]
 
-- **The Sun's core**: 1.4 seconds. **The Earth below**: 19.6 hours.
+- **The Sun's core**: 1.4 seconds at the low value of 0.73 a second. **The Earth below**: 19.6 hours.
 - **The hot iron at 3.9 m**: the hot block of the
   [closed furnace](/tutorial/glow/reading-section-vi/#the-closed-furnace-from-the-friction-of-iron-to-a-count-of-gravitons)
   sends $5.4\times10^{-14}$ gravitons a second in all directions. Spread over $4\pi(3.86\unit m)^2 = 187\unit{m^2}$,
@@ -339,8 +352,7 @@ divided by $16G\sigma T^3/2.70\,\kB c^3$ at each shell's temperature, give back 
 mantle's to within 1.3%.[^inverted]
 
 Every count, and the Fisher information with it, grows as $\matter\eta\,\sym{exposure-time}{t_{\rm obs}}$, so the errors
-scale as $1/\sqrt{\matter\eta\,t_{\rm obs}}$. 
-The draw's fitted inner-core radius is $1281 \pm 41$ km, against the forecast's 39 km. A planet that is not
+scale as $1/\sqrt{\matter\eta\,t_{\rm obs}}$. A planet that is not
 round needs [the tomography of section 5.6](/tutorial/waves/abel-transform/#a-body-that-is-not-round-needs-views-from-many-directions).
 
 ## Real materials may hide the core in counts, but not in colour
@@ -368,16 +380,21 @@ $$\begin{aligned}
 at 4500 K, about 3%. The outer core's 15.8% is also a ratio of counts at 4500 K, so 3.0% is 0.19 of it: a fifth of what
 the bound grants.
 
-*In colour it does.* A flat friction gives gravitons of mean energy $2.70\,\kB T$, 1.05 eV at 4500 K. A mean energy
-weights by $x^3$ where a count weights by $x^2$, so with the electrons' fall above $1/\tau$ it is 0.91, 0.995 and 1.04 eV
-at 0.5, 1 and 3 µΩ m. The mantle's flat band below $x_c = 0.566$ (33 THz) or 1.13 (66 THz) at 2800 K gives
+*The core stands out in colour.* A flat friction gives gravitons of mean energy $2.70\,\kB T$, 1.05 eV at 4500 K. A
+mean energy weights by $x^3$ where a count weights by $x^2$, so with the electrons' fall above $1/\tau$ it is 0.91,
+0.995 and 1.04 eV at 0.5, 1 and 3 µΩ m. The mantle's flat band below $x_c = 0.566$ (33 THz) or 1.13 (66 THz) at 2800 K
+gives
 
 $$\begin{aligned}
 \bar E &= \kB T\,\frac{\int_0^{x_c}x^3\,\dd x/(e^x - 1)}{\int_0^{x_c}x^2\,\dd x/(e^x - 1)}\\
 &= 0.089\ \text{or}\ 0.172\unit{eV}.
 \end{aligned}$$
 
-At 33° the colour steps by $0.91/0.172 = 5.3$ to $1.04/0.089 = 11.7$: a factor of five to twelve.
+So what the core emits has a mean energy $0.91/0.172 = 5.3$ to $1.04/0.089 = 11.7$ times the mantle's: a factor of
+five to twelve. Along the line of sight there is no step at 33°, because a line a little inside the edge of the core
+crosses very little of it. The mean energy along the line starts to rise there, with the same kink as the brightness,
+and reaches about three to nine times the mantle's at the centre. The step itself appears once the layers are peeled
+apart.
 
 ::: try {#planck-spectrum}
 Planck's law at a temperature you choose. Predict first: is a quantum from the outer core, at 4500 K, nearer a tenth of an
@@ -400,10 +417,11 @@ $1.5\times10^{19}$ times the universe's age of $1.38\times10^{10}$ years, as Dys
 
 ## Recording adds half a quantum, so a thermal camera must count
 
-Each mode of the glow that reaches a pixel holds $10^{-30}$ gravitons or fewer on average. A thin body sends a pixel the
-occupation $\sym{optical-depth}{\tau}\bar n$
-([section 10.2](/tutorial/glow/kirchhoff/#what-a-pixel-receives-holds-far-less-than-one-quantum-per-mode)): its optical
-depth, a pure number, times the thermal occupation $\bar n = 1/(e^x - 1)$. Summed over the shells straight down it is $7.8\times10^{-31}$ at 30 THz and $1.4\times10^{-31}$ at 100 THz.
+Each mode of the glow that reaches a pixel holds of the order of $10^{-30}$ gravitons or fewer across most of the
+band. A thin body sends a pixel the occupation $\sym{optical-depth}{\tau}\bar n$ ([section
+10.2](/tutorial/glow/kirchhoff/#what-a-pixel-receives-holds-far-less-than-one-quantum-per-mode)): its optical depth, a
+pure number, times the thermal occupation $\bar n = 1/(e^x - 1)$. Summed over the shells straight down it is
+$7.8\times10^{-31}$ at 30 THz and $1.4\times10^{-31}$ at 100 THz.
 
 Recording both quadratures of a mode adds at least half a quantum of noise [@Caves1982]
 ([section 8.6](/tutorial/quantum/quantum-limit/#recording-both-quadratures-of-a-wave-adds-half-a-quantum-of-noise)),
@@ -433,8 +451,9 @@ We follow the first image end to end, shell by shell from the crust in, with the
 
 ![Look first at the bar: a lifetime's 35,800 gravitons, mostly from the lower mantle; its parts are the table's last
 column. The grazing lines place the boundaries whatever the frictions, and the line to the Sun's core passes between
-the kinks at 63° and 33°. Along the line at 33°, which grazes the core, a lifetime places the core's edge to 29 km, and
-the gravitons' colour, their mean energy, steps by a factor of five to twelve. Sizes of the Sun and distances
+the kinks at 63° and 33°. Along the line at 33°, which grazes the core, a lifetime places the core's edge to 29 km. What
+the core emits has a mean energy five to twelve times the mantle's, so inside that line the gravitons' colour, their mean
+energy, starts to rise. Sizes of the Sun and distances
 schematic; every number from the capstone.](tut-read-ix-capstone){#fig:read-ix-capstone}
 
 **(a) Each shell's friction and glow.** A relaxing stiffness $\Delta\matter\mu$ sends at most
@@ -462,10 +481,11 @@ only $2\pi(1 - \cos11.05°) = 0.12$ sr of the $2\pi$ below.
 1763 km of upper mantle and 7932 km of lower mantle, where the ground reads $3.7\times10^{-6}$. At the Sun's
 $1.3\times10^7$ K the band is $\kB T/\hbar = 1.70\times10^{18}\unit{s^{-1}}$ wide, so a metre of 30 GPa stops at most
 $5.87\times10^{-24}/1.70\times10^{18} = 3.4\times10^{-42}$ of its gravitons, and a cubic metre crossed by the Sun's 0.73 a
-second waits at least $1.3\times10^{34}$ years for one count.
+second waits $1.3\times10^{34}$ years for one count, and still about $10^{33}$ years if the true count is ten times
+larger.
 
 **The idea to keep: no shell can glow beyond its stiffness, so the whole Earth sends a square metre one graviton every
-twenty hours. A lifetime's 35,000 gravitons draw fourteen picture elements or place the core's edge to 29 km, and no
+twenty hours. A lifetime's 36,000 gravitons draw fourteen picture elements or place the core's edge to 29 km, and no
 detector made of matter could catch them.**
 
 ::: problems
@@ -563,20 +583,20 @@ $3.4\times10^9$, $2.7\times10^8$ and $6.7\times10^5$ gravitons a second, $5.7\ti
 - F. J. Dyson, *International Journal of Modern Physics A* 28 (2013) 1330041: why no detector could catch a graviton.
 :::
 
-[^ninth]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IX](/paper/#sec:first-image).
+[^ninth]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IX](/paper/#sec:first-image).
 
 [^column]: This is equation [](/paper/#eq:column) of *The gravitational camera* (Mohsenvand 2026), Sec. IX.
 
 [^bound]: The bound is equation [](/paper/#eq:glow-bound) of *The gravitational camera* (Mohsenvand 2026), in
     [*What the Earth's materials allow*](/paper/#par:what-the-earths-materials-allow).
 
-[^abel]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equations [](/paper/#eq:abel) and
-    [](/paper/#eq:abel-inverse), in [*Recovering the layers*](/paper/#par:recovering-the-layers), with the next equation
-    as [](/paper/#eq:jN-friction).
+[^abel]: The transform and its inversion are Abel's (1823 and 1826). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), as its equations [](/paper/#eq:abel) and [](/paper/#eq:abel-inverse), in [*Recovering the
+    layers*](/paper/#par:recovering-the-layers), with the next equation as [](/paper/#eq:jN-friction).
 
 [^2500]: Telling two measured parts apart, with no level known, needs about 5000 counts each: about seven elements.
 
-[^budget]: First shown in *The gravitational camera* (Mohsenvand 2026), as its Table [](/paper/#tab:budget), in
+[^budget]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its Table [](/paper/#tab:budget), in
     [*The graviton budget*](/paper/#par:the-graviton-budget).
 
 [^equinox]: At midnight the Sun lies the latitude plus its declination from straight down: 16.6° at the December
@@ -588,17 +608,17 @@ $3.4\times10^9$, $2.7\times10^8$ and $6.7\times10^5$ gravitons a second, $5.7\ti
 [^bars]: The bars are Fig. [](/paper/#fig:budget) of *The gravitational camera* (Mohsenvand 2026), in
     [*The graviton budget*](/paper/#par:the-graviton-budget).
 
-[^inverted]: First shown in *The gravitational camera* (Mohsenvand 2026), Fig. [](/paper/#fig:earth-inverted).
+[^inverted]: Discussed in *The gravitational camera* (Mohsenvand 2026), Fig. [](/paper/#fig:earth-inverted).
 
-[^frame]: First shown in *The gravitational camera* (Mohsenvand 2026), Fig. [](/paper/#fig:sun-at-midnight).
-
-
+[^frame]: Discussed in *The gravitational camera* (Mohsenvand 2026), Fig. [](/paper/#fig:sun-at-midnight).
 
 
 
 
 
-[^arrival]: First shown in *The gravitational camera* (Mohsenvand 2026), in
+
+
+[^arrival]: Discussed in *The gravitational camera* (Mohsenvand 2026), in
     [*Arrival and absorption*](/paper/#par:arrival-and-absorption).
 
 [^beam]: See [*Counting or recording*](/paper/#par:counting-or-recording) in *The gravitational camera* (Mohsenvand 2026),
@@ -607,4 +627,4 @@ $3.4\times10^9$, $2.7\times10^8$ and $6.7\times10^5$ gravitons a second, $5.7\ti
 [^convention]: A graviton from $\hat n$ travels along $-\hat n$, so its state points along $-\hat n$; labelled by the
     opposite direction, the clicks peak at the source, $5/4\pi = 0.40$ per steradian.
 
-[^rate]: At the model's 0.733 a second, half an hour gives 1.12°.
+[^rate]: At the low value of 0.733 a second, half an hour gives 1.12°.

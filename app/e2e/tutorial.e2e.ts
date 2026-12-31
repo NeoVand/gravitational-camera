@@ -78,7 +78,7 @@ test('tutorial: the front page shows the parts, the routes and the equations', a
 
 	// every numbered equation, as many tiles as the sentence counts
 	const sentence = await page.locator('section.equations .head p').textContent();
-	const [, derived, total] = sentence!.match(/(\d+) of (\d+) are derived in the tutorial/)!;
+	const [, derived, total] = sentence!.match(/(\d+) of these (\d+) are derived in the tutorial/)!;
 	await expect(page.locator('section.equations a.tile')).toHaveCount(Number(total));
 	await expect(page.locator('section.equations a.tile.derived')).toHaveCount(Number(derived));
 	await page.locator('section.equations a.tile').first().hover();

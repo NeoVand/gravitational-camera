@@ -25,10 +25,13 @@ gravitational waves the Galaxy's centre, hidden from light by dust, is the brigh
 
 ## Gravity passes through everything and all energy gravitates, so the camera sees through walls and weighs light
 
-Ten abilities follow, all but two from these facts; the two others are reading spin from the polarization (section
+Most of what the camera can do follows from these two facts. It sees through anything, finds what is hidden, weighs what
+it looks at and ignores images. It reads the temperature inside a body, tells materials by their friction, and sees the flow
+inside a sealed body and what emits no light. Two more abilities have other reasons: reading spin from the polarization (section
 [5.4](/tutorial/waves/polarization/#two-oscillations-a-quarter-cycle-apart-make-a-pattern-that-turns)) and reading
 interiors by their tremor (section
-[4.6](/tutorial/response/fluctuation-dissipation/#each-degree-of-the-tremor-holds-one-moment-of-the-density)).
+[4.6](/tutorial/response/fluctuation-dissipation/#each-degree-of-the-tremor-holds-one-moment-of-the-density)). This section
+puts numbers on two of them, ignoring images and seeing what emits no light.
 
 A 100 W screen fills the metre in front of it with $100\unit{W}\times(1\unit{m})/c = 3.3\times10^{-7}$ J of light,
 which weighs $3.7\times10^{-24}$ kg (section 6.4), against the few kilograms of the screen. So the camera ignores
@@ -172,18 +175,21 @@ $$\begin{aligned}\vect m(z)^{\mathsf T}\mathrm{diag}(1, 1, -2)\,\vect m(z) &= (1
 \vect m(z)^{\mathsf T}\curv{\mathcal W}\,\vect m(z) &= 4z^2\Bigl(\curv hz^2 - \frac{3G\matter M}{r^3}\Bigr) .\end{aligned}$$
 
 This is section 9.4's type II example, $\curv w(1 - 3\hat z\hat z^{\mathsf T}) + \curv c_2\,\vect m\vect m^{\mathsf T}$, with
-$\curv w = G\matter M/r^3$ and $\curv c_2 = 2\curv h$, because 9.4 divides $\vect m_0$ by $\sqrt2$. Two directions
+$\curv w = G\matter M/r^3$ and $\curv c_2 = 2\curv h$, because section 9.4 divides $\vect m_0$ by $\sqrt2$. Two directions
 sit at $z = 0$, the wave's direction of travel; the other two sit at $z = \pm(3G\matter M/r^3\curv h)^{1/2}$. With no
 wave they are at the opposite pole, and the field is of type D. As the wave outgrows the static tide they move in
-toward the first two: the field is of type II at every finite distance and approaches type N only as $r \to \infty$
-(section [9.4](/tutorial/one-point/petrov/#the-pattern-of-the-four-directions-is-the-fields-petrov-type)), because $z^2$ falls only as $r^{-2}$. Since $z
+toward the first two, and the field approaches type N only as $r \to \infty$
+(section [9.4](/tutorial/one-point/petrov/#the-pattern-of-the-four-directions-is-the-fields-petrov-type)), because $z^2$ falls only as $r^{-2}$.
+We have left out the changing tide of the near zone, which falls as $r^{-5}$. It parts the two directions at $z = 0$ slightly,
+so the exact field has four separate directions, of type I. Where the wave is much larger than this tide the field is of
+type II to a good approximation. Since $z
 \propto \curv h^{-1/2}$ turns as $e^{i\Omega t}$, the two directions turn about the line of sight with the pair.
 
 They cross the equator, $|z| = 1$, where $|\curv h| = 3G\matter M/r^3$, one and a half times the static stretch. On the axis the wave's tide is $|\curv h| = 8G\matter{\Delta I}\,\Omega^4/c^4r$, twice
 section 7.7's edge-on law, with $\matter{\Delta I}$ the reduced mass ($15\,M_\odot$ here) times $d^2$. Equal to
-$3G\matter M/r^3$, it gives $r = 66{,}900$ km, 12 reduced wavelengths.
+$3G\matter M/r^3$, it gives $r = 66{,}900$ km, 12 reduced wavelengths. There the part left out is $7\times10^{-5}$ of the wave.
 
-The magnetic part has only the spin's contribution. On the axis section
+The steady magnetic part is the spin's. On the axis section
 [7.5](/tutorial/geometry/gravitomagnetism/#a-spinning-round-body-is-a-spin-dipole)'s spin dipole has the eigenvalues
 $(6, -3, -3)\times G|\vect L|/cr^4$, with $|\vect L| = \matter{\Delta I}\,\Omega$ the pair's angular momentum, and a
 wave's magnetic part is as large as its tide (7.6). The largest eigenvalues meet where $6G\matter{\Delta I}\,\Omega/cr^4
@@ -191,12 +197,13 @@ wave's magnetic part is as large as its tide (7.6). The largest eigenvalues meet
 
 $$r = \Bigl(\frac34\Bigr)^{1/3}\frac{c}{\Omega} = 1.82\,\frac{\lambda}{2\pi} ,$$
 
-9960 km. Both sides hold $\matter{\Delta I}$, so this holds at any speed.
+9960 km. Both sides hold $\matter{\Delta I}$, so this holds at any speed. Close to the pair the changing tide has a magnetic
+part too, $3G\matter{\Delta I}\,\Omega/cr^4$, half the spin's largest eigenvalue.
 
 | What crosses | Where | In units of $\lambda/2\pi$ | In km | Derived in |
 |---|---|---|---|---|
 | the changing tide across the plane, $\curv\tE_{zz}$ | in the plane | 1.97 ($0.313\lambda$) | 10,800 | 7.7 |
-| the whole changing tide, $\lvert\curv\tE\rvert$ | in the plane | 2.5 ($0.40\lambda$) | 13,800 | 7.7 |
+| the whole changing tide, $\lvert\curv\tE\rvert$ | in the plane | 2.5 ($0.40\lambda$) | 13,700 | 7.7 |
 | the changing tide | on the axis | 1.3 ($0.21\lambda$) | 7200 | 7.7 |
 | the static tide of the whole mass | on the axis | 12.2 | 66,900 | above |
 | the magnetic part, the spin's against the wave's | on the axis | 1.82 | 9960 | above, from 7.5 |
@@ -289,10 +296,10 @@ from the side, it is $4.0\times10^{-21}$.
 Tens of millions of close white-dwarf pairs make a foreground below a few millihertz [@Nelemans2001]. Averaged over time and random orientations, each pair radiates alike in every direction, so the brightness along a
 line of sight is the column of stellar mass (section
 [12.1](/tutorial/sky/stars/#in-waves-the-galaxy-shows-where-its-stars-are)), here over a model of two discs and a
-bulge [@BlandHawthornGerhard2016]. In that model the centre is 102 times as bright as the anticentre in waves.
-In light the dust dims the centre by 31.4 magnitudes, so we see only the nearest few kiloparsecs, and the
-centre is only 1.33 times as bright as the anticentre. Five magnitudes are a factor of 100, so 30 magnitudes are
-$10^{12}$, a million million; the infrared puts the dimming at the low end of thirty to fifty [@Fritz2011].
+bulge [@BlandHawthornGerhard2016]. In that model the centre is about a hundred times as bright as the anticentre in waves.
+In light the dust dims the centre by 36 magnitudes, so we see only the nearest few kiloparsecs, and the
+centre is only 1.31 times as bright as the anticentre. Five magnitudes are a factor of 100, so 30 magnitudes are
+$10^{12}$, a million million; measurements in the infrared put the dimming at thirty to fifty [@Fritz2011].
 
 At 3 mHz the waves are $c/f = 0.668$ AU long, and a camera 50 AU across resolves $0.668/50$ of a radian, $0.77°$
 (section [5.3](/tutorial/waves/diffraction/#delaying-and-adding-the-records-of-many-pixels-points-the-array)). A year's
@@ -326,8 +333,7 @@ passes, its squeeze is $5\times10^{10}$ to $10^{11}$ times larger, because the f
 of tide as $r^{-3}$. (d) An antisymmetric $3\times3$ table holds one vector $\curv{\vect w}$, with $\curv\tB_{[ij]} =
 \epsilon_{ijk}\curv w_k$, whose length is $4\pi GF/c^3$. It equals the squeeze of (c) because $4\pi r^2F = L$, so one
 reading inside the shell names the star's direction. (e) A burst 1%
-brighter along an axis changes the strain by $4.0\times10^{-21}$. A strain moves each of two free balls by half of it
-times their distance (section
+brighter along an axis changes the strain by $4.0\times10^{-21}$. A strain changes the distance between two free balls by half of it times that distance (section
 [7.6](/tutorial/geometry/gravitational-waves/#a-wave-of-strain-h-moves-each-ball-by-half-the-strain)), so balls 4 km
 apart end $\tfrac12\times4.0\times10^{-21}\times4\unit{km} = 8\times10^{-18}$ m farther apart for good. The step
 builds over ten seconds, so its spectrum falls as $f^{-2}$ above $1/(\pi\times10\unit{s}) = 0.03$ Hz, far under
@@ -410,16 +416,16 @@ $r/c\Delta t = 1.03\times10^{11}$. And $qGE/2c^4r = 0.01\times6.67\times10^{-11}
   field of every multipole in every zone.
 :::
 
-[^x]: First shown in *The gravitational camera* (Mohsenvand 2026), Secs. X and XI; the ten abilities are in its Table
+[^x]: Discussed in *The gravitational camera* (Mohsenvand 2026), Secs. X and XI; the ten abilities are in its Table
     [](/paper/#tab:affordances).
 
-[^null]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. X, Table [](/paper/#tab:null).
+[^null]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. X, Table [](/paper/#tab:null).
 
 [^bench]: The pixel is far nearer to the beam than to the bench that holds its ends apart; the bench's tension $P/c$
     pulls like $-P/c^3$ per metre, so a pixel as near as the bench reads $P/c^3$, the energy alone (section 6.5).
 
-[^multipole]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation
-    [](/paper/#eq:multipole).
+[^multipole]: The solution is K. S. Thorne's (1980). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec.
+    XI, as its equation [](/paper/#eq:multipole).
 
-[^memory]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equations
+[^memory]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equations
     [](/paper/#eq:memory), [](/paper/#eq:merger-memory) and [](/paper/#eq:burst-memory).

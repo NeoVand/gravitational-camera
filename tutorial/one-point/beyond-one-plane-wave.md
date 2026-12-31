@@ -267,7 +267,7 @@ range.[^face]
 [below](#one-waves-direction-is-known-to-1ρ-a-factor-2-better-than-lights)). The two parts share it as $\rho_\pm$, with
 $\rho_+^2 + \rho_-^2 = \rho^2$ and $\rho_-/\rho_+ = \tan^4(\iota/2)$. Each part's direction is known to about
 $1/\rho_\pm$ radian, and the two independent errors add in quadrature, so the split is read to $(\rho_+^{-2} +
-\rho_-^{-2})^{1/2}$. A way of ranging **ranges the source out to** the distance where its signal equals its own error.
+\rho_-^{-2})^{1/2}$. We say that a method **ranges** a source out to the distance at which the method's signal equals its own error.
 The split, falling as $1/kr$, ranges out to $kr$ of order $\rho$. The departure $C/(kr)^2$ is read to about
 $1/\rho$, since noise of size $\sigma_n$ on each number adds about $\sigma_n$ to $s_2$ while $s_1$ stays close to
 $|\curv{\mathcal W}|$; it ranges out only to $kr \approx (C\rho)^{1/2}$.
@@ -773,12 +773,12 @@ $p_z = 2n\curv\tE_{xx}^2/(2\curv\tE_{xx}^2) = n$, and $p_x = p_y = 0$.
   and speeds of waves in other theories.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII: ranging, with the rank constant
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII: ranging, with the rank constant
     [](/paper/#eq:ranging-C), the split [](/paper/#eq:helicity-split) and Figure [](/paper/#fig:ranging); the tests of
     other theories, with [](/paper/#eq:bianchi-wave), [](/paper/#eq:wave-vector) and Figure [](/paper/#fig:beyond); the
     precision and the near-field price; and the arrays, with Figure [](/paper/#fig:two-pixels).
 
-[^app]: First shown in *The gravitational camera* (Mohsenvand 2026), [App. A](/paper/#app:benchmarks): the near
+[^app]: Discussed in *The gravitational camera* (Mohsenvand 2026), [App. A](/paper/#app:benchmarks): the near
     field's price in its two shared components, the array's factor and what the wave costs the rotor.
 
 [^curve]: For a square array of side $D$ the coefficient is $\sqrt{90}/\pi = 3.0$ (the exercises).
@@ -787,12 +787,13 @@ $p_z = 2n\curv\tE_{xx}^2/(2\curv\tE_{xx}^2) = n$, and $p_x = p_y = 0$.
     $kr = 200$.
 
 [^phases]: This is for the phase $\theta = 0$. Over the whole cycle the next order reaches 10% at $kr = 80$ and 4% at
-    $kr = 200$ ($\iota$ from 15° to 60°).
+    $kr = 200$ ($\iota$ from 15° to 60°), except near $\cos^2\iota = \tfrac13$, where $C$ itself vanishes at $\theta = 0$ and
+    the relative difference is larger.
 
 [^static]: The pair's mass also makes a steady tide, of order $(c/v)^2$ times the departure, with $v$ the masses'
     speed. The oscillating part is read from the rate of change of $\curv{\mathcal W}$, which holds none of it.
 
 [^face]: Both $\tan^2(\iota/2)$ and $\cot^2(\iota/2)$ must exceed $1/kr$.
 
-[^geometry]: A pixel in the rotor's plane at 30° from $x$, with the wave from $(-0.45, -0.35, 0.82)$, 34.8° from the
-    rotor's axis, gives 35.5.
+[^geometry]: A rotor at 30° from $\hat x$ as seen from the pixel, with the pixel in its plane and the wave from $(-0.45,
+    -0.35, 0.82)$, 34.8° from the rotor's axis, gives 35.5.

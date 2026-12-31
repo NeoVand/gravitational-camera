@@ -18,7 +18,7 @@ steady pull alone, the Earth with its iron core cannot be told from a uniform ba
 
 Why does a hollow shell pull outside it exactly as a solid ball of the same mass does? To answer, we turn Newton's
 inverse-square law into a law about the flux of the field through a closed surface, Gauss's law, and then into a law at
-every point, Poisson's equation, which section 1.4 and all of Part 2 use.
+every point, Poisson's equation, which section 1.4 and sections 2.1 to 2.8 use.
 
 ::: plain
 Wrap a mass in a closed surface, ask at each small piece how much of the field passes through it, and add up the
@@ -111,8 +111,9 @@ $1/r^3$ would not have this property.
 
 ## The flux out of a closed surface counts the mass inside
 
-We assume that **the masses are at rest**, so that the field is the Newtonian field of section 1.2, and that **no mass
-lies on the surface**, so that the field is finite on it.
+We assume that **the masses are at rest**, so that the field is the Newtonian field of section 1.2, and that **no
+point mass lies on the surface**, so that the field is finite on it. Matter spread out with a finite density may cross the
+surface, because the surface itself then holds no mass.
 
 Start with one point mass inside the surface, and follow a thin cone of directions of solid angle $\dd\Omega$ out from
 it. The cone crosses the surface at least once, and for a surface with folds it may cross out, back in, and out again.
@@ -522,7 +523,7 @@ By symmetry the field points toward the rod and depends only on $r$. Take a cyli
 around the rod: no flux crosses its flat ends, and the curved side has the flux $-g \times 2\pi r\ell$. The mass
 inside is $\matter\lambda\ell$, so $-2\pi r\ell g = -4\pi G\matter\lambda\ell$ and
 
-$$g = \frac{2G\matter\lambda}{r},$$
+$$g = \frac{2G\matter\lambda}{r}.$$
 
 The potential is $\field\Phi = G\matter\lambda\ln(x^2 + y^2)$ plus
 a constant, because its derivative along $r = \sqrt{x^2 + y^2}$ is $2G\matter\lambda/r$. Differentiating twice gives
@@ -587,7 +588,7 @@ made the delta function a standard tool in 1930, and Laurent Schwartz gave it it
 the late 1940s.
 :::
 
-[^limit]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
+[^limit]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
 
 [^nhat]: Section 1.2's $\hat n$, from the camera toward a source, is $-\hat{\vect x}$ here.
 
@@ -597,14 +598,15 @@ the late 1940s.
 [^omega]: $\Omega$ also names a rate of turning, such as the Earth's spin; the solid angle always appears as
     $\dd\Omega$ or with the word.
 
-[^same]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, with equation [](/paper/#eq:split).
+[^same]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, with equation [](/paper/#eq:split).
 
 [^spin]: This is the pull alone; the Earth's spin lowers the weight at the equator by about $0.03\unit{m\,s^{-2}}$
     (section 1.6).
 
-[^sigma]: Part 3 also uses $\sigma$ for the standard deviation of a noise. Each section says which it means.
+[^sigma]: Sections 3.1 to 3.9, on noise, write a standard deviation as a $\sigma$ with a subscript, such as
+    $\sigma_n$, and keep the bare $\sigma$ for a surface density.
 
-[^sheet]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equation [](/paper/#eq:array-data).
+[^sheet]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equation [](/paper/#eq:array-data).
 
 [^floor]: Each thin layer pulls down with $G\matter\sigma$ times the solid angle of a rectangle seen from the camera,
     which has a closed form; the layers are added through the 0.3 m, and the stretch is the change of the pull with

@@ -29,8 +29,8 @@ export const notes: SideNote[] = [
 		anchor: 'par:the-reach-of-a-tide-of-given-degree',
 		text:
 			'A harmonic polynomial is one whose Laplacian, the sum of its second derivatives, is zero. Applying the ' +
-			'Laplacian to the product of two gradients gives a similar product of second derivatives, so after $m$ steps a ' +
-			'tide of degree $m$ or less has no derivatives left and reaches nothing beyond the ladder.',
+			'Laplacian to the product of two gradients gives a similar product of second derivatives, so after $m$ steps an ' +
+			'impulsive tide of degree $m$ or less has no derivatives left and reaches nothing beyond the ladder.',
 		chapter: '13.3',
 		section:
 			'polynomials-killed-by-repeated-laplacians-are-harmonic-ones-times-even-powers-of-the-radius'

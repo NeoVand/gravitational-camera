@@ -343,7 +343,7 @@ profiles give every momentum.[^rank] The last problem of section 1.7 uses the sa
 
 ## Both readings are far beyond reach
 
-An impulse that changes velocities by $\Delta v$ raises the weight by about $\tfrac12(\Delta v/c)^2$ of itself: for
+An impulse that changes the velocity of every part by $\Delta v$ raises the weight by about $\tfrac12(\Delta v/c)^2$ of itself: for
 $\Delta v = 3 \times 10^{-12}\unit{m\,s^{-1}}$ this is $5.0 \times 10^{-41}$.[^dv] For the tonne and the steel ball in
 full, the gain of $8.8 \times 10^{-21}$ J raises the ball's mass by $9.8 \times 10^{-38}$ kg, $2.4 \times 10^{-41}$ of
 itself, of which the inside's share is $1.1 \times 10^{-42}$. The tonne leaves slower by $4.5 \times 10^{-33}$ of its
@@ -458,14 +458,15 @@ $b^{-6}$ differ by $\tfrac12C^2 \times \tfrac{8}{15} \times \tfrac14\matter MR^4
 [^thirty]: Not counting the push that moves each body as a whole. With that push, the recoil, the totals differ by 4.5
     per cent.
 
-[^open]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII.
+[^open]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII.
 
-[^push]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+[^push]: The energy of an impulsive kick is standard in stellar dynamics, where Spitzer (1958) used it for star clusters
+    [@Spitzer1958]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:push), which also holds for the operators of quantum mechanics, where the impulse is
     $e^{i\epsilon Q_g/\hbar}$; see [*An impulsive tide and a weighing*](/paper/#par:an-impulsive-tide-and-a-weighing).
 
-[^plane]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, where it is called the shell theorem
-    in the plane; see [*A mass that passes*](/paper/#par:a-mass-that-passes).
+[^plane]: The argument is standard potential theory in two dimensions. Discussed in *The gravitational camera* (Mohsenvand
+    2026), Sec. XIII, where it is called the shell theorem in the plane; see [*A mass that passes*](/paper/#par:a-mass-that-passes).
 
 [^pass]: This is equation [](/paper/#eq:pass) of *The gravitational camera* (Mohsenvand 2026), Sec. XIII; the
     heating of a star cluster by a passing mass is its classical counterpart [@Spitzer1958].

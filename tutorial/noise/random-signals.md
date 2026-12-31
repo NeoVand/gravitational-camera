@@ -60,7 +60,7 @@ for a reading at every instant: the entry for $t_a$ and $t_b$ is $C(t_a - t_b)$,
 into one function. It is measured by multiplying a long record by a copy of itself shifted by $t$ and averaging the
 product along the record.
 
-The **correlation time** $\tau_c$ is the lag beyond which $C(t)$ is negligible. An instrument that responds sluggishly, over a time $\tau_c$, has the autocorrelation
+The **correlation time** $\tau_c$ is the lag beyond which $C(t)$ is negligible. The noise of an instrument that responds sluggishly, over a time $\tau_c$, has the autocorrelation
 
 $$C(t) = \sigma_n^2\,e^{-|t|/\tau_c}. \label{eq:exp-corr}$$
 
@@ -171,7 +171,8 @@ within a tenth of $S(0)$.
 
 The non-example is **red noise**: noise whose spectrum grows without limit toward zero frequency, so that its
 correlation time is longer than any observation. A slow drift is the common case; a random walk has a spectrum that
-rises as $1/\omega^2$. Sluggish noise with $\tau_c$ of an hour is strongest below $1/\tau_c = 2.8\times10^{-4}\unit{rad\,s^{-1}}$
+rises as $1/\omega^2$. A random walk is not stationary, because its variance grows with time, so its spectrum is defined
+only as a limit, from records of finite length. Sluggish noise with $\tau_c$ of an hour is strongest below $1/\tau_c = 2.8\times10^{-4}\unit{rad\,s^{-1}}$
 but is not red, since $S(0)$ is finite; it still averages down over times much longer than an hour.
 
 ## The variance of white noise falls as one over the observing time
@@ -391,8 +392,8 @@ part in 260: a sheet of sand is smooth where a sheet of people is grainy (Figure
 on a detector or gravitons. At a mean rate $r$ per second they form the count rate $\sum_j\delta(t - t_j)$. With $\nu$
 replaced by $r$ and $\matter m$ by 1, its spectrum is flat, $S(\omega) = r$, and this is **shot noise**. Averaged over
 $\tau$, by [](#eq:var-time), the rate has the variance $r/\tau$, so the count has the variance $r\tau = \lambda$: the
-Poisson variance of section 3.1, now derived from a spectrum. The 438 gravitons that the Earth sends to a square metre
-in a year vary by $\sqrt{438} = 21$.
+Poisson variance of section 3.1, now derived from a spectrum. The 447 gravitons that the Earth sends to a square metre
+in a year vary by $\sqrt{447} = 21$.
 
 ![Top left, 402 masses $\matter{m}$ dropped at random on a square region, each a dot whose area is in proportion to its
 mass; top right, the mean of $|\tilde{\matter\sigma}(\vect k)|^2/A$, flat at $\nu\matter{m}^2$ except at
@@ -481,7 +482,7 @@ $2G\matter{m}/z^3 = 1.0\times10^{-9}\unit{s^{-2}}$: only the 121 pixels together
   writes waves as the same complex exponentials.
 :::
 
-[^howsharp]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as the paragraph
+[^howsharp]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as the paragraph
     [*How sharp*](/paper/#par:how-sharp).
 
 [^sinc]: The area follows from the standard integral $\int_{-\infty}^{\infty}(\sin x/x)\,\dd x = \pi$, with
@@ -514,7 +515,7 @@ $2G\matter{m}/z^3 = 1.0\times10^{-9}\unit{s^{-2}}$: only the 121 pixels together
 [^appA]: The relation $N_0 = \sigma^2b^2$ is the paper's Appendix A, [](/paper/#app:benchmarks), which writes a bare
     $\sigma$ for the noise of one pixel.
 
-[^prior]: The prior $S_\sigma = \matter{m}^2/z^2$ first appeared in *The gravitational camera* (Mohsenvand 2026), Sec. IV, [*How sharp*](/paper/#par:how-sharp).
+[^prior]: The prior $S_\sigma = \matter{m}^2/z^2$ is discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, [*How sharp*](/paper/#par:how-sharp).
 
 [^ahead]: The blur law of section [3.7](/tutorial/noise/blur-law/) compares the peak tide of a mass at depth $z$ with
     $\sqrt{N_0}/z$.

@@ -43,7 +43,7 @@ A quantity with two outcomes has a state of two amplitudes, as the
 $\sym{spin-up-down}{|{\uparrow}\rangle} = (1, 0)$ for $+\tfrac12\hbar$ and $|{\downarrow}\rangle = (0, 1)$ for
 $-\tfrac12\hbar$, so by the [rule](/tutorial/quantum/operators/#a-measurable-quantity-is-a-hermitian-table) of section 8.2 for building an operator from its outcomes and their
 states, the spin along $z$ is $\tfrac12\hbar\,\mathrm{diag}(1, -1) = \tfrac12\hbar\,\sym{pauli}{\sigma_3}$. We define
-the spin along the three axes by the three Pauli matrices of 8.2,
+the spin along the three axes by the three Pauli matrices of section 8.2,
 
 $$\sym{spin-vector}{\mathbf S} = \tfrac12\hbar\,\boldsymbol\sigma, \qquad S_k = \tfrac12\hbar\,\sigma_k ,$$
 
@@ -318,7 +318,7 @@ spins one half, a star of Majorana and a principal null direction.](tut-majorana
 The Bloch vector of one of a reading's four spins[^onespin] follows from the
 [rule for one spin of a symmetric state](#a-spin-s-is-a-symmetric-state-of-2s-spins-one-half) with $s = 2$: it is
 $\langle\mathbf S\rangle/2$, so we need the mean spin of the reading under the spin of the
-[last section but one](#a-reading-turns-as-a-spin-two), $\langle S_k\rangle = \mathrm{tr}(\curv{\mathcal
+[section on how a reading turns](#a-reading-turns-as-a-spin-two), $\langle S_k\rangle = \mathrm{tr}(\curv{\mathcal
 W}^\dagger[iL_k, \curv{\mathcal W}])/\mathrm{tr}(\curv{\mathcal W}^\dagger\curv{\mathcal W})$. The box below finds
 
 $$\begin{aligned}\mathrm{tr}\bigl(\curv{\mathcal W}^\dagger[iL_k, \curv{\mathcal W}]\bigr) &= 4\epsilon_{kij}(\curv{\tE}\curv{\tB})_{ij},\\ \mathrm{tr}(\curv{\mathcal W}^\dagger\curv{\mathcal W}) &= |\curv{\tE}|^2 + |\curv{\tB}|^2 .\end{aligned}$$
@@ -360,7 +360,7 @@ The names come from light: the same steps for light's $\light{\vect F}$ give a m
 divided by $c$ and by its energy density, by the [products](/tutorial/relativity/maxwell-complex/#the-energy-of-the-field-and-its-flow-are-two-products-of-the-complex-field) of section 6.6.
 Since no Bloch vector is longer than one, $|\mathbf P| \le u$ for every reading.
 
-**One wave.** By the check of the [last section but one](#a-reading-turns-as-a-spin-two), $\langle\mathbf S\rangle =
+**One wave.** By the check of the [section on how a reading turns](#a-reading-turns-as-a-spin-two), $\langle\mathbf S\rangle =
 2\hat k$, so $\mathbf b = \hat k$ and $|\mathbf P| = u$: one spin is pure, the four are a coherent state and not
 entangled, and the stars coincide on the direction of travel.
 
@@ -429,7 +429,8 @@ $$\frac{(z_1 - z_3)(z_2 - z_4)}{(z_1 - z_4)(z_2 - z_3)} .$$
 
 Each difference becomes $z'_i - z'_j = (\alpha\delta - \beta\gamma)(z_i - z_j)/(\alpha + \beta z_i)(\alpha + \beta
 z_j)$, and in the cross-ratio every factor $\alpha + \beta z_i$, and the determinant, appear as often above as below
-and cancel. So states with four distinct stars form a family of classes labelled by one complex number.
+and cancel. So states with four distinct stars form a
+family of classes labelled by one complex number, up to the six values that it takes when the stars are renamed.
 
 **The five patterns.** The Petrov types are these patterns of the four stars, and each holds a state well known in
 quantum information. In the basis $|2, m\rangle$, a state with only the component $m$ has $p \propto z^{2+m}$, so
@@ -445,10 +446,10 @@ $2 + m$ stars at the north pole and the rest at the south pole.
   with its stars at the corners of a square on the equator.
 
 So **under SLOCC the Petrov types N, III, D and II are one class each, and type I is a family with one complex
-number**. Bastin and colleagues (2009) sorted the symmetric states of any number of spins in this way, and Bengtsson
-and Życzkowski, and Kam, draw the families for spin two [@BengtssonZyczkowski2017; @Kam2026]. **A number.** The GHZ
+number**. Bastin and colleagues (2009) sorted the symmetric states of any number of spins in this way, and Kam (2026) matched
+the five patterns of four spins with the Petrov types [@BengtssonZyczkowski2017; @Kam2026]. **A number.** The GHZ
 state's stars $e^{i\pi/4}$, $e^{3i\pi/4}$, $e^{5i\pi/4}$ and $e^{7i\pi/4}$ have the cross-ratio $(2e^{i\pi/4})(2e^{3i\pi/4})/(i\sqrt2)^2 =
-(-4)/(-2) = 2$. **What it means.** Section [9.4](/tutorial/one-point/petrov/#moving-the-pixel-moves-the-four-directions-as-rays-of-light)
+(-4)/(-2) = 2$, or $\tfrac12$ or $-1$ when they are renamed. **What it means.** Section [9.4](/tutorial/one-point/petrov/#moving-the-pixel-moves-the-four-directions-as-rays-of-light)
 finds that turns and boosts move the four directions by Möbius maps too, so a change of observer acts on the four
 spins as one invertible table on each: the Petrov type, which no observer changes, is a family of entanglement.
 
@@ -585,10 +586,11 @@ $\curv{\tB} = 0$ in their frame, so $|\mathbf P|/u = 0$ there, whatever their nu
   appearance; [@Bruno2019] and [@Kam2026] draw them for spin-two fields.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
-    [*Principal null directions*](/paper/#par:principal-null-directions), which also gives the Majorana stars of a spin two.
+[^first]: The correspondence is given by Kam (2026), Appendix B [@Kam2026]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. VIII, [*Principal null directions*](/paper/#par:principal-null-directions), which also
+    gives the Majorana stars of a spin two.
 
-[^onespin]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^onespin]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:one-spin); the state is pure for one plane wave, where the four spins are not entangled, and
     unpolarized in the field's own rest frame.
 

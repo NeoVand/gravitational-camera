@@ -99,16 +99,16 @@ opposite direction is $-1/\bar z$. Geometry exact.](tut-stereographic){#fig:ster
 ## Four directions solve one quartic
 
 The overlap of section 9.1 gives a rule that picks directions out of a reading. About the axis $\hat
-k(z)$, $\vect m(z)$ is a multiple of the $\vect m$ of 9.1, so $\vect m(z)^*\vect m(z)^{*\mathsf T}$ is a multiple of $T_{-2}
+k(z)$, $\vect m(z)$ is a multiple of the $\vect m$ of section 9.1, so $\vect m(z)^*\vect m(z)^{*\mathsf T}$ is a multiple of $T_{-2}
 = \vect m^*\vect m^{*\mathsf T}$, the reading of a wave travelling along $-\hat k(z)$, because a wave from behind carries
 $\vect m^*$ instead of $\vect m$ ([9.1](/tutorial/one-point/spin-two/#two-squares-overlap-less-than-two-vectors)). With the
-bracket $\langle T|U\rangle = \mathrm{tr}(T^\dagger U)$ of 9.1, the reading's overlap with that wave is
+bracket $\langle T|U\rangle = \mathrm{tr}(T^\dagger U)$ of section 9.1, the reading's overlap with that wave is
 
 $$\begin{aligned}\langle\vect m(z)^*\vect m(z)^{*\mathsf T}|\curv{\mathcal W}\rangle &= \mathrm{tr}\bigl(\vect m(z)\vect
 m(z)^{\mathsf T}\curv{\mathcal W}\bigr)\\ &= \vect m(z)^{\mathsf T}\curv{\mathcal W}\vect m(z) .\end{aligned}$$
 
 A direction is principal when the reading has no overlap with the wave running exactly opposite (the rule of section 6.6
-for light, and of Majorana's representation, the last section):
+for light, and of [Majorana's representation](#the-four-directions-are-the-readings-majorana-stars)):
 
 $$\vect m(z)^{\mathsf T}\,\curv{\mathcal W}\,\vect m(z) = 0 .\label{eq:quartic}$$
 
@@ -192,7 +192,7 @@ out nothing. Every type but I is called **algebraically special** (Figure [](#fi
 After Penrose [@Penrose1960], each pattern of the roots goes with one shape of section 9.2, as the table below shows;
 the [section on repeated directions](#a-repeated-direction-is-a-null-eigenvector-so-each-pattern-is-one-shape) proves
 it. We check it here on types II and III. The type II of
-9.2, $\curv w(1 - 3\hat z\hat z^{\mathsf T}) + \curv c_2\,\vect m\vect m^{\mathsf T}$ with $\vect m = (1, i, 0)/\sqrt2$ and
+section 9.2, $\curv w(1 - 3\hat z\hat z^{\mathsf T}) + \curv c_2\,\vect m\vect m^{\mathsf T}$ with $\vect m = (1, i, 0)/\sqrt2$ and
 $\vect m\cdot\vect m(z) = -\sqrt2z^2$, has the quartic $2z^2(\curv c_2z^2 - 6\curv w)$: two roots at $z = 0$, and two that
 split from $-\hat z$ to $z = \pm(6\curv w/\curv c_2)^{1/2} = \pm3.87$, the directions $(\pm0.484, 0, -0.875)$, for 9.2's
 $\curv w = 0.125$ and $\curv c_2 = 0.05$. The type III table, with rows $(0, 0, 1)$, $(0, 0, i)$ and $(1, i, 0)$, gives
@@ -337,7 +337,7 @@ the velocity $c\obs{\vect\beta}$, and $\obs\gamma = (1 - \obs\beta^2)^{-1/2}$. W
 a pure number, and split $\hat n_0 = (a/\obs\beta)\hat\beta + \vect n_\perp$ into its parts along and across
 $\obs{\vect\beta}$.
 
-**In the pixel's frame** each of the directions $\pm\hat n_0$ is aberrated as a ray (the last section). Section
+**In the pixel's frame** each of the directions $\pm\hat n_0$ is aberrated as a ray (the section before this one). Section
 [6.3](/tutorial/relativity/aberration/#one-step-of-appendix-c-the-directions-of-a-moving-body-are-its-directions-at-rest-aberrated)
 did that algebra and found the two pairs,
 
@@ -431,9 +431,9 @@ the line to where it is now. Directions computed from the boosted reading.](tut-
 
 Section [8.4](/tutorial/quantum/spin/#a-spin-s-is-2s-stars-on-the-sky) drew a spin
 two as four points on the sphere, the roots of Majorana's polynomial $p(z)$, whose factors for a spin two are 1, $-2$,
-$\sqrt6$, $-2$ and 1, and derived them as an overlap with the opposite coherent state. We write the reading with the five tables of 9.1 about $\hat z$, $\curv{\mathcal W} =
+$\sqrt6$, $-2$ and 1, and derived them as an overlap with the opposite coherent state. We write the reading with the five tables of section 9.1 about $\hat z$, $\curv{\mathcal W} =
 \sum_m\curv c_mT_m$, and use $\vect m(z)\cdot\vect m = -\sqrt2z^2$, $\vect m(z)\cdot\vect m^* = \sqrt2$ and $\vect
-m(z)\cdot\hat z = -2z$ for the $\vect m = (1, i, 0)/\sqrt2$ of 9.1. Each table gives one power of $z$:
+m(z)\cdot\hat z = -2z$ for the $\vect m = (1, i, 0)/\sqrt2$ of section 9.1. Each table gives one power of $z$:
 
 $$\begin{aligned}\vect m(z)^{\mathsf T}\curv{\mathcal W}\vect m(z) = {}&2\curv c_2z^4 + 4\sqrt2\,\curv c_1z^3 +
 12\curv c_0z^2\\ &- 4\sqrt2\,\curv c_{-1}z + 2\curv c_{-2} .\end{aligned}$$
@@ -623,21 +623,21 @@ $(K/r^3)(12K\dot r^2/r^5)/(9K^2\dot r^2/r^8) = \tfrac43$, at every speed.
 - On Majorana's representation [@Bruno2019] and the types as families of entanglement [@BengtssonZyczkowski2017; @Kam2026].
 :::
 
-[^fig]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, whose Fig. [](/paper/#fig:stars) draws
+[^fig]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, whose Fig. [](/paper/#fig:stars) draws
     this sky.
 
-[^stars]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
-    [](/paper/#eq:stars).
+[^stars]: The principal null directions as the roots of a quartic are Penrose's (1960) [@Penrose1960]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation [](/paper/#eq:stars).
 
 [^four]: Equal pulls at right angles give $1 - 6J^2/I^3 = 0$ although the bodies are two.
 
-[^velocity]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^velocity]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:star-velocity); the proof is in its Appendix C, equations [](/paper/#eq:proof-stars) and
     [](/paper/#eq:proof-midpoint).
 
-[^state]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^state]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:moving-state).
 
 [^contact]: The $r^{-3}$ law is exact only while $\obs\gamma$ stays fixed; for the person below, $\obs\gamma^2r|\ddot
-    r|/c^2 = 2.8\times10^{-18}$. First shown in *The gravitational camera* (Mohsenvand
+    r|/c^2 = 2.8\times10^{-18}$. Discussed in *The gravitational camera* (Mohsenvand
     2026), Sec. VIII, as its equation [](/paper/#eq:contact).

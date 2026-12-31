@@ -128,7 +128,7 @@ $\lambda$ (the gap box of section 7.1) for which $p^\mu = \dd x^\mu/\dd\lambda$ 
 $\mathrm{kg\,m\,s^{-1}}$. So $\lambda$ is in seconds per kilogram, and for a body of mass $\matter m$ it is
 $\obs\tau/\matter m$.
 
-**The light-cone component is kept.** The box of 7.1 reaches, one step before the geodesic equation, $\dd(\field
+**The light-cone component is kept.** The box of section 7.1 reaches, one step before the geodesic equation, $\dd(\field
 g_{\alpha\nu}p^\nu)/\dd\lambda = \tfrac12(\partial_\alpha\field g_{\mu\nu})\,p^\mu p^\nu$. The metric does not contain
 $v$, so for $\alpha = v$ the right side is zero, and $\field g_{v\nu}p^\nu = -\tfrac12p^u$ is kept. With $x^0 = ct$,
 $p^u = p^0 - p^z = E/c - p_z$:
@@ -200,7 +200,7 @@ $p_\perp^2$ changes:
 $$\Delta E = \frac{c}{2q}\bigl(|\vect p_\perp + \Delta\vect p_\perp|^2 - p_\perp^2\bigr) = \tfrac12\,c\,\vect p_\perp\cdot\nabla H + \tfrac18\,(E - cp_z)\,|\nabla H|^2 , \label{eq:shock}$$
 
 at any speed, light included, since $cq = E - cp_z$.[^e-cpz] The first term has either sign, so one wave can take
-energy from what it crosses. What is new here is the sum over a body. Let a body be made of particles
+energy from what it crosses. The next step is the sum over a body. Let a body be made of particles
 $a$, with light-cone components $q_a$, at the places $\vect x_a$ on the front. Let $E_+$ be its energy after the wave,
 $E_-$ after the reverse wave, of profile $-H$, and $E_0$ with no wave. Reversing $H$ reverses the first term and keeps
 the second, so in the sum $E_+ + E_- - 2E_0$ each particle leaves $\tfrac14cq_a|\nabla H(\vect x_a)|^2$. With the
@@ -430,7 +430,7 @@ density everywhere (Figure [](#fig:light-ray-transform)), as in section
 direction give the integrals of $\matter T_{\mu\nu}$ along every null ray, its **light-ray transform**. Section
 [6.5](/tutorial/relativity/stress-energy/#some-stresses-are-invisible-to-every-ray) showed that the stresses
 $\matter T_\phi$ built from a smooth function $\phi$ that is zero outside a region give zero on every ray, and change
-the energy density of ordinary matter by only about a part in $10^{12}$.
+the energy density of a laboratory solid by a few parts in $10^{12}$ at most.
 
 These stresses are all that the transform misses. V. P. Krishnan, S. Senapati and M. Vashisth proved that a smooth
 symmetric table $F_{\mu\nu}$, zero outside a bounded region of spacetime, whose integral vanishes along every null ray
@@ -462,8 +462,10 @@ $$\matter T_{\mu\nu} = \partial_\mu\partial_\nu\phi - \field\eta_{\mu\nu}\Box\ph
 
 the $\matter T_\phi$ of section 6.5. **Units:** with $\phi$ in $\mathrm{J\,m^{-1}}$, $w_\mu$ is in $\mathrm{J\,m^{-2}}$
 and $\lambda$ in $\mathrm{J\,m^{-3}}$, as a stress is. So waves from every direction, or from the directions near one,
-fix the stress–energy tensor of matter up to this family alone, which in ordinary matter changes the energy density by a
-part in $10^{12}$ at most.
+fix the stress–energy tensor of matter up to this family alone. The theorem supposes a source that is zero outside a bounded
+region of spacetime. For matter confined in space the same holds however long it lasts.[^lasting] In a laboratory solid the
+family changes the energy density by a few parts in $10^{12}$ at most, and in the Earth's core, where the pressure is larger, by at
+most about one in $10^9$.
 
 ![Look first at the slices on the right: each direction of waves gives the transform of the energy that crosses its
 front on one slice, and the directions of one great circle fill every wavevector. The body and its projection are
@@ -806,8 +808,13 @@ H|^2 = 64G^2p^2/c^6|\vect b - \vect s|^2$. With $\matter{\mathcal N} = \matter\S
   explains when the linear theory is an approximation; the impulsive wave is a case where it is exact.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII and its Appendix C, as its equations
+[^first]: The wave of a particle without mass is Aichelburg and Sexl's (1971) [@AichelburgSexl1971], and the kick of an
+    impulsive wave was found by Balasin (1997) and Steinbauer (1998) [@Balasin1997; @Steinbauer1998]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. XIII and its Appendix C, as its equations
     [](/paper/#eq:shock), [](/paper/#eq:shock-even) and [](/paper/#eq:massless-pass).
+
+[^lasting]: The extension to matter that lasts is proved in *The gravitational camera* (Mohsenvand 2026), in the section
+    [*What the energy along a ray leaves out*](/paper/#sec:null-camera).
 
 [^u]: Not the retarded time $u = t - r/c$ of section 5.2, which is not used here.
 

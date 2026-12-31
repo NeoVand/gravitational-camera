@@ -459,9 +459,11 @@ returns inside the horizon it holds a huge number of quanta in pairs. **Check:**
 background whose energy per factor $e$ of frequency is $\Omega$ of the critical density holds $\bar n = \Omega\,
 \matter\rho_{\rm crit}c^5/8\pi hf^4$ gravitons per mode. For $10^{-15}$ at 10 mHz, a level inflation might leave
 (stated), $\bar n = 1.2\times10^{41}$. The pairs' coincidences $2 + 1/\bar n$ of section 8.5 are then 2 to forty
-figures: what marks a sky born in inflation is not the quantum excess but that counts in opposite directions coincide
-at all, twice as often as at random, where a hot sky's opposite modes are independent and give 1
-[@GrishchukSidorov1990; @KannoSoda2019].
+figures, so the quantum excess could not be seen. What marks such a sky in principle is that counts in opposite directions
+coincide at all, twice as often as at random, where a hot sky's opposite modes are independent and give 1
+[@GrishchukSidorov1990]. No pixel can use this mark either. The two gravitons of a pair fly apart, so the partner of one
+that arrives here is far away, and a record would have to last about the age of the universe to show what ties the two
+directions together (section 8.5; [@AllenFlanaganPapa2000]).
 
 ## A cosmic string removes a wedge of space, invisible to every pixel but not to what lies behind
 
@@ -641,12 +643,12 @@ $8\pi\times10^{-6}\times1.155\times\tfrac12 = 1.45\times10^{-5}$.
   (2nd ed., 2020), chapters 2, 4 and 9; Vilenkin and Shellard, *Cosmic Strings and Other Topological Defects* (1994).
 :::
 
-[^bg]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas).
+[^bg]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas).
 
-[^gt]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation
-    [](/paper/#eq:graviton-temperature), after Kolb and Turner (1990).
+[^gt]: The argument is given by Kolb and Turner (1990) [@KolbTurner1990]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:graviton-temperature).
 
-[^noabs]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens).
+[^noabs]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens).
 
 [^null]: The row "a straight cosmic string and empty space" of Table [](/paper/#tab:null) of *The gravitational camera*
     (Mohsenvand 2026).

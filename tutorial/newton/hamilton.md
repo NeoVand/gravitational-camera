@@ -411,7 +411,7 @@ weighing after a kick tells them apart.
 {{paper fig:hair}}
 
 Panel (a) of Figure [](/paper/#fig:hair) draws these kicks on a ball, a shell and a ball with a heavy core, with bars for the energies
-gained; panel (b) belongs to Part 13.
+gained; panel (b) counts what a camera reads of a body and of a black hole (section 3.8).
 
 Section 1.8 works out a realistic kick in full; here we size it. A tonne passing at $44\unit{km\,s^{-1}}$ at
 $b = 1.5\unit{m}$ from the centre of a steel ball of radius $R = 0.5\unit{m}$ and mass 4110 kg gives the nearest part
@@ -612,10 +612,10 @@ $\{F, H\} = \sum_a(\vect p_a/\matter m_a)\cdot\partial F/\partial\vect x_a$. Thi
 [^symm]: In quantum mechanics the two factors are kept in symmetric order, $\dot Q_g = \tfrac12\sum_a(\vect p_a\cdot\nabla
     g + \nabla g\cdot\vect p_a)$; in Newton's mechanics the two halves are equal.
 
-[^p-push]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIII](/paper/#sec:second-order), as its
+[^p-push]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XIII](/paper/#sec:second-order), as its
     equation [](/paper/#eq:push); [Appendix C](/paper/#app:proofs) uses the brackets with $Q_h$ and $H$.
 
-[^p-boost]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VIII](/paper/#sec:one-pixel).
+[^p-boost]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VIII](/paper/#sec:one-pixel).
 
 [^tonne]: The radius is a third of $b$, so these are estimates; section 1.8 adds up the pull along the whole path.
 

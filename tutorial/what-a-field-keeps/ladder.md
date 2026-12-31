@@ -1,7 +1,7 @@
 ---
 id: '13.3'
 title: 'The ladder of tides: polyharmonic functions'
-question: 'A body is kicked by the tides of distant masses, which are quadrupolar. What exactly do such tides read of the inside, what does a nearer mass add, and why can no tide of a given degree reach beyond a fixed set of moments, whatever is read afterwards?'
+question: 'A body is kicked by the tides of distant masses, which are quadrupolar. What exactly do such tides read of the inside, what does a nearer mass add, and why can no impulsive tide of a given degree reach beyond a fixed set of moments, whichever moment is read at once?'
 part: '13'
 requires: ['1.3', '1.5b', '1.7', '1.8', '2.1', '2.2', '2.3', '2.5', '13.1', '13.2']
 paper: [sec:second-order, eq:ladder, eq:ladder-identity, app:proofs, eq:proof-ladder, fig:ladder, tab:hair, eq:push, eq:cone]
@@ -14,11 +14,12 @@ Figure [](/paper/#fig:ladder) sets two bodies side by side. Here $\sym{mass}{\ma
 a radius in metres. Body A is a thin shell of mass $\matter M$ and radius $R/\sqrt2$. Body B holds half of that mass at
 its centre and half on a thin shell of radius $R$. By the shell theorem (section
 [1.3](/tutorial/newton/gauss-and-poisson/#outside-a-round-body-only-its-mass-counts)) the two pull alike outside $R$.
-They are the bodies of section 13.1, where a passing tonne left 30 per cent more energy in B than in A.
+They are the bodies of section 13.1, where a passing tonne left 30 per cent more energy inside B than inside A.
 
 A brief quadrupolar tide, the stretch and squeeze of a distant mass, leaves the same energy in both, so their bars in
 panel (a) are equal. A brief octupolar tide, the lopsided part that a nearer mass adds, leaves twice as much in B. Why
-can no tide of a given degree reach beyond a fixed set of moments, whatever is read afterwards?[^first]
+can no impulsive tide of a given degree reach beyond a fixed set of moments, whichever moment is read at once, before the
+forces inside the body have had time to act?[^first]
 
 {{paper fig:ladder}}
 
@@ -28,9 +29,10 @@ mass adds finer patterns, with more lobes round the body. A brief tide kicks eve
 gained adds up its pieces, each weighted by the square of its kick.
 
 For a round body, the coarsest tide weights each piece by the square of its distance from the centre, and each finer
-pattern by a higher power: the fourth, the sixth, and so on. These powers are the rungs of a ladder, and no tide
-reaches above its own. So no distant mass can tell apart two round bodies of the same mass that agree in the average
-square distance of their mass. A mass held near the body for an instant makes every pattern at once, so it reaches
+pattern by a higher power: the fourth, the sixth, and so on. These powers are the rungs of a ladder, and no brief tide
+reaches above its own rung. So the brief tide of a distant mass cannot tell apart two round bodies of the same mass that
+agree in the average square distance of their mass from the centre, if the reading comes at once. A tide that lasts, or a
+later reading, also tests the forces inside the bodies, and can tell them apart. A mass held near the body for an instant makes every pattern at once, so it reaches
 every rung.
 :::
 
@@ -146,12 +148,14 @@ patterns. The bead in the colour of matter, $\int\matter\rho\,r^4$, is the first
 differ. The dashed diagonals collect the moments that a held mass reaches at one power of its distance. The number of
 beads in a cell is exact; the spacing is chosen for the drawing.](tut-ladder-rungs){#fig:ladder-rungs}
 
-## No tide reaches beyond the rungs below its degree, whatever is read
+## No impulsive tide reaches beyond the rungs below its degree, whichever moment is read at once {#no-tide-reaches-beyond-the-rungs-below-its-degree-whatever-is-read}
 
-We want what a tide of degree $m$ can reach. After the tide $g$, the data hold the density (sections 13.1 and 13.2)
-only through $\int\matter\rho\,\nabla h\cdot\nabla g\,\dd V$, to leading order in $\epsilon$. A weighing holds it with
-$h = g$. A later reading of a moment $\sym{mass-moment}{\matter{Q_h}} = \int\matter\rho\,h\,\dd V$, with $h$
-harmonic, holds it as the jump $\epsilon\int\matter\rho\,\nabla h\cdot\nabla g\,\dd V$ in its rate of change. So we
+We want what a tide of degree $m$ can reach. We assume that the tide is **impulsive** and that **the reading comes before
+the forces inside the body have had time to act**. Then, after the tide $g$, the data hold the density (sections 13.1 and
+13.2) only through $\int\matter\rho\,\nabla h\cdot\nabla g\,\dd V$, to leading order in $\epsilon$. A weighing holds it with
+$h = g$, and because the body keeps the energy it has gained, the weighing may come at any time. A reading of a moment
+$\sym{mass-moment}{\matter{Q_h}} = \int\matter\rho\,h\,\dd V$, with $h$ harmonic, holds it as the jump
+$\epsilon\int\matter\rho\,\nabla h\cdot\nabla g\,\dd V$ in its rate of change, and this jump has to be read at once. So we
 want $\nabla^{2m}(\nabla h\cdot\nabla g)$, and we assume that **$h$ and $g$ are harmonic**.
 
 We write the dot product with summed indices, $\partial_ih\,\partial_ig$, and use the product rule of section 2.1:
@@ -174,6 +178,10 @@ If $g$ has degree $m$ or less, its derivatives of order $m + 1$ are zero, and so
 kill every $\nabla h\cdot\nabla g$, whatever harmonic $h$ is read, because any $h$ harmonic in the ball is a sum of
 harmonic polynomials (section 2.3). The moments that a tide of degree $m$ reaches all satisfy equation
 [](#eq:ladder-polys), to leading order in the tide's strength.
+
+**What a later reading adds.** After the kick the parts move, and the forces between them change the rate of every moment.
+Those forces are not fixed by the moments of the density. So a moment read later, or the answer to a tide that lasts, also
+depends on the forces inside, and it can tell apart two bodies that the kick treats alike.
 
 For a check, a uniform tide ($m = 1$) has a constant gradient $\vect c$, and $\nabla h\cdot\vect c$ is harmonic: a
 uniform push reads nothing beyond the field at one time. For a number, read
@@ -280,12 +288,14 @@ and a harmonic polynomial, whose moment a reading at one time holds. A polynomia
 degree by degree, because a Laplacian lowers every degree by two.
 :::
 
-## Two bodies that no quadrupolar tide tells apart
+## Two bodies that no impulsive quadrupolar tide tells apart {#two-bodies-that-no-quadrupolar-tide-tells-apart}
 
 The opening's bodies both have $\int\matter\rho\,r^2\,\dd V = \tfrac12\matter MR^2$: $\matter M(R/\sqrt2)^2$ for A, and
 $\tfrac12\matter MR^2$ for B. A quadrupolar tide reaches only the rungs $j = 0$ and 1, where a round body has only
 moments with $\ell = 0$, its mass and $\int\matter\rho\,r^2\,\dd V$, because higher patterns average to zero over a
-sphere. A and B agree in both, so every quadrupolar tide, with any reading after it, treats them alike.
+sphere. A and B agree in both, so every impulsive quadrupolar tide leaves the same energy in both and gives every moment the
+same jump in its rate of change. A reading taken later also feels the forces inside, and it can tell the two
+apart.[^springs]
 
 For a number, $g = \tfrac12(x^2 - y^2)$ has $|\nabla g|^2 = x^2 + y^2$, which averages to $\tfrac23r^2$ over
 directions (section 1.8). So $\int\matter\rho\,|\nabla g|^2\,\dd V = \tfrac13\matter MR^2$ for both, and the sum rule
@@ -323,12 +333,13 @@ $$\begin{aligned}
 \end{aligned}$$
 
 for every tide $g$ of degree up to $m$, by equation [](#eq:ladder-identity). Two densities that differ by
-$\nabla^{2m}\field\psi/4\pi G$ therefore answer every tide of degree up to $m$ alike.[^cone]
+$\nabla^{2m}\field\psi/4\pi G$ therefore answer every impulsive tide of degree up to $m$ alike, if the answer is read at
+once.[^cone]
 
 The pair's difference is $\nabla^4\field\psi/4\pi G$ (Figure [](#fig:ladder-pair-profiles)), the case $m = 2$, with
 $\field\psi$ zero outside $R$ (the stretch problem). For the pair, the Laplacians are taken with the shells as surface
 densities and B's centre as a point, every derivative being moved onto the smooth polynomial. That is why every
-quadrupolar tide treats the pair alike; the octupolar difference comes from the computation above.[^slip] The null
+impulsive quadrupolar tide treats the pair alike; the octupolar difference comes from the computation above.[^slip] The null
 space of one reading, the densities $\nabla^2\field\psi/4\pi G$, is the bottom rung, and each degree of tide beyond the
 first removes one more.[^converse] A warm body's tremor climbs the same ladder (section
 [4.6](/tutorial/response/fluctuation-dissipation/#each-degree-of-the-tremor-holds-one-moment-of-the-density)).
@@ -455,8 +466,8 @@ to 100, its most. The line seldom says "Told apart.": this difference needs abou
 does; near σ = 0.0125 about half the presses tell the pair apart, and at σ = 0.0075 nearly all.
 :::
 
-**The idea to keep: whatever is read after it, a tide of degree $m$ reaches exactly the polynomials killed by $m$
-Laplacians, the sums of $r^{2j}$ times harmonic ones with $j < m$. A mass held for an instant, a tide of every degree,
+**The idea to keep: an impulsive tide of degree $m$, read before the forces inside have had time to act, reaches exactly the
+polynomials killed by $m$ Laplacians, the sums of $r^{2j}$ times harmonic ones with $j < m$. A mass held for an instant, a tide of every degree,
 climbs the whole ladder.**
 
 ::: problems
@@ -530,7 +541,7 @@ $$\begin{aligned}
 ### The camera
 
 **[13.3]** Derive equation [](#eq:ladder-identity) and both lines of the product formulas for null vectors, and use
-them to show that a tide of degree two reaches $\int\matter\rho\,r^{\ell+2}Y_\ell\,\dd V$ for every $\ell$.
+them to show that an impulsive tide of degree two reaches $\int\matter\rho\,r^{\ell+2}Y_\ell\,\dd V$ for every $\ell$.
 
 ::: solution
 See the sections [on the reach](#no-tide-reaches-beyond-the-rungs-below-its-degree-whatever-is-read) and [on the
@@ -548,7 +559,7 @@ products reach $r^2H_\ell$ for every $H_\ell$, whose moments are $\int\matter\rh
   ([](/paper/#eq:proof-ladder)) and [*What the passes of a mass
   determine*](/paper/#par:what-the-passes-of-a-mass-determine) (the Gegenbauer step).
 - [*The bits of a second reading*](/paper/#par:the-bits-of-a-second-reading): the single sphere.
-- Table [](/paper/#tab:hair), the row "Tides of degree up to $m$"; [Section XV](/paper/#sec:holography).
+- Table [](/paper/#tab:hair), the row "Impulsive tides of degree up to $m$"; [Section XV](/paper/#sec:holography).
 :::
 
 ::: deeper
@@ -559,9 +570,14 @@ products reach $r^2H_\ell$ for every $H_\ell$, whose moments are $\int\matter\rh
   [*Poisson from a flux*](https://neovand.github.io/general-relativity/chapter-12.html#poisson-from-a-flux).
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equations
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equations
     [](/paper/#eq:ladder) and [](/paper/#eq:ladder-identity), with the converse in its Appendix C
     ([](/paper/#eq:proof-ladder)).
+
+[^springs]: An example, computed for a few hundred parts: A and B are cold and at rest, every two parts of masses $\matter
+    m_a$ and $\matter m_b$ are joined by a spring of stiffness $k\matter m_a\matter m_b$ (local), and both receive the kick
+    $g = \tfrac12(x^2 - y^2)$. In units with $k = \matter M = R = 1$, the change of the moment of $g$ per unit of $\epsilon$
+    is 0.164 for both at the time 0.5. At the time 3 it is 0.503 for A and 0.541 for B.
 
 [^H]: $H_\ell$ is always written with its subscript. It is not the bits of section 3.8 or a Hamiltonian.
 

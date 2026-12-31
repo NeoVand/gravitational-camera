@@ -77,7 +77,7 @@ real materials peak elsewhere. The table gives each source's place and its dista
 | Source | $f$ (Hz) | $r$ (m) | $r/(\lambda/2\pi)$ |
 |---|---|---|---|
 | Moon's tide | ${2.24\times10^{-5}}$ | ${3.8\times10^8}$ | ${1.8\times10^{-4}}$ |
-| earthquake | $0.032$ | ${1.0\times10^6}$ | ${6.6\times10^{-4}}$ |
+| earthquake | $0.032$ | ${1.0\times10^6}$ | ${6.7\times10^{-4}}$ |
 | passing lorry | $0.32$ | $32$ | ${2.1\times10^{-7}}$ |
 | person walking | $1$ | $3.2$ | ${6.6\times10^{-8}}$ |
 | LIGO's rotor | $32$ | $1.5$ | ${1.0\times10^{-6}}$ |
@@ -98,7 +98,7 @@ Put the probe at 1 Hz and 10 km. Then press each source and compare the row "Nea
 
 Now put the probe at 2 Hz and 5 m, near the capstone's pairs: "near field", at $2.1\times10^{-7}$ of the way to the
 edge. With light slowed to $20\unit{cm\,s^{-1}}$ the diagonal slides down by 9.2 powers of ten, and the same point lies
-283 times beyond it.
+314 times beyond it.
 :::
 
 ## Sources of radiation divide again, and each regime has its own limit
@@ -147,17 +147,20 @@ $1.76\times10^{13}$ Hz at room temperature.
 **Matter is tenuous.** The **compactness** of a body, $\mathcal C = G\matter M/Rc^2$, a pure number, measures how
 strongly it curves space; $R$ is its radius in metres and $\sym{gravitational-constant}{G} =
 6.674\times10^{-11}\unit{m^3\,kg^{-1}\,s^{-2}}$. For the Earth, $G\matter M = 3.986\times10^{14}\unit{m^3\,s^{-2}}$
-and $R = 6.371\times10^6$ m give $6.96\times10^{-10}$; the Sun's is $2.1\times10^{-6}$; a black hole that does not spin
-has the radius $2G\matter M/c^2$ and so the compactness $\tfrac12$ (section 11.1). Matter is far from compact, so it is transparent and hot matter glows throughout. The **optical depth** $\sym{optical-depth}{\tau}$ is the
-exponent by which matter dims a ray, a pure number. With the placeholder friction, a line through the Earth's
-diameter has $\tau = 1.6\times10^{-30}$
-([section 5.5](/tutorial/waves/radiance/#when-nothing-absorbs-a-pixel-adds-the-glow-along-its-line)), so each pixel adds the glow of its whole line. Short of a black hole, nothing makes a lens, a mirror, an absorber or a shadow: by
-Peters's refractive index [@Peters1974], a steel lens a metre in radius and a metre thick focuses a 1 kHz wave at
-$6.0\times10^{12}$ m, about Pluto's distance, and a lens that focuses by its own gravity, at $f/10$ and 5 cm in
-radius, needs eleven and a half Moons' worth of mass
-([section 5.5](/tutorial/waves/radiance/#matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact)).
-So images must be computed: the array delays its records and adds them
-([section 5.3](/tutorial/waves/diffraction/#delaying-and-adding-the-records-of-many-pixels-points-the-array)).
+and $R = 6.371\times10^6$ m give $6.96\times10^{-10}$; the Sun's is $2.1\times10^{-6}$; a black hole that does not
+spin has the radius $2G\matter M/c^2$ and so the compactness $\tfrac12$ (section 11.1). Matter is far from compact, so
+it is transparent and hot matter glows throughout. The **optical depth** $\sym{optical-depth}{\tau}$ is the exponent
+by which matter dims a ray, a pure number. With the placeholder friction, a line through the Earth's diameter has
+$\tau = 1.6\times10^{-30}$ ([section
+5.5](/tutorial/waves/radiance/#when-nothing-absorbs-a-pixel-adds-the-glow-along-its-line)), so each pixel adds the
+glow of its whole line. Short of a black hole, nothing makes a lens, a mirror, an absorber or a shadow: by Peters's
+refractive index [@Peters1974], a steel lens a metre in radius and a metre thick would bend the rays of a 1 kHz wave
+toward a focus $6.0\times10^{12}$ m away, about Pluto's distance, and since that wave is 300 km long, a lens able to
+act on it at all would have to be far wider than that. A lens that focuses by its own gravity, at $f/10$ and 5 cm in
+radius, needs eleven and a half Moons' worth of mass ([section
+5.5](/tutorial/waves/radiance/#matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact)).
+So images must be computed: the array delays its records and adds them ([section
+5.3](/tutorial/waves/diffraction/#delaying-and-adding-the-records-of-many-pixels-points-the-array)).
 
 ## The capstone: which way it turns, with Part 5 alone
 
@@ -168,7 +171,7 @@ short enough for the array to resolve the boxes.
 
 {{paper fig:which-way}}
 
-![The three boxes with Part 5's numbers. (a) Side view, to scale: the wavelength of 10 cm, the near zone of 1.6 cm
+![The three boxes with the numbers of Part 5. (a) Side view, to scale: the wavelength of 10 cm, the near zone of 1.6 cm
 (magnified twenty times in the inset), and the curvature of the fronts across the array, exaggerated tenfold. (b) What
 the focused array sees: an Airy spot for each turning pair, 3.9° wide at half height with its first dark ring 4.7° from
 its centre, green where the pattern turns clockwise as the camera sees it and magenta where it turns anticlockwise;
@@ -284,7 +287,7 @@ $9.2\times10^{17}$ Hz at 15.7 MK.
   explains the radius at which a body's compactness reaches one half.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. III](/paper/#sec:regimes), with its equation
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. III](/paper/#sec:regimes), with its equation
     [](/paper/#eq:nearzone), Figure [](/paper/#fig:regimes) and Table [](/paper/#tab:regimes); the three facts are in
     [*Spin, speed and compactness*](/paper/#par:spin-speed-and-compactness), and the capstone is the scene of
     [*What does not radiate*](/paper/#par:what-does-not-radiate) (Sec. V, Figure [](/paper/#fig:which-way)).

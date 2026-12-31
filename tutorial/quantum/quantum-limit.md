@@ -14,7 +14,8 @@ Two free masses of a gram, a centimetre apart, drift relative to each other unde
 that drift as a pixel of the camera. What stops it from reading a tide as small as we like? Watching a free mass
 disturbs it, and we derive the limit from the uncertainty relation of [section 8.2](/tutorial/quantum/operators/) and the
 states of sections [8.1](/tutorial/quantum/states/), [8.3](/tutorial/quantum/quanta/#its-energies-are-evenly-spaced-and-the-lowest-is-not-zero), [8.4](/tutorial/quantum/spin/)
-and [8.5](/tutorial/quantum/counting-quanta/#counting-adds-no-noise-but-needs-quanta). A second limit holds for every way of reading.
+and [8.5](/tutorial/quantum/counting-quanta/#counting-adds-no-noise-but-needs-quanta). Two further limits do not depend on
+the way of reading.
 
 ::: plain
 To read where a mass is, something must touch it, such as light bouncing off it. The touch gives the mass a small kick
@@ -25,8 +26,10 @@ width of a proton.
 
 This limit belongs to one way of reading, and cleverer readings beat it. What no reading beats is the speed at which
 any quantum state can change, which is set by the spread of its energy. A camera too heavy for its size would be a
-black hole, so its energy of interaction with a scene is limited, and from this no camera could watch a person with a
-signal-to-noise ratio better than about $10^{70}$. The picture would still be blurred by 1.5°.
+black hole, so its energy of interaction with a scene is limited. On a rough estimate from this, no camera could watch
+a person with a signal-to-noise ratio better than about $10^{70}$, and the picture would still be blurred by 1.5°. The
+kick sets a lower limit. A picture kicks the person too, and one sharper than 2.35° from a metre away would cost more
+energy than the person's whole mass contains.
 
 A counter of gravitons adds no noise, but each graviton it counts tells only about one bit about its direction.
 :::
@@ -450,7 +453,7 @@ $$\boxed{F \le 4\langle\chi|\chi\rangle = 4\bigl(\langle\partial\psi|\partial\ps
 $|\partial\psi\rangle = -i(V\tau/\hbar)|\psi_\theta\rangle$, so $\langle\partial\psi|\partial\psi\rangle =
 \langle V^2\rangle\tau^2/\hbar^2$ and $\langle\psi|\partial\psi\rangle = -i\langle V\rangle\tau/\hbar$. The bound is
 $4\sigma_V^2\tau^2/\hbar^2$, the $F_Q$ found from the overlap. **Any measurement.** For the general measurements of
-[the last section of this section](#a-measurement-is-a-set-of-positive-tables-that-add-to-one-and-a-gravitons-click-carries-about-a-bit),
+[the section on measurements below](#a-measurement-is-a-set-of-positive-tables-that-add-to-one-and-a-gravitons-click-carries-about-a-bit),
 $p_k = \langle\psi|\Pi_k|\psi\rangle$, the derivative is $2\,\mathrm{Re}\langle\psi|\Pi_k|\chi\rangle$, and the step
 $|\langle\psi|\Pi_k|\chi\rangle|^2 \le p_k\langle\chi|\Pi_k|\chi\rangle$ is Robertson's argument of section 8.2 with
 the bracket $\langle u|\Pi_k|w\rangle$ in place of $\langle u|w\rangle$, which serves because
@@ -474,8 +477,8 @@ $\SNR \le \matter M_sc^2\tau/2\hbar$ for the signal-to-noise ratio $\SNR$ of
 
 $$\SNR \lesssim \frac{\matter M_sc^2\tau}{\hbar} .$$
 
-The two bounds above are theorems; the assumption is that the scene acts through one fixed coupling and a single
-measurement task.[^ceiling]
+The two bounds above are theorems. The ceiling is a rough estimate and not a proved bound, because it assumes that the
+scene acts through one fixed coupling and a single measurement task.[^ceiling]
 
 For the person of 70 kg watched for the age of the universe, $4.35\times10^{17}$ s, the ceiling is $2.6\times10^{70}$,
 and the blur law gives $1.51°$ ([section 3.7](/tutorial/noise/blur-law/#what-the-law-means)), with or without the
@@ -495,6 +498,55 @@ $4.1\times10^{31}$ and 3.2°, a formal extrapolation (Figure [](#fig:snr-ladder)
 ![Look first at how little the blur moves: sixty-eight powers of ten of signal-to-noise ratio narrow it from 26° to
 1.5°. The ratios are for the person of 70 kg a metre away; the blurs are the exact calculation of section 3.7. The open circle
 at $4\times10^{31}$ is a formal extrapolation.](tut-snr-ladder){#fig:snr-ladder}
+
+## A picture also disturbs its scene, and that sets a lower ceiling
+
+The ceiling above counts only the camera's energy. The scene is disturbed too, because the back-action of [the first
+section](#reading-a-position-disturbs-the-momentum) falls on every body whose place a picture tells. We want the least
+energy that a picture leaves in the body it shows, because a sharper picture leaves more.
+
+We take the model camera of
+[section 3.3](/tutorial/noise/measuring-a-number/#one-mass-a-metre-away-is-placed-to-a-millimetre), a wide flat array
+with white noise, and **a point mass $\matter M_s$, known and at rest**, at the depth $z$. We assume that **each reading
+is over before the body has moved**, and that **the body's motion afterwards is slow compared with light**.
+
+**What the picture tells of the place.** Section 3.3 found the Fisher information that the array's readings hold about
+each coordinate of the mass: $5\mathcal R^2/2z^2$ for each of the two directions across, and $5\mathcal R^2/z^2$ for the
+depth. Here $\mathcal R$ is the signal-to-noise ratio of the whole pattern, with $\mathcal R^2 = (3\pi/16)\,\SNR^2$. The
+three add to
+
+$$F_{\rm place} = \frac{10\,\mathcal R^2}{z^2} = \frac{15\pi}{8}\,\frac{\SNR^2}{z^2} ,$$
+
+in $\mathrm{m^{-2}}$.
+
+**What this costs.** Readings with the Fisher information $F$ about a coordinate can tell it to within $\sigma_0 =
+1/\sqrt F$. By the first section the momentum along that coordinate then has a spread of at least $\hbar/2\sigma_0 =
+\hbar\sqrt F/2$. A spread $\sigma_p$ of the momentum is a mean energy $\sigma_p^2/2\matter M_s$, here
+$\hbar^2F/8\matter M_s$. Adding the three coordinates gives the energy of the **recoil**,
+
+$$\boxed{\;\Delta E \ge \frac{\hbar^2F_{\rm place}}{8\matter M_s} = \frac{15\pi}{64}\,\frac{\hbar^2\,\SNR^2}{\matter
+M_sz^2} .\;} \label{eq:recoil}$$
+
+The units check: $\hbar^2/\matter M_sz^2$ is $\mathrm{J^2\,s^2}$ over $\mathrm{kg\,m^2}$, which is joules. **A number.**
+For the person of 70 kg a metre away, a picture with $\SNR = 10^6$ leaves at least $1.2\times10^{-58}$ J, far too little
+to notice.
+
+**The ceiling.** No time appears in [](#eq:recoil). Many short pictures add their information, and the energies they
+leave add in the same proportion, so a longer exposure buys the same ratio at the same cost. A picture that leaves in the
+body no more than the body's own rest energy $\matter M_sc^2$ (section 6.4) therefore has
+
+$$\boxed{\;\SNR \le \frac{8}{\sqrt{15\pi}}\,\frac{\matter M_scz}{\hbar} = 1.17\,\frac{\matter M_scz}{\hbar} .\;}$$
+
+This is a pure number, the distance to the body over the length $\hbar/\matter M_sc$, which is $5.0\times10^{-45}$ m for
+the person. From a metre away it is $2.3\times10^{44}$, twenty-six powers of ten below the first ceiling, and the blur law gives
+$2.35°$. The picture then holds $4.8\times10^4$ bits for each patch of side $z$, against $1.8\times10^5$ at $2.6\times10^{70}$.
+**A limit.** As $\hbar \to 0$ the cost vanishes, and a classical scene can be looked at without disturbing it.
+
+**What it rests on.** The person is taken as a point. A body that is spread out can have the same field outside it, and
+it takes up more energy, because its outer parts are kicked harder (stated). The formula for slow motion has also been
+carried to where the recoil is no longer slow. The relativistic formula raises the ratio by a fifth and does not change
+the blur (stated). Allowing more energy than the rest energy buys little, since the ratio grows only as the square root
+of the energy and the blur follows the ratio's logarithm.[^recoil]
 
 ## A measurement is a set of positive tables that add to one, and a graviton's click carries about a bit
 
@@ -543,8 +595,7 @@ The mutual information is the difference of the two entropies:
 
 $$\boxed{I = \log_2(2s + 1) - \frac{2s}{(2s + 1)\ln2}\ \text{bits}} .$$
 
-It is 1.17 bits for a graviton, 0.62 for a photon and, as a check, zero for a scalar ($s = 0$), whose click is spread
-evenly whatever its source: three numbers that follow from the one formula. Larger spins point more sharply and tell more.
+It is 1.17 bits for a graviton, 0.62 for a photon and, as a check, zero for a scalar ($s = 0$), whose click is spread evenly whatever its source. Larger spins point more sharply and tell more.
 
 **The Fisher information.** Tilt the source by a small angle $\epsilon$, in radians, from $\hat n_0 = \hat z$ to
 $(\sin\epsilon, 0, \cos\epsilon)$. A click at $\hat n = (\sin\vartheta\cos\varphi, \sin\vartheta\sin\varphi,
@@ -565,8 +616,9 @@ $\hbar$, as in section 8.4. This is the turn $e^{-i\theta V\tau/\hbar}$ of [the 
 section](#no-state-changes-faster-than-its-energy-spread-allows-and-that-caps-every-camera) with $\epsilon$ for
 $\theta$ and $S_\perp$ for $V\tau/\hbar$, so the quantum Fisher information gives the quantum limit for one angle
 alone, $F_Q = 4\,\mathrm{Var}(S_\perp) = 2s$: in a coherent state each of the $2s$ spins one half adds $\tfrac14$ to
-the variance. The click draws half of it.[^bits] **A number.** One graviton a second for half an hour, 1800 gravitons
-with $F = 2$ each, gives $F = 3600$ per angle, and an error of $1/\sqrt{3600} = 0.0167$ rad, $0.95°$: the direction of
+the variance. The click draws half of it.[^bits] **A number.** The Sun's core sends about one graviton a second through each
+square metre at the Earth ([R10b](/tutorial/glow/reading-section-ix/#a-counting-pixel-finds-the-suns-core-to-a-degree-in-half-an-hour)).
+One a second for half an hour, 1800 gravitons with $F = 2$ each, gives $F = 3600$ per angle, and an error of $1/\sqrt{3600} = 0.0167$ rad, $0.95°$: the direction of
 the Sun's core to a degree in half an hour.
 
 ## Each kind of detector reads its own part of the tide
@@ -598,8 +650,9 @@ the mass to 10 kg, the time to 100 s and the separation to 10 cm, and check the 
 **The idea to keep: reading a free mass disturbs it, so following it for a time $\tau$ is limited to
 $\sqrt{\hbar\tau/m}$, which lets two gram masses read a tide of about $10^{-13}\,\mathrm{s^{-2}}$ in a second; that
 limit belongs to one way of reading and can be beaten. What cannot be beaten is the rate at which any state can change,
-set by its energy, and with the largest energy a camera can have without becoming a black hole it caps the signal from a
-person at about $10^{70}$, a blur of 1.5°.**
+set by its energy. On a rough estimate, with the largest energy a camera can have without becoming a black hole, it caps
+the signal from a person at about $10^{70}$, a blur of 1.5°. The recoil that a picture leaves in the person caps it lower,
+at about $2\times10^{44}$ from a metre away, a blur of 2.35°, however long the exposure.**
 
 ::: problems
 ### Practice
@@ -613,10 +666,11 @@ $\sigma_{\rm SQL} = \sqrt{1.055\times10^{-34}\times100/10}\unit m = 3.2\times10^
 for the distance of the two.
 :::
 
-**[8.6]** Why can the standard quantum limit be beaten, but not the ceiling of $10^{70}$?
+**[8.6]** Why can a cleverer reading beat the standard quantum limit, but not the ceiling of $10^{70}$?
 
 ::: solution
-The limit comes from one way of reading. The ceiling comes from how fast any state can change, whatever is read.
+The limit comes from one way of reading. The ceiling comes from how fast any state can change, whatever is read. Its
+number is still a rough estimate, for a scene read through one fixed coupling.
 :::
 
 **[8.6]** How many bits does one graviton's click carry about its direction, and why does a photon's carry fewer?
@@ -661,8 +715,7 @@ of their number $n$: $n^2\times1.2\times10^{-33} = 10^{-6}$ gives $n = 2.9\times
 about 2800 times the distance from the Earth to the Sun.
 :::
 
-**[8.6]** Show that a spin coherent state of spin $s$, turned by a small angle about an axis across its direction, has
-the quantum Fisher information $2s$, and that the click measurement of the last section, with $F = s$, is not the best
+**[8.6]** Show that a spin coherent state of spin $s$, turned by a small angle about an axis across its direction, has the quantum Fisher information $2s$, and that the click measurement, with $F = s$, is not the best
 measurement for that one angle.
 
 ::: solution
@@ -684,6 +737,16 @@ blur of $1.51°$. The camera of mass $3c^2/2G = 2.0\times10^{27}$ kg pulls at 3 
 $9.81\unit{m\,s^{-2}}$ has $1.3\times10^{12}$ kg, so the ceiling falls by the same factor to $1.7\times10^{55}$, where the
 blur is $1.91°$.
 :::
+
+**[8.6]** The energy that would warm the person of 70 kg by one kelvin is about $2.5\times10^5$ J, at $3500\unit{J}$ per
+kilogram and kelvin. What signal-to-noise ratio does it buy from a metre away, by [](#eq:recoil), and what blur? Compare
+both with those of the person's rest energy.
+
+::: solution
+$\SNR = \sqrt{64\matter M_sz^2\Delta E/15\pi\hbar^2} = 4.6\times10^{37}$. Then $q_c - \ln q_c = \ln(\pi\times4.6\times10^{37})$
+gives $q_c = 92$, and the blur is $2.75°$. The rest energy, $6.3\times10^{18}$ J, is $2.6\times10^{13}$ times larger, and
+buys a ratio five million times larger and a blur only 0.4° sharper.
+:::
 :::
 
 ::: paper
@@ -691,6 +754,7 @@ blur is $1.91°$.
   limit, the gradiometers, the sphere's five numbers and $\curv{\tB}$ in an interferometer.
 - Section IV's [plain words](/paper/#sec:near-field) and [*Limits on sensitivity*](/paper/#par:limits-on-sensitivity):
   the ceiling $\SNR \lesssim \matter M_sc^2\tau/\hbar$, $10^{70}$, $1.5°$, $10^{55}$ and $1.9°$.
+- [*The energy cost of a reading*](/paper/#sec:cost): the recoil of the scene, $2.3\times10^{44}$ and $2.35°$.
 - Section IX's [*Counting or recording*](/paper/#par:counting-or-recording): Caves's half quantum, counting with no
   noise, the coherent-state measurement, 1.17 bits, the Fisher information $s$ and the Sun's core in half an hour.
 - Section VII's [*What a lens would add*](/paper/#par:what-a-lens-would-add): why combining the field before detection
@@ -719,17 +783,20 @@ blur is $1.91°$.
 [^reduced]: The same spread follows from the motion of the distance itself, which is that of one body of the
     **reduced mass** $\matter m_1\matter m_2/(\matter m_1 + \matter m_2)$, here $\matter m/2$.
 
-[^pixel]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as the ideal pixel that resolves
+[^pixel]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as the ideal pixel that resolves
     $9\times10^{-14}\,\mathrm{s^{-2}}$.
 
 [^hsql]: The units check: $\mathrm{J\,s}/(\mathrm{kg\,s^{-2}\,m^2}) = \mathrm s = \mathrm{Hz^{-1}}$, whose square
     root is $\mathrm{Hz^{-1/2}}$.
 
-[^recording]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, which concludes that a thermal
+[^recording]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IX, which concludes that a thermal
     gravitational image recorded pixel by pixel would be buried in that noise.
 
-[^ceiling]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its ceiling of about $10^{70}$ on
+[^ceiling]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its ceiling of about $10^{70}$ on
     the signal-to-noise ratio for a person.
+
+[^recoil]: This is the recoil of Heisenberg's microscope. Discussed in *The gravitational camera* (Mohsenvand 2026), in the
+    section [*The energy cost of a reading*](/paper/#sec:cost), as its equation [](/paper/#gccost:array).
 
 [^povm]: Any such measurement can be made by letting the system touch a second one and then making a measurement of
     the kind of section 8.1 on the two together (Naimark's theorem).
@@ -742,9 +809,10 @@ blur is $1.91°$.
 
 [^gert]: M. E. Gertsenshtein, *Soviet Physics JETP* 14, 84 (1962); J. Plebanski, *Physical Review* 118, 1396 (1960).
 
-[^combine]: First shown in *The gravitational camera* (Mohsenvand 2026), Secs. VII and IX,
+[^combine]: Discussed in *The gravitational camera* (Mohsenvand 2026), Secs. VII and IX,
     [*Counting or recording*](/paper/#par:counting-or-recording), that combining before detection is what lets a camera
     form an image from counted gravitons.
 
-[^bits]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, with the 1.17 bits and the Fisher
-    information $s$ per graviton, half the quantum limit $2s$ for one angle alone.
+[^bits]: F. T. Arecchi and colleagues (1972) describe the coherent states of a spin [@Arecchi1972]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. IX, with the 1.17 bits and the Fisher information $s$ per graviton,
+    half the quantum limit $2s$ for one angle alone.

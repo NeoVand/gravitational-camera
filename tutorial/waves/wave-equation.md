@@ -102,7 +102,7 @@ in this way is a **travelling wave**.
 **A number.** A sharp twist at one end of a steel rod 1 m long reaches the other end
 $1/3000 = 0.33$ ms later, with its shape unchanged.[^rod]
 
-The equation is linear, so two waves add without disturbing each other. A hump $u_{\rm R}(x - ct)$ moving right
+The equation is linear, so two waves add without disturbing each other. Let a hump $u_{\rm R}(x - ct)$ moving right
 meet the equal dip $-u_{\rm R}(x + ct)$ moving left. At $t = 0$ the line is flat for an instant, but it is not at rest,
 because its velocity is $\dot u = -2c\,u_{\rm R}'(x)$. The half of the line ahead of the hump, where $u_{\rm R}$ falls,
 moves up, and the half behind it moves down. A moment later both shapes emerge unchanged (Figure [](#fig:wave-pulses)).
@@ -144,8 +144,8 @@ metres. The number of crests that pass a fixed point each second is the **freque
 \omega/2\pi$, in hertz. With [](#eq:dispersion) they give $\lambda = c/f$.
 
 **Numbers.** A gravitational wave of 1 kHz is $2.998 \times 10^8/1000 = 300$ km long; a shear wave in steel of the same
-frequency is 3 m long. At one frequency the wavenumbers are in the ratio of the speeds,
-$c_T/c = 1.0 \times 10^{-5}$.[^quantum] So across a body much smaller than
+frequency is 3 m long. The wavenumber is $\omega$ over the speed, so at one frequency the gravitational wave's is
+$c_T/c = 1.0 \times 10^{-5}$ of the shear wave's.[^quantum] So across a body much smaller than
 300 km, such as the steel ball, a gravitational wave shears every point alike.
 
 **A non-example.** The pattern $\cos(kx)\cos(\omega t)$ with $\omega = ck$ also solves the wave equation, but its crests
@@ -260,15 +260,16 @@ space is a non-example: it has $n = 1$ exactly, by [](#eq:dispersion). When $n$ 
 different frequencies travel at different speeds, and a pulse changes its shape as it goes. Such a medium is
 **dispersive**.
 
-Matter slows a gravitational wave by its own gravity. Peters's index for matter of density $\matter\rho$, derived
-from the wave's motion in the matter's own Newtonian field in
-[section 7.8](/tutorial/geometry/wave-energy/), is[^peters]
+Matter slows the crests of a gravitational wave by its own gravity. Peters's index for matter of density
+$\matter\rho$, derived from the wave's motion in the matter's own Newtonian field in [section
+7.8](/tutorial/geometry/wave-energy/), is[^peters]
 
 $$n - 1 = \frac{2\pi G\matter\rho}{\omega^{2}} .$$
 
 The units agree, since $G\matter\rho$ is in $\mathrm{s^{-2}}$, like $\omega^2$. For steel at 1 kHz,
-$n - 1 = 8.3 \times 10^{-14}$. The index exceeds one, so matter slows the wave, and it falls as $1/\omega^2$: matter is
-dispersive for gravitational waves.
+$n - 1 = 8.3 \times 10^{-14}$. The index exceeds one, so matter slows the crests, and it falls as $1/\omega^2$: matter is
+dispersive for gravitational waves. This index gives the speed of the crests alone. It does not mean that a pulse
+arrives late.
 
 ## A sharp change of index sends part of a wave back
 
@@ -518,19 +519,20 @@ $$\tau = \frac{32\pi R\,c_T^2}{\omega Qc^3}\cdot\frac{3\mathcal Cc^2}{4\pi R^2} 
 [^rod]: The angle of twist of a round rod obeys [](#eq:wave-1d) with the speed $c_T$ for any thickness. A bending wave
     would change its shape as it goes, because its speed depends on its wavelength.
 
-[^quantum]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. III: a solid without friction absorbs a
-    gravitational wave only at its surface. The reason involves the quanta of sound, which Part 10 introduces.
+[^quantum]: A solid without friction absorbs a gravitational wave only at its surface, as Dyson found (1969)
+    [@Dyson1969]. The reason involves the quanta of sound, which Part 10 introduces. Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. VI.
 
 [^S]: The unit of $S$ is pascals times metres per second, which is watts per square metre.
 
 [^alpha]: The letter $\alpha$ was a phase in section 1.5b and is a deflection angle in Part 11. The index $n$ is not
     the noise $n(t)$ of section 3.2.
 
-[^cone]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^cone]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:cone): at zero frequency the paper's $\kappa = K$, with $K$ a wavenumber across its camera.
 
-[^peters]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VII, as its equation
-    [](/paper/#eq:index), which also shows that the matter's own stiffness adds less still.
+[^peters]: The index is Peters's (1974) [@Peters1974]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec.
+    VII, as its equation [](/paper/#eq:index), which also shows that the matter's own stiffness adds less still.
 
-[^hawking]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
+[^hawking]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
     [](/paper/#eq:alpha).

@@ -122,7 +122,7 @@ of that average,
 $$\sym{symmetrized-spectrum}{\bar S_{yy}}(\omega) = \int\tfrac12\langle y(t)\,y(0) + y(0)\,y(t)\rangle\,e^{i\omega t}\,
 \dd t .$$
 
-It is two-sided, as in 3.2, so that $\langle y^2\rangle = \int\bar S_{yy}\,\dd\omega/2\pi$, in the square of the unit of
+It is two-sided, as in section 3.2, so that $\langle y^2\rangle = \int\bar S_{yy}\,\dd\omega/2\pi$, in the square of the unit of
 $y$ times a second.
 
 **The oscillator.** We take 4.1's cart of mass $\matter m$ on a spring of angular frequency $\omega_0$, with its damping
@@ -149,8 +149,11 @@ area at $\pi\omega_0/2k = \pi/2\matter m\omega_0$. Since $\mathrm{Im}\,\chi$ is 
 $$\mathrm{Im}\,\chi(\omega) = \frac{\pi}{2\matter m\omega_0}\,\bigl[\delta(\omega - \omega_0) - \delta(\omega +
 \omega_0)\bigr] .$$
 
-We divide the tremor by the friction, line by line. At $+\omega_0$ the ratio is $2\matter m\omega_0x_{\rm
-zp}^2\coth(\hbar\omega_0/2\kB T) = \hbar\coth(\hbar\omega_0/2\kB T)$. At $-\omega_0$ it is minus this, which is
+We divide the tremor by the friction, line by line. At $+\omega_0$ the ratio is
+
+$$2\matter m\omega_0x_{\rm zp}^2\coth(\hbar\omega_0/2\kB T) = \hbar\coth(\hbar\omega_0/2\kB T) .$$
+
+At $-\omega_0$ it is minus this, which is
 $\hbar\coth(\hbar\omega/2\kB T)$ at $\omega = -\omega_0$ because $\coth$ is odd. So the ratio is
 $\hbar\coth(\hbar\omega/2\kB T)$ at both lines, and since $\omega_0$ is any frequency,
 
@@ -269,7 +272,9 @@ and $A = \int\matter\rho|\nabla h|^2\,\dd V$,
 $$\boxed{\begin{aligned}\kB T\chi_0 &\le \langle\delta\matter Q_h^2\rangle\\ &\le \frac\hbar2\sqrt{A\chi_0}\,
 \coth\Bigl(\frac{\hbar}{2\kB T}\sqrt{\frac{A}{\chi_0}}\Bigr) ,\end{aligned}}$$
 
-which holds for any body whose compliance and sum are finite.[^bounds]
+which holds for any body whose compliance and sum are finite. It is the inequality of Falk and Bruch (1969), which
+Dyson, Lieb and Simon (1978) also proved [@FalkBruch1969; @DysonLiebSimon1978], applied to a moment of a
+body.[^bounds]
 
 ::: derivation
 ### The second derivative of $\sqrt X\coth(s\sqrt X)$
@@ -466,6 +471,8 @@ absorption 1.064, 6% low and 6% high. Their average, which the thermometer reads
   separates what geometry fixes of a black hole's temperature from what needs $\hbar$.
 - H. B. Callen and T. A. Welton, *Physical Review* 83, 34 (1951), first proved the quantum theorem; R. Kubo, *Reports on
   Progress in Physics* 29, 255 (1966), gives the response as a commutator and the general proofs.
+- H. Falk and L. W. Bruch, "Susceptibility and fluctuation", *Physical Review* 180, 442 (1969): the bounds on the static
+  jitter.
 :::
 
 [^letters]: Here $\mu(\dd\omega)$ is a weight of frequencies, not the shear modulus $\matter\mu$, and $c_n$ is a mode's
@@ -478,8 +485,8 @@ absorption 1.064, 6% low and 6% high. Their average, which the thermometer reads
 [^damped]: At $\Gamma/\omega_0 = 0.01$, 0.1 and 0.5 a mode reaches 0.997, 0.969 and 0.867 of the bound at absolute
     zero, and closer when warm.
 
-[^bounds]: First shown in *The gravitational camera* (Mohsenvand 2026), Appendix A, as its equation
+[^bounds]: Discussed in *The gravitational camera* (Mohsenvand 2026), Appendix A, as its equation
     [](/paper/#eq:jitter-bounds).
 
-[^hair]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+[^hair]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:hair-commutator) with $g = h$.

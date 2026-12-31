@@ -289,7 +289,7 @@ A P wave squeezes and stretches the rock, so it changes the density. A shear wav
 changes wherever the P waves have passed, and with it the pull everywhere.
 
 **The lead.** An earthquake's slow waves have frequencies near $f = 0.032\unit{Hz}$, so the edge of their near zone,
-$c/2\pi f$, lies $1.5 \times 10^6$ km away, and a station 1000 km away is at $6.6 \times 10^{-4}$ of that distance. By
+$c/2\pi f$, lies $1.5 \times 10^6$ km away, and a station 1000 km away is at $6.7 \times 10^{-4}$ of that distance. By
 the last section the station then feels the Newtonian field of the density as it is now, and the change reaches it in
 the time $r/c$, while the shaking needs $r/v_P$. So the change in gravity leads the shaking by
 
@@ -425,11 +425,11 @@ The $N$ terms with $s = s'$ are each 1. The others average to zero when the phas
 wavelengths apart, when we average over directions. So the average of $|\mathcal A|^2$ is $N$, and the whole radiates
 $N$ times the power of one. This is **incoherent addition**: the powers add.
 
-**A number.** The generators of a continental power grid, such as Europe's, turn 50 times a second in step, and their
-nearly round rotors send waves through their slight lopsidedness. A rotor looks the same after half a turn, so the
-waves have twice that frequency, 100 Hz. They are $2.998 \times 10^8/100 = 3000$ km long, and the
-grid stretches over more than one wavelength. Its array factor then changes with the direction $\hat n$, so the grid
-has a shape that waves can show: it is a source larger than its wave.
+**A number.** Many of the large generators of a continental power grid, such as Europe's, turn 50 times a second in
+step, and their nearly round rotors send waves through their slight lopsidedness. A rotor looks the same after half a
+turn, so the waves have twice that frequency, 100 Hz. They are $2.998 \times 10^8/100 = 3000$ km long, and the grid
+stretches over more than one wavelength. Its array factor then changes with the direction $\hat n$, so the grid has a
+shape that waves can show: it is a source larger than its wave.
 
 ## Only the $1/r$ part carries energy to infinity
 
@@ -446,8 +446,8 @@ near part, gives $b\dot b/4\pi r$, which falls with the distance and, since $b\d
 $\tfrac12b^2$, averages to zero over a cycle. The near part takes energy out and brings it back, and carries none to
 infinity.
 
-**What it means.** The near part is the field that the source keeps with it, the field that does not radiate, which a
-camera beside a black hole reads. The wave part is what the source sends away, and its energy is the same through every
+**What it means.** The near part is the field that the source keeps with it, the field that does not radiate.
+The wave part is what the source sends away, and its energy is the same through every
 sphere only because it falls as $1/r$.
 
 ## In the field of a mass a burst arrives followed by a tail
@@ -526,7 +526,7 @@ the order of the depth $|\field\Phi|/c^2$ of the mass's potential at the distanc
 source and a camera two astronomical units apart, with $G\matter M_\odot/c^2 = 1477\unit{m}$ and $r = 3.0 \times
 10^{11}\unit{m}$, the tail holds $6.6 \times 10^{-9}$ of the burst.
 
-Tails are general: DeWitt and Brehme found them in the Green's functions of every curved spacetime [@DeWitt1960], and
+Tails are general: DeWitt and Brehme found them in the Green's functions of a general curved spacetime [@DeWitt1960], and
 for a pair of bodies in orbit the tail of their own waves, scattered by the field of their total mass, shifts the phase
 of the wave by an amount set by that mass [@BlanchetDamour1992]. Near a black hole the same scattering is the barrier
 in the wave equation of [section 11.3](/tutorial/black-holes/hawking/#mode-by-mode-a-hole-is-a-grey-body).[^tails]
@@ -650,8 +650,8 @@ projector $\Lambda_{ij,kl}(\hat n)$ turns $\field{\bar h}_{kl}$ into $\field h^{
   zones for light.
 :::
 
-[^zone]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. III, as its equation
-    [](/paper/#eq:nearzone) and its Fig. [](/paper/#fig:regimes).
+[^zone]: Light has the same zones (Jackson, *Classical Electrodynamics*). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. III, as its equation [](/paper/#eq:nearzone) and its Fig. [](/paper/#fig:regimes).
 
 [^s]: Not the ripple ratio $s$ of section 3.7. A subscript $s$ in the section on many sources numbers the sources, and
     the strength $b$ of a point source is not the impact parameter $b$ of section 1.8.
@@ -663,15 +663,16 @@ projector $\Lambda_{ij,kl}(\hat n)$ turns $\field{\bar h}_{kl}$ into $\field h^{
     $2/r^3$ in size, but the middle one, $2\sqrt2/r^3$, is larger: between $kr = 1$ and 2 no single term rules. Taken as
     groups, the two terms that fall faster than $1/r$ and the wave term are equal at $kr = 2.2$.
 
-[^bh]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, in its paragraph on a pair of black holes
+[^bh]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, in its paragraph on a pair of black holes
     from the near zone to the wave zone.
 
 [^quad]: A quadrupole's outgoing field has the radial factor $e^{ikr}\bigl(1 + 3i/kr - 3/(kr)^2\bigr)/kr$ (Jackson,
     section 9.6). For small $kr$ it is $-3/(kr)^3$ times $1 + \tfrac16(kr)^2 + \dots$; differentiating gives
     $1 + \tfrac1{18}(kr)^2$ for the slope.
 
-[^aberration]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in its paragraph on the absence
-    of gravitational aberration.
+[^aberration]: The delay cancels at this order also for bodies that accelerate, as Carlip showed (2000)
+    [@Carlip2000]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, in its paragraph on the
+    absence of gravitational aberration.
 
 [^u]: Not the retarded time $u = t - r/c$ that other texts use for it: here $u$ is the field.
 
@@ -685,9 +686,9 @@ projector $\Lambda_{ij,kl}(\hat n)$ turns $\field{\bar h}_{kl}$ into $\field h^{
 [^n]: Elsewhere $\hat n$ points from the pixel toward the source (section 1.1), and a wave then travels along $-\hat n$.
     Here $\hat n$ points from the source toward the field point, along the travel of the wave.
 
-[^wavezone]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
-    [](/paper/#eq:wave-zone), where the sphere $|\vect k| = \omega/c$ is also the basis of the camera's aperture
-    argument.
+[^wavezone]: The same holds for light and its currents (Jackson, *Classical Electrodynamics*). Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:wave-zone), where the sphere
+    $|\vect k| = \omega/c$ is also the basis of the camera's aperture argument.
 
 [^index]: The index $s$ numbers the sources and is not the source $s(\vect x, t)$.
 

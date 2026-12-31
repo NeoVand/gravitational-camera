@@ -58,7 +58,7 @@
 				>×</button
 			>
 		</header>
-		<p class="kind">{entry.kind}</p>
+		<p class="kind">{@html entry.kindHtml}</p>
 		<p class="meaning">{@html entry.meaningHtml}</p>
 		<p class="where">
 			{#if entry.defined.href}

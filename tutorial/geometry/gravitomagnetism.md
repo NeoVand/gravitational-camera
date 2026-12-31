@@ -63,7 +63,7 @@ derives. On the equator, 1 m apart, this is $1.6\times10^{-20}\unit{rad\,s^{-1}}
 the other would take about 900 times the age of the universe. A turning of the pixel's own axes is not curvature: all
 its gyroscopes turn alike relative to those axes.
 
-**The trace is always zero.** The pair symmetry of 7.2 gives $\curv R_{pqi0} = \curv R_{i0pq} = -\curv R_{0ipq}$, so
+**The trace is always zero.** The pair symmetry of section 7.2 gives $\curv R_{pqi0} = \curv R_{i0pq} = -\curv R_{0ipq}$, so
 
 $$\curv\tB_{ii} = \tfrac12c^2\epsilon_{ipq}\curv R_{pqi0} = -\tfrac12c^2\epsilon_{ipq}\curv R_{0ipq} .$$
 
@@ -83,7 +83,7 @@ $\epsilon_{ijk}\epsilon_{ipq} = \delta_{jp}\delta_{kq} - \delta_{jq}\delta_{kp}$
 
 $$\epsilon_{kij}\curv\tB_{ij} = \tfrac12c^2\bigl(\curv R_{jkj0} - \curv R_{kjj0}\bigr) = c^2\curv R_{jkj0} .$$
 
-The Ricci tensor of 7.3 is $\curv R_{k0} = \curv R^\alpha{}_{k\alpha0}$. Its term $\alpha = 0$ vanishes, because
+The Ricci tensor of section 7.3 is $\curv R_{k0} = \curv R^\alpha{}_{k\alpha0}$. Its term $\alpha = 0$ vanishes, because
 $\curv R_{0k00}$ is antisymmetric in its last pair, and raising a spatial index changes nothing, so
 
 $$\boxed{\;\epsilon_{kij}\curv\tB_{ij} = c^2\curv R_{k0} .\;} \label{eq:ricci}$$
@@ -121,7 +121,7 @@ much longer than light takes to cross it. The observer is at rest in 7.4's harmo
 $$\field h_{0i} = -\frac{4G}{c^3}\field A_i ,\qquad \sym{flow-potential}{\field{\vect A}}(\vect x) =
 \int\frac{\matter\rho\vect v(\vect y)}{|\vect x - \vect y|}\,\dd^3y .$$
 
-(7.4 boxed it for $\field{\bar h}_{0i}$, which equals $\field h_{0i}$ off the diagonal.) Here $\matter\rho\vect v$ is the mass flux, in $\mathrm{kg\,m^{-2}\,s^{-1}}$, and $\field{\vect
+(section 7.4 boxed it for $\field{\bar h}_{0i}$, which equals $\field h_{0i}$ off the diagonal.) Here $\matter\rho\vect v$ is the mass flux, in $\mathrm{kg\,m^{-2}\,s^{-1}}$, and $\field{\vect
 A}$ is the **potential of the flow** of section
 [2.8](/tutorial/outside/flows/#a-flow-has-a-potential-of-its-own-built-like-the-gravitational-one), in $\mathrm{kg\,s^{-1}}$.
 The others are
@@ -202,13 +202,13 @@ ratio of $8.1\times10^{-9}$.
 [1.5](/tutorial/newton/five-numbers/#averaged-over-the-sky-the-tidal-weight-vanishes) did for the tide. The matter in a
 small patch of sky of solid angle $\dd\Omega$ round $\hat n$, between the distances $r$ and $r + \dd r$ from the pixel,
 has the mass $\matter\rho\,r^2\,\dd r\,\dd\Omega$, so it replaces $\matter M\vect v/r^3$ by $\dd\Omega\,\matter\rho\vect v\,\dd r/r$. Adding along each line of sight,
-and then over the directions, gives
+and then over the directions, gives[^column]
 
 $$\begin{gathered}\curv\tB_{ij} = \frac{3G}{c}\int\dd\Omega\,\bigl[\hat n_i(\hat n\times\vect J)_j + \hat n_j(\hat
-n\times\vect J)_i\bigr],\\ \vect J(\hat n) = \int\matter\rho\,\vect v(r\hat n)\,\frac{\dd r}{r} ,\end{gathered}
+n\times\vect J)_i\bigr],\\ \vect J(\hat n) = \int\matter\rho\,\vect v(r\hat n)\,\frac{\dd r}{r} .\end{gathered}
 \label{eq:current-column}$$
 
-[^column] Its integral $\vect J(\hat n)$ is section 2.8's [current
+The integral $\vect J(\hat n)$ is section 2.8's [current
 column](/tutorial/outside/flows/#the-current-column-is-the-flow-along-a-line-of-sight-weighted-by-inverse-distance), the
 mass flux along the line of sight, each part weighted by the inverse of its distance.
 
@@ -276,8 +276,8 @@ camera tells which way an invisible beam travels, by the sign of $\curv\tB_{xy}$
 absorber apart is at rest, so it changes the tide (section 6.5) but adds nothing to $\curv\tB$.
 
 **A standing wave.** Two equal beams travelling opposite ways, as between the two mirrors of an interferometer's arm,
-carry opposite momentum. Averaged over a cycle of the light their momentum flux is zero, so they have no flow potential
-and no magnetic part beside them, while their energies and pressures add in the tide.
+carry opposite momentum. Averaged over a cycle of the light, their energy fluxes cancel, so together they carry no momentum. They
+therefore have no flow potential and no magnetic part beside them, while their energies and pressures add in the tide.
 
 ## A spinning round body is a spin dipole
 
@@ -448,15 +448,15 @@ through the static field of a mass, was predicted at 6606 and measured at $6602 
 
 A loop of mirrors at rest, with light sent round it both ways, is a gyroscope spread over an area. We want the
 difference in the light's two times round the loop in a steady weak field, which J. Frauendiener studied
-[@Frauendiener2020]. We assume, as for gyroscopes, a **steady weak field** with the entries $\field h_{0i}$ of 7.4, and
+[@Frauendiener2020]. We assume, as for gyroscopes, a **steady weak field** with the entries $\field h_{0i}$ of section 7.4, and
 mirrors **at rest** in the pixel's frame.
 
 **One way round.** Light has $\dd s^2 = 0$. With 7.1's metric, $c\,\dd t = X$ and $\dd l^2 = (\delta_{ij} + \field
 h_{ij})\,\dd x^i\dd x^j$ the square of a small step's length,
 
-$$-(1 + \field h_{00})X^2 + 2\field h_{0i}\,\dd x^i\,X + \dd l^2 = 0 .$$
+$$-(1 - \field h_{00})X^2 + 2\field h_{0i}\,\dd x^i\,X + \dd l^2 = 0 .$$
 
-To first order the root is $X = (1 - \tfrac12\field h_{00})\,\dd l + \field h_{0i}\,\dd x^i$, as substituting it back
+To first order the root is $X = (1 + \tfrac12\field h_{00})\,\dd l + \field h_{0i}\,\dd x^i$, as substituting it back
 shows. Only the last term changes sign when the light goes the other way, along $-\dd x^i$. So the two times round the
 loop differ by
 
@@ -479,8 +479,7 @@ with $\vect X$ the position of the loop's centre of area from the pixel, in metr
 $\mathrm{m^3}$ over $\mathrm{m^3\,s^{-3}}$ is seconds. A loop centred on the pixel reads nothing at this order, because
 the turning grows in opposite directions on its two sides; a loop off to the side reads $\curv\tB$ times its offset, as
 a second gyroscope at its centre would. **A number.** On the equator, where $\curv\tB_{xz} = -4.79\times10^{-12}\unit{s^{-2}}$,
-a loop of 1 km² facing along $x$ with its centre 1 km north of the pixel gives $7\times10^{-28}$ s. The Earth's turning
-gives the same loop $4\Omega S/c^2 = 3\times10^{-15}$ s, so the loop's own turning against the
+a loop of 1 km² facing north, along $z$, with its centre 1 km above the pixel, gives $7\times10^{-28}$ s. The Earth's turning gives the same loop $4\Omega S/c^2 = 3\times10^{-15}$ s, so the loop's own turning against the
 gyroscopes must be held below about two parts in $10^{13}$ of the Earth's.
 
 ## The name comes from electromagnetism, which guides but does not prove
@@ -546,7 +545,8 @@ there turn each second relative to one a metre above it?
 
 ::: solution
 $7.15\times10^{-12}\unit{s^{-2}} \times (1 - 0.4) = 4.29\times10^{-12}\unit{s^{-2}}$, and a turning of
-$|\curv\tB_{xz}|/c = 1.6\times10^{-20}$ radians each second for the real Earth.
+$|\curv\tB_{xz}|/c = 1.4\times10^{-20}$ radians each second. The real Earth gives $4.79\times10^{-12}\unit{s^{-2}}$ and
+$1.6\times10^{-20}$ radians each second.
 :::
 
 **[7.5]** The 70 kg person of section 7.4 walks at $1.4\unit{m\,s^{-1}}$ along a straight line that passes 1 m from a
@@ -589,7 +589,7 @@ and for a uniform Mars. Which planet gathers more of its mass toward its centre,
 ::: solution
 Here $\Omega = 7.09\times10^{-5}\unit{s^{-1}}$, so the equator moves at $\Omega R = 241\unit{m\,s^{-1}}$. The factor
 in front of [](#eq:earth) is $2.63\times10^{-12}\unit{s^{-2}}$, so the reading is $2.63\times10^{-12} \times 0.636 =
-1.67\times10^{-12}\unit{s^{-2}}$, against $1.58\times10^{-12}\unit{s^{-2}}$ for a uniform Mars. The Earth's 0.331 is
+1.68\times10^{-12}\unit{s^{-2}}$, against $1.58\times10^{-12}\unit{s^{-2}}$ for a uniform Mars. The Earth's 0.331 is
 the smaller, so the Earth gathers more mass toward its centre: its core raises the reading by 12 per cent, Mars's by 6.
 :::
 
@@ -606,7 +606,7 @@ $\curv\tB_{xy}$ into $-\curv\tB_{xy}$, so yes: the pattern turns with the line f
 
 ### The camera
 
-A point mass $\matter M$ sways across the line of sight, at $d\sin\omega t$ along $\hat y$, and the pixel is a distance
+**[7.5]** A point mass $\matter M$ sways across the line of sight, at $d\sin\omega t$ along $\hat y$, and the pixel is a distance
 $r \gg d$ away along $\hat x$. Show that the amplitudes of $|\curv\tB|$ and $|\delta\curv\tE|$ have the ratio $\omega r/c
 = kr$.
 
@@ -641,25 +641,27 @@ $3\sqrt2\,G\matter M\omega d/cr^3$, and the ratio is $kr$.
   current loop and the magnetic multipoles, the electromagnetic home of the spin dipole.
 :::
 
-[^earth]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), in
+[^earth]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), in
     [*The Earth's own tide*](/paper/#par:the-earths-own-tide).
 
-[^mag]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
-    [](/paper/#eq:magnetic).
+[^mag]: A standard quantity, which D. A. Nichols and colleagues (2011) use to picture a field [@Nichols2011].
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:magnetic).
 
 [^matter]: The paper's [*Matter at the pixel*](/paper/#par:matter-at-the-pixel) (Sec. VIII) states the same part.
 
-[^column]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equations
+[^column]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equations
     [](/paper/#eq:magnetic-point) and [](/paper/#eq:current-column), in
     [*The magnetic picture*](/paper/#par:the-magnetic-picture).
 
-[^ratio]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^ratio]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:magnetic-ratio).
 
-[^spin]: This is the spin term of equation [](/paper/#eq:multipole) of *The gravitational camera* (Sec. XI).
+[^spin]: The expansion is K. S. Thorne's (1980) [@Thorne1980]. This is the spin term of equation
+    [](/paper/#eq:multipole) of *The gravitational camera* (Mohsenvand 2026), Sec. XI.
 
-[^beam]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. X](/paper/#sec:affordances), for
-    a beam of light seen from the side.
+[^beam]: R. C. Tolman, P. Ehrenfest and B. Podolsky (1931) found the pull beside a beam of light
+    [@TolmanEhrenfestPodolsky1931]. The beam is discussed in *The gravitational camera* (Mohsenvand 2026), [Sec.
+    X](/paper/#sec:affordances).
 
-[^tie]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in
+[^tie]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in
     [*What breaks the tie*](/paper/#par:what-breaks-the-tie).

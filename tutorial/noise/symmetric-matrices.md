@@ -12,7 +12,7 @@ depth: A
 
 An array of $11\times11$ pixels, a metre across, points at 324 kg of gold in one of two safes 3.5 m away. The data soon
 say which safe holds it ([section 3.3](/tutorial/noise/measuring-a-number/)). Yet asked for an image that assumes
-little beyond mass lying in the plane of the safes, the same data weigh the contents of a safe only to within
+little beyond mass lying in the plane of the safes, about 324 kg either way in each cell, the same data weigh the contents of a safe only to within
 $\pm730$ kg, more than twice the gold.[^worked] Which patterns of mass can an array of pixels measure well, which
 badly, and which not at all?
 
@@ -212,9 +212,9 @@ $$\sum_{ab}|X_{ab}|^2 = \sum_a|\lambda_a|^2 + \sum_{a<b}|\Delta_{ab}|^2 \ge \sum
 
 with equality only when $\Delta$ is diagonal. The shear is its own triangular form, with $U = I$: its entries give
 $1 + 1 + 1 = 3$, its eigenvalues $1 + 1 = 2$, and the excess, $|\Delta_{12}|^2 = 1$, is the part that no unitary change
-of axes removes. This inequality shows that one observer, the field's principal observer, reads the least
-$|\curv{\tE}|^2 + |\curv{\tB}|^2$ of all observers at a place
-([section 9.3](/tutorial/one-point/the-matrix-w/#ten-numbers-are-four-invariants-three-angles-and-a-velocity)).
+of axes removes. This inequality shows that when a field has a principal observer, one for whom its table is diagonal,
+that observer reads the least $|\curv{\tE}|^2 + |\curv{\tB}|^2$ of all observers at the place; a plane wave has no
+principal observer ([section 9.3](/tutorial/one-point/the-matrix-w/#ten-numbers-are-four-invariants-three-angles-and-a-velocity)).
 
 ## The Rayleigh quotient finds the strongest and weakest directions
 
@@ -487,10 +487,11 @@ prior, they leave 705 kg of doubt in the safe's mass, and with the noise the err
 $\sqrt{243^2 + 705^2} = 746\unit{kg}$. Section 3.5 replaces the sharp cut by the smooth weight $s^2/(1 + s^2)$, which the last problem derives. Counted the
 same way, it leaves 177 kg of noise and 707 kg of the prior's doubt, or $\sqrt{177^2 + 707^2} = 729\unit{kg}$: the
 $\pm730$ kg of the opening, a little better than the sharp cut.
-The prior alone would give $\sqrt{12}\times324 = 1120$ kg.
+The prior alone would give $\sqrt{12}\times324 = 1120$ kg. The doubt follows the prior almost in proportion: with 100 kg
+allowed in each cell in place of 324 kg, the same data leave 241 kg.
 
 ![Above, the safe's 231 whitened gains $s_i$ on a log scale against their rank $i$, largest first: the 17 above the line at one (orange) are the
-patterns the cut keeps, and those below about $3\times10^{-10}$ (pale) are lost in rounding. Below, the noise in the
+patterns the cut keeps, and those below about $3\times10^{-10}$ (pale) fall below a cautious tolerance of double precision. Below, the noise in the
 mass found in the right-hand safe when the first $k$ patterns are kept, from 1.1 kg at $k = 5$ through 243 kg at
 $k = 17$ (dotted) to $10^{11}$ kg at $k = 111$.](tut-svd-tsvd){#fig:svd-tsvd}
 
@@ -610,10 +611,10 @@ the twelve cells of the right-hand safe gives a standard deviation of 729 kg, th
   reads a symmetric matrix as the form $\mathbf x^{\mathsf T}T\mathbf y$.
 :::
 
-[^worked]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in its
+[^worked]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in its
     [worked case](/paper/#par:a-worked-case), and computed in its Appendix A.
 
-[^arraydata]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation [](/paper/#eq:array-data); the paper also gives the
+[^arraydata]: Parker computed the field of a buried layer ripple by ripple in this way (1973) [@Parker1973]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation [](/paper/#eq:array-data); the paper also gives the
     weight each ripple receives, [](/paper/#eq:wiener).
 
 [^complex]: The proof used that $T$ is real. The complex symmetric matrix $\mathcal W = \curv{\tE} + i\curv{\tB}$ can have

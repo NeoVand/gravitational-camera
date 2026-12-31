@@ -1,7 +1,7 @@
 ---
 id: '8.3'
 title: "The oscillator's quanta; photons and gravitons"
-question: 'A steel ball of radius ten centimetres rings in its lowest quadrupole mode at about 15 kHz with $4\times10^8$ quanta in it at room temperature, while a spinning pair of masses sends out about one graviton every fifteen years. What is a quantum of a ringing body or of a wave, and when does counting quanta matter?'
+question: 'A steel ball of radius ten centimetres rings in its lowest quadrupole mode at an estimated 15 kHz with $4\times10^8$ quanta in it at room temperature, while a spinning pair of masses sends out about one graviton every fifteen years. What is a quantum of a ringing body or of a wave, and when does counting quanta matter?'
 part: '8'
 requires: ['1.7', '4.1', '4.2', '4.3', '8.2']
 paper: [sec:near-field, sec:waves, eq:dumbbell, sec:regimes, sec:thermal, sec:first-image, sec:vistas]
@@ -10,8 +10,9 @@ live: [ladder-oscillator]
 depth: A
 ---
 
-A steel ball ten centimetres in radius rings in its lowest quadrupole mode at about 15 kHz, and at room temperature the
-ringing holds $4\times10^8$ quanta. Two spinning masses, by contrast, send out about one graviton every fifteen years.
+A steel ball ten centimetres in radius rings in its lowest quadrupole mode at an estimated 15 kHz (the exact note is
+12.6 kHz, [section 4.3](/tutorial/response/elastic-bodies/#a-guessed-shape-overestimates-the-lowest-note-and-a-good-guess-comes-close)),
+and at room temperature the ringing holds $4\times10^8$ quanta. Two spinning masses, by contrast, send out about one graviton every fifteen years.
 A graviton is the smallest packet of energy that a gravitational wave of a given frequency can carry, as a photon is for
 light.[^packet] The condition under which a body's tremor is classical is that the modes carrying it have
 $\hbar\omega \ll \kB T$.[^heat]
@@ -216,9 +217,9 @@ half quantum almost cancels the half quantum missing from $\bar n$. The regime $
 \tfrac12\hbar\omega$: the mode is a **frozen mode**, nearly always in its ground state (Figure [](#fig:occupation)).
 
 **Numbers.** For the steel ball at 15.1 kHz and 300 K, $\hbar\omega/\kB T = 1.0\times10^{-29}/4.14\times10^{-21} =
-2.4\times10^{-9}$, and $\bar n = 4.1\times10^8$ quanta. Silicon's Raman line (section 4.1)
+2.4\times10^{-9}$, and $\bar n = 4.1\times10^8$ quanta. At the exact 12.6 kHz it holds $5.0\times10^8$. Silicon's Raman line (section 4.1)
 has the frequency $f = 15.6$ THz, so with Planck's constant $h = 2\pi\hbar$ its quantum is $\hbar\omega = hf =
-1.03\times10^{-20}$ J. Then $\hbar\omega/\kB T = 2.5$ and $\bar n = 0.090$: a quantum mode, the start of Part 10's glow.
+1.03\times10^{-20}$ J. Then $\hbar\omega/\kB T = 2.5$ and $\bar n = 0.090$: a quantum mode, the start of the glow of Part 10.
 Between the two, at $\kB T = \hbar\omega$, the ground state holds $1 - 1/e = 63\%$ of the probability.
 
 ![Look first where the dashed curve leaves the grey line: below $\kB T \approx \hbar\omega$ a mode keeps only its zero
@@ -302,10 +303,9 @@ This is a sketch, and the box below names what it skips.
 Take a wave $\phi$ of [section 5.1](/tutorial/waves/wave-equation/), with
 $\ddot\phi = c^2\nabla^2\phi$, in a cube of side $D$ whose opposite faces are joined, as the patch of
 [section 2.6](/tutorial/outside/fourier/) was made to repeat. The patterns
-that fit are $\cos(\vect k\cdot\vect x)$ and $\sin(\vect k\cdot\vect x)$ on the grid of 2.6, $\vect k = (2\pi/D)(n_1, n_2,
-n_3)$. Since $-\vect k$ gives the same two patterns as $\vect k$, we keep half of the grid, and a range $\dd^3k$ holds
-$D^3\,\dd^3k/(2\pi)^3$ patterns for each polarization. For one pattern, $\phi = q(t)\cos(\vect k\cdot\vect x)$, the
-wave equation gives $\ddot q = -c^2|\vect k|^2q$: an oscillator of angular frequency $\omega = c|\vect k|$. For the shear wave of 5.1 the [energy](/tutorial/waves/wave-equation/#a-wave-carries-its-energy-along-at-its-own-speed) per cubic metre is $\tfrac12\matter\rho(\dot\phi^2 + c^2|\nabla\phi|^2)$, and $\cos^2$ and $\sin^2$ average to $\tfrac12$ over
+that fit are $\cos(\vect k\cdot\vect x)$ and $\sin(\vect k\cdot\vect x)$ on the grid of section 2.6, $\vect k = (2\pi/D)(n_1, n_2,
+n_3)$. Since $-\vect k$ gives the same two patterns as $\vect k$, we keep half of the grid, with two patterns at each of its points. Counted over the whole grid, a range $\dd^3k$ therefore holds $D^3\,\dd^3k/(2\pi)^3$ patterns for each polarization. For one pattern, $\phi = q(t)\cos(\vect k\cdot\vect x)$, the
+wave equation gives $\ddot q = -c^2|\vect k|^2q$: an oscillator of angular frequency $\omega = c|\vect k|$. For the shear wave of section 5.1 the [energy](/tutorial/waves/wave-equation/#a-wave-carries-its-energy-along-at-its-own-speed) per cubic metre is $\tfrac12\matter\rho(\dot\phi^2 + c^2|\nabla\phi|^2)$, and $\cos^2$ and $\sin^2$ average to $\tfrac12$ over
 the cube, so the pattern's energy is
 
 $$E = \tfrac12\matter m_D\bigl(\dot q^2 + \omega^2q^2\bigr) , \qquad \matter m_D = \tfrac12\matter\rho D^3 .$$
@@ -330,7 +330,7 @@ by $e^{\pm2i\theta}$. The angular momentum $J$ along that direction
 [generates](/tutorial/newton/hamilton/#every-quantity-generates-a-motion-and-a-symmetry-gives-a-constant) the turn, so
 by the [rule](/tutorial/quantum/operators/#a-generator-is-the-exponent-of-a-unitary-table) of section 8.2 the turn acts as
 $e^{-i\theta J/\hbar}$, and a quantum of either part has $J = 2\hbar$ or $-2\hbar$. Its **helicity** is $\pm2$
-(section 9.1 shows that this is the spin two of 1.5b). Light's parts turn by $e^{\pm i\theta}$, so a photon's helicity is
+(section 9.1 shows that this is the spin two of section 1.5b). Light's parts turn by $e^{\pm i\theta}$, so a photon's helicity is
 $\pm1$.
 
 The **graviton** is the quantum of a mode of gravitational waves, with the energy $\hbar\omega$, the momentum
@@ -338,7 +338,9 @@ $\hbar\vect k$ and the helicity $\pm2$. It is the smallest packet of energy that
 $\omega$ can carry, the "smallest packet" of
 [section 0.3](/tutorial/evening/waves-and-heat/), now one step of an oscillator. That gravitational waves are quantized is stated; no experiment has detected a graviton. Freeman Dyson argued that no detector we could build would register one
 [@Dyson2013], and an estimate of the absorption agrees:[^absorb] a cubic metre of a solid with $30\unit{GPa}$ of relaxing stiffness, crossed each second by one graviton from the band of room-temperature
-heat, would wait $2\times10^{29}$ years for its first count.
+heat, would wait $2\times10^{29}$ years for its first count. A loud wave holds far more quanta, and G. Tobar and
+colleagues propose to resolve the single quanta that a cooled bar absorbs from one (*Nature Communications* 15, 7229,
+2024).
 
 **Numbers.** A spinning pair (two 1 kg masses a metre apart, turning sixteen times a second, so that $\Omega
 = 100.5\unit{s^{-1}}$) radiates $4.55\times10^{-41}$ W ([section 7.7](/tutorial/geometry/quadrupole-formula/)) at twice its
@@ -442,10 +444,10 @@ it is $(15.1/12.6)^3 = 1.72$ times longer, $1.1\times10^{18}$ years. Both are of
 [^a]: This $a$ is a pure number, not the Kerr parameter, a shell's radius, the semi-major axis of section 1.8 or the
     chirp coefficient of section 8.2.
 
-[^packet]: Waves of a lower frequency come in smaller packets. First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves), which
+[^packet]: Waves of a lower frequency come in smaller packets. Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves), which
     gives the spinning pair's rate of one graviton every fifteen years (its equation [](/paper/#eq:dumbbell)).
 
-[^heat]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+[^heat]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*What heat reveals*](/paper/#par:what-heat-reveals), with the ball's $4\times10^8$ quanta and its one graviton in a
     time of order $10^{18}$ years.
 

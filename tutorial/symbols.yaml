@@ -44,7 +44,7 @@ symbols:
     tex: '\obs{v}'
     role: obs
     kind: A vector; in m/s
-    meaning: 'How fast the one who measures is moving, and in which direction, relative to the frame in which the scene is described. In chapter 6.1 it is the steady velocity of one inertial frame through another, such as the pixel''s $0.6c$ through the room, or a body''s through the pixel''s frame.'
+    meaning: 'How fast the one who measures is moving, and in which direction, relative to the frame in which the scene is described. In section 6.1 it is the steady velocity of one inertial frame through another, such as the pixel''s $0.6c$ through the room, or a body''s through the pixel''s frame.'
     chapter: '6.1'
     anchor: every-observer-measures-the-same-speed-of-light
   - key: electric-field
@@ -124,7 +124,7 @@ symbols:
     tex: '\Delta\theta'
     role: none
     kind: An angle, in radians
-    meaning: 'The full width at half maximum of the picture of a point, divided by its depth. For a near-field array as wide as the scene is deep, $\Delta\theta = 4.43/q_c$: 24° at a signal-to-noise ratio of a thousand. (The paper also uses $\Delta\theta$ for the blur of a wave image, $\lambda/D$.)'
+    meaning: 'The full width at half maximum of the picture of a point, divided by its depth. For a near-field array at least twice as wide as the scene is deep, $\Delta\theta = 4.43/q_c$: 24° at a signal-to-noise ratio of a thousand. (The paper also uses $\Delta\theta$ for the blur of a wave image, $\lambda/D$.)'
     chapter: '3.7'
     anchor: step-6-the-blur-is-the-width-of-the-picture-at-half-its-height
   - key: surface-density
@@ -132,9 +132,9 @@ symbols:
     tex: '\matter{\sigma}'
     role: matter
     kind: A number at each point of a sheet; mass per unit area, in kg/m²
-    meaning: 'How much mass a thin sheet holds in each square metre. The near-field camera''s scene is described as a surface density at a depth $z$. (In Part 3, $\sigma$ never stands for a standard deviation.)'
-    chapter: '2.7'
-    anchor: a-thin-sheet-makes-each-ripple-of-the-potential-on-its-own
+    meaning: 'How much mass a thin sheet holds in each square metre. The near-field camera''s scene is described as a surface density at a depth $z$. (Not a standard deviation, which carries an index, as $\sigma_n$.)'
+    chapter: '1.3'
+    anchor: a-uniform-sheet-pulls-equally-at-every-height
   - key: noise-density
     title: Spatial noise density
     tex: 'N_0'
@@ -228,7 +228,7 @@ symbols:
     tex: '\boldsymbol\Omega'
     role: none
     kind: A vector; in radians per second, s⁻¹
-    meaning: 'A vector along the axis of a turning body, pointing by the right-hand rule, whose length is the angle turned per second. A point at position $\vect x$, measured from a point on the axis, moves with velocity $\boldsymbol\Omega\times\vect x$. For the Earth $|\boldsymbol\Omega| = 7.29\times10^{-5}\,\mathrm{s^{-1}}$, so the ground at the equator moves at 465 m/s. The spin of a body is set plain; the angular velocity of a turning frame, the observer''s own turning (chapter 1.6), takes the observer''s colour.'
+    meaning: 'A vector along the axis of a turning body, pointing by the right-hand rule, whose length is the angle turned per second. A point at position $\vect x$, measured from a point on the axis, moves with velocity $\boldsymbol\Omega\times\vect x$. For the Earth $|\boldsymbol\Omega| = 7.29\times10^{-5}\,\mathrm{s^{-1}}$, so the ground at the equator moves at 465 m/s. The spin of a body is set plain; the angular velocity of a turning frame, the observer''s own turning (section 1.6), takes the observer''s colour.'
     chapter: '1.1'
     anchor: the-ground-at-the-equator
   - key: solid-angle
@@ -284,7 +284,7 @@ symbols:
     tex: '\Pi_{ijkl}'
     role: none
     kind: An isotropic table of 81 pure numbers
-    meaning: 'The table $\Pi_{ijkl} = \tfrac12(\delta_{ik}\delta_{jl} + \delta_{il}\delta_{jk}) - \tfrac13\delta_{ij}\delta_{kl}$. Applied to any table it keeps the trace-free part of its symmetric part, and it sends $\delta_{kl}$ to zero. Its trace $\Pi_{ijij} = 5$ counts the five numbers it keeps, and $\Pi_{ijkl} = b^A_{ij}b^A_{kl}$ (stated in chapter 1.5 without proof).'
+    meaning: 'The table $\Pi_{ijkl} = \tfrac12(\delta_{ik}\delta_{jl} + \delta_{il}\delta_{jk}) - \tfrac13\delta_{ij}\delta_{kl}$. Applied to any table it keeps the trace-free part of its symmetric part, and it sends $\delta_{kl}$ to zero. Its trace $\Pi_{ijij} = 5$ counts the five numbers it keeps, and $\Pi_{ijkl} = b^A_{ij}b^A_{kl}$ (stated in section 1.5 without proof).'
     chapter: '1.5'
     anchor: the-five-numbers-are-the-components-of-a-vector-with-its-own-length
   - key: degree
@@ -372,7 +372,7 @@ symbols:
     tex: '\curv{s}'
     role: curv
     kind: A complex number; in s⁻²
-    meaning: 'The part of the tide in a plane that changes the shape of a ring, held as one complex number, $s = (\mathcal E_{xx} - \mathcal E_{yy}) + 2i\,\mathcal E_{xy}$. The squeeze axis lies at half its argument, and the two eigenvalues in the plane differ by $|s|$. Turning the axes by $\theta$ multiplies it by $e^{-2i\theta}$: it has spin two. (Chapter 3.7 uses $s$ for a different quantity, the ratio of a ripple to its noise.)'
+    meaning: 'The part of the tide in a plane that changes the shape of a ring, held as one complex number, $s = (\mathcal E_{xx} - \mathcal E_{yy}) + 2i\,\mathcal E_{xy}$. The squeeze axis lies at half its argument, and the two eigenvalues in the plane differ by $|s|$. Turning the axes by $\theta$ multiplies it by $e^{-2i\theta}$: it has spin two. (Section 3.7 uses $s$ for a different quantity, the ratio of a ripple to its noise.)'
     chapter: '1.5b'
     anchor: a-tide-across-a-direction-is-one-complex-number-and-turning-the-axes-turns-it-back-by-twice-the-angle
   - key: complex-place
@@ -380,7 +380,7 @@ symbols:
     tex: 'w'
     role: none
     kind: A complex number; in metres
-    meaning: 'A place on the plane of a camera, or on a plane through a body (its equatorial plane in chapter 13.4), written as $w = x + iy$. The shear at the place $w$ of one point mass below the origin, at the distance $r$, is $s = -3GMw^2/r^5$. (The paper also writes $w$ for an eigenvalue of $\mathcal W$.)'
+    meaning: 'A place on the plane of a camera, or on a plane through a body (its equatorial plane in section 13.4), written as $w = x + iy$. The shear at the place $w$ of one point mass below the origin, at the distance $r$, is $s = -3GMw^2/r^5$. (The paper also writes $w$ for an eigenvalue of $\mathcal W$.)'
     chapter: '1.5b'
     anchor: the-shear-of-one-mass-is-a-square
   - key: wave-polarizations
@@ -403,7 +403,7 @@ symbols:
     tex: '\curv{\mathcal{W}}'
     role: curv
     kind: A symmetric trace-free table of complex numbers (five complex numbers); in s⁻²
-    meaning: 'The paper''s one complex table for the ten numbers a pixel reads, $\mathcal W = \mathcal E + i\mathcal B$, with the tide $\mathcal E$ as its real part and the magnetic part $\mathcal B$ as its imaginary part. For a plane wave it is a square, $\mathcal W = 2(\mathcal E_+ - i\mathcal E_\times)\,\vect m\vect m^{\mathsf T}$. Chapter 9.3 studies it.'
+    meaning: 'The paper''s one complex table for the ten numbers a pixel reads, $\mathcal W = \mathcal E + i\mathcal B$, with the tide $\mathcal E$ as its real part and the magnetic part $\mathcal B$ as its imaginary part. For a plane wave it is a square, $\mathcal W = 2(\mathcal E_+ - i\mathcal E_\times)\,\vect m\vect m^{\mathsf T}$. Section 9.3 studies it.'
     chapter: '1.5b'
     anchor: complex-vectors-a-direction-whose-square-is-zero
   - key: orbital-period
@@ -443,7 +443,7 @@ symbols:
     tex: '\matter{\Sigma}'
     role: matter
     kind: A number at each point of a plane; mass per unit area, in kg/m²
-    meaning: 'The density of a body added up along a direction, $\Sigma(\vect s) = \int\rho\,\mathrm dz$: the mass that lies over each square metre of a plane at right angles to that direction. The energy a passing mass leaves in a body is a weighted integral of it, the paper''s Eq. (pass).'
+    meaning: 'The density of a body added up along a direction, $\Sigma(\vect s) = \int\rho\,\mathrm dz$: the mass that lies over each square metre of a plane at right angles to that direction. The energy a passing mass leaves in a body is a weighted integral of it, the paper''s eq:pass.'
     chapter: '1.8'
     anchor: what-a-pass-leaves-inside-a-body-is-a-weighted-sum-of-its-projected-mass
   - key: hamiltonian
@@ -515,7 +515,7 @@ symbols:
     tex: '\curv{\mathcal{B}}_{ij}'
     role: curv
     kind: A table of nine numbers, symmetric and trace-free in empty space and then five of them independent; unit s⁻²
-    meaning: 'The second kind of tide, made by moving masses. It does not stretch or squeeze a ring of free balls; it makes gyroscopes at nearby points turn slightly relative to one another. Near slow matter it is smaller than $\mathcal{E}_{ij}$ by about $v/c$, and in a gravitational wave the two are equal in size. The paper defines it as $\tfrac12 c^2\epsilon_{ipq}R_{pqj0}$; chapter 7.5 derives it.'
+    meaning: 'The second kind of tide, made by moving masses. It does not stretch or squeeze a ring of free balls; it makes gyroscopes at nearby points turn slightly relative to one another. Near slow matter it is smaller than $\mathcal{E}_{ij}$ by about $v/c$, and in a gravitational wave the two are equal in size. The paper defines it as $\tfrac12 c^2\epsilon_{ipq}R_{pqj0}$; section 7.5 derives it.'
     chapter: R1
     anchor: an-ideal-pixel-reads-ten-numbers-and-must-not-turn
   - key: mean-value
@@ -595,7 +595,7 @@ symbols:
     tex: 'm'
     role: none
     kind: A whole number from $-\ell$ to $\ell$; no unit
-    meaning: 'The label of a spherical harmonic within its degree: $Y_{\ell m}$ depends on the azimuth through $e^{im\varphi}$, so its real part goes through $|m|$ whole waves round the $z$ axis. (Elsewhere $m$ is a mass, which chapter 2.2 writes as $M$.)'
+    meaning: 'The label of a spherical harmonic within its degree: $Y_{\ell m}$ depends on the azimuth through $e^{im\varphi}$, so its real part goes through $|m|$ whole waves round the $z$ axis. (Elsewhere $m$ is a mass, which section 2.2 writes as $M$.)'
     chapter: '2.2'
     anchor: patterns-of-different-degree-are-orthogonal-and-every-pattern-is-a-sum-of-them
   - key: harmonic-coefficient
@@ -827,7 +827,7 @@ symbols:
     tex: 'D'
     role: none
     kind: A pure number
-    meaning: 'How far apart the readings predicted by two scenes lie, in standard deviations of the noise: $D = |\mathbf f_A - \mathbf f_B|/\sigma_n$. The best test between them errs with probability $P(Z > D/2)$. It grows in proportion to the signal-to-noise ratio. (Chapters 2.3 and 3.7 and the paper''s Section IV use $D$ for the width of a camera; the paper''s Figure separation-noise, in Section VIII, uses it for the factor by which a nuisance parameter enlarges an error, which chapter 3.3 writes $1/\sqrt{1 - \gamma^2}$.)'
+    meaning: 'How far apart the readings predicted by two scenes lie, in standard deviations of the noise: $D = |\mathbf f_A - \mathbf f_B|/\sigma_n$. The best test between them errs with probability $P(Z > D/2)$. It grows in proportion to the signal-to-noise ratio. (Chapters 2.3 and 3.7 and the paper''s Section IV use $D$ for the width of a camera; the paper''s Figure separation-noise, in Section VIII, uses it for the factor by which a nuisance parameter enlarges an error, which section 3.3 writes $1/\sqrt{1 - \gamma^2}$.)'
     chapter: '3.3'
     anchor: choosing-between-two-scenes-comes-down-to-one-gaussian-number
   - key: error-probability
@@ -891,7 +891,7 @@ symbols:
     tex: 'A'
     role: none
     kind: A matrix with one row per reading and one column per cell of the scene
-    meaning: 'The matrix of a linear camera, $\mathbf y = A\mathbf m + \mathbf n$: column $k$ holds what one kilogram in cell $k$ gives every reading. Its singular value decomposition lists the scene patterns the camera sees and their gains. (Not the patch area $A$ of chapter 2.6.)'
+    meaning: 'The matrix of a linear camera, $\mathbf y = A\mathbf m + \mathbf n$: column $k$ holds what one kilogram in cell $k$ gives every reading. Its singular value decomposition lists the scene patterns the camera sees and their gains. (Not the patch area $A$ of section 2.6.)'
     chapter: '3.4'
     anchor: every-linear-camera-is-a-set-of-patterns-gains-and-blind-spots
   - key: singular-value
@@ -899,7 +899,7 @@ symbols:
     tex: 's_i'
     role: none
     kind: A number, never negative; in the unit of the entries of the matrix
-    meaning: 'The gain of the $i$th pattern of a matrix: $A\mathbf v_i = s_i\mathbf u_i$, with $\mathbf v_i$ and $\mathbf u_i$ unit vectors. For a whitened camera counted against the prior it is the whitened gain, the $s$ of chapter 3.7 and the paper''s Eq. (19).'
+    meaning: 'The gain of the $i$th pattern of a matrix: $A\mathbf v_i = s_i\mathbf u_i$, with $\mathbf v_i$ and $\mathbf u_i$ unit vectors. For a whitened camera counted against the prior it is the whitened gain, the $s$ of section 3.7 and the paper''s Eq. (19).'
     chapter: '3.4'
     anchor: every-linear-camera-is-a-set-of-patterns-gains-and-blind-spots
   - key: gain
@@ -939,7 +939,7 @@ symbols:
     tex: '\matter{\vect J}'
     role: matter
     kind: A vector at each point; in kg m⁻² s⁻¹
-    meaning: 'The density times the velocity, $\vect J = \rho\vect v$: the mass that crosses a unit area per second, and also the momentum per unit volume (the paper''s density of momentum in Section XIII). Mass is conserved, so $\partial\rho/\partial t + \nabla\cdot\vect J = 0$. Not the impulse of chapter 1.6, nor the current column $\vect J(\hat n)$.'
+    meaning: 'The density times the velocity, $\vect J = \rho\vect v$: the mass that crosses a unit area per second, and also the momentum per unit volume (the paper''s density of momentum in Section XIII). Mass is conserved, so $\partial\rho/\partial t + \nabla\cdot\vect J = 0$. Not the impulse of section 1.6, nor the current column $\vect J(\hat n)$.'
     chapter: '2.8'
     anchor: a-flow-of-mass-is-a-mass-flux-and-mass-is-conserved
   - key: flow-potential
@@ -947,7 +947,7 @@ symbols:
     tex: '\field{\vect A}'
     role: field
     kind: A vector at each point; in kg/s
-    meaning: 'The mass flux added up as chapter 2.4 adds up the density for the potential: $\vect A(\vect x) = \int\vect J(\vect y)/|\vect x - \vect y|\,\mathrm d^3y$, so that $\nabla^2\vect A = -4\pi\vect J$. Outside a body the magnetic part of the tide is made from its curl (chapter 7.5), so a flow whose $\vect A$ is a gradient outside is silent there.'
+    meaning: 'The mass flux added up as section 2.4 adds up the density for the potential: $\vect A(\vect x) = \int\vect J(\vect y)/|\vect x - \vect y|\,\mathrm d^3y$, so that $\nabla^2\vect A = -4\pi\vect J$. Outside a body the magnetic part of the tide is made from its curl (section 7.5), so a flow whose $\vect A$ is a gradient outside is silent there.'
     chapter: '2.8'
     anchor: a-flow-has-a-potential-of-its-own-built-like-the-gravitational-one
   - key: current-column
@@ -1003,7 +1003,7 @@ symbols:
     tex: 'H(x)'
     role: none
     kind: A number for an unknown that takes one of several values; in bits
-    meaning: 'The uncertainty of an unknown $x$ that takes the value $x_i$ with the probability $p_i$: $H(x) = -\sum_i p_i\log_2 p_i$, the average number of well-chosen yes-or-no questions needed to find it. For $N$ equally likely cases it is $\log_2 N$. Always written with its argument, since the bare $H$ is the Wiener weight (chapter 3.5) and the $H$ of Section XII a number of bits, written $C_{\rm body}$ in chapter 3.8.'
+    meaning: 'The uncertainty of an unknown $x$ that takes the value $x_i$ with the probability $p_i$: $H(x) = -\sum_i p_i\log_2 p_i$, the average number of well-chosen yes-or-no questions needed to find it. For $N$ equally likely cases it is $\log_2 N$. Always written with its argument, since the bare $H$ is the Wiener weight (section 3.5) and the $H$ of Section XII a number of bits, written $C_{\rm body}$ in section 3.8.'
     chapter: '3.8'
     anchor: a-bit-is-the-answer-to-one-yes-or-no-question
   - key: differential-entropy
@@ -1027,7 +1027,7 @@ symbols:
     tex: 'C'
     role: none
     kind: A pure number; bits per area $z^2$ of the scene
-    meaning: 'The most bits that a near-field camera''s data carry about a flat scene, per patch of side $z$: $C = \frac1{4\pi}\int_0^\infty q\log_2(1 + \pi^2\mathrm{SNR}^2q^2e^{-2q})\,\mathrm dq$, close to $(q_c^3/3 - q_c^2/2)/4\pi\ln 2$. It is a bound, reached by a scene whose ripples are Gaussian with the prior''s spectrum. It is 37.9 bits at $\mathrm{SNR} = 10^3$ and $1.78\times10^5$ at $10^{70}$. (Not the flyby constant $C$ of chapter 1.8.)'
+    meaning: 'The most bits that a near-field camera''s data carry about a flat scene, per patch of side $z$: $C = \frac1{4\pi}\int_0^\infty q\log_2(1 + \pi^2\mathrm{SNR}^2q^2e^{-2q})\,\mathrm dq$, close to $(q_c^3/3 - q_c^2/2)/4\pi\ln 2$. It is a bound, reached by a scene whose ripples are Gaussian with the prior''s spectrum. It is 37.9 bits at $\mathrm{SNR} = 10^3$ and $1.78\times10^5$ at $10^{70}$, a rough upper estimate for any camera (section 8.6). (Not the flyby constant $C$ of section 1.8.)'
     chapter: '3.8'
     anchor: a-picture-is-many-ripples-with-independent-noise-and-their-bits-add
   - key: hair-bits
@@ -1083,7 +1083,7 @@ symbols:
     tex: '\field{u}'
     role: field
     kind: A number at each point below the camera; in J kg⁻¹ m^½
-    meaning: 'The potential times the square root of the depth, $u = z^{1/2}\Phi$. It obeys $(\nabla^2_H + \tfrac34)u = 0$ wherever $\nabla^2\Phi = 0$. (Not the scaled radius $u$ of chapters 3.6 and 3.7.)'
+    meaning: 'The potential times the square root of the depth, $u = z^{1/2}\Phi$. It obeys $(\nabla^2_H + \tfrac34)u = 0$ wherever $\nabla^2\Phi = 0$. (Not the scaled radius $u$ of sections 3.6 and 3.7.)'
     chapter: '3.9'
     anchor: the-space-below-a-flat-camera-is-hyperbolic
   - key: stiffness
@@ -1091,7 +1091,7 @@ symbols:
     tex: 'k'
     role: none
     kind: A number; in N m⁻¹
-    meaning: 'The force a spring pulls back with per metre of stretch, so that its force is $-kq$. With the mass $m$ it sets the natural frequency $\omega_0 = \sqrt{k/m}$. (Not the wavenumber $k$ of chapter 2.6, nor Boltzmann''s constant $k_B$.)'
+    meaning: 'The force a spring pulls back with per metre of stretch, so that its force is $-kq$. With the mass $m$ it sets the natural frequency $\omega_0 = \sqrt{k/m}$. (Not the wavenumber $k$ of section 2.6, nor Boltzmann''s constant $k_B$.)'
     chapter: '4.1'
     anchor: a-mass-on-a-spring-swings-at-one-frequency
   - key: natural-frequency
@@ -1099,7 +1099,7 @@ symbols:
     tex: '\omega_0'
     role: none
     kind: A number; an angular frequency, in s⁻¹ (radians per second)
-    meaning: 'The angular frequency at which an oscillator swings when left alone without friction, $\omega_0 = \sqrt{k/m}$ for a mass on a spring. For chapter 1.7''s cart it is $5\,\mathrm{s^{-1}}$, a period of 1.26 s.'
+    meaning: 'The angular frequency at which an oscillator swings when left alone without friction, $\omega_0 = \sqrt{k/m}$ for a mass on a spring. For section 1.7''s cart it is $5\,\mathrm{s^{-1}}$, a period of 1.26 s.'
     chapter: '4.1'
     anchor: a-mass-on-a-spring-swings-at-one-frequency
   - key: damping-rate
@@ -1131,7 +1131,7 @@ symbols:
     tex: '\chi(\omega)'
     role: none
     kind: A complex function of the angular frequency; for a cart, in m N⁻¹
-    meaning: 'The steady swing per unit of a push that rises and falls at the angular frequency $\omega$, $\tilde q = \chi(\omega)\tilde F$ in phasors. For a damped oscillator $\chi = 1/m(\omega_0^2 - \omega^2 - i\Gamma\omega)$. Its imaginary part, positive in the paper''s convention $e^{-i\omega t}$, takes energy from the push; its real part stores and returns it. The same letter with a time, $\chi(t)$, is the answer to a single blow. (Not the stream function $\chi$ of chapter 2.8.)'
+    meaning: 'The steady swing per unit of a push that rises and falls at the angular frequency $\omega$, $\tilde q = \chi(\omega)\tilde F$ in phasors. For a damped oscillator $\chi = 1/m(\omega_0^2 - \omega^2 - i\Gamma\omega)$. Its imaginary part, positive in the paper''s convention $e^{-i\omega t}$, takes energy from the push; its real part stores and returns it. The same letter with a time, $\chi(t)$, is the answer to a single blow. (Not the stream function $\chi$ of section 2.8.)'
     chapter: '4.1'
     anchor: a-steady-push-gets-a-steady-answer-the-response-function-times-the-push
   - key: mean-power
@@ -1147,7 +1147,7 @@ symbols:
     tex: 'u'
     role: none
     kind: A number at each point and time; for a shear wave, a sideways displacement in metres
-    meaning: 'The quantity that obeys the wave equation $\partial_t^2u = c^2\nabla^2u$: in chapter 5.1 the sideways displacement of a sheared solid, and in Part 5 any field that travels as a wave. (Not the paper''s retarded time $u = t - r/c$, nor the scaled radius $u$ of chapters 3.6 and 3.7.)'
+    meaning: 'The quantity that obeys the wave equation $\partial_t^2u = c^2\nabla^2u$: in section 5.1 the sideways displacement of a sheared solid, and in Part 5 any field that travels as a wave. (Not the paper''s retarded time $u = t - r/c$, nor the scaled radius $u$ of sections 3.6 and 3.7.)'
     chapter: '5.1'
     anchor: a-shear-in-a-solid-travels-and-its-law-is-the-wave-equation
   - key: shear-speed
@@ -1171,7 +1171,7 @@ symbols:
     tex: '\lambda'
     role: none
     kind: A length; in metres
-    meaning: 'The distance between neighbouring crests of a wave, $\lambda = 2\pi/k = c/f$. A gravitational wave of 1 kHz is 300 km long. (Not an eigenvalue, as in chapter 3.4, nor a mass per length, as in chapter 2.4.)'
+    meaning: 'The distance between neighbouring crests of a wave, $\lambda = 2\pi/k = c/f$. A gravitational wave of 1 kHz is 300 km long. (Not an eigenvalue, as in section 3.4, nor a mass per length, as in section 2.4.)'
     chapter: '5.1'
     anchor: a-plane-wave-is-a-turning-number-that-travels
   - key: frequency
@@ -1195,7 +1195,7 @@ symbols:
     tex: 'n'
     role: none
     kind: A pure number
-    meaning: 'The speed of a wave in empty space over its phase speed in a medium, $n = ck/\omega$. A slab of thickness $L$ delays the phase by $(n - 1)\omega L/c$. For a gravitational wave in steel at 1 kHz, $n - 1 = 8.3 \times 10^{-14}$. (Not the noise $n(t)$ of chapter 3.2.)'
+    meaning: 'The speed of a wave in empty space over its phase speed in a medium, $n = ck/\omega$. A slab of thickness $L$ delays the phase by $(n - 1)\omega L/c$. For a gravitational wave in steel at 1 kHz, $n - 1 = 8.3 \times 10^{-14}$. (Not the noise $n(t)$ of section 3.2.)'
     chapter: '5.1'
     anchor: a-medium-can-slow-a-wave-and-its-refractive-index-measures-how-much
   - key: absorption-coefficient
@@ -1203,7 +1203,7 @@ symbols:
     tex: '\alpha'
     role: none
     kind: A rate per length; in m⁻¹
-    meaning: 'The fraction of a wave''s energy lost per metre, $\alpha = \Gamma/c$ for a damping rate $\Gamma$. For a gravitational wave in matter of viscosity $\eta$ it is $16\pi G\eta/c^3$, about $10^{-37}\ \mathrm{m^{-1}}$ in water. (Not the phase $\alpha$ of chapter 1.5b.)'
+    meaning: 'The fraction of a wave''s energy lost per metre, $\alpha = \Gamma/c$ for a damping rate $\Gamma$. For a gravitational wave in matter of viscosity $\eta$ it is $16\pi G\eta/c^3$, about $10^{-37}\ \mathrm{m^{-1}}$ in water. (Not the phase $\alpha$ of section 1.5b.)'
     chapter: '5.1'
     anchor: a-damping-term-makes-a-wave-fade-at-a-fixed-rate-per-metre
   - key: temperature
@@ -1243,7 +1243,7 @@ symbols:
     tex: '\matter{T_{ij}}'
     role: matter
     kind: A symmetric table; force per area, in pascals
-    meaning: 'The force per area that material exerts across a small face: $T_{ij}\hat n_j\,\mathrm dA$ on a face of area $\mathrm dA$ and normal $\hat n$. A fluid at rest has $T_{ij} = -p\,\delta_{ij}$. The paper''s $T_{kl}$ in its wave-zone formula is the flow of momentum, which for matter at rest is this table with its sign reversed ($+p\,\delta_{kl}$ for a fluid), plus $\rho v_kv_l$ for moving matter (chapter 5.2). (A temperature $T$ has no indices.)'
+    meaning: 'The force per area that material exerts across a small face: $T_{ij}\hat n_j\,\mathrm dA$ on a face of area $\mathrm dA$ and normal $\hat n$. A fluid at rest has $T_{ij} = -p\,\delta_{ij}$. The paper''s $T_{kl}$ in its wave-zone formula is the flow of momentum, which for matter at rest is this table with its sign reversed ($+p\,\delta_{kl}$ for a fluid), plus $\rho v_kv_l$ for moving matter (section 5.2). (A temperature $T$ has no indices.)'
     chapter: '4.3'
     anchor: stress-is-force-per-area-and-it-too-is-a-symmetric-table
   - key: bulk-modulus
@@ -1251,7 +1251,7 @@ symbols:
     tex: '\matter{K}'
     role: matter
     kind: A number; in pascals
-    meaning: 'The pressure needed for each unit of fractional loss of volume, $p = -K\,\delta V/V$: the stiffness of a material against a change of size. The tutorial''s steel has 145 GPa (handbook steels near 160 GPa), water 2.2 GPa. (Not chapter 1.6''s kinetic energy, nor the bold stiffness matrix $\mathbf K$.)'
+    meaning: 'The pressure needed for each unit of fractional loss of volume, $p = -K\,\delta V/V$: the stiffness of a material against a change of size. The tutorial''s steel has 145 GPa (handbook steels near 160 GPa), water 2.2 GPa. (Not section 1.6''s kinetic energy, nor the bold stiffness matrix $\mathbf K$.)'
     chapter: '4.3'
     anchor: in-a-uniform-solid-the-stress-answers-each-part-of-the-strain-with-its-own-modulus
   - key: shear-modulus
@@ -1259,7 +1259,7 @@ symbols:
     tex: '\matter{\mu}'
     role: matter
     kind: A number; in pascals
-    meaning: 'The rigidity of a material, its stiffness against a change of shape: the trace-free stress is $2\mu$ times the trace-free strain. The tutorial''s steel, with $c_T = 3000\ \mathrm{m\,s^{-1}}$ and $\rho = 7850\ \mathrm{kg\,m^{-3}}$, has $\mu = \rho c_T^2 = 71$ GPa; a liquid at rest has $\mu = 0$. (Not a passing mass, as in chapter 1.8.)'
+    meaning: 'The rigidity of a material, its stiffness against a change of shape: the trace-free stress is $2\mu$ times the trace-free strain. The tutorial''s steel, with $c_T = 3000\ \mathrm{m\,s^{-1}}$ and $\rho = 7850\ \mathrm{kg\,m^{-3}}$, has $\mu = \rho c_T^2 = 71$ GPa; a liquid at rest has $\mu = 0$. (Not a passing mass, as in section 1.8.)'
     chapter: '4.3'
     anchor: in-a-uniform-solid-the-stress-answers-each-part-of-the-strain-with-its-own-modulus
   - key: elastic-energy-density
@@ -1299,7 +1299,7 @@ symbols:
     tex: '\matter{\eta}'
     role: matter
     kind: A number; in pascal seconds (Pa s)
-    meaning: 'The stress with which a fluid answers a rate of shear: the viscous stress is $2\eta\,\dot{\tilde u}_{ij}$, and between two plates a gap $d$ apart, one sliding at the speed $v$, it is $\eta v/d$. Water has about $10^{-3}$ Pa s, honey about 10 Pa s. At a frequency $\omega$ the friction that counts is $\mathrm{Re}\,\eta(\omega)$. (Not the rapidity or the $\eta_{\mu\nu}$ of Parts 6 and 7, nor the vector $\boldsymbol\eta$ of chapter 13.2.)'
+    meaning: 'The stress with which a fluid answers a rate of shear: the viscous stress is $2\eta\,\dot{\tilde u}_{ij}$, and between two plates a gap $d$ apart, one sliding at the speed $v$, it is $\eta v/d$. Water has about $10^{-3}$ Pa s, honey about 10 Pa s. At a frequency $\omega$ the friction that counts is $\mathrm{Re}\,\eta(\omega)$. (Not the rapidity or the $\eta_{\mu\nu}$ of Parts 6 and 7, nor the vector $\boldsymbol\eta$ of section 13.2.)'
     chapter: '4.4'
     anchor: viscosity-is-a-stress-that-answers-how-fast-a-shape-changes
   - key: static-viscosity
@@ -1323,7 +1323,7 @@ symbols:
     tex: '\tau'
     role: none
     kind: A time; in seconds
-    meaning: 'The time in which a held stress dies away by a factor $e$, $\tau = \eta_0/\mu_\infty$ in Maxwell''s model: about 10 ns for honey with an assumed rigidity of 1 GPa. In a metal it is the collision time of the free electrons, $2.5\times10^{-14}$ s in copper. (Not the averaging time of chapter 3.2, the optical depth of chapter 5.5 or the proper time of Part 6.)'
+    meaning: 'The time in which a held stress dies away by a factor $e$, $\tau = \eta_0/\mu_\infty$ in Maxwell''s model: about 10 ns for honey with an assumed rigidity of 1 GPa. In a metal it is the collision time of the free electrons, $2.5\times10^{-14}$ s in copper. (Not the averaging time of section 3.2, the optical depth of section 5.5 or the proper time of Part 6.)'
     chapter: '4.4'
     anchor: maxwells-model-is-a-liquid-when-slow-and-a-solid-when-fast
   - key: unrelaxed-modulus
@@ -1363,7 +1363,7 @@ symbols:
     tex: '\matter{n}'
     role: matter
     kind: A number per volume; in m⁻³
-    meaning: 'The number of free (conduction) electrons in each cubic metre of a metal: $8.47\times10^{28}\ \mathrm{m^{-3}}$ in copper, one per atom. (Not the refractive index $n$ of chapter 5.1, nor a noise.)'
+    meaning: 'The number of free (conduction) electrons in each cubic metre of a metal: $8.47\times10^{28}\ \mathrm{m^{-3}}$ in copper, one per atom. (Not the refractive index $n$ of section 5.1, nor a noise.)'
     chapter: '4.4'
     anchor: a-metals-electrons-relax-like-a-maxwell-liquid-and-their-friction-has-a-ceiling
   - key: fermi-energy
@@ -1371,7 +1371,7 @@ symbols:
     tex: 'E_F'
     role: none
     kind: An energy; in joules or electronvolts
-    meaning: 'The energy of a metal''s fastest free electrons, $E_F = \tfrac12mv_F^2$. At most two electrons can share a state of motion, so they fill the states from the slowest upward to this energy: 7.0 eV in copper. Stated in chapter 4.4 and derived in chapter 10.3.'
+    meaning: 'The energy of a metal''s fastest free electrons, $E_F = \tfrac12mv_F^2$. At most two electrons can share a state of motion, so they fill the states from the slowest upward to this energy: 7.0 eV in copper. Stated in section 4.4 and derived in section 10.3.'
     chapter: '4.4'
     anchor: a-metals-electrons-relax-like-a-maxwell-liquid-and-their-friction-has-a-ceiling
   - key: fermi-speed
@@ -1467,7 +1467,7 @@ symbols:
     tex: 'k_2'
     role: none
     kind: A pure number
-    meaning: 'How much a round body yields to a steady tide: it acquires the quadrupole $Q_{ij} = -k_2R^5\mathcal E_{ij}/G$ (with chapter 2.3''s quadrupole $Q_{ij} = \int\rho(3x_ix_j - r^2\delta_{ij})\,\mathrm dV$; a third of that for the trace-free second moment, the paper''s form), so that its new potential at the surface is $k_2$ times the tide''s. A uniform fluid ball has $\tfrac32$, a rigid one 0, the Earth about 0.30, the steel ball $4\times10^{-16}$ and a black hole that does not turn exactly 0 (chapter 11.4). (Not a stiffness or a wavenumber.)'
+    meaning: 'How much a round body yields to a steady tide: it acquires the quadrupole $Q_{ij} = -k_2R^5\mathcal E_{ij}/G$ (with section 2.3''s quadrupole $Q_{ij} = \int\rho(3x_ix_j - r^2\delta_{ij})\,\mathrm dV$; a third of that for the trace-free second moment, the paper''s form), so that its new potential at the surface is $k_2$ times the tide''s. A uniform fluid ball has $\tfrac32$, a rigid one 0, the Earth about 0.30, the steel ball $4\times10^{-16}$ and a black hole that does not turn exactly 0 (section 11.4). (Not a stiffness or a wavenumber.)'
     chapter: '4.6'
     anchor: the-static-end-of-the-response-is-the-love-number
   - key: surface-gravity
@@ -1483,7 +1483,7 @@ symbols:
     tex: 's(\vect x, t)'
     role: none
     kind: A number at each point and time; in the unit of the field per square metre
-    meaning: 'The given function on the right of the wave equation with a source, $c^{-2}\partial_t^2u - \nabla^2u = s$, which drives the field $u$. For Newton''s potential at rest, $u = \Phi$ and $s = -4\pi G\rho$; for linearized gravity, $s = 16\pi GT_{ij}/c^4$. (Not the ripple ratio $s$ of chapter 3.7, nor the index $s$ that numbers sources.)'
+    meaning: 'The given function on the right of the wave equation with a source, $c^{-2}\partial_t^2u - \nabla^2u = s$, which drives the field $u$. For Newton''s potential at rest, $u = \Phi$ and $s = -4\pi G\rho$; for linearized gravity, $s = 16\pi GT_{ij}/c^4$. (Not the ripple ratio $s$ of section 3.7, nor the index $s$ that numbers sources.)'
     chapter: '5.2'
     anchor: a-source-sends-its-news-outward-at-the-speed-of-the-wave
   - key: point-strength
@@ -1491,7 +1491,7 @@ symbols:
     tex: 'b(t)'
     role: none
     kind: A number that changes in time; in the unit of the field times a metre
-    meaning: 'The strength of a source at one point, $s = b(t)\,\delta^3(\vect x)$, whose field is $u = b(t - r/c)/4\pi r$. For gravity $b = -4\pi GM$, which cannot change, because mass is conserved. (Not the impact parameter $b$ of chapter 1.8 nor the pixel spacing $b$ of chapter 2.6.)'
+    meaning: 'The strength of a source at one point, $s = b(t)\,\delta^3(\vect x)$, whose field is $u = b(t - r/c)/4\pi r$. For gravity $b = -4\pi GM$, which cannot change, because mass is conserved. (Not the impact parameter $b$ of section 1.8 nor the pixel spacing $b$ of section 2.6.)'
     chapter: '5.2'
     anchor: a-source-sends-its-news-outward-at-the-speed-of-the-wave
   - key: retarded-greens-function
@@ -1499,7 +1499,7 @@ symbols:
     tex: '\mathcal G_{\rm ret}(r, t)'
     role: none
     kind: A function of distance and time; in s⁻¹ m⁻¹
-    meaning: 'The field of a single blow of unit strength at one point and the time zero: $\mathcal G_{\rm ret} = \delta(t - r/c)/4\pi r$. It is zero until the news of the blow arrives at the time $r/c$. Integrated over time it is $1/4\pi r$, minus chapter 2.4''s $\mathcal G$, because the wave equation with a source has $-\nabla^2$ on its left side.'
+    meaning: 'The field of a single blow of unit strength at one point and the time zero: $\mathcal G_{\rm ret} = \delta(t - r/c)/4\pi r$. It is zero until the news of the blow arrives at the time $r/c$. Integrated over time it is $1/4\pi r$, minus section 2.4''s $\mathcal G$, because the wave equation with a source has $-\nabla^2$ on its left side.'
     chapter: '5.2'
     anchor: a-source-sends-its-news-outward-at-the-speed-of-the-wave
   - key: retarded-time
@@ -1515,7 +1515,7 @@ symbols:
     tex: '\hat n'
     role: none
     kind: A vector of length one; no unit
-    meaning: 'In the paper''s Sections V and XI, and in chapter 5.2, the unit vector from a source toward the point where its field is measured, along the travel of its waves. Elsewhere the paper''s $\hat n$ points the other way, from the pixel toward the source.'
+    meaning: 'In the paper''s Sections V and XI, and in section 5.2, the unit vector from a source toward the point where its field is measured, along the travel of its waves. Elsewhere the paper''s $\hat n$ points the other way, from the pixel toward the source.'
     chapter: '5.2'
     anchor: far-away-each-direction-carries-one-ripple-of-the-source
   - key: source-transform
@@ -1531,7 +1531,7 @@ symbols:
     tex: '\field{\bar h}_{ij}'
     role: field
     kind: A symmetric table of pure numbers at each point and time
-    meaning: 'The weak gravitational field written so that, in harmonic gauge, each component obeys the wave equation with the source $16\pi GT_{ij}/c^4$: $\Box\bar h_{ij} = -16\pi GT_{ij}/c^4$ (stated in chapter 5.2; derived in chapter 7.4). The bar marks the trace reversal, not an average.'
+    meaning: 'The weak gravitational field written so that, in harmonic gauge, each component obeys the wave equation with the source $16\pi GT_{ij}/c^4$: $\Box\bar h_{ij} = -16\pi GT_{ij}/c^4$ (stated in section 5.2; derived in section 7.4). The bar marks the trace reversal, not an average.'
     chapter: '5.2'
     anchor: far-away-each-direction-carries-one-ripple-of-the-source
   - key: tt-projector
@@ -1539,7 +1539,7 @@ symbols:
     tex: '\Lambda_{ij,kl}(\hat n)'
     role: none
     kind: A table of pure numbers with four indices
-    meaning: 'The projector that keeps, of a symmetric table, only the part across the direction $\hat n$ with no trace: the part a gravitational wave travelling along $\hat n$ can carry. It turns $\bar h_{kl}$ into the paper''s $h^{\rm TT}_{ij}$ (stated in chapter 5.2; chapter 7.6 builds it). (Not $\Lambda = \ln(R_c/R)$ of chapter 3.8, nor a boost.)'
+    meaning: 'The projector that keeps, of a symmetric table, only the part across the direction $\hat n$ with no trace: the part a gravitational wave travelling along $\hat n$ can carry. It turns $\bar h_{kl}$ into the paper''s $h^{\rm TT}_{ij}$ (stated in section 5.2; section 7.6 builds it). (Not $\Lambda = \ln(R_c/R)$ of section 3.8, nor a boost.)'
     chapter: '5.2'
     anchor: far-away-each-direction-carries-one-ripple-of-the-source
   - key: source-count
@@ -1579,7 +1579,7 @@ symbols:
     tex: '\hat n'
     role: none
     kind: A vector of length one; no unit
-    meaning: 'The unit vector from the camera toward a source, as in the paper''s Sections IV, VII and VIII; the wave travels along $-\hat n$. (In chapter 5.2 and the paper''s Sections V and XI, $\hat n$ points the other way, from a source toward the field point.)'
+    meaning: 'The unit vector from the camera toward a source, as in the paper''s Sections IV, VII and VIII; the wave travels along $-\hat n$. (In section 5.2 and the paper''s Sections V and XI, $\hat n$ points the other way, from a source toward the field point.)'
     chapter: '5.3'
     anchor: delaying-and-adding-the-records-of-many-pixels-points-the-array
   - key: steered-direction
@@ -1595,7 +1595,7 @@ symbols:
     tex: '\mathcal A_{\hat n''}(\hat n)'
     role: none
     kind: A complex number for each pair of directions; no unit
-    meaning: 'The sum $\sum_pe^{-ik(\hat n - \hat n'')\cdot\vect x_p}$ over the pixels of an array steered to $\hat n''$, for a wave from $\hat n$. It is chapter 5.2''s array factor $\mathcal A$ with the pixels as sources and the phases $\phi_p = -k\hat n''\cdot\vect x_p$; it reaches $N$ when $\hat n'' = \hat n$.'
+    meaning: 'The sum $\sum_pe^{-ik(\hat n - \hat n'')\cdot\vect x_p}$ over the pixels of an array steered to $\hat n''$, for a wave from $\hat n$. It is section 5.2''s array factor $\mathcal A$ with the pixels as sources and the phases $\phi_p = -k\hat n''\cdot\vect x_p$; it reaches $N$ when $\hat n'' = \hat n$.'
     chapter: '5.3'
     anchor: delaying-and-adding-the-records-of-many-pixels-points-the-array
   - key: beam-image
@@ -1619,7 +1619,7 @@ symbols:
     tex: 'b'
     role: none
     kind: A length; in metres
-    meaning: 'The distance between neighbouring pixels of a row or grid, as in chapter 2.6 and the paper''s Appendix A. Waves can be steered anywhere without grating lobes only if $b \le \lambda/2$. (Not the strength of a point source of chapter 5.2 nor an impact parameter.)'
+    meaning: 'The distance between neighbouring pixels of a row or grid, as in section 2.6 and the paper''s Appendix A. Waves can be steered anywhere without grating lobes only if $b \le \lambda/2$. (Not the strength of a point source of section 5.2 nor an impact parameter.)'
     chapter: '5.3'
     anchor: gaps-between-pixels-make-copies-of-the-image
   - key: lobe-order
@@ -1643,7 +1643,7 @@ symbols:
     tex: '\tau_c'
     role: none
     kind: A time; in seconds
-    meaning: 'How long a wave keeps its phase: the correlation time of chapter 3.2 for its field, about $1/\Delta\omega$ for a spectrum $\Delta\omega$ wide. For thermal radiation it is about $\hbar/k_BT$, $2.6 \times 10^{-14}$ s at 293 K, far too short for one moving pixel to image it.'
+    meaning: 'How long a wave keeps its phase: the correlation time of section 3.2 for its field, about $1/\Delta\omega$ for a spectrum $\Delta\omega$ wide. For thermal radiation it is about $\hbar/k_BT$, $2.6 \times 10^{-14}$ s at 293 K, far too short for one moving pixel to image it.'
     chapter: '5.3'
     anchor: one-moving-pixel-can-image-a-steady-source-but-thermal-light-needs-pixels-that-record-together-in-pairs
   - key: strain-polarizations
@@ -1667,7 +1667,7 @@ symbols:
     tex: '\matter{I}_{ij}'
     role: matter
     kind: A symmetric table of nine numbers; in kg m²
-    meaning: 'The paper''s $I_{ij} = \int\rho\,x_ix_j\,\mathrm dV$, measured from the centre of mass. Its trace-free part is a third of chapter 2.3''s quadrupole. Far from a compact source the wave is $2G/c^4r$ times the part of $\ddot I_{ij}$ across the line of sight with no trace. (Not chapter 1.6''s inertia tensor, nor Stokes $I$.)'
+    meaning: 'The paper''s $I_{ij} = \int\rho\,x_ix_j\,\mathrm dV$, measured from the centre of mass. Its trace-free part is a third of section 2.3''s quadrupole. Far from a compact source the wave is $2G/c^4r$ times the part of $\ddot I_{ij}$ across the line of sight with no trace. (Not section 1.6''s inertia tensor, nor Stokes $I$.)'
     chapter: '5.4'
     anchor: projecting-a-turning-quadrupole-onto-the-sky-gives-the-two-amplitudes-of-a-rotor
   - key: moment-difference
@@ -1691,7 +1691,7 @@ symbols:
     tex: '\field{A}'
     role: field
     kind: A pure number
-    meaning: 'The paper''s $A = 4G\,\Delta I\,\Omega^2/c^4r$, the strain of each polarization of a rotor''s wave seen along its axis at the distance $r$. Two 1 kg masses 1 m apart at sixteen turns a second give $4.3 \times 10^{-49}$ at the distance of the Moon. (Not the sum $A$ of chapter 4.5 nor an area.)'
+    meaning: 'The paper''s $A = 4G\,\Delta I\,\Omega^2/c^4r$, the strain of each polarization of a rotor''s wave seen along its axis at the distance $r$. Two 1 kg masses 1 m apart at sixteen turns a second give $4.3 \times 10^{-49}$ at the distance of the Moon. (Not the sum $A$ of section 4.5 nor an area.)'
     chapter: '5.4'
     anchor: projecting-a-turning-quadrupole-onto-the-sky-gives-the-two-amplitudes-of-a-rotor
   - key: strain-phasors
@@ -1715,7 +1715,7 @@ symbols:
     tex: 'I_\omega'
     role: none
     kind: A number for each place, direction and frequency; in W m⁻² sr⁻¹ per s⁻¹
-    meaning: 'The power that arrives per square metre, per steradian and per unit of angular frequency: a pixel of area $\mathrm dA$ that accepts the cone $\mathrm d\Omega$ and the band $\mathrm d\omega$ receives $I_\omega\,\mathrm dA\,\mathrm d\Omega\,\mathrm d\omega$. It does not change along a ray in empty space. (Not the Stokes $I$, a moment of inertia, the invariant $\mathrm{tr}\,\mathcal W^2$ or the image $I$ of chapter 5.3.)'
+    meaning: 'The power that arrives per square metre, per steradian and per unit of angular frequency: a pixel of area $\mathrm dA$ that accepts the cone $\mathrm d\Omega$ and the band $\mathrm d\omega$ receives $I_\omega\,\mathrm dA\,\mathrm d\Omega\,\mathrm d\omega$. It does not change along a ray in empty space. (Not the Stokes $I$, a moment of inertia, the invariant $\mathrm{tr}\,\mathcal W^2$ or the image $I$ of section 5.3.)'
     chapter: '5.5'
     anchor: a-pixel-measures-radiance-power-per-area-per-solid-angle-and-per-frequency
   - key: number-radiance
@@ -1763,7 +1763,7 @@ symbols:
     tex: '\tau'
     role: none
     kind: A pure number
-    meaning: 'The absorption coefficient added along a path, $\alpha L$ for a uniform slab of thickness $L$. A slab passes the fraction $e^{-\tau}$ of its background; it is thick when $\tau \gg 1$ and thin when $\tau \ll 1$. For gravitational waves through the Earth''s diameter of matter with the placeholder friction, $\tau = 1.6 \times 10^{-30}$. (Not the relaxation time $\tau$ of chapter 4.4.)'
+    meaning: 'The absorption coefficient added along a path, $\alpha L$ for a uniform slab of thickness $L$. A slab passes the fraction $e^{-\tau}$ of its background; it is thick when $\tau \gg 1$ and thin when $\tau \ll 1$. For gravitational waves through the Earth''s diameter of matter with the placeholder friction, $\tau = 1.6 \times 10^{-30}$. (Not the relaxation time $\tau$ of section 4.4.)'
     chapter: '5.5'
     anchor: along-a-ray-matter-adds-its-glow-and-takes-a-share-of-what-passes
   - key: planck-radiance
@@ -1787,7 +1787,7 @@ symbols:
     tex: 'f'
     role: none
     kind: A length; in metres
-    meaning: 'The distance behind a lens at which rays arriving parallel to its axis cross: $R^2/2(n - 1)h$ for a thin lens of radius $R$ and central thickness $h$, and $b^2/2r_s$ for rays passing a mass at the distance $b$. A steel lens 1 m in radius and 1 m thick focuses a 1 kHz wave at $6.0 \times 10^{12}$ m. (Not a frequency.)'
+    meaning: 'The distance behind a lens at which rays arriving parallel to its axis cross: $R^2/2(n - 1)h$ for a thin lens of radius $R$ and central thickness $h$, and $b^2/2r_s$ for rays passing a mass at the distance $b$. For a steel lens 1 m in radius and 1 m thick and a 1 kHz wave it is $6.0 \times 10^{12}$ m, which only shows how weak the bending is: the wave is 300 km long, and a lens so small would not focus it. (Not a frequency.)'
     chapter: '5.5'
     anchor: matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact
   - key: focal-ratio
@@ -1803,7 +1803,7 @@ symbols:
     tex: 'r_s'
     role: none
     kind: A length; in metres
-    meaning: 'The length $r_s = 2GM/c^2$ of a mass $M$: 8.9 mm for the Earth, 3.0 km for the Sun. A ray passing the mass at the distance $b$ is bent by $2r_s/b$. For a black hole it is the circumference radius of the horizon, where a clock at rest would stop as seen from far away (chapter 5.5 first uses it).'
+    meaning: 'The length $r_s = 2GM/c^2$ of a mass $M$: 8.9 mm for the Earth, 3.0 km for the Sun. A ray passing the mass at the distance $b$ is bent by $2r_s/b$. For a black hole it is the circumference radius of the horizon, where a clock at rest would stop as seen from far away (section 5.5 first uses it).'
     chapter: '11.1'
     anchor: outside-a-round-body-einsteins-field-is-fixed-by-the-mass-alone
   - key: line-impact-parameter
@@ -1811,7 +1811,7 @@ symbols:
     tex: 'b'
     role: none
     kind: A length; in metres
-    meaning: 'The distance by which a line of sight misses the centre of a round body, the paper''s $b$. From the surface of a planet of radius $R$, the line at the angle $\theta$ from straight down has $b = R\sin\theta$: 4095 km for the Earth at $40^\circ$. Chapter 1.8 writes the impact parameter of a passing mass $B$. (Not the spacing of pixels of chapter 5.3 or the exit distance of chapter 2.8.)'
+    meaning: 'The distance by which a line of sight misses the centre of a round body, the paper''s $b$. From the surface of a planet of radius $R$, the line at the angle $\theta$ from straight down has $b = R\sin\theta$: 4095 km for the Earth at $40^\circ$. Section 1.8 writes the impact parameter of a passing mass $B$. (Not the spacing of pixels of section 5.3 or the exit distance of section 2.8.)'
     chapter: '5.6'
     anchor: from-the-surface-of-a-round-planet-each-line-of-sight-is-a-chord
   - key: nadir-angle
@@ -1819,7 +1819,7 @@ symbols:
     tex: '\theta'
     role: none
     kind: An angle; in degrees or radians
-    meaning: 'The angle between a camera''s line of sight and the line from the camera to the centre of the planet it stands on. A boundary at the radius $r_0$ shows at $\sin\theta = r_0/R$: $33.1^\circ$ for the top of the Earth''s core. (Not an angular size, nor the unknown of a scene of chapter 3.3.)'
+    meaning: 'The angle between a camera''s line of sight and the line from the camera to the centre of the planet it stands on. A boundary at the radius $r_0$ shows at $\sin\theta = r_0/R$: $33.1^\circ$ for the top of the Earth''s core. (Not an angular size, nor the unknown of a scene of section 3.3.)'
     chapter: '5.6'
     anchor: from-the-surface-of-a-round-planet-each-line-of-sight-is-a-chord
   - key: chord-brightness
@@ -1851,7 +1851,7 @@ symbols:
     tex: '\obs{\tau}'
     role: obs
     kind: A time; in seconds
-    meaning: 'The time a clock itself reads along its path, $\tau = \int\sqrt{1 - v^2/c^2}\,\mathrm dt$, the same for every observer. A traveller at $0.6c$ ages 8 years in 10 years of the room. (Not the averaging time of chapter 3.2, the relaxation time of chapter 4.4 or the optical depth of chapter 5.5.)'
+    meaning: 'The time a clock itself reads along its path, $\tau = \int\sqrt{1 - v^2/c^2}\,\mathrm dt$, the same for every observer. A traveller at $0.6c$ ages 8 years in 10 years of the room. (Not the averaging time of section 3.2, the relaxation time of section 4.4 or the optical depth of section 5.5.)'
     chapter: '6.1'
     anchor: a-moving-clock-runs-slow-and-a-clocks-own-time-is-the-length-of-its-path
   - key: rest-frame-distance
@@ -1867,7 +1867,7 @@ symbols:
     tex: '\obs{\eta}'
     role: obs
     kind: A pure number
-    meaning: 'The measure of speed defined by $\beta = \tanh\eta$, so that $\gamma = \cosh\eta$ and $\gamma\beta = \sinh\eta$. Boosts along one line add their rapidities; $0.6c$ is $\eta = \ln 2$, and $\eta \to \infty$ as the speed approaches $c$. (Not the viscosity $\eta$ of chapter 4.4, the $\eta_{\mu\nu}$ of chapter 6.2 or the vector $\boldsymbol\eta$ of chapter 13.2.)'
+    meaning: 'The measure of speed defined by $\beta = \tanh\eta$, so that $\gamma = \cosh\eta$ and $\gamma\beta = \sinh\eta$. Boosts along one line add their rapidities; $0.6c$ is $\eta = \ln 2$, and $\eta \to \infty$ as the speed approaches $c$. (Not the viscosity $\eta$ of section 4.4, the $\eta_{\mu\nu}$ of section 6.2 or the vector $\boldsymbol\eta$ of section 13.2.)'
     chapter: '6.1'
     anchor: rapidities-add-where-velocities-do-not
   - key: four-position
@@ -1883,7 +1883,7 @@ symbols:
     tex: '\Lambda^\mu{}_\nu'
     role: none
     kind: A table of four rows and four columns of pure numbers
-    meaning: 'The boost written as one table, $x''^\mu = \Lambda^\mu{}_\nu x^\nu$. For a boost along $x$ its top left block is $\begin{pmatrix}\gamma & -\gamma\beta\\ -\gamma\beta & \gamma\end{pmatrix}$, with 1.25 and 0.75 at $0.6c$. It keeps the metric, $\eta_{\alpha\beta}\Lambda^\alpha{}_\mu\Lambda^\beta{}_\nu = \eta_{\mu\nu}$. Always written with its indices. (Not the paper''s $3\times3$ complex $\Lambda = \exp(-i\eta\,\hat u\cdot\mathbf L)$ of chapter 6.6, the projector $\Lambda_{ij,kl}$ of chapter 5.2, a logarithm or the cosmological constant.)'
+    meaning: 'The boost written as one table, $x''^\mu = \Lambda^\mu{}_\nu x^\nu$. For a boost along $x$ its top left block is $\begin{pmatrix}\gamma & -\gamma\beta\\ -\gamma\beta & \gamma\end{pmatrix}$, with 1.25 and 0.75 at $0.6c$. It keeps the metric, $\eta_{\alpha\beta}\Lambda^\alpha{}_\mu\Lambda^\beta{}_\nu = \eta_{\mu\nu}$. Always written with its indices. (Not the paper''s $3\times3$ complex $\Lambda = \exp(-i\eta\,\hat u\cdot\mathbf L)$ of section 6.6, the projector $\Lambda_{ij,kl}$ of section 5.2, a logarithm or the cosmological constant.)'
     chapter: '6.2'
     anchor: an-event-is-a-vector-of-four-components
   - key: minkowski-metric
@@ -1939,7 +1939,7 @@ symbols:
     tex: 'p^\mu'
     role: none
     kind: A four-vector; in kg m s⁻¹
-    meaning: 'A particle''s mass times its four-velocity, $p^\mu = m u^\mu$. An observer with four-velocity $u^\mu$ measures its energy $E = -p_\mu u^\mu$: $1.25\,mc^2$ for a particle at $0.6c$ seen from the room, $mc^2$ for an observer moving with it. Chapter 6.4 builds it.'
+    meaning: 'A particle''s mass times its four-velocity, $p^\mu = m u^\mu$. An observer with four-velocity $u^\mu$ measures its energy $E = -p_\mu u^\mu$: $1.25\,mc^2$ for a particle at $0.6c$ seen from the room, $mc^2$ for an observer moving with it. Section 6.4 builds it.'
     chapter: '6.2'
     anchor: what-an-observer-measures-is-a-contraction-with-its-own-four-velocity
   - key: travel-direction
@@ -1955,7 +1955,7 @@ symbols:
     tex: '\alpha'
     role: none
     kind: An angle; in radians or degrees, from 0 to 180°
-    meaning: 'The angle between the direction in which an observer sees a source, $\hat n$, and the observer''s direction of motion. A boost changes it by $\cos\alpha'' = (\cos\alpha + \beta)/(1 + \beta\cos\alpha)$, so every source moves forward: a source at $90°$ is seen at $53.1°$ from $0.6c$. The paper''s free-fall paragraph uses it in $\cos\alpha = 23/31$. (Not the absorption coefficient $\alpha$ of chapter 5.5.)'
+    meaning: 'The angle between the direction in which an observer sees a source, $\hat n$, and the observer''s direction of motion. A boost changes it by $\cos\alpha'' = (\cos\alpha + \beta)/(1 + \beta\cos\alpha)$, so every source moves forward: a source at $90°$ is seen at $53.1°$ from $0.6c$. The paper''s free-fall paragraph uses it in $\cos\alpha = 23/31$. (Not the absorption coefficient $\alpha$ of section 5.5.)'
     chapter: '6.3'
     anchor: a-ray-of-light-is-a-null-four-vector-and-a-boost-changes-its-frequency-and-its-direction-together
   - key: aberration-angle
@@ -2035,7 +2035,7 @@ symbols:
     tex: 'q'
     role: none
     kind: A momentum; in kg m s⁻¹
-    meaning: 'The light-cone component $q = E/c - p_z$ of a body''s four-momentum: about $mc$ for slow matter, $mc/2$ at $0.6c$ along $+z$, zero for light along $+z$. With the other component, $q(E/c + p_z) = m^2c^2 + p_\perp^2$. An impulsive plane wave along $z$ keeps it, because its metric does not contain $v$ (chapter 13.5). (Not chapter 3.7''s $q = kz$.)'
+    meaning: 'The light-cone component $q = E/c - p_z$ of a body''s four-momentum: about $mc$ for slow matter, $mc/2$ at $0.6c$ along $+z$, zero for light along $+z$. With the other component, $q(E/c + p_z) = m^2c^2 + p_\perp^2$. An impulsive plane wave along $z$ keeps it, because its metric does not contain $v$ (section 13.5). (Not section 3.7''s $q = kz$.)'
     chapter: '6.4'
     anchor: along-one-line-light-cone-coordinates-turn-a-boost-into-a-stretch
   - key: transverse-momentum
@@ -2051,7 +2051,7 @@ symbols:
     tex: 'H'
     role: none
     kind: A function across the wave front; in metres
-    meaning: 'The profile $H(\mathbf x_\perp)$ of the paper''s impulsive plane wave, $\mathrm ds^2 = -\mathrm du\,\mathrm dv + H\delta(u)\,\mathrm du^2 + \mathrm d\mathbf x_\perp^2$. A particle that crosses it receives the sideways momentum $\tfrac12q\nabla H$, which chapter 13.5 derives from the geodesic equation. (Not the Hamiltonian, the Wiener filter or the bits $H$.)'
+    meaning: 'The profile $H(\mathbf x_\perp)$ of the paper''s impulsive plane wave, $\mathrm ds^2 = -\mathrm du\,\mathrm dv + H\delta(u)\,\mathrm du^2 + \mathrm d\mathbf x_\perp^2$. A particle that crosses it receives the sideways momentum $\tfrac12q\nabla H$, which section 13.5 derives from the geodesic equation. (Not the Hamiltonian, the Wiener filter or the bits $H$.)'
     chapter: '6.4'
     anchor: a-sideways-kick-that-keeps-q-fixes-the-energy-gained
   - key: light-cone-total
@@ -2067,7 +2067,7 @@ symbols:
     tex: '\field{g}_{\mu\nu}'
     role: field
     kind: A symmetric table of four rows at each event, ten independent entries; pure numbers when every coordinate is a length, as with x⁰ = ct
-    meaning: 'The table that turns differences of coordinate labels into what clocks and rulers read: along a clock''s path $c^2\,\mathrm d\tau^2 = -g_{\mu\nu}\,\mathrm dx^\mu\mathrm dx^\nu$. In flat spacetime with inertial coordinates it is $\eta_{\mu\nu}$; near slow matter its time part is $g_{00} = -(1 + 2\Phi/c^2)$, which gives Newton''s law and the rates of clocks. Always written with its two indices. (Not the size $g$ of the field at the ground, nor the metric $g_{ij}$ of the space below a flat camera in chapter 3.9.)'
+    meaning: 'The table that turns differences of coordinate labels into what clocks and rulers read: along a clock''s path $c^2\,\mathrm d\tau^2 = -g_{\mu\nu}\,\mathrm dx^\mu\mathrm dx^\nu$. In flat spacetime with inertial coordinates it is $\eta_{\mu\nu}$; near slow matter its time part is $g_{00} = -(1 + 2\Phi/c^2)$, which gives Newton''s law and the rates of clocks. Always written with its two indices. (Not the size $g$ of the field at the ground, nor the metric $g_{ij}$ of the space below a flat camera in section 3.9.)'
     chapter: '7.1'
     anchor: a-clocks-own-time-is-set-by-the-metric
   - key: inverse-spacetime-metric
@@ -2083,7 +2083,7 @@ symbols:
     tex: '\field{h}_{\mu\nu}'
     role: field
     kind: A symmetric table of four rows of small pure numbers at each event
-    meaning: 'The difference $h_{\mu\nu} = g_{\mu\nu} - \eta_{\mu\nu}$ between the metric and the flat one: how much a weak field changes what clocks and rulers read. Near slow matter $h_{00} = -2\Phi/c^2$, which is $1.4 \times 10^{-9}$ at the Earth''s surface. Chapter 7.4 builds the rest of the table. (Its trace is written $h^\alpha{}_\alpha$, never a bare $h$, which is a strain.)'
+    meaning: 'The difference $h_{\mu\nu} = g_{\mu\nu} - \eta_{\mu\nu}$ between the metric and the flat one: how much a weak field changes what clocks and rulers read. Near slow matter $h_{00} = -2\Phi/c^2$, which is $1.4 \times 10^{-9}$ at the Earth''s surface. Section 7.4 builds the rest of the table. (Its trace is written $h^\alpha{}_\alpha$, never a bare $h$, which is a strain.)'
     chapter: '7.1'
     anchor: free-fall-is-the-path-along-which-a-clock-ages-most
   - key: christoffel
@@ -2091,7 +2091,7 @@ symbols:
     tex: '\Gamma^\mu{}_{\alpha\beta}'
     role: none
     kind: Forty numbers at each event, symmetric in the two lower indices; in m⁻¹ when every coordinate is a length
-    meaning: 'The first derivatives of the metric that enter the law of free fall, $\mathrm d^2x^\mu/\mathrm d\tau^2 + \Gamma^\mu{}_{\alpha\beta}u^\alpha u^\beta = 0$, with $\Gamma^\mu{}_{\alpha\beta} = \tfrac12g^{\mu\nu}(\partial_\alpha g_{\nu\beta} + \partial_\beta g_{\nu\alpha} - \partial_\nu g_{\alpha\beta})$. In a weak static field $\Gamma^i{}_{00} = \partial_i\Phi/c^2$ holds Newton''s pull. They depend on the coordinates and vanish at any one event in a freely falling frame, so they are not a tensor and carry no colour. Always written with three indices. (Not the damping rate $\Gamma$ of chapter 4.1.)'
+    meaning: 'The first derivatives of the metric that enter the law of free fall, $\mathrm d^2x^\mu/\mathrm d\tau^2 + \Gamma^\mu{}_{\alpha\beta}u^\alpha u^\beta = 0$, with $\Gamma^\mu{}_{\alpha\beta} = \tfrac12g^{\mu\nu}(\partial_\alpha g_{\nu\beta} + \partial_\beta g_{\nu\alpha} - \partial_\nu g_{\alpha\beta})$. In a weak static field $\Gamma^i{}_{00} = \partial_i\Phi/c^2$ holds Newton''s pull. They depend on the coordinates and vanish at any one event in a freely falling frame, so they are not a tensor and carry no colour. Always written with three indices. (Not the damping rate $\Gamma$ of section 4.1.)'
     chapter: '7.1'
     anchor: free-bodies-follow-geodesics-and-the-christoffel-symbols-hold-newtons-pull
   - key: magnetic-field
@@ -2123,7 +2123,7 @@ symbols:
     tex: '\Lambda'
     role: none
     kind: A 3×3 table of complex numbers with ΛᵀΛ = 1
-    meaning: 'The paper''s $\Lambda = \exp(-i\eta\,\hat u\cdot\mathbf L)$: a sensor moving with rapidity $\eta$ along $\hat u$ reads $\Lambda\mathbf F$ for light and $\Lambda\mathcal W\Lambda^{\mathsf T}$ for gravity. It is the table of a turn of the axes about $\hat u$ by the imaginary angle $i\eta$. For $\hat u = \hat z$ its rows are $(\cosh\eta, i\sinh\eta, 0)$, $(-i\sinh\eta, \cosh\eta, 0)$, $(0, 0, 1)$. (Not the $4\times4$ $\Lambda^\mu{}_\nu$ of chapter 6.2, which always carries its indices, the projector $\Lambda_{ij,kl}$, a logarithm or the cosmological constant.)'
+    meaning: 'The paper''s $\Lambda = \exp(-i\eta\,\hat u\cdot\mathbf L)$: a sensor moving with rapidity $\eta$ along $\hat u$ reads $\Lambda\mathbf F$ for light and $\Lambda\mathcal W\Lambda^{\mathsf T}$ for gravity. It is the table of a turn of the axes about $\hat u$ by the imaginary angle $i\eta$. For $\hat u = \hat z$ its rows are $(\cosh\eta, i\sinh\eta, 0)$, $(-i\sinh\eta, \cosh\eta, 0)$, $(0, 0, 1)$. (Not the $4\times4$ $\Lambda^\mu{}_\nu$ of section 6.2, which always carries its indices, the projector $\Lambda_{ij,kl}$, a logarithm or the cosmological constant.)'
     chapter: '6.6'
     anchor: a-moving-sensor-reads-the-field-turned-by-an-imaginary-angle
   - key: electric-constant
@@ -2187,7 +2187,7 @@ symbols:
     tex: '\matter{T}^{\mu\nu}'
     role: matter
     kind: A symmetric 4 × 4 table, ten numbers; every entry in J/m³ (pascals)
-    meaning: 'Where energy and momentum are and how they flow. $T^{00}$ is the energy density; $T^{0j} = T^{j0}$ is the energy flux across a face facing $j$ divided by $c$, and also $c$ times the momentum density; $T^{ij}$ is the momentum along $i$ that crosses a unit area facing $j$ each second. Its spatial block is the flow of momentum, $+p\,\delta_{ij}$ for a fluid at rest: the negative of chapter 4.3''s stress for matter at rest. It obeys $\partial_\nu T^{\mu\nu} = 0$, and the source of a weak static field is $T^{00} + T^{11} + T^{22} + T^{33}$.'
+    meaning: 'Where energy and momentum are and how they flow. $T^{00}$ is the energy density; $T^{0j} = T^{j0}$ is the energy flux across a face facing $j$ divided by $c$, and also $c$ times the momentum density; $T^{ij}$ is the momentum along $i$ that crosses a unit area facing $j$ each second. Its spatial block is the flow of momentum, $+p\,\delta_{ij}$ for a fluid at rest: the negative of section 4.3''s stress for matter at rest. It obeys $\partial_\nu T^{\mu\nu} = 0$, and the source of a weak static field is $T^{00} + T^{11} + T^{22} + T^{33}$.'
     chapter: '6.5'
     anchor: ten-numbers-say-where-energy-and-momentum-are-and-where-they-flow
   - key: principal-stresses
@@ -2331,7 +2331,7 @@ symbols:
     tex: 'P'
     role: none
     kind: A number; a power, in W
-    meaning: 'The energy that a source sends out in gravitational waves each second, through any sphere round it. For a compact source it is $P = (G/5c^5)\langle\dddot I_{ij}\dddot I_{ij}\rangle$ with the trace of $I_{ij}$ removed; two 1 kg masses 1 m apart at sixteen turns a second give $4.55 \times 10^{-41}$ W. (Not the projector $P_{ij}$ of chapter 7.6.)'
+    meaning: 'The energy that a source sends out in gravitational waves each second, through any sphere round it. For a compact source it is $P = (G/5c^5)\langle\dddot I_{ij}\dddot I_{ij}\rangle$ with the trace of $I_{ij}$ removed; two 1 kg masses 1 m apart at sixteen turns a second give $4.55 \times 10^{-41}$ W. (Not the projector $P_{ij}$ of section 7.6.)'
     chapter: '7.7'
     anchor: the-power-is-set-by-the-third-derivative-of-the-quadrupole
   - key: wave-energy-density
@@ -2379,7 +2379,7 @@ symbols:
     tex: 'q'
     role: none
     kind: A pure number
-    meaning: 'The strength of the part of a burst''s pattern that is stronger along an axis than across it, $\mathrm dE/\mathrm d\Omega'' = (E/4\pi)[1 + q\,P_2(\cos\theta'')]$; it leaves the memory $(qGE/2c^4r)\sin^2\theta$. (Not chapter 3.7''s $q = kz$.)'
+    meaning: 'The strength of the part of a burst''s pattern that is stronger along an axis than across it, $\mathrm dE/\mathrm d\Omega'' = (E/4\pi)[1 + q\,P_2(\cos\theta'')]$; it leaves the memory $(qGE/2c^4r)\sin^2\theta$. (Not section 3.7''s $q = kz$.)'
     chapter: '7.8'
     anchor: a-burst-that-carries-energy-away-leaves-the-strain-changed-for-good
   - key: quantum-state
@@ -2387,7 +2387,7 @@ symbols:
     tex: '|\psi\rangle'
     role: none
     kind: A column of complex amplitudes of length one; no unit
-    meaning: 'The quantum state of a system: one complex amplitude for each outcome of a complete measurement, with the squared sizes adding to one. For a particle that can take path $L$ or $R$ it is $|\psi\rangle = \psi_L|L\rangle + \psi_R|R\rangle$. An overall factor $e^{i\alpha}$ changes nothing. (Not chapter 1.7''s classical state, a point of phase space.)'
+    meaning: 'The quantum state of a system: one complex amplitude for each outcome of a complete measurement, with the squared sizes adding to one. For a particle that can take path $L$ or $R$ it is $|\psi\rangle = \psi_L|L\rangle + \psi_R|R\rangle$. An overall factor $e^{i\alpha}$ changes nothing. (Not section 1.7''s classical state, a point of phase space.)'
     chapter: '8.1'
     anchor: a-quantum-state-is-a-list-of-complex-amplitudes
   - key: amplitude
@@ -2411,7 +2411,7 @@ symbols:
     tex: '\langle\chi|\psi\rangle'
     role: none
     kind: A complex number; no unit
-    meaning: 'Dirac''s product of two states, $\sum_i\chi_i^*\psi_i$, with the first factor conjugated: chapter 1.5b''s Hermitian product $\psi\cdot\chi^*$ written the other way round. Its squared modulus is the probability that a measurement asking "is it in $|\chi\rangle$?" says yes; it is one for a state with itself and zero for orthogonal states.'
+    meaning: 'Dirac''s product of two states, $\sum_i\chi_i^*\psi_i$, with the first factor conjugated: section 1.5b''s Hermitian product $\psi\cdot\chi^*$ written the other way round. Its squared modulus is the probability that a measurement asking "is it in $|\chi\rangle$?" says yes; it is one for a state with itself and zero for orthogonal states.'
     chapter: '8.1'
     anchor: a-quantum-state-is-a-list-of-complex-amplitudes
   - key: unitary-table
@@ -2419,7 +2419,7 @@ symbols:
     tex: 'U'
     role: none
     kind: A 2 × 2 table of complex numbers with U†U = 1; no unit
-    meaning: 'The half-silvered mirror as a table that multiplies the state, $U = \tfrac{1}{\sqrt2}\bigl(\begin{smallmatrix}1 & i\\ i & 1\end{smallmatrix}\bigr)$: through with the amplitude $1/\sqrt2$, reflected with $i/\sqrt2$, a choice that treats both arrivals alike (a real table would also do). A unitary table keeps every bracket, so probabilities still add to one. (Not chapter 1.2''s potential energy $U$.)'
+    meaning: 'The half-silvered mirror as a table that multiplies the state, $U = \tfrac{1}{\sqrt2}\bigl(\begin{smallmatrix}1 & i\\ i & 1\end{smallmatrix}\bigr)$: through with the amplitude $1/\sqrt2$, reflected with $i/\sqrt2$, a choice that treats both arrivals alike (a real table would also do). A unitary table keeps every bracket, so probabilities still add to one. (Not section 1.2''s potential energy $U$.)'
     chapter: '8.1'
     anchor: amplitudes-add-so-two-paths-can-cancel
   - key: path-phase
@@ -2435,7 +2435,7 @@ symbols:
     tex: '\psi(x)'
     role: none
     kind: A complex function of position; in m^(−1/2) on a line
-    meaning: 'The amplitudes of a particle''s positions: the probability of finding it between $x$ and $x + \mathrm dx$ is $|\psi(x)|^2\,\mathrm dx$. A particle of momentum $p$ and energy $E$ is the ripple $e^{i(px - Et)/\hbar}$, of wavelength $2\pi\hbar/p$. (Not chapter 2.5''s null-space potential $\psi$.)'
+    meaning: 'The amplitudes of a particle''s positions: the probability of finding it between $x$ and $x + \mathrm dx$ is $|\psi(x)|^2\,\mathrm dx$. A particle of momentum $p$ and energy $E$ is the ripple $e^{i(px - Et)/\hbar}$, of wavelength $2\pi\hbar/p$. (Not section 2.5''s null-space potential $\psi$.)'
     chapter: '8.1'
     anchor: a-particle-on-a-line-is-described-by-a-wave-function
   - key: record-state
@@ -2451,7 +2451,7 @@ symbols:
     tex: 'A'
     role: none
     kind: A Hermitian table (or, on wave functions, a rule such as a derivative); in the unit of its quantity
-    meaning: 'The table that stands for a measurable quantity, $A = \sum_k a_k|k\rangle\langle k|$: its eigenvalues $a_k$ are the possible outcomes and its eigenvectors $|k\rangle$ the states in which the quantity has a definite value. It equals its conjugate transpose, $A^\dagger = A$. The tutorial puts no hat on an operator (hats are unit vectors) and gives it its quantity''s letter. (Not chapter 4.5''s sum $A$.)'
+    meaning: 'The table that stands for a measurable quantity, $A = \sum_k a_k|k\rangle\langle k|$: its eigenvalues $a_k$ are the possible outcomes and its eigenvectors $|k\rangle$ the states in which the quantity has a definite value. It equals its conjugate transpose, $A^\dagger = A$. The tutorial puts no hat on an operator (hats are unit vectors) and gives it its quantity''s letter. (Not section 4.5''s sum $A$.)'
     chapter: '8.2'
     anchor: a-measurable-quantity-is-a-hermitian-table
   - key: quantum-mean
@@ -2459,7 +2459,7 @@ symbols:
     tex: '\langle A\rangle'
     role: none
     kind: A real number; in the unit of $A$
-    meaning: 'The mean of the outcomes of $A$ over many runs prepared in the state $|\psi\rangle$, each weighted by its Born-rule probability: $\langle A\rangle = \langle\psi|A|\psi\rangle$. It is chapter 3.1''s mean, not chapter 3.2''s average over time.'
+    meaning: 'The mean of the outcomes of $A$ over many runs prepared in the state $|\psi\rangle$, each weighted by its Born-rule probability: $\langle A\rangle = \langle\psi|A|\psi\rangle$. It is section 3.1''s mean, not section 3.2''s average over time.'
     chapter: '8.2'
     anchor: a-measurable-quantity-is-a-hermitian-table
   - key: pauli
@@ -2491,7 +2491,7 @@ symbols:
     tex: 'U = e^{-i\lambda G/\hbar}'
     role: none
     kind: A unitary operator; no unit
-    meaning: 'The change of state that a Hermitian generator $G$ makes, the solution of Schrödinger''s equation with $G$ in the place of $H$. It moves every quantity as $U^\dagger FU = F + \lambda\{F, G\} + \dots$, chapter 1.7''s motion. The momentum makes slides, $e^{-isp/\hbar}\psi(x) = \psi(x - s)$, and the paper''s impulse is $e^{i\epsilon Q_g/\hbar}$. (Not chapter 8.1''s beam splitter $U$.)'
+    meaning: 'The change of state that a Hermitian generator $G$ makes, the solution of Schrödinger''s equation with $G$ in the place of $H$. It moves every quantity as $U^\dagger FU = F + \lambda\{F, G\} + \dots$, section 1.7''s motion. The momentum makes slides, $e^{-isp/\hbar}\psi(x) = \psi(x - s)$, and the paper''s impulse is $e^{i\epsilon Q_g/\hbar}$. (Not section 8.1''s beam splitter $U$.)'
     chapter: '8.2'
     anchor: a-generator-is-the-exponent-of-a-unitary-table
   - key: lowering-operator
@@ -2499,7 +2499,7 @@ symbols:
     tex: 'a'
     role: none
     kind: An operator of an oscillator, not Hermitian; a pure number
-    meaning: 'The combination $a = (m\omega x + ip)/\sqrt{2m\hbar\omega}$ of an oscillator''s position and momentum. With $[x, p] = i\hbar$ it has $[a, a^\dagger] = 1$, and the energy is $H = \hbar\omega(a^\dagger a + \tfrac12)$. It lowers a level by one quantum, $a|n\rangle = \sqrt n\,|n - 1\rangle$, and the ground state is the state with $a\psi_0 = 0$. Used only in chapters 8.3, 8.5 and 8.7. (Not the Kerr parameter, a radius or a semi-major axis.)'
+    meaning: 'The combination $a = (m\omega x + ip)/\sqrt{2m\hbar\omega}$ of an oscillator''s position and momentum. With $[x, p] = i\hbar$ it has $[a, a^\dagger] = 1$, and the energy is $H = \hbar\omega(a^\dagger a + \tfrac12)$. It lowers a level by one quantum, $a|n\rangle = \sqrt n\,|n - 1\rangle$, and the ground state is the state with $a\psi_0 = 0$. Used only in sections 8.3, 8.5 and 8.7. (Not the Kerr parameter, a radius or a semi-major axis.)'
     chapter: '8.3'
     anchor: the-oscillators-energy-factorizes-into-two-ladder-operators
   - key: raising-operator
@@ -2515,7 +2515,7 @@ symbols:
     tex: 'n'
     role: none
     kind: A whole number, 0, 1, 2, …; no unit
-    meaning: 'The eigenvalue of the number operator $a^\dagger a$: how many quanta $\hbar\omega$ an oscillator''s level holds above its zero point. (Not chapter 5.1''s refractive index.)'
+    meaning: 'The eigenvalue of the number operator $a^\dagger a$: how many quanta $\hbar\omega$ an oscillator''s level holds above its zero point. (Not section 5.1''s refractive index.)'
     chapter: '8.3'
     anchor: its-energies-are-evenly-spaced-and-the-lowest-is-not-zero
   - key: level-energy
@@ -2570,8 +2570,8 @@ symbols:
     title: Spin operator
     tex: '\mathbf S,\ S_k'
     role: none
-    kind: Three Hermitian operators; in units of $\hbar$ from chapter 8.4 on
-    meaning: 'The spin along the three axes. For a spin one half $\mathbf S = \tfrac12\boldsymbol\sigma$ (in units of $\hbar$), with the outcomes $\pm\tfrac12$ along every axis, and $[S_x, S_y] = iS_z$, the rule of every angular momentum. For $N$ spins one half the total is $\tfrac12\sum_a\boldsymbol\sigma^{(a)}$; on a reading it acts as $S_k\mathcal W = [iL_k, \mathcal W]$. (Not the tidal column $S(\hat n)$, the spectra $S_{yy}$ or chapter 6.6''s Poynting vector.)'
+    kind: Three Hermitian operators; in units of $\hbar$ from section 8.4 on
+    meaning: 'The spin along the three axes. For a spin one half $\mathbf S = \tfrac12\boldsymbol\sigma$ (in units of $\hbar$), with the outcomes $\pm\tfrac12$ along every axis, and $[S_x, S_y] = iS_z$, the rule of every angular momentum. For $N$ spins one half the total is $\tfrac12\sum_a\boldsymbol\sigma^{(a)}$; on a reading it acts as $S_k\mathcal W = [iL_k, \mathcal W]$. (Not the tidal column $S(\hat n)$, the spectra $S_{yy}$ or section 6.6''s Poynting vector.)'
     chapter: '8.4'
     anchor: a-spin-one-half-is-a-state-of-two-components
   - key: spin-direction-state
@@ -2595,7 +2595,7 @@ symbols:
     tex: '\mathbf b'
     role: none
     kind: A real vector of length at most one; no unit
-    meaning: 'The mean of $\boldsymbol\sigma$ for a spin one half, $\mathbf b = \langle\boldsymbol\sigma\rangle = \mathrm{tr}(\varrho\boldsymbol\sigma)$, twice its mean spin. Its length is one for a pure state, less for a mixture, and zero for an unpolarized spin: 0.71 for half spin up along $z$ and half along $x$. For one of the four spins of a reading it is $\mathbf P/u$, the super-Poynting vector over the super-energy. (Bold b for Bloch; not the second amplitude $b$ of a state $(a, b)$ or chapter 8.2''s kick $b$.)'
+    meaning: 'The mean of $\boldsymbol\sigma$ for a spin one half, $\mathbf b = \langle\boldsymbol\sigma\rangle = \mathrm{tr}(\varrho\boldsymbol\sigma)$, twice its mean spin. Its length is one for a pure state, less for a mixture, and zero for an unpolarized spin: 0.71 for half spin up along $z$ and half along $x$. For one of the four spins of a reading it is $\mathbf P/u$, the super-Poynting vector over the super-energy. (Bold b for Bloch; not the second amplitude $b$ of a state $(a, b)$ or section 8.2''s kick $b$.)'
     chapter: '8.4'
     anchor: a-mixture-is-described-by-a-density-matrix-and-its-arrow-is-shorter
   - key: spin-number
@@ -2603,7 +2603,7 @@ symbols:
     tex: 's'
     role: none
     kind: A whole or half-whole number, 0, ½, 1, 3/2, 2, …
-    meaning: 'The largest spin component of a state: a symmetric state of $N$ spins one half has $s = N/2$ and $2s + 1$ components. Light''s complex field at a point is a spin one; a gravitational reading $\mathcal W$ is a spin two. It is the same number as chapter 1.5b''s spin of the pattern''s extreme component. (Not a singular value, which is always subscripted, nor chapter 3.7''s ratio $s$.)'
+    meaning: 'The largest spin component of a state: a symmetric state of $N$ spins one half has $s = N/2$ and $2s + 1$ components. Light''s complex field at a point is a spin one; a gravitational reading $\mathcal W$ is a spin two. It is the same number as section 1.5b''s spin of the pattern''s extreme component. (Not a singular value, which is always subscripted, nor section 3.7''s ratio $s$.)'
     chapter: '8.4'
     anchor: a-spin-s-is-a-symmetric-state-of-2s-spins-one-half
   - key: spin-component
@@ -2611,7 +2611,7 @@ symbols:
     tex: 'm'
     role: none
     kind: A number from $-s$ to $s$ in steps of one
-    meaning: 'The outcome of $S_z$ on the basis state $|s, m\rangle$ of a spin $s$, with $k = s + m$ of its $2s$ spins one half up. A turn by $\theta$ about $z$ multiplies that component by $e^{-im\theta}$, chapter 1.5b''s factor; turning the axes instead multiplies it by $e^{+im\theta}$, so 1.5b''s arrow and shear are the components $m = -1$ and $-2$. (Not a mass, nor the null vector $\vect m$; the same kind of number as chapter 2.2''s order $m$.)'
+    meaning: 'The outcome of $S_z$ on the basis state $|s, m\rangle$ of a spin $s$, with $k = s + m$ of its $2s$ spins one half up. A turn by $\theta$ about $z$ multiplies that component by $e^{-im\theta}$, section 1.5b''s factor; turning the axes instead multiplies it by $e^{+im\theta}$, so 1.5b''s arrow and shear are the components $m = -1$ and $-2$. (Not a mass, nor the null vector $\vect m$; the same kind of number as section 2.2''s order $m$.)'
     chapter: '8.4'
     anchor: a-spin-s-is-a-symmetric-state-of-2s-spins-one-half
   - key: super-poynting
@@ -2627,7 +2627,7 @@ symbols:
     tex: 'u'
     role: none
     kind: A positive number; in s⁻⁴
-    meaning: 'The paper''s $u = \tfrac12(|\mathcal E|^2 + |\mathcal B|^2)$, half the squared length of the reading $\mathcal W$, built as light''s energy density is built from its fields. Every reading has $|\mathbf P| \le u$, with equality for one wave. (Not chapter 6.6''s energy density $u$ of light, or the four-velocity $u^\mu$.)'
+    meaning: 'The paper''s $u = \tfrac12(|\mathcal E|^2 + |\mathcal B|^2)$, half the squared length of the reading $\mathcal W$, built as light''s energy density is built from its fields. Every reading has $|\mathbf P| \le u$, with equality for one wave. (Not section 6.6''s energy density $u$ of light, or the four-velocity $u^\mu$.)'
     chapter: '8.4'
     anchor: one-of-the-four-spins-of-a-reading-points-along-its-super-poynting-vector
   - key: count-distribution
@@ -2699,7 +2699,7 @@ symbols:
     tex: '\tau'
     role: none
     kind: A time; in seconds
-    meaning: 'The time over which a mass, a pixel or a camera is watched: between the two readings of a free mass, or the whole observation in the paper''s ceiling $\mathrm{SNR} \lesssim M_sc^2\tau/\hbar$. (Chapter 4.4''s $\tau$ is a relaxation time, and chapter 5.5''s an optical depth.)'
+    meaning: 'The time over which a mass, a pixel or a camera is watched: between the two readings of a free mass, or the whole observation in the paper''s ceiling $\mathrm{SNR} \lesssim M_sc^2\tau/\hbar$. (Section 4.4''s $\tau$ is a relaxation time, and section 5.5''s an optical depth.)'
     chapter: '8.6'
     anchor: a-free-mass-watched-for-a-time-cannot-be-followed-better-than-the-standard-quantum-limit
   - key: sql-width
@@ -2707,7 +2707,7 @@ symbols:
     tex: '\sigma_{\rm SQL}'
     role: none
     kind: A standard deviation; in metres
-    meaning: 'The least spread of a free mass''s position a time $\tau$ after a first reading, $\sqrt{\hbar\tau/m}$, when the reading is of the position and leaves no chirp: $3.25 \times 10^{-16}$ m for a gram and a second. Chapter R1 wrote it $\Delta x$.'
+    meaning: 'The least spread of a free mass''s position a time $\tau$ after a first reading, $\sqrt{\hbar\tau/m}$, when the reading is of the position and leaves no chirp: $3.25 \times 10^{-16}$ m for a gram and a second. Section R1 wrote it $\Delta x$.'
     chapter: '8.6'
     anchor: a-free-mass-watched-for-a-time-cannot-be-followed-better-than-the-standard-quantum-limit
   - key: smallest-tide
@@ -2779,7 +2779,7 @@ symbols:
     tex: '\Pi_k'
     role: none
     kind: A positive Hermitian table
-    meaning: 'In a general measurement, the table of the outcome $k$: the outcome has the probability $\langle\psi|\Pi_k|\psi\rangle$, and the tables of all the outcomes add to the identity. For chapter 8.1''s orthonormal outcomes, $\Pi_k = |k\rangle\langle k|$.'
+    meaning: 'In a general measurement, the table of the outcome $k$: the outcome has the probability $\langle\psi|\Pi_k|\psi\rangle$, and the tables of all the outcomes add to the identity. For section 8.1''s orthonormal outcomes, $\Pi_k = |k\rangle\langle k|$.'
     chapter: '8.6'
     anchor: a-measurement-is-a-set-of-positive-tables-that-add-to-one-and-a-gravitons-click-carries-about-a-bit
   - key: coherent-povm
@@ -2803,7 +2803,7 @@ symbols:
     tex: '\bar S_{yy}'
     role: none
     kind: A real, even function of the angular frequency (two-sided); the square of the unit of y times a second
-    meaning: 'The transform of the average of the two orders, $\tfrac12\langle y(t)y(0) + y(0)y(t)\rangle$, in chapter 3.2''s convention, so that $\langle y^2\rangle = \int\bar S_{yy}\,\mathrm d\omega/2\pi$. By the quantum fluctuation–dissipation theorem it is $\hbar\coth(\hbar\omega/2k_BT)\,\mathrm{Im}\,\chi_{yy}$. Chapter 4.6''s classical $S_{yy} = 2k_BT\,\mathrm{Im}\,\chi_{yy}/\omega$ is its limit when $\hbar\omega \ll k_BT$.'
+    meaning: 'The transform of the average of the two orders, $\tfrac12\langle y(t)y(0) + y(0)y(t)\rangle$, in section 3.2''s convention, so that $\langle y^2\rangle = \int\bar S_{yy}\,\mathrm d\omega/2\pi$. By the quantum fluctuation–dissipation theorem it is $\hbar\coth(\hbar\omega/2k_BT)\,\mathrm{Im}\,\chi_{yy}$. Section 4.6''s classical $S_{yy} = 2k_BT\,\mathrm{Im}\,\chi_{yy}/\omega$ is its limit when $\hbar\omega \ll k_BT$.'
     chapter: '8.7'
     anchor: the-tremor-at-each-frequency-is-hbarcothhbaromega2k_bt-times-the-friction-there
   - key: unsymmetrized-spectrum
@@ -2811,7 +2811,7 @@ symbols:
     tex: 'S_{yy}(\omega)'
     role: none
     kind: A real function of the angular frequency, not even; the square of the unit of y times a second
-    meaning: 'The transform of one order alone, $\int\langle y(t)y(0)\rangle e^{i\omega t}\,\mathrm dt$; $S_{yy}(-\omega)$ is that of the other order. Positive frequencies are absorption, negative ones emission: in equilibrium $S_{yy}(\omega) = 2\hbar(\bar n + 1)\,\mathrm{Im}\,\chi_{yy}$ and $S_{yy}(-\omega) = e^{-\hbar\omega/k_BT}S_{yy}(\omega)$, detailed balance. (Chapter 4.6''s classical $S_{yy}$ is even and has no bar either; in Part 8 it is $\bar S_{yy}$.)'
+    meaning: 'The transform of one order alone, $\int\langle y(t)y(0)\rangle e^{i\omega t}\,\mathrm dt$; $S_{yy}(-\omega)$ is that of the other order. Positive frequencies are absorption, negative ones emission: in equilibrium $S_{yy}(\omega) = 2\hbar(\bar n + 1)\,\mathrm{Im}\,\chi_{yy}$ and $S_{yy}(-\omega) = e^{-\hbar\omega/k_BT}S_{yy}(\omega)$, detailed balance. (Section 4.6''s classical $S_{yy}$ is even and has no bar either; in Part 8 it is $\bar S_{yy}$.)'
     chapter: '8.7'
     anchor: a-cold-body-can-take-energy-from-a-push-but-has-none-to-give
   - key: frequency-weight
@@ -2835,7 +2835,7 @@ symbols:
     tex: 'c_n'
     role: none
     kind: A number for each normal mode; the unit of the reading per unit of mass-weighted amplitude
-    meaning: 'How far mode $n$ moves a reading $y$, or a moment $Q_h$, per unit of its mass-weighted amplitude (chapters 4.3 and 4.6; Appendix A''s $c_n$). The same $c_n^2$ weigh the mode in the reading''s tremor and in its response, $\chi_{yy} = \sum_nc_n^2/(\omega_n^2 - \omega^2 - i\Gamma_n\omega)$. (Not the amplitudes $c_n$ of chapter 8.5 or the Fourier coefficients of chapter 2.6.)'
+    meaning: 'How far mode $n$ moves a reading $y$, or a moment $Q_h$, per unit of its mass-weighted amplitude (sections 4.3 and 4.6; Appendix A''s $c_n$). The same $c_n^2$ weigh the mode in the reading''s tremor and in its response, $\chi_{yy} = \sum_nc_n^2/(\omega_n^2 - \omega^2 - i\Gamma_n\omega)$. (Not the amplitudes $c_n$ of section 8.5 or the Fourier coefficients of section 2.6.)'
     chapter: '8.7'
     anchor: the-tremor-at-each-frequency-is-hbarcothhbaromega2k_bt-times-the-friction-there
   - key: turn-angle
@@ -2843,7 +2843,7 @@ symbols:
     tex: '\psi'
     role: none
     kind: An angle; in radians
-    meaning: 'The angle by which a field is turned about an axis $\hat k$, anticlockwise as seen from the side toward which $\hat k$ points, by chapter 1.7''s $R = \exp(\psi\,\hat k\cdot L)$. It turns $\vect m$ to $e^{-i\psi}\vect m$ and a table of spin weight $m$ to $e^{-im\psi}$ times itself. (Not chapter 8.1''s quantum state $\psi$, nor chapter 2.5''s null-space potential.)'
+    meaning: 'The angle by which a field is turned about an axis $\hat k$, anticlockwise as seen from the side toward which $\hat k$ points, by section 1.7''s $R = \exp(\psi\,\hat k\cdot L)$. It turns $\vect m$ to $e^{-i\psi}\vect m$ and a table of spin weight $m$ to $e^{-im\psi}$ times itself. (Not section 8.1''s quantum state $\psi$, nor section 2.5''s null-space potential.)'
     chapter: '9.1'
     anchor: a-readings-five-numbers-carry-spin-weights-from--2-to-2-about-any-axis
   - key: spin-weight
@@ -2851,7 +2851,7 @@ symbols:
     tex: 'm'
     role: none
     kind: A whole number from $-2$ to 2 for a reading; from $-s$ to $s$ for a spin $s$
-    meaning: 'The power of $e^{-i\psi}$ by which a turn by $\psi$ about an axis $\hat k$ multiplies a table: 2 for $\vect m\vect m^{\mathsf T}$, 1 for $\vect m\hat k^{\mathsf T} + \hat k\vect m^{\mathsf T}$, 0 for $3\hat k\hat k^{\mathsf T} - 1$, and $-1$, $-2$ for their conjugates. It is chapter 8.4''s spin component. A plane wave fills only the weight 2 about its direction of travel. Components read in turned axes take the opposite factor. (Not a mass, nor the null vector $\vect m$, which is always bold.)'
+    meaning: 'The power of $e^{-i\psi}$ by which a turn by $\psi$ about an axis $\hat k$ multiplies a table: 2 for $\vect m\vect m^{\mathsf T}$, 1 for $\vect m\hat k^{\mathsf T} + \hat k\vect m^{\mathsf T}$, 0 for $3\hat k\hat k^{\mathsf T} - 1$, and $-1$, $-2$ for their conjugates. It is section 8.4''s spin component. A plane wave fills only the weight 2 about its direction of travel. Components read in turned axes take the opposite factor. (Not a mass, nor the null vector $\vect m$, which is always bold.)'
     chapter: '9.1'
     anchor: a-readings-five-numbers-carry-spin-weights-from--2-to-2-about-any-axis
   - key: frequency-parts
@@ -2859,7 +2859,7 @@ symbols:
     tex: '\tilde{\curv\tE}'
     role: curv
     kind: A constant complex symmetric trace-free table; in s⁻²
-    meaning: 'For a tide that changes at one angular frequency, $\mathcal E(t) = \tfrac12\tilde{\mathcal E}e^{-i\omega t} + \tfrac12\tilde{\mathcal E}^*e^{i\omega t}$, as chapter 5.4 wrote the strain: the first term is the positive-frequency part, its conjugate the negative-frequency part. The magnetic part has its own $\tilde{\mathcal B}$. If $\tilde{\mathcal E}$ is a multiple of $\vect m\vect m^{\mathsf T}$, the wave has helicity $+2$ and $\tilde{\mathcal B} = -i\tilde{\mathcal E}$; if it is a multiple of $\vect m^*\vect m^{*\mathsf T}$, helicity $-2$ and $\tilde{\mathcal B} = i\tilde{\mathcal E}$.'
+    meaning: 'For a tide that changes at one angular frequency, $\mathcal E(t) = \tfrac12\tilde{\mathcal E}e^{-i\omega t} + \tfrac12\tilde{\mathcal E}^*e^{i\omega t}$, as section 5.4 wrote the strain: the first term is the positive-frequency part, its conjugate the negative-frequency part. The magnetic part has its own $\tilde{\mathcal B}$. If $\tilde{\mathcal E}$ is a multiple of $\vect m\vect m^{\mathsf T}$, the wave has helicity $+2$ and $\tilde{\mathcal B} = -i\tilde{\mathcal E}$; if it is a multiple of $\vect m^*\vect m^{*\mathsf T}$, helicity $-2$ and $\tilde{\mathcal B} = i\tilde{\mathcal E}$.'
     chapter: '9.1'
     anchor: the-sign-of-the-frequency-gives-the-helicity
   - key: helicity-amplitudes
@@ -2867,7 +2867,7 @@ symbols:
     tex: '\curv\alpha^\pm'
     role: curv
     kind: Two complex numbers; in s⁻²
-    meaning: 'The paper''s amplitudes in $\mathcal W_\pm = \alpha^\pm\,\vect m\vect m^{\mathsf T}$, the parts of one wave''s reading at $e^{\mp i\omega t}$ in $\mathcal W(t) = \mathcal W_+e^{-i\omega t} + \mathcal W_-e^{i\omega t}$ (since $\mathcal W$ is complex, $\mathcal W_-$ is not the conjugate of $\mathcal W_+$). $\alpha^+$ belongs to the helicity $+2$ and $\alpha^-$ to $-2$; a wave of helicity $+2$ has $\mathcal W_+ = \tilde{\mathcal E}$. For the rotor seen at the inclination $\iota$, $|\alpha^+/\alpha^-| = \cot^4(\iota/2)$. (The paper''s $\alpha^\pm_a$ of its pencil; not chapter 8.3''s coherent state $\alpha$.)'
+    meaning: 'The paper''s amplitudes in $\mathcal W_\pm = \alpha^\pm\,\vect m\vect m^{\mathsf T}$, the parts of one wave''s reading at $e^{\mp i\omega t}$ in $\mathcal W(t) = \mathcal W_+e^{-i\omega t} + \mathcal W_-e^{i\omega t}$ (since $\mathcal W$ is complex, $\mathcal W_-$ is not the conjugate of $\mathcal W_+$). $\alpha^+$ belongs to the helicity $+2$ and $\alpha^-$ to $-2$; a wave of helicity $+2$ has $\mathcal W_+ = \tilde{\mathcal E}$. For the rotor seen at the inclination $\iota$, $|\alpha^+/\alpha^-| = \cot^4(\iota/2)$. (The paper''s $\alpha^\pm_a$ of its pencil; not section 8.3''s coherent state $\alpha$.)'
     chapter: '9.1'
     anchor: on-the-sky-a-quantity-of-spin-weight-s-begins-at-degree-s
   - key: weyl-eigenvalue
@@ -2875,7 +2875,7 @@ symbols:
     tex: '\curv{w}_a'
     role: curv
     kind: Three complex numbers that add up to zero; in s⁻²
-    meaning: 'The paper''s eigenvalues $w_1$, $w_2$, $w_3$ of $\mathcal W$, the roots of $\lambda^3 - \tfrac12I\lambda - \tfrac13J$. Every observer, turned or moving, finds the same three. One mass gives $(GM/r^3)(1, 1, -2)$; a repeated eigenvalue is $w = -J/I$, positive for a single body. They are real for a scene at rest and complex when something in the scene moves or turns. (Not chapter 3.9''s place $w = x + iy$ on a camera''s plane.)'
+    meaning: 'The paper''s eigenvalues $w_1$, $w_2$, $w_3$ of $\mathcal W$, the roots of $\lambda^3 - \tfrac12I\lambda - \tfrac13J$. Every observer, turned or moving, finds the same three. One mass gives $(GM/r^3)(1, 1, -2)$; a repeated eigenvalue is $w = -J/I$, positive for a single body. They are real for a scene at rest. If they are complex, something in the scene moves or turns, but some moving scenes also give real ones. (Not section 3.9''s place $w = x + iy$ on a camera''s plane.)'
     chapter: '9.2'
     anchor: two-complex-numbers-fix-the-eigenvalues-of-a-trace-free-three-by-three-table
   - key: invariant-i
@@ -2923,7 +2923,7 @@ symbols:
     tex: '\curv{\lambda}_a'
     role: curv
     kind: Three real numbers; in s⁻²
-    meaning: 'The eigenvalues $\lambda_1$, $\lambda_2$, $\lambda_3$ of the tide $\mathcal E$ along its principal axes, which add up to zero in empty space. In a room of masses at rest a slow pixel reads $\mathcal B_{bc} = (v_a/c)(\lambda_c - \lambda_b)$ for $(a, b, c)$ in cyclic order, so each gap between two of them reads one component of its velocity, to $c\sigma_n/(\sqrt2|\lambda_b - \lambda_c|)$. (Not a wavelength, nor chapter 9.2''s variable $\lambda$ of the characteristic polynomial.)'
+    meaning: 'The eigenvalues $\lambda_1$, $\lambda_2$, $\lambda_3$ of the tide $\mathcal E$ along its principal axes, which add up to zero in empty space. In a room of masses at rest a slow pixel reads $\mathcal B_{bc} = (v_a/c)(\lambda_c - \lambda_b)$ for $(a, b, c)$ in cyclic order, so each gap between two of them reads one component of its velocity, to $c\sigma_n/(\sqrt2|\lambda_b - \lambda_c|)$. (Not a wavelength, nor section 9.2''s variable $\lambda$ of the characteristic polynomial.)'
     chapter: '9.3'
     anchor: in-a-room-at-rest-a-pixel-reads-its-own-velocity
   - key: kerr-parameter
@@ -2931,7 +2931,7 @@ symbols:
     tex: 'a'
     role: none
     kind: A length; in m
-    meaning: 'The length defined by writing a spinning body''s angular momentum as $Mca\,\hat z$: its angular momentum divided by its mass and the speed of light. For a spinning black hole the eigenvalues of $\mathcal W$ are proportional to $(r - ia\cos\vartheta)^{-3}$ (Kerr), and outside any round spinning body this holds to first order in $a$, so their phase is $3a\cos\vartheta/r$. For the Earth $a = 3.27$ m, and the phase at the surface above a pole is $1.5 \times 10^{-6}$. A black hole needs $a \le GM/c^2$ (chapter 11.2; chapter 9.3 first uses it). (Not a shell''s radius, a lattice constant, a light amplitude or a scale factor.)'
+    meaning: 'The length defined by writing a spinning body''s angular momentum as $Mca\,\hat z$: its angular momentum divided by its mass and the speed of light. For a spinning black hole the eigenvalues of $\mathcal W$ are proportional to $(r - ia\cos\vartheta)^{-3}$ (Kerr), and outside any round spinning body this holds to first order in $a$, so their phase is $3a\cos\vartheta/r$. For the Earth $a = 3.27$ m, and the phase at the surface above a pole is $1.5 \times 10^{-6}$. A black hole needs $a \le GM/c^2$ (section 11.2; section 9.3 first uses it). (Not a shell''s radius, a lattice constant, a light amplitude or a scale factor.)'
     chapter: '11.2'
     anchor: a-spinning-hole-adds-its-spin-to-its-mass-and-the-spin-has-a-ceiling
   - key: stereographic-z
@@ -2947,7 +2947,7 @@ symbols:
     tex: '\hat k(z)'
     role: none
     kind: A vector of length one; no unit
-    meaning: 'The direction $(2\,\mathrm{Re}\,z, 2\,\mathrm{Im}\,z, 1 - |z|^2)/(1 + |z|^2)$ of the stereographic coordinate $z$: the direction of travel of a wave whose null vector is $\mathbf m(z)$. Chapter 6.6 wrote it $\hat n(z)$; the tutorial keeps $\hat n$ for the direction toward a source.'
+    meaning: 'The direction $(2\,\mathrm{Re}\,z, 2\,\mathrm{Im}\,z, 1 - |z|^2)/(1 + |z|^2)$ of the stereographic coordinate $z$: the direction of travel of a wave whose null vector is $\mathbf m(z)$. Section 6.6 wrote it $\hat n(z)$; the tutorial keeps $\hat n$ for the direction toward a source.'
     chapter: '9.4'
     anchor: a-direction-on-the-sky-is-a-complex-number
   - key: sideways-velocity
@@ -2995,7 +2995,7 @@ symbols:
     tex: 'A'
     role: none
     kind: A complex symmetric table, which can be taken trace-free; no unit
-    meaning: 'The one table with $\mathrm{tr}(A\mathcal W) = 0$ for every reading of four waves from fixed directions (the paper''s eq:four-waves). Each wave''s null vector solves $\mathbf m^{\mathsf T}A\mathbf m = 0$ and $\mathbf m\cdot\mathbf m = 0$, so the four directions are the four principal null directions of $A$. Not chapter 8.7''s sum $A$.'
+    meaning: 'The one table with $\mathrm{tr}(A\mathcal W) = 0$ for every reading of four waves from fixed directions (the paper''s eq:four-waves). Each wave''s null vector solves $\mathbf m^{\mathsf T}A\mathbf m = 0$ and $\mathbf m\cdot\mathbf m = 0$, so the four directions are the four principal null directions of $A$. Not section 8.7''s sum $A$.'
     chapter: '9.5'
     anchor: four-waves-over-time-leave-one-combination-of-the-readings-empty
   - key: snapshots
@@ -3035,7 +3035,7 @@ symbols:
     tex: '\mathbf q_a'
     role: none
     kind: A column of five complex numbers, of length one; no unit
-    meaning: 'The five numbers, in the orthonormal basis of chapter 1.5, of the unit square $\mathbf m_a\mathbf m_a^{\mathsf T}$ of source $a$: what a unit wave from that direction puts into the reading. Five sources from different directions have independent steering vectors.'
+    meaning: 'The five numbers, in the orthonormal basis of section 1.5, of the unit square $\mathbf m_a\mathbf m_a^{\mathsf T}$ of source $a$: what a unit wave from that direction puts into the reading. Five sources from different directions have independent steering vectors.'
     chapter: '9.5'
     anchor: uncorrelated-sources-separate-from-their-average-brightness-and-circular-polarization
   - key: spectral-matrix
@@ -3043,7 +3043,7 @@ symbols:
     tex: 'C'
     role: none
     kind: A 10×10 Hermitian table; in s⁻⁴
-    meaning: 'The mean products $\langle\mathbf x\mathbf x^\dagger\rangle$ of a pixel''s ten complex amplitudes $\tilde{\mathcal E}$, $\tilde{\mathcal B}$ at one frequency, over many stretches of the record: 100 real numbers. In the helicity coordinates it has the blocks $C_+$, $C_-$ (Hermitian) and $C_{+-}$ (complex symmetric for a sky of independent waves), and chapter 9.5''s $C_I$, $C_V$ are $C_+ \pm C_-$. The paper writes $C$ for one helicity block. (Not 9.3''s moment of inertia or 9.7''s $C(\iota, \theta)$.)'
+    meaning: 'The mean products $\langle\mathbf x\mathbf x^\dagger\rangle$ of a pixel''s ten complex amplitudes $\tilde{\mathcal E}$, $\tilde{\mathcal B}$ at one frequency, over many stretches of the record: 100 real numbers. In the helicity coordinates it has the blocks $C_+$, $C_-$ (Hermitian) and $C_{+-}$ (complex symmetric for a sky of independent waves), and section 9.5''s $C_I$, $C_V$ are $C_+ \pm C_-$. The paper writes $C$ for one helicity block. (Not 9.3''s moment of inertia or 9.7''s $C(\iota, \theta)$.)'
     chapter: '9.6'
     anchor: the-pixels-spectral-matrix-splits-into-three-blocks-by-helicity
   - key: sky-stokes
@@ -3051,7 +3051,7 @@ symbols:
     tex: 'I(\hat n),\ V(\hat n),\ (Q - iU)(\hat n)'
     role: none
     kind: Functions on the sky; in s⁻⁴ sr⁻¹
-    meaning: 'The sums over the sources in a small patch of directions, divided by its solid angle, of $|\alpha^+|^2 + |\alpha^-|^2$ (the brightness), $|\alpha^+|^2 - |\alpha^-|^2$ (the circular polarization) and $2\alpha^+\alpha^-$ (the linear polarization). For one wave they are chapter 5.4''s Stokes parameters times $\omega^4/2$. A pixel reads 25 numbers of $I$, 25 of $V$ and 18 of $Q - iU$. (Not 9.2''s invariant $I$.)'
+    meaning: 'The sums over the sources in a small patch of directions, divided by its solid angle, of $|\alpha^+|^2 + |\alpha^-|^2$ (the brightness), $|\alpha^+|^2 - |\alpha^-|^2$ (the circular polarization) and $2\alpha^+\alpha^-$ (the linear polarization). For one wave they are section 5.4''s Stokes parameters times $\omega^4/2$. A pixel reads 25 numbers of $I$, 25 of $V$ and 18 of $Q - iU$. (Not 9.2''s invariant $I$.)'
     chapter: '9.6'
     anchor: the-pixels-spectral-matrix-splits-into-three-blocks-by-helicity
   - key: pixel-picture
@@ -3155,7 +3155,7 @@ symbols:
     tex: 'x'
     role: none
     kind: A pure number
-    meaning: '$x = \hbar\omega/k_BT$, the energy of one quantum of angular frequency $\omega$ in units of the thermal energy $k_BT$; the paper''s letter in *A bound on the glow*, and chapter 8.3''s $z$. A black body''s energy peaks at $x = 2.821$ and its count of quanta at $x = 1.594$.'
+    meaning: '$x = \hbar\omega/k_BT$, the energy of one quantum of angular frequency $\omega$ in units of the thermal energy $k_BT$; the paper''s letter in its paragraph “A bound on the glow”, and section 8.3''s $z$. A black body''s energy peaks at $x = 2.821$ and its count of quanta at $x = 1.594$.'
     chapter: '10.1'
     anchor: each-mode-holds-the-thermal-quanta-of-an-oscillator-and-the-product-is-plancks-law
   - key: mode-number
@@ -3179,7 +3179,7 @@ symbols:
     tex: '\mathcal U'
     role: none
     kind: An energy per volume; in J m⁻³
-    meaning: 'The energy of a black body in each cubic metre, $\mathcal U = 4\sigma_{\rm SB}T^4/c$: $5.6\times10^{-6}$ J m⁻³ at 293 K. Chapter 7.8 uses the same letter, in the colour of matter, for the energy density of a gravitational wave.'
+    meaning: 'The energy of a black body in each cubic metre, $\mathcal U = 4\sigma_{\rm SB}T^4/c$: $5.6\times10^{-6}$ J m⁻³ at 293 K. Section 7.8 uses the same letter, in the colour of matter, for the energy density of a gravitational wave.'
     chapter: '10.1'
     anchor: a-black-body-holds-an-energy-and-a-number-of-quanta-in-each-cubic-metre
   - key: riemann-zeta
@@ -3187,7 +3187,7 @@ symbols:
     tex: '\zeta(s)'
     role: none
     kind: A function; pure numbers
-    meaning: 'The sum $\zeta(s) = \sum_{j\ge1}j^{-s}$ for $s > 1$, which gives the Bose integrals $\int_0^\infty x^n\,\mathrm dx/(e^x - 1) = n!\,\zeta(n + 1)$. $\zeta(2) = \pi^2/6$, $\zeta(3) = 1.2021$, $\zeta(4) = \pi^4/90$. Always written with its argument. (Not Kleinman''s $\zeta_K$ of chapter 10.3, nor chapter 9.7''s local ratio $\zeta$.)'
+    meaning: 'The sum $\zeta(s) = \sum_{j\ge1}j^{-s}$ for $s > 1$, which gives the Bose integrals $\int_0^\infty x^n\,\mathrm dx/(e^x - 1) = n!\,\zeta(n + 1)$. $\zeta(2) = \pi^2/6$, $\zeta(3) = 1.2021$, $\zeta(4) = \pi^4/90$. Always written with its argument. (Not Kleinman''s $\zeta_K$ of section 10.3, nor section 9.7''s local ratio $\zeta$.)'
     chapter: '10.1'
     anchor: three-integrals-of-one-kind-give-the-power-the-count-and-the-mean-energy
   - key: black-body-number-radiance
@@ -3195,7 +3195,7 @@ symbols:
     tex: 'N_{\rm bb}'
     role: none
     kind: A rate of quanta; in s⁻¹ m⁻² sr⁻¹
-    meaning: 'The quanta a black body sends per second, per square metre and per steradian, $N_{\rm bb} = \zeta(3)(k_BT/\hbar)^3/2\pi^3c^2$ for two polarizations: $3.6\times10^{14}$ for the 0.905 K graviton sky. The paper writes it $N$ in Section XI; chapter 5.5''s $N(\hat n)$ is the number radiance a pixel receives.'
+    meaning: 'The quanta a black body sends per second, per square metre and per steradian, $N_{\rm bb} = \zeta(3)(k_BT/\hbar)^3/2\pi^3c^2$ for two polarizations: $3.6\times10^{14}$ for the 0.905 K graviton sky. The paper writes it $N$ in Section XI; section 5.5''s $N(\hat n)$ is the number radiance a pixel receives.'
     chapter: '10.1'
     anchor: three-integrals-of-one-kind-give-the-power-the-count-and-the-mean-energy
   - key: mean-quantum-energy
@@ -3227,7 +3227,7 @@ symbols:
     tex: 'P_l, P_u'
     role: none
     kind: Two fractions; pure numbers
-    meaning: 'The fractions of matter in a lower and an upper level of energy, $\hbar\omega$ apart (chapter 8.7''s Boltzmann weights $P_m$ for one pair). Matter absorbs a mode''s quanta at the rate $\kappa P_l n_\omega$ and emits at $\kappa P_u(n_\omega + 1)$; in equilibrium $P_u/P_l = e^{-\hbar\omega/k_BT}$. (Not chapter 8.5''s count distribution $P(n)$.)'
+    meaning: 'The fractions of matter in a lower and an upper level of energy, $\hbar\omega$ apart (section 8.7''s Boltzmann weights $P_m$ for one pair). Matter absorbs a mode''s quanta at the rate $\kappa P_l n_\omega$ and emits at $\kappa P_u(n_\omega + 1)$; in equilibrium $P_u/P_l = e^{-\hbar\omega/k_BT}$. (Not section 8.5''s count distribution $P(n)$.)'
     chapter: '10.2'
     anchor: matter-absorbs-in-proportion-to-the-quanta-present-and-emits-in-proportion-to-one-more
   - key: coupling-per-metre
@@ -3235,7 +3235,7 @@ symbols:
     tex: '\kappa'
     role: none
     kind: A rate per length; in m⁻¹
-    meaning: 'The chance per metre that a quantum is absorbed by matter that is all in its lower level, the same for emission by the equal entries of chapter 8.7. The net absorption coefficient is $\alpha = \kappa(P_l - P_u)$ and the spontaneous emission $j_\omega = \kappa P_u\hbar\omega^3/4\pi^3c^2$. Local to chapter 10.2.'
+    meaning: 'The chance per metre that a quantum is absorbed by matter that is all in its lower level, the same for emission by the equal entries of section 8.7. The net absorption coefficient is $\alpha = \kappa(P_l - P_u)$ and the spontaneous emission $j_\omega = \kappa P_u\hbar\omega^3/4\pi^3c^2$. Local to section 10.2.'
     chapter: '10.2'
     anchor: matter-absorbs-in-proportion-to-the-quanta-present-and-emits-in-proportion-to-one-more
   - key: shear-noise-table
@@ -3243,7 +3243,7 @@ symbols:
     tex: '\Delta_{ijkl}'
     role: none
     kind: A table of numbers with four indices; pure numbers
-    meaning: '$\Delta_{ijkl} = \delta_{ik}\delta_{jl} + \delta_{il}\delta_{jk} - \tfrac23\delta_{ij}\delta_{kl}$, which spreads the random stress of a viscous fluid over its shear components and gives the trace nothing: the stress spectrum is $2k_BT\,\mathrm{Re}\,\eta\,\Delta_{ijkl}$ per unit volume. Its contraction with the projector $\Lambda_{ij,kl}$ is 4. Local to chapter 10.2.'
+    meaning: '$\Delta_{ijkl} = \delta_{ik}\delta_{jl} + \delta_{il}\delta_{jk} - \tfrac23\delta_{ij}\delta_{kl}$, which spreads the random stress of a viscous fluid over its shear components and gives the trace nothing: the stress spectrum is $2k_BT\,\mathrm{Re}\,\eta\,\Delta_{ijkl}$ per unit volume. Its contraction with the projector $\Lambda_{ij,kl}$ is 4. Local to section 10.2.'
     chapter: '10.2'
     anchor: the-same-law-follows-from-the-random-stress-inside-warm-matter
   - key: thermodynamic-entropy
@@ -3251,7 +3251,7 @@ symbols:
     tex: 'S'
     role: none
     kind: A number for a body; in J K⁻¹
-    meaning: 'Defined by its changes, $\mathrm dS = \mathrm dQ/T$ for heat taken in slowly. A mode holding $\bar n$ quanta has $S = k_B[(\bar n + 1)\ln(\bar n + 1) - \bar n\ln\bar n]$, which is $k_B\ln2$ times chapter 3.8''s entropy $H$ in bits; one joule per kelvin is $1.04\times10^{23}$ bits. (Not the spectra $S_{yy}(\pm\omega)$, which always carry subscripts.)'
+    meaning: 'Defined by its changes, $\mathrm dS = \mathrm dQ/T$ for heat taken in slowly. A mode holding $\bar n$ quanta has $S = k_B[(\bar n + 1)\ln(\bar n + 1) - \bar n\ln\bar n]$, which is $k_B\ln2$ times section 3.8''s entropy $H$ in bits; one joule per kelvin is $1.04\times10^{23}$ bits. (Not the spectra $S_{yy}(\pm\omega)$, which always carry subscripts.)'
     chapter: '10.2'
     anchor: a-glow-carries-entropy-as-well-as-energy
   - key: entropy-density
@@ -3259,7 +3259,7 @@ symbols:
     tex: 's'
     role: none
     kind: An entropy per volume; in J K⁻¹ m⁻³
-    meaning: 'The entropy of a black body in each cubic metre, $s = 4\mathcal U/3T = 16\sigma_{\rm SB}T^3/3c$: $2.5\times10^{-8}$ J K⁻¹ m⁻³ at 293 K, or 3.60 $k_B$ per quantum. (Chapter 5.5''s $s$ is a distance along a ray.)'
+    meaning: 'The entropy of a black body in each cubic metre, $s = 4\mathcal U/3T = 16\sigma_{\rm SB}T^3/3c$: $2.5\times10^{-8}$ J K⁻¹ m⁻³ at 293 K, or 3.60 $k_B$ per quantum. (Section 5.5''s $s$ is a distance along a ray.)'
     chapter: '10.2'
     anchor: a-glow-carries-entropy-as-well-as-energy
   - key: heat-capacity
@@ -3267,7 +3267,7 @@ symbols:
     tex: 'C'
     role: none
     kind: An energy per temperature; in J K⁻¹
-    meaning: 'How much a body''s energy rises per kelvin, $C = \mathrm dE/\mathrm dT$. A mode has $k_Bx^2e^x/(e^x - 1)^2$ with $x = \hbar\omega/k_BT$; a black hole $-Mc^2/T$, negative, which makes its balance with a sky unstable. (Not chapter 3.8''s capacity in bits.)'
+    meaning: 'How much a body''s energy rises per kelvin, $C = \mathrm dE/\mathrm dT$. A mode has $k_Bx^2e^x/(e^x - 1)^2$ with $x = \hbar\omega/k_BT$; a black hole $-Mc^2/T$, negative, which makes its balance with a sky unstable. (Not section 3.8''s capacity in bits.)'
     chapter: '10.2'
     anchor: heat-capacity-says-how-a-bodys-energy-follows-its-temperature
   - key: debye-frequency
@@ -3331,7 +3331,7 @@ symbols:
     tex: 'a'
     role: none
     kind: A length; in m
-    meaning: 'The side of the cube that repeats in a cubic crystal: 0.5431 nm for silicon, 0.3567 nm for diamond, 0.3615 nm for copper. (Not chapter 8.3''s lowering operator $a$.)'
+    meaning: 'The side of the cube that repeats in a cubic crystal: 0.5431 nm for silicon, 0.3567 nm for diamond, 0.3615 nm for copper. (Not section 8.3''s lowering operator $a$.)'
     chapter: '10.3'
     anchor: a-crystal-with-two-atoms-in-its-cell-rings-at-its-raman-line-when-sheared
   - key: atom-density
@@ -3339,7 +3339,7 @@ symbols:
     tex: '\matter{n}'
     role: matter
     kind: A number per volume; in m⁻³
-    meaning: 'The number of atoms in each cubic metre of a solid: $5.0\times10^{28}$ for silicon, $1.76\times10^{29}$ for diamond. It sets the classical weight of pairs of phonons, $2nk_BT$. (In chapter 10.3 a bare $n$ is always a number per volume, never an occupation, which is $\bar n$.)'
+    meaning: 'The number of atoms in each cubic metre of a solid: $5.0\times10^{28}$ for silicon, $1.76\times10^{29}$ for diamond. It sets the classical weight of pairs of phonons, $2nk_BT$. (In section 10.3 a bare $n$ is always a number per volume, never an occupation, which is $\bar n$.)'
     chapter: '10.3'
     anchor: even-a-perfect-crystal-glows-through-pairs-of-phonons
   - key: graviton-rate
@@ -3355,7 +3355,7 @@ symbols:
     tex: '\ell_s'
     role: none
     kind: A length; in m
-    meaning: 'The distance a phonon of angular frequency about $k_BT/\hbar$ travels at the shear speed before it is damped, $\ell_s = Q\hbar c_T/k_BT$: 0.83 nm in steel at 293 K with $Q = 10$. A body glows more through its volume than its surface once its radius exceeds about $\ell_s/5.5$.'
+    meaning: 'The distance a phonon of angular frequency about $k_BT/\hbar$ travels at the shear speed before it is damped, $\ell_s = Q\hbar c_T/k_BT$: 0.78 nm in steel, with $c_T = 3000\ \mathrm{m\,s^{-1}}$, at 293 K with $Q = 10$. A body glows more through its volume than its surface once its radius exceeds about $\ell_s/5.5$.'
     chapter: '10.3'
     anchor: ordinary-bodies-glow-through-their-volume-not-their-surface
   - key: volume-power
@@ -3371,7 +3371,7 @@ symbols:
     tex: 'P_S'
     role: none
     kind: A power; in W
-    meaning: 'The gravitational power a sphere without internal friction sends from its surface, where a wave launches sound: $4\pi R^2(16\pi/15)(1 + 2c_T/3c_L)G\rho c_T^3(k_BT)^2/\hbar c^5$, growing as $T^2$. A steel ball of 10 cm sends $6\times10^{-46}$ W.'
+    meaning: 'The gravitational power a sphere without internal friction sends from its surface, where a wave launches sound: $4\pi R^2(16\pi/15)(1 + 2c_T/3c_L)G\rho c_T^3(k_BT)^2/\hbar c^5$, growing as $T^2$. A steel ball of 10 cm, with $c_T = 3000\ \mathrm{m\,s^{-1}}$, sends $5\times10^{-46}$ W.'
     chapter: '10.3'
     anchor: ordinary-bodies-glow-through-their-volume-not-their-surface
   - key: count-friction
@@ -3412,7 +3412,7 @@ symbols:
     tex: 't_{\rm obs}'
     role: none
     kind: A time; in seconds or years
-    meaning: 'How long a camera collects. Every count grows in proportion to it, so the errors of a fit to counts fall as $1/\sqrt{t_{\rm obs}}$. The paper writes $\tau$ for it in Section IX, where a lifetime is eighty years. (Not an optical depth, a collision time or the reading time of chapter 8.6.)'
+    meaning: 'How long a camera collects. Every count grows in proportion to it, so the errors of a fit to counts fall as $1/\sqrt{t_{\rm obs}}$. The paper writes $\tau$ for it in Section IX, where a lifetime is eighty years. (Not an optical depth, a collision time or the reading time of section 8.6.)'
     chapter: R10b
     anchor: a-lifetime-places-the-edge-of-the-core-to-29-km
 
@@ -3429,7 +3429,7 @@ symbols:
     tex: '\field{f}'
     role: field
     kind: A pure number at each radius
-    meaning: 'The entry $f(r) = -g_{00}$ of a static round metric, $1 - r_s/r$ outside a mass: a clock at rest at $r$ runs at $\sqrt{f}$ of a far clock''s rate. Used only in chapter 11.1 (not a focal length or a frequency).'
+    meaning: 'The entry $f(r) = -g_{00}$ of a static round metric, $1 - r_s/r$ outside a mass: a clock at rest at $r$ runs at $\sqrt{f}$ of a far clock''s rate. Used only in section 11.1 (not a focal length or a frequency).'
     chapter: '11.1'
     anchor: outside-a-round-body-einsteins-field-is-fixed-by-the-mass-alone
   - key: mass-inside
@@ -3461,7 +3461,7 @@ symbols:
     tex: '\alpha_h'
     role: none
     kind: An angle; in degrees or radians
-    meaning: 'The angular radius of a black hole''s shadow seen from rest at $r$: $\sin\alpha_h = \sqrt{27}(GM/c^2r)\sqrt{1 - 2GM/c^2r}$, $7.27^\circ$ at $40\,GM/c^2$ and $90^\circ$ at the photon sphere. (Chapter 6.3''s letter; not the deflection angle $\alpha$.)'
+    meaning: 'The angular radius of a black hole''s shadow seen from rest at $r$: $\sin\alpha_h = \sqrt{27}(GM/c^2r)\sqrt{1 - 2GM/c^2r}$, $7.27^\circ$ at $40\,GM/c^2$ and $90^\circ$ at the photon sphere. (Section 6.3''s letter; not the deflection angle $\alpha$.)'
     chapter: '11.1'
     anchor: light-can-circle-a-hole-and-the-hole-casts-a-shadow
   - key: deflection-angle
@@ -3477,7 +3477,7 @@ symbols:
     tex: 'b_E'
     role: none
     kind: A length; in metres
-    meaning: 'The impact parameter $b_E = \sqrt{2r_sd}$ at which a point mass brings the rays from a source straight behind it to a camera on its axis at the distance $d$. The camera sees them as a ring at the angle $\sqrt{2r_s/d}$: 3.26 m and $25.6''''$ at 26.3 km from the paper''s black hole.'
+    meaning: 'The impact parameter $b_E = \sqrt{2r_sd}$ at which a point mass brings the rays from a source straight behind it to a camera on its axis at the distance $d$. The camera sees them as a ring at the angle $\sqrt{2r_s/d}$: 3.25 m and $25.5''''$ at 26.3 km from the paper''s black hole.'
     chapter: '11.1'
     anchor: a-mass-is-a-lens-with-a-line-of-foci-and-an-einstein-ring
 
@@ -3486,7 +3486,7 @@ symbols:
     tex: '\matter J'
     role: matter
     kind: A vector along the spin axis; in kg m² s⁻¹
-    meaning: 'The angular momentum of a spinning black hole, $J = Mca$, which with its mass and charge fixes its field. Far away it is the spin dipole of chapter 7.5, there written $\boldsymbol L$. (Not the invariant $J = \mathrm{tr}\,\mathcal W^3$ of Part 9, nor the current column.)'
+    meaning: 'The angular momentum of a spinning black hole, $J = Mca$, which with its mass and charge fixes its field. Far away it is the spin dipole of section 7.5, there written $\boldsymbol L$. (Not the invariant $J = \mathrm{tr}\,\mathcal W^3$ of Part 9, nor the current column.)'
     chapter: '11.2'
     anchor: a-spinning-hole-adds-its-spin-to-its-mass-and-the-spin-has-a-ceiling
   - key: dimensionless-spin
@@ -3494,7 +3494,7 @@ symbols:
     tex: '\chi'
     role: none
     kind: A pure number from 0 to 1 for a black hole
-    meaning: '$\chi = ac^2/GM = cJ/GM^2$, the spin parameter in units of $GM/c^2$; the paper writes $a = 0.7\,GM/c^2$ for $\chi = 0.7$. The Sun has 0.22 and the Earth 738. (Only in chapters 11.2 and 11.3; never 4.5''s response $\chi(\omega)$.)'
+    meaning: '$\chi = ac^2/GM = cJ/GM^2$, the spin parameter in units of $GM/c^2$; the paper writes $a = 0.7\,GM/c^2$ for $\chi = 0.7$. The Sun has 0.22 and the Earth 738. (Only in sections 11.2 and 11.3; never 4.5''s response $\chi(\omega)$.)'
     chapter: '11.2'
     anchor: a-spinning-hole-adds-its-spin-to-its-mass-and-the-spin-has-a-ceiling
   - key: outer-horizon
@@ -3534,7 +3534,7 @@ symbols:
     tex: '\kappa'
     role: none
     kind: An acceleration; in m s⁻²
-    meaning: 'The coefficient of $\mathrm dA$ in the first law, $c^2\sqrt{(GM/c^2)^2 - a^2}/(r_+^2 + a^2)$: $c^4/4GM$ without spin, the hovering acceleration at the horizon as measured from far away, and zero at the greatest spin. (Only in chapters 11.2 and 11.3; the paper''s Section XIII uses $\kappa$ for a decay rate.)'
+    meaning: 'The coefficient of $\mathrm dA$ in the first law, $c^2\sqrt{(GM/c^2)^2 - a^2}/(r_+^2 + a^2)$: $c^4/4GM$ without spin, the hovering acceleration at the horizon as measured from far away, and zero at the greatest spin. (Only in sections 11.2 and 11.3; the paper''s Section XIII uses $\kappa$ for a decay rate.)'
     chapter: '11.2'
     anchor: the-area-of-a-horizon-never-shrinks-so-spin-holds-energy-that-can-be-taken-out
 
@@ -3567,7 +3567,7 @@ symbols:
     tex: '\Gamma_\ell(\omega)'
     role: none
     kind: A probability; a pure number from 0 to 1 (negative for amplified modes of a spinning hole)
-    meaning: 'The share of a wave of degree $\ell$ and angular frequency $\omega$ that a black hole absorbs, net of stimulated emission. It tends to Page''s $(256/225)(GM\omega/c^3)^6$ for long quadrupole waves and to 1 for short ones; $\Gamma_2 = 0.055$ at $GM\omega/c^3 = 0.3$. (Not chapter 4.1''s damping rate or chapter 7.1''s Christoffel symbols.)'
+    meaning: 'The share of a wave of degree $\ell$ and angular frequency $\omega$ that a black hole absorbs, net of stimulated emission. It tends to Page''s $(256/225)(GM\omega/c^3)^6$ for long quadrupole waves and to 1 for short ones; $\Gamma_2 = 0.055$ at $GM\omega/c^3 = 0.3$. (Not section 4.1''s damping rate or section 7.1''s Christoffel symbols.)'
     chapter: '11.3'
     anchor: mode-by-mode-a-hole-is-a-grey-body
   - key: hole-occupation
@@ -3600,7 +3600,7 @@ symbols:
     tex: '\nu'
     role: none
     kind: A friction coefficient; in J s⁵
-    meaning: 'The rate at which a black hole that does not turn absorbs a slowly changing tide, per square of the tide''s rate of change: $\mathrm dE/\mathrm dt = \nu(\dot{\mathcal E}_{ij}\dot{\mathcal E}_{ij} + \dot{\mathcal B}_{ij}\dot{\mathcal B}_{ij})$ with $\nu = \tfrac{16}{45}G^5M^6/c^{13} = Mr_s^5/90c^3$ (Poisson, stated). $1.9\times10^{-23}$ J s⁵ for $1.36\times10^{23}$ kg, $1.3\times10^{29}$ J s⁵ for thirty solar masses. At high frequency the hole''s friction follows its greybody factor instead, and its sum over every frequency is that of a shell at $1.02\,r_s$ (chapter 13.7). The paper''s letter; not a frequency.'
+    meaning: 'The rate at which a black hole that does not turn absorbs a slowly changing tide, per square of the tide''s rate of change: $\mathrm dE/\mathrm dt = \nu(\dot{\mathcal E}_{ij}\dot{\mathcal E}_{ij} + \dot{\mathcal B}_{ij}\dot{\mathcal B}_{ij})$ with $\nu = \tfrac{16}{45}G^5M^6/c^{13} = Mr_s^5/90c^3$ (Poisson, stated). $1.85\times10^{-23}$ J s⁵ for $1.356\times10^{23}$ kg, $1.3\times10^{29}$ J s⁵ for thirty solar masses. At high frequency the hole''s friction follows its greybody factor instead, and its sum over every frequency is that of a shell at $1.02\,r_s$ (section 13.7). The paper''s letter; not a frequency.'
     chapter: '11.4'
     anchor: a-changing-tide-loses-energy-through-the-horizon
   - key: hole-quadrupole
@@ -3608,7 +3608,7 @@ symbols:
     tex: '\matter{Q}_{ij}'
     role: matter
     kind: A symmetric trace-free table of five independent numbers; in kg m²
-    meaning: 'The quadrupole defined by its energy $Q_{ij}\mathcal E_{ij}$ in a tide; for a body $\tfrac12\int\rho(x_ix_j - \tfrac13r^2\delta_{ij})\,\mathrm dV$, half Newton''s trace-free moment and a sixth of chapter 2.3''s $Q_{ij}$. A black hole''s answers a slow tide as $Q_{ij} = \nu\dot{\mathcal E}_{ij}$, so that $\mathrm{Im}\,\chi = \nu\omega$ with no elastic part. It is the reading of the hole''s thermometer (chapter 13.7).'
+    meaning: 'The quadrupole defined by its energy $Q_{ij}\mathcal E_{ij}$ in a tide; for a body $\tfrac12\int\rho(x_ix_j - \tfrac13r^2\delta_{ij})\,\mathrm dV$, half Newton''s trace-free moment and a sixth of section 2.3''s $Q_{ij}$. A black hole''s answers a slow tide as $Q_{ij} = \nu\dot{\mathcal E}_{ij}$, so that $\mathrm{Im}\,\chi = \nu\omega$ with no elastic part. It is the reading of the hole''s thermometer (section 13.7).'
     chapter: '11.4'
     anchor: the-holes-quadrupole-answers-a-tide-with-friction-alone
   - key: quadrupole-noise
@@ -3616,7 +3616,7 @@ symbols:
     tex: 'S_Q'
     role: none
     kind: A two-sided spectrum; in kg² m⁴ s
-    meaning: 'The flat spectrum with which each of the five entries of a black hole''s quadrupole trembles at low frequencies, $S_Q = 2k_BT_H\nu = \hbar r_s^5/360\pi G$, from the classical fluctuation–dissipation theorem at the Hawking temperature; $4.7\times10^{-46}$ kg² m⁴ s for $1.36\times10^{23}$ kg. Divided by $2k_B\nu$ it gives back $T_H$, so the tremor carries only the mass (chapter 13.7). The paper''s letter.'
+    meaning: 'The flat spectrum with which each of the five entries of a black hole''s quadrupole trembles at low frequencies, $S_Q = 2k_BT_H\nu = \hbar r_s^5/360\pi G$, from the classical fluctuation–dissipation theorem at the Hawking temperature; $4.6\times10^{-46}$ kg² m⁴ s for $1.356\times10^{23}$ kg. Divided by $2k_B\nu$ it gives back $T_H$, so the tremor carries only the mass (section 13.7). The paper''s letter.'
     chapter: '11.4'
     anchor: the-friction-trembles-at-the-holes-temperature
   - key: compactness
@@ -3626,7 +3626,7 @@ symbols:
     kind: A pure number
     meaning: 'A body''s $GM/Rc^2$, for mass $M$ and radius $R$: how strongly it curves space. $6.96\times10^{-10}$ for the Earth, one half at a black hole''s horizon. Every optical constant of a body for gravitational waves is $\mathcal C$ times factors below one, and its focal ratio as a lens is $1/8\mathcal C$.'
     chapter: 'R11'
-    anchor: every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one
+    anchor: every-optical-constant-of-a-body-is-set-by-its-compactness
   - key: reduced-wavelength
     title: Reduced wavelength
     tex: '\bar\lambda'
@@ -3634,7 +3634,7 @@ symbols:
     kind: A length; in metres
     meaning: 'The wavelength over $2\pi$, $\bar\lambda = c/\omega$ for a wave of angular frequency $\omega$: 47.7 km at 1 kHz. A body much smaller than $\bar\lambda$ diffracts a wave instead of bending, reflecting or shadowing it.'
     chapter: 'R11'
-    anchor: every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one
+    anchor: every-optical-constant-of-a-body-is-set-by-its-compactness
   - key: lens-parameter
     title: The point lens's wave number w
     tex: 'w'
@@ -3649,7 +3649,7 @@ symbols:
     tex: '\matter{p}'
     role: matter
     kind: A number at each point; in pascals
-    meaning: 'The force per unit area with which a gas or fluid pushes on any surface, the same in every direction (chapter 6.5''s $p$). Inside a star it falls outward as $\mathrm dp/\mathrm dr = -Gm\rho/r^2$; for a gas $p = \rho k_BT/\bar mm_p$. (Not a momentum: momenta are bold, $\boldsymbol p_a$, or written $\hbar k$.)'
+    meaning: 'The force per unit area with which a gas or fluid pushes on any surface, the same in every direction (section 6.5''s $p$). Inside a star it falls outward as $\mathrm dp/\mathrm dr = -Gm\rho/r^2$; for a gas $p = \rho k_BT/\bar mm_p$. (Not a momentum: momenta are bold, $\boldsymbol p_a$, or written $\hbar k$.)'
     chapter: '12.1'
     anchor: a-star-holds-itself-up-by-the-pressure-of-its-gas
   - key: central-pressure
@@ -3681,7 +3681,7 @@ symbols:
     tex: '\langle f\rangle'
     role: none
     kind: A number; in the unit of $f$
-    meaning: 'The mean of a quantity over a long time $t_0$, $(1/t_0)\int_0^{t_0}f\,\mathrm dt$. The same brackets as the mean of a random quantity (chapter 0.6), here taken over time.'
+    meaning: 'The mean of a quantity over a long time $t_0$, $(1/t_0)\int_0^{t_0}f\,\mathrm dt$. The same brackets as the mean of a random quantity (section 0.6), here taken over time.'
     chapter: '12.1'
     anchor: in-a-bound-system-the-motion-is-half-the-binding
   - key: central-density
@@ -3689,7 +3689,7 @@ symbols:
     tex: '\matter{\rho_c}'
     role: matter
     kind: A number; in kg/m³
-    meaning: 'The density at the centre of a star: 54.2 times the mean in a polytrope of index 3, $7.6\times10^4\,\mathrm{kg\,m^{-3}}$ for Eddington''s Sun. (Not the critical density of the universe, which chapter 12.2 writes $\rho_{\rm crit}$.)'
+    meaning: 'The density at the centre of a star: 54.2 times the mean in a polytrope of index 3, $7.6\times10^4\,\mathrm{kg\,m^{-3}}$ for Eddington''s Sun. (Not the critical density of the universe, which section 12.2 writes $\rho_{\rm crit}$.)'
     chapter: '12.1'
     anchor: eddingtons-model-ties-the-pressure-to-the-density
   - key: polytropic-index
@@ -3705,7 +3705,7 @@ symbols:
     tex: '\theta'
     role: none
     kind: A pure number, a function of $\xi$
-    meaning: 'A polytrope''s density over its central density, to the power $1/n$: $\rho = \rho_c\theta^n$ and $p = p_c\theta^{n+1}$. It is 1 at the centre and has its first zero at the surface. Used only in chapter 12.1''s section on Eddington''s model (not an angle).'
+    meaning: 'A polytrope''s density over its central density, to the power $1/n$: $\rho = \rho_c\theta^n$ and $p = p_c\theta^{n+1}$. It is 1 at the centre and has its first zero at the surface. Used only in section 12.1''s section on Eddington''s model (not an angle).'
     chapter: '12.1'
     anchor: eddingtons-model-ties-the-pressure-to-the-density
   - key: lane-emden-xi
@@ -3746,7 +3746,7 @@ symbols:
     tex: 'a(t)'
     role: none
     kind: A pure number at each time, equal to 1 today
-    meaning: 'The factor by which a uniform expansion has stretched every distance between galaxies: $d(t) = a(t)\,d_{\rm c}$. Wavelengths grow in proportion to it, so a black body cools as $T \propto 1/a$; the microwave sky was released at $a = 1/1091$. (Not Kerr''s length $a$ of chapter 11.2.)'
+    meaning: 'The factor by which a uniform expansion has stretched every distance between galaxies: $d(t) = a(t)\,d_{\rm c}$. Wavelengths grow in proportion to it, so a black body cools as $T \propto 1/a$; the microwave sky was released at $a = 1/1091$. (Not Kerr''s length $a$ of section 11.2.)'
     chapter: '12.2'
     anchor: the-universe-expands-uniformly-and-a-critical-density-decides-its-fate
   - key: comoving-distance
@@ -3762,7 +3762,7 @@ symbols:
     tex: 'H'
     role: none
     kind: A rate; in s⁻¹ (astronomers quote km s⁻¹ Mpc⁻¹)
-    meaning: 'The rate of a uniform expansion, $H = \dot a/a$, so that a galaxy at distance $d$ recedes at $v = Hd$. Today it is the Hubble constant $H_0 = 67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}} = 2.18\times10^{-18}\,\mathrm{s^{-1}}$ from the microwave sky (about 73 from nearby galaxies), and $1/H_0 = 14.5$ billion years. (Not the Wiener filter, the bits $H$, or chapter 11.4''s $H(r)$.)'
+    meaning: 'The rate of a uniform expansion, $H = \dot a/a$, so that a galaxy at distance $d$ recedes at $v = Hd$. Today it is the Hubble constant $H_0 = 67.4\,\mathrm{km\,s^{-1}\,Mpc^{-1}} = 2.18\times10^{-18}\,\mathrm{s^{-1}}$ from the microwave sky (about 73 from nearby galaxies), and $1/H_0 = 14.5$ billion years. (Not the Wiener filter, the bits $H$, or section 11.4''s $H(r)$.)'
     chapter: '12.2'
     anchor: the-universe-expands-uniformly-and-a-critical-density-decides-its-fate
   - key: critical-density
@@ -3770,7 +3770,7 @@ symbols:
     tex: '\matter{\rho}_{\rm crit}'
     role: matter
     kind: A density; in kg m⁻³
-    meaning: 'The density of a flat uniform universe, $3H^2/8\pi G$: $8.53\times10^{-27}\,\mathrm{kg\,m^{-3}}$ today, five protons per cubic metre. At it every shell of the expanding matter moves at exactly its escape speed. (Not chapter 12.1''s central density $\rho_c$.)'
+    meaning: 'The density of a flat uniform universe, $3H^2/8\pi G$: $8.53\times10^{-27}\,\mathrm{kg\,m^{-3}}$ today, five protons per cubic metre. At it every shell of the expanding matter moves at exactly its escape speed. (Not section 12.1''s central density $\rho_c$.)'
     chapter: '12.2'
     anchor: the-universe-expands-uniformly-and-a-critical-density-decides-its-fate
   - key: cosmological-redshift
@@ -3850,7 +3850,7 @@ symbols:
     tex: '\field{\Phi}'
     role: field
     kind: A small pure number at each place and time
-    meaning: 'The paper''s departure of the universe''s metric from uniformity, $g_{ij} = a^2(1 + 2\Phi)\delta_{ij}$: lengths at that place are stretched by the extra fraction $\Phi$. Outside the horizon every glow''s temperature follows $\dot\Theta = -\dot\Phi$. (Not the Newtonian potential $\Phi$ of chapter 1.2.)'
+    meaning: 'The paper''s departure of the universe''s metric from uniformity, $g_{ij} = a^2(1 + 2\Phi)\delta_{ij}$: lengths at that place are stretched by the extra fraction $\Phi$. Outside the horizon every glow''s temperature follows $\dot\Theta = -\dot\Phi$. (Not the Newtonian potential $\Phi$ of section 1.2.)'
     chapter: '12.2'
     anchor: on-large-scales-the-graviton-sky-shares-the-lights-spots
   - key: temperature-contrast
@@ -3866,7 +3866,7 @@ symbols:
     tex: '\matter{\mu}'
     role: matter
     kind: A mass per length; in kg m⁻¹
-    meaning: 'The mass of a cosmic string per metre, with an equal tension $\mu c^2$ along it; $G\mu/c^2 = 10^{-6}$ is $1.35\times10^{21}\,\mathrm{kg\,m^{-1}}$. (Not chapter 4.3''s shear modulus.)'
+    meaning: 'The mass of a cosmic string per metre, with an equal tension $\mu c^2$ along it; $G\mu/c^2 = 10^{-6}$ is $1.35\times10^{21}\,\mathrm{kg\,m^{-1}}$. (Not section 4.3''s shear modulus.)'
     chapter: '12.2'
     anchor: a-cosmic-string-removes-a-wedge-of-space-invisible-to-every-pixel-but-not-to-what-lies-behind
   - key: deficit-angle
@@ -3918,7 +3918,7 @@ symbols:
     tex: '\boldsymbol{\zeta}_\pm'
     role: none
     kind: Two complex vectors; in m⁻¹
-    meaning: 'The paper''s $\boldsymbol\zeta_\pm = \tfrac12(i\boldsymbol\xi \pm \boldsymbol\eta)$, built from a real wavevector $\boldsymbol\xi$ and a real vector $\boldsymbol\eta$ at right angles to it and as long. Each is a null vector, $\boldsymbol\zeta_\pm\cdot\boldsymbol\zeta_\pm = 0$, so $h_\pm = e^{\boldsymbol\zeta_\pm\cdot\mathbf x}$ are harmonic; and $\nabla h_+\cdot\nabla h_- = -\tfrac12|\boldsymbol\xi|^2e^{i\boldsymbol\xi\cdot\mathbf x}$, so readings at two times give the density''s Fourier transform. (Here $\boldsymbol\xi$ is not the separation $\xi^i$ of free particles, $\boldsymbol\eta$ is not the rapidity, the viscosity or $\eta_{\mu\nu}$, and $\boldsymbol\zeta_\pm$ is not the $\zeta^\mu$ of chapter 7.4.)'
+    meaning: 'The paper''s $\boldsymbol\zeta_\pm = \tfrac12(i\boldsymbol\xi \pm \boldsymbol\eta)$, built from a real wavevector $\boldsymbol\xi$ and a real vector $\boldsymbol\eta$ at right angles to it and as long. Each is a null vector, $\boldsymbol\zeta_\pm\cdot\boldsymbol\zeta_\pm = 0$, so $h_\pm = e^{\boldsymbol\zeta_\pm\cdot\mathbf x}$ are harmonic; and $\nabla h_+\cdot\nabla h_- = -\tfrac12|\boldsymbol\xi|^2e^{i\boldsymbol\xi\cdot\mathbf x}$, so readings at two times give the density''s Fourier transform. (Here $\boldsymbol\xi$ is not the separation $\xi^i$ of free particles, $\boldsymbol\eta$ is not the rapidity, the viscosity or $\eta_{\mu\nu}$, and $\boldsymbol\zeta_\pm$ is not the $\zeta^\mu$ of section 7.4.)'
     chapter: '13.2'
     anchor: two-harmonic-exponentials-multiply-into-any-ripple
   - key: scene-transform
@@ -3952,7 +3952,7 @@ symbols:
     tex: 'm'
     role: none
     kind: A whole number, with no unit
-    meaning: 'The paper''s $m$ in its equations ladder and ladder-identity: a tide of degree $m$ has a profile $g$ that is a harmonic polynomial of degree at most $m$. Two is a quadrupolar tide, three an octupolar one. Such a tide reaches the polynomials $P$ with $\nabla^{2m}P = 0$. (In chapter 13.3 no mass is written $m$; elsewhere $m$ is also a mass, or the order of a spherical harmonic.)'
+    meaning: 'The paper''s $m$ in its equations ladder and ladder-identity: a tide of degree $m$ has a profile $g$ that is a harmonic polynomial of degree at most $m$. Two is a quadrupolar tide, three an octupolar one. Such a tide, impulsive and read at once, reaches the polynomials $P$ with $\nabla^{2m}P = 0$. (In section 13.3 no mass is written $m$; elsewhere $m$ is also a mass, or the order of a spherical harmonic.)'
     chapter: '13.3'
     anchor: inside-a-body-a-tide-is-a-sum-of-harmonic-polynomials-of-rising-degree
   - key: harmonic-polynomial
@@ -3960,7 +3960,7 @@ symbols:
     tex: 'H_\ell'
     role: none
     kind: A homogeneous polynomial of degree ℓ in x, y and z; in metres to the power ℓ
-    meaning: 'Appendix C''s letter for a harmonic polynomial of degree $\ell$, which is $r^\ell Y_\ell$ for a pattern $Y_\ell$ of that degree. It always carries its subscript, so that it is not the bits $H$ of chapter 3.8 or a Hamiltonian. Euler''s relation gives $\nabla^2(r^{2j}H_\ell) = 2j(2\ell + 2j + 1)\,r^{2j-2}H_\ell$.'
+    meaning: 'Appendix C''s letter for a harmonic polynomial of degree $\ell$, which is $r^\ell Y_\ell$ for a pattern $Y_\ell$ of that degree. It always carries its subscript, so that it is not the bits $H$ of section 3.8 or a Hamiltonian. Euler''s relation gives $\nabla^2(r^{2j}H_\ell) = 2j(2\ell + 2j + 1)\,r^{2j-2}H_\ell$.'
     chapter: '13.3'
     anchor: polynomials-killed-by-repeated-laplacians-are-harmonic-ones-times-even-powers-of-the-radius
   - key: gegenbauer
@@ -4035,7 +4035,7 @@ symbols:
     tex: 'R_\ell'
     role: none
     kind: A length, one for each degree ℓ of tide; in metres
-    meaning: 'The radius of the thin shell of a body''s mass that has the same sum $\tfrac2\pi\int_0^\infty\omega\,\mathrm{Im}\,\chi_\ell\,\mathrm d\omega$ under a tide of degree $\ell$: $\int\rho\,r^{2\ell-2}\,\mathrm dV = MR_\ell^{2\ell-2}$. A black hole has $R_\ell/r_s = 1.0175$, $1.4555$, $1.6100$, $1.6868$, $1.7324$ for $\ell = 2$ to 6, tending to $3\sqrt3/e = 1.91$.'
+    meaning: 'The radius of the thin shell of a body''s mass that has the same sum $\tfrac2\pi\int_0^\infty\omega\,\mathrm{Im}\,\chi_\ell\,\mathrm d\omega$ under a tide of degree $\ell$: $\int\rho\,r^{2\ell-2}\,\mathrm dV = MR_\ell^{2\ell-2}$. A black hole has $R_\ell/r_s = 1.0175$, $1.4555$, $1.6100$, $1.6868$, $1.7324$ for $\ell = 2$ to 6, tending to $3\sqrt3/e = 1.91$; these numbers compare integrals and place no matter at those radii.'
     chapter: '13.7'
     anchor: every-degree-of-tide-gives-its-own-shell-and-finer-tides-give-shells-farther-out
   - key: radial-mean
@@ -4052,7 +4052,7 @@ symbols:
     tex: 'N_1'
     role: none
     kind: A count; a pure number
-    meaning: 'The multipole moments of a body that stand above the noise, read on a sphere of radius $R_c = e^\Lambda a$ with the monopole at $\mathrm{SNR}$: $N_1 = (\lfloor L/\Lambda\rfloor + 1)^2$, with $L = \ln\mathrm{SNR}$. From three radii it is 169 at $10^6$ and 21,609 at $10^{70}$; none of them is a cell of the interior. (Not a number of particles.)'
+    meaning: 'The multipole moments of a body that stand above the noise, read on a sphere of radius $R_c = e^\Lambda a$ with the monopole at $\mathrm{SNR}$: $N_1 = (\lfloor L/\Lambda\rfloor + 1)^2$, with $L = \ln\mathrm{SNR}$. For readings of the potential from three radii it is 169 at $10^6$ and 21,609 at $10^{70}$, a rough upper estimate for any camera (section 8.6); none of them is a cell of the interior. (Not a number of particles.)'
     chapter: '13.8'
     anchor: looking-at-a-body-gives-a-hologram-that-loses-the-null-space
   - key: cell-count
@@ -4060,7 +4060,7 @@ symbols:
     tex: 'N_2'
     role: none
     kind: A count; a pure number
-    meaning: 'The interior cells of a body that masses held in pairs on a sphere of radius $R_c = e^\Lambda a$, with weighings, resolve: about $\kappa(L/\Lambda)^3$ with $L = \ln\mathrm{SNR}$, the SNR of the weighing''s own leading term. From three radii it is 271 at $10^6$ and $2.5\times10^5$ at $10^{70}$. The count is the tutorial''s own (chapter 13.8).'
+    meaning: 'The interior cells of a body that masses held in pairs on a sphere of radius $R_c = e^\Lambda a$, with weighings, resolve: about $\kappa(L/\Lambda)^3$ with $L = \ln\mathrm{SNR}$, the SNR of the weighing''s own leading term. From three radii it is 271 at $10^6$ and $2.5\times10^5$ at $10^{70}$. The count is the tutorial''s own (section 13.8).'
     chapter: '13.8'
     anchor: pushing-reads-the-volume-but-only-to-a-number-of-cells-set-by-the-logarithm
   - key: cell-constant
@@ -4068,7 +4068,7 @@ symbols:
     tex: '\kappa'
     role: none
     kind: A pure number
-    meaning: 'The constant in $N_2 \approx \kappa(L/\Lambda)^3$ for masses held in pairs, $\kappa = \Lambda^3\int_0^{1/2}\tfrac23(1 - 2p)\,\mathrm dp/[\Lambda + h(p)]^3$ with $h$ the entropy of a coin in nats: 0.073 from three radii. The integral does not depend on SNR; the counted ratio $N_2/(L/\Lambda)^3$ is 0.080 at $\mathrm{SNR} = 10^{70}$ and drifts toward it. One mass at a time gives 0.043. Local to chapter 13.8; not 13.2''s decay rate $\kappa$ or a surface gravity.'
+    meaning: 'The constant in $N_2 \approx \kappa(L/\Lambda)^3$ for masses held in pairs, $\kappa = \Lambda^3\int_0^{1/2}\tfrac23(1 - 2p)\,\mathrm dp/[\Lambda + h(p)]^3$ with $h$ the entropy of a coin in nats: 0.073 from three radii. The integral does not depend on SNR; the counted ratio $N_2/(L/\Lambda)^3$ is 0.080 at $\mathrm{SNR} = 10^{70}$ and drifts toward it. One mass at a time gives 0.043. Local to section 13.8; not 13.2''s decay rate $\kappa$ or a surface gravity.'
     chapter: '13.8'
     anchor: pushing-reads-the-volume-but-only-to-a-number-of-cells-set-by-the-logarithm
   - key: cell-size
@@ -4148,7 +4148,7 @@ symbols:
     tex: '\beta'
     role: none
     kind: A number; in kg s⁻¹
-    meaning: 'The force with which a medium slows a body per unit of its speed, the drag being $-\beta v$; chapter 4.6 writes it $m\Gamma$. The medium then kicks the body with a random force of two-sided spectrum $S_F = 2\beta k_BT$. For a ball of radius $R_{\rm b}$ it is Stokes''s $6\pi\eta R_{\rm b}$ in a dense gas and Epstein''s law, in proportion to the pressure, in a thin one. (Not a velocity over $c$.)'
+    meaning: 'The force with which a medium slows a body per unit of its speed, the drag being $-\beta v$; section 4.6 writes it $m\Gamma$. The medium then kicks the body with a random force of two-sided spectrum $S_F = 2\beta k_BT$. For a ball of radius $R_{\rm b}$ it is Stokes''s $6\pi\eta R_{\rm b}$ in a dense gas and Epstein''s law, in proportion to the pressure, in a thin one. (Not a velocity over $c$.)'
     chapter: '10.4'
     anchor: the-gas-that-slows-a-test-mass-also-kicks-it
   - key: mean-free-path

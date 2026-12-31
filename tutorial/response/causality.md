@@ -146,7 +146,7 @@ needed when $\chi$ falls slowly.
 0.5\unit{s^{-1}}$), we put its $\mathrm{Im}\,\chi$ into [](#eq:kk) at $\omega = 3\unit{s^{-1}}$, and integrate
 numerically.[^quad] The relation gives $\mathrm{Re}\,\chi = 0.0310\unit{m\,N^{-1}}$, the formula's own value,
 $16/516.5\unit{m\,N^{-1}}$, to fifteen figures. So a response has no freedom left once its friction is known: the
-friction at every frequency fixes the stiffness at every frequency.
+friction at every frequency fixes $\mathrm{Re}\,\chi$, the part of the answer in step with the push, at every frequency.
 
 ## At the two ends of the spectrum the relation becomes two sums
 
@@ -158,8 +158,8 @@ finite. So
 
 $$\boxed{\;\chi(0) = \frac2\pi\int_0^\infty\frac{\mathrm{Im}\,\chi(\omega)}{\omega}\,\dd\omega\;} . \label{eq:static-sum}$$
 
-The stiffness against a steady push is a total of the friction, weighted by $1/\omega$: a **dispersion relation**,
-the name for any such relation between the two parts of a response.[^dispersion]
+The compliance under a steady push, which is the inverse of the stiffness, is a total of the friction, weighted by
+$1/\omega$: a **dispersion relation**, the name for any such relation between the two parts of a response.[^dispersion]
 
 **The fast end.** Let $\omega$ lie far above every frequency at which the friction is appreciable. Then $\omega'^2 -
 \omega^2 \approx -\omega^2$ over the range that matters, and [](#eq:kk) becomes
@@ -329,18 +329,22 @@ quadrupole line lies near $1.9 \times 10^4\unit{s^{-1}}$,[^rayleigh] where $\ome
 is about 1.14 times its value at zero frequency. So the estimate holds, within about 15%, for the lowest line, and
 overstates what the higher lines take.
 
-**A black hole's answer.** A black hole's answer to a tide is weighed in the same way. Its quadrupole $\matter Q_{ij}$
+**A black hole's answer.** The same sum can be taken for a black hole, from the fraction of a wave that the hole absorbs,
+one spherical degree at a time. Its quadrupole $\matter Q_{ij}$
 is defined so that its energy in the tide $\sym{tidal-tensor}{\curv{\tE}}_{ij}$ is $\matter Q_{ij}\curv{\tE}_{ij}$,
 half of Newton's moment $\int\matter\rho\,(x_ix_j - \tfrac13r^2\delta_{ij})\,\dd V$, so the hole's sum is half of
 ours for $h = xy$ and a round body's is $\tfrac13\int\matter\rho\,r^2\,\dd V$. The hole's is $0.345\,\matter Mr_s^2$,
-with $r_s$ the radius of the horizon: it answers like a thin shell of its own mass at $\sqrt{3 \times 0.345}\,r_s =
-1.02\,r_s$. The sums for tides of degree three and four give, for a round body, $\int\matter\rho\,r^4\,\dd V$ and
+with $r_s$ the radius of the horizon: the sum of a thin shell of its own mass at $\sqrt{3 \times 0.345}\,r_s =
+1.02\,r_s$. This is an equality of two integrals, and it places nothing at that radius. Most of the hole's sum comes from
+waves about as short as the hole, so here the response is the one that the absorption defines, not a moment of a small
+body. The sums for tides of degree three and four give, for a round body, $\int\matter\rho\,r^4\,\dd V$ and
 $\int\matter\rho\,r^6\,\dd V$. For a density that is nowhere negative, $\int\matter\rho\,r^2(r^2 - a)^2\,\dd V$
 cannot be negative, whatever $a$, but the hole's totals make it $-2.04\,\matter Mr_s^6$ at $a = 4.34\,r_s^2$. So no
-arrangement of positive mass has the hole's sums: a shell can stand in for the hole under one tide, but nothing can
-under three. Put into the slow end's relation [](#eq:static-sum), the hole's friction would give a
+arrangement of positive mass has the hole's three sums, although this does not by itself show that there is a horizon.
+Put into the slow end's relation [](#eq:static-sum), the hole's friction would give a
 [Love number](/tutorial/response/fluctuation-dissipation/#the-static-end-of-the-response-is-the-love-number) of 1.35,
-and the hole's is zero. Sections [11.4](/tutorial/black-holes/under-tides/) and
+and the hole's is zero. So that relation does not hold for a hole as it stands: it needs a subtraction
+[@Porto2016; @KehagiasRiotto2026]. Sections [11.4](/tutorial/black-holes/under-tides/) and
 [13.7](/tutorial/what-a-field-keeps/thermometer/) derive these results.[^greybody]
 
 {{paper fig:hole-response}}
@@ -399,7 +403,7 @@ whole weight sits where the glow of heat is strongest. Section 10.3 derives this
 materials figure of section 4.4 uses logarithmic axes, where the area one sees is not the weight.
 
 **The idea to keep: because a body cannot answer before it is pushed, its friction at every frequency is tied to its
-stiffness at every frequency. At the two ends this fixes two totals: the static compliance, and, through the free motion
+springiness at every frequency. At the two ends this fixes two totals: the static compliance, and, through the free motion
 of its mass far above its own frequencies, the sum $\tfrac2\pi\int\omega\,\mathrm{Im}\,\chi_h\,\dd\omega =
 \int\matter\rho\,|\nabla h|^2\,\dd V$, which friction and stiffness can spread but not change.**
 
@@ -453,7 +457,7 @@ which are 0.99, 2.4 and 4.0 times $\matter mR^2$. Five applied tides tell apart 
 
 **[4.5]** The measure $(2/\pi\chi_0)\,\mathrm{Im}\,\chi(\omega)\,\dd\omega/\omega$, with $\chi_0 = \chi(0)$, bounds a
 body's jitter in section 4.6. Show that it has unit weight and mean square frequency $A/\chi_0$, and evaluate
-$\sqrt{A/\chi_0}$ for the cart of 4.1 and for its two coupled carts.
+$\sqrt{A/\chi_0}$ for the cart of section 4.1 and for its two coupled carts.
 
 ::: solution
 Its total weight is $(1/\chi_0)\,\tfrac2\pi\int_0^\infty\mathrm{Im}\,\chi\,\dd\omega/\omega = 1$ by [](#eq:static-sum),
@@ -483,10 +487,12 @@ $\sqrt{0.5/0.0133} = 6.1\unit{s^{-1}}$, between the lines at 5 and $8.7\unit{s^{
   dielectric constant, with the loop drawn.
 :::
 
-[^p]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equation [](/paper/#eq:sum-rule); the
-    friction sum is its Sec. VI, equation [](/paper/#eq:friction-sum).
+[^p]: The sum for a tide is familiar from nuclear physics [@LippariniStringari1989], and the sum of the friction is that
+    of Y. N. Srivastava, A. Widom and G. Pizzella (2003) [@SrivastavaWidomPizzella2003]. Both are discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. IV, equation [](/paper/#eq:sum-rule), and Sec. VI, equation
+    [](/paper/#eq:friction-sum).
 
-[^p3]: First shown in the same paper as its equation [](/paper/#eq:dust).
+[^p3]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation [](/paper/#eq:dust).
 
 [^p4]: The energy of the blow is the paper's [](/paper/#eq:push), there called the sum rule in time; its Sec. XIV weighs
     a black hole's response, [](/paper/#eq:hole-sum-rule).

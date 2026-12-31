@@ -23,13 +23,13 @@ A wave of angular frequency $\omega$, in $\mathrm{s^{-1}}$, crossing matter of d
 
 $$n - 1 = \frac{2\pi G\matter\rho}{\omega^2}$$
 
-(section [5.1](/tutorial/waves/wave-equation/#a-medium-can-slow-a-wave-and-its-refractive-index-measures-how-much)). For steel, $\matter\rho = 7850\unit{kg\,m^{-3}}$, at 1 kHz this is $8.3\times10^{-14}$. Stiffness adds the smaller term $16\pi G\matter\mu/c^2\omega^2$, with $\sym{shear-modulus}{\matter\mu}$ the shear modulus in pascals [@Press1979; @FlaugerWeinberg2018]: $6.7\times10^{-23}$ for the 71 GPa of steel, with shear sound at $c_T = 3000\unit{m\,s^{-1}}$.
+(section [5.1](/tutorial/waves/wave-equation/#a-medium-can-slow-a-wave-and-its-refractive-index-measures-how-much)). For steel, $\matter\rho = 7850\unit{kg\,m^{-3}}$, at 1 kHz this is $8.3\times10^{-14}$. Stiffness changes $n - 1$ by the much smaller amount $-8\pi G\matter\mu/c^2\omega^2$, with $\sym{shear-modulus}{\matter\mu}$ the shear modulus in pascals [@Press1979; @FlaugerWeinberg2018]: $-3.4\times10^{-23}$ for the 71 GPa of steel, with shear sound at $c_T = 3000\unit{m\,s^{-1}}$.
 
 By section [5.5](/tutorial/waves/radiance/#matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact), a thin lens of radius $R$ and central thickness $h$ focuses at $f = R^2/2(n - 1)h$. A steel lens 1 m in radius and 1 m thick focuses at $6.0\times10^{12}$ m, or 40 AU, the distance of Pluto, and the 300 km wavelength at 1 kHz is far larger than the lens.
 
-A sharp face reflects the amplitude $4\pi G\matter\mu/c^2\omega^2$, $1.7\times10^{-23}$ for that steel, and so the fraction $2.8\times10^{-46}$ of the energy. Absorption is weaker still (below), so walls give no echoes.
+A sharp face of matter wider and thicker than the wave reflects half the step of the index (section [7.8](/tutorial/geometry/wave-energy/#the-pull-of-matter-slows-a-wave-very-slightly-and-a-face-of-matter-reflects-almost-nothing)). Its amplitude is $\pi G\matter\rho/\omega^2$, $4.2\times10^{-14}$ for that steel at 1 kHz, which is $1.7\times10^{-27}$ of the energy. Stiffness adds only $4\pi G\matter\mu/c^2\omega^2 = 1.7\times10^{-23}$ to the amplitude. Walls therefore give no echoes. Absorption is negligible too (below): a metre of steel with the quality factor $Q = 10^4$ takes about $10^{-31}$ of the energy.
 
-## Every optical constant of a body is its compactness times factors below one
+## Every optical constant of a body is set by its compactness
 
 A mass $\matter M$ bends a passing wave by $4G\matter M/bc^2 = 2r_s/b$ at the distance $b$, with $\sym{schwarzschild-radius}{r_s} = 2G\matter M/c^2$ its Schwarzschild radius (section [11.1](/tutorial/black-holes/schwarzschild/#far-from-a-mass-light-bends-by-twice-newtons-angle)). Rays at $b$ cross the axis at $b^2/2r_s$. The Earth, with $r_s = 8.87$ mm, focuses grazing rays at $R_\oplus^2/2r_s = 15{,}300$ AU, fifteen thousand times the distance to the Sun, and its **focal ratio**, the focal length over the lens's width, $\sym{focal-ratio}{N} = f/2R$, is $1.8\times10^8$. Both follow from the **compactness** $\sym{compactness}{\mathcal C} = G\matter M/Rc^2$ of a body of mass $\matter M$ and radius $R$, a pure number: $6.96\times10^{-10}$ for the Earth.
 
@@ -37,7 +37,7 @@ For a uniform ball whose shear sound travels at $c_T$ with quality factor $Q$, c
 
 $$\begin{gathered}
 \Delta\phi = 3\,\mathcal{C}\,\frac{\bar\lambda}{R} , \qquad
-|r| = 3\,\mathcal{C}\Bigl(\frac{c_T}{c}\Bigr)^{2}
+|r| = \tfrac34\,\mathcal{C}
 \Bigl(\frac{\bar\lambda}{R}\Bigr)^{2} , \\
 \tau = \frac{24\,\mathcal{C}}{Q}\Bigl(\frac{c_T}{c}\Bigr)^{2}
 \frac{\bar\lambda}{R} , \qquad
@@ -47,11 +47,11 @@ N = \frac{1}{8\,\mathcal{C}} .
 Since $\matter M = \tfrac43\pi R^3\matter\rho$, $G\matter\rho = 3\mathcal Cc^2/4\pi R^2$, and each entry takes a line.[^bound]
 
 - The wave takes the extra time $(n - 1)2R/c$ to cross a diameter, so its phase falls behind by $\Delta\phi = (n - 1)\,\omega\,2R/c = 4\pi G\matter\rho R/\omega c = 3\mathcal C\bar\lambda/R$.
-- With $\matter\mu = \matter\rho c_T^2$, the reflection amplitude is $|r| = 4\pi G\matter\mu/c^2\omega^2 = 3\mathcal C(c_T/c)^2(\bar\lambda/R)^2$.
+- The reflection amplitude of a sharp face is $|r| = \tfrac12(n - 1) = \pi G\matter\rho/\omega^2 = \tfrac34\mathcal C(\bar\lambda/R)^2$. With $\matter\mu = \matter\rho c_T^2$, stiffness adds the fraction $4(c_T/c)^2$ of this, $4\times10^{-10}$ for steel.
 - The **optical depth** $\sym{optical-depth}{\tau}$ is the absorption along the diameter, a pure number. A friction $\matter\eta$, in Pa s, absorbs at the rate $\alpha = 16\pi G\matter\eta/c^3$ per metre (section [7.8](/tutorial/geometry/wave-energy/#viscosity-fades-a-wave-at-hawkings-rate)), which is $1.2\times10^{-37}\unit{m^{-1}}$ for water's $10^{-3}$ Pa s. A ringing solid has $\mathrm{Re}\,\matter\eta = \matter\rho c_T^2/\omega Q$ (section [4.4](/tutorial/response/viscosity/#a-ringing-solids-friction-is-its-quality-factor)), so $\tau = 2R\alpha = (24\mathcal C/Q)(c_T/c)^2\bar\lambda/R$.
 - The focal ratio follows from $r_s/R = 1/4N$ (derived below) with $r_s = 2\mathcal CR$: $N = 1/8\mathcal C$.
 
-After $\mathcal C$, every factor is below one: $c_T/c = 1.0\times10^{-5}$ for $3000\unit{m\,s^{-1}}$; $1/Q < 1$ for anything that rings; and $\bar\lambda/R < 1$ for a body large enough to bend the wave rather than diffract it. A mirror, by Press's condition $\matter\mu > \matter\rho c^2$, would need shear sound faster than light. Proposed absorbers, solar foci and resonant stars are no better [@Smolin1984; @Smolin1985; @Loeb2020; @PatlaNemiroff2008; @McKernan2014]. Loeb (2020) set an upper limit on the dissipation of gravitational waves in any gravitationally bound system, stated here without proof [@Loeb2020]. Only black holes cast shadows (section [11.3](/tutorial/black-holes/hawking/#a-hole-that-loses-heat-grows-hotter-so-its-balance-with-a-sky-cannot-last)), and a spinning one reflects a wave with gain when $\omega < m\Omega_H$, with $m$ the azimuthal number and $\Omega_H$ the horizon's rate of turning (section [11.2](/tutorial/black-holes/spin/#a-hole-amplifies-a-wave-that-turns-with-it-more-slowly-than-its-horizon)).
+The first three are $\mathcal C$ times a number, 3, $\tfrac34$ or $24/Q$, times ratios below one: $c_T/c = 1.0\times10^{-5}$ for $3000\unit{m\,s^{-1}}$, and $\bar\lambda/R < 1$ for a body large enough to bend the wave rather than diffract it. The number $24/Q$ is below one too, unless $Q$ is less than 24. So the density of a body wider than the wave reflects strongly only if $\mathcal C$ is near one, as for a black hole. A mirror that works by its stiffness needs, by Press's condition, $\matter\mu > \matter\rho c^2$ up to a number of order one, and so shear sound nearly as fast as light (section 7.8). Proposed absorbers, solar foci and resonant stars are no better [@Smolin1984; @Smolin1985; @Loeb2020; @PatlaNemiroff2008; @McKernan2014]. Loeb (2020) set an upper limit on the dissipation of gravitational waves in any gravitationally bound system, stated here without proof [@Loeb2020]. Only black holes cast shadows (section [11.3](/tutorial/black-holes/hawking/#a-hole-that-loses-heat-grows-hotter-so-its-balance-with-a-sky-cannot-last)), and a spinning one reflects a wave with gain when $\omega < m\Omega_H$, with $m$ the azimuthal number and $\Omega_H$ the horizon's rate of turning (section [11.2](/tutorial/black-holes/spin/#a-hole-amplifies-a-wave-that-turns-with-it-more-slowly-than-its-horizon)).
 
 ## Only a black hole is compact enough, and it focuses only the glow of warm matter
 
@@ -152,7 +152,7 @@ The capstone follows one hole, of the equilibrium mass $1.356\times10^{23}$ kg, 
 The slider sets the hole's mass, from 0.3 to 300 equilibrium masses, and a switch chooses the sky, gravitons at 0.905 K or light at 2.7255 K. Predict first: at one equilibrium mass, is the disc dark, bright or invisible against each sky? Then slide the mass to 1, switch the sky, and show the depths, the share of a black disc's darkness that the hole achieves.
 :::
 
-**The idea to keep: a body's optical constants are its compactness times factors below one, so only a black hole makes a useful lens; orbiting one 26 km away gains a metre-wide dish and loses the near field, so the camera computes its pictures instead.**
+**The idea to keep: a body's optical constants are set by its compactness, so only a black hole makes a useful lens; orbiting one 26 km away gains a metre-wide dish and loses the near field, so the camera computes its pictures instead.**
 
 ::: problems
 ### Practice
@@ -203,11 +203,13 @@ At 1 kHz, $\bar\lambda = 47.7$ km, so $\Delta\phi = 3\mathcal C\bar\lambda/R = 1
   derives the bending $4GM/bc^2$.
 :::
 
-[^lens]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens).
+[^lens]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens).
 
-[^bound]: Equations [](/paper/#eq:index), [](/paper/#eq:optics-bound) and [](/paper/#eq:lens-compactness) of *The gravitational camera* (Mohsenvand 2026), Sec. VII.
+[^bound]: The index is Peters's (1974) [@Peters1974]. Equations [](/paper/#eq:index), [](/paper/#eq:optics-bound) and
+    [](/paper/#eq:lens-compactness) of *The gravitational camera* (Mohsenvand 2026), Sec. VII.
 
-[^gain]: First given in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#par:the-transparent-sun-as-a-lens).
+[^gain]: The gain is P. C. Peters's (1974) [@Peters1974]. Discussed in *The gravitational camera* (Mohsenvand 2026),
+    [Sec. XI](/paper/#par:the-transparent-sun-as-a-lens).
 
 [^beam]: Equations [](/paper/#eq:beam) and [](/paper/#eq:diffraction) of *The gravitational camera* (Mohsenvand 2026), Sec. VII.
 

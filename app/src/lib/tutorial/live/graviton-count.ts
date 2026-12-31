@@ -43,7 +43,7 @@ export const SOURCES: Record<SourceId, Source> = {
 		id: 'earth',
 		name: 'The Earth below',
 		scene: 'the whole Earth below, an upper bound',
-		every: 20 * HOUR
+		every: 19.6 * HOUR
 	},
 	iron: {
 		id: 'iron',

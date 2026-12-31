@@ -675,7 +675,7 @@ $\int\matter\rho\,\nabla h\cdot\nabla g\,\dd V$.
 - M. H. L. Pryce (1948) [@Pryce1948] compares the candidates for a relativistic body's centre.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, where the question is Marolf's
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, where the question is Marolf's
     ([*The algebra of the moments and the energy*](/paper/#par:the-algebra-of-the-moments-and-the-energy)).
 
 [^order]: $\{F, G\} = \sum_a(\partial F/\partial\vect x_a\cdot\partial G/\partial\vect p_a - \partial F/\partial\vect
@@ -685,27 +685,28 @@ $\int\matter\rho\,\nabla h\cdot\nabla g\,\dd V$.
 
 [^H]: This $H$ is never 13.5's profile or 3.5's Wiener filter.
 
-[^u]: 13.4's complex place keeps the letter $w$.
+[^u]: We write $\vect u_a$ here because $w$ is the complex place of section 13.4.
 
 [^rank]: Computed numerically; with degrees one and two only, the rank is 8.
 
-[^app]: First shown in *The gravitational camera* (Mohsenvand 2026), App. C
+[^app]: Discussed in *The gravitational camera* (Mohsenvand 2026), App. C
     ([*The moments and the weight*](/paper/#par:the-moments-and-the-weight)).
 
-[^push]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+[^push]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:push); the sum rule is [](/paper/#eq:sum-rule).
 
-[^thermal]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation
+[^thermal]: This average is the equipartition of energy in classical statistical mechanics. Discussed in *The gravitational
+    camera* (Mohsenvand 2026), as its equation
     [](/paper/#eq:thermal-moment); the quantum commutator is [](/paper/#eq:hair-commutator).
 
-[^mb]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+[^mb]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:moment-bracket).
 
 [^hs]: The octupolar bracket is [](/paper/#eq:hidden-spin) of *The gravitational camera* (Mohsenvand 2026).
 
 [^QE]: This $\matter{Q_h}$ is Newton's moment plus $\sum_a(E_a - \matter m_ac^2)\,h(\vect x_a)/c^2$.
 
-[^J]: As in 13.4, $\matter{\vect J}$ is $\sum_a\vect p_a$ per unit volume, for slow matter 2.8's mass flux
+[^J]: As in section 13.4, $\matter{\vect J}$ is $\sum_a\vect p_a$ per unit volume, for slow matter 2.8's mass flux
     $\matter\rho\vect v$: not 1.7's impulse.
 
 

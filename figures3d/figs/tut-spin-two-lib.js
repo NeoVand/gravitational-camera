@@ -156,7 +156,7 @@ export async function chapter(check) {
 	has(String.raw`So $R\vect m = e^{-i\psi}\vect m$ and $R\vect m^* = e^{i\psi}\vect m^*$.`, 'the turn of m');
 	has(String.raw`$$\boxed{\;\begin{gathered}RT_mR^{\mathsf T} = e^{-im\psi}\,T_m,\\ m = 2, 1, 0, -1, -2 .\end{gathered}\;}`, 'the weights');
 	has('with the squared lengths 1, 2, 6, 2 and 1', 'the squared lengths');
-	has(String.raw`| the field, in fixed axes (this section and 8.4) | $e^{-im\psi}$ |`, 'the sign convention');
+	has(String.raw`| the field, in fixed axes (this section and section 8.4) | $e^{-im\psi}$ |`, 'the sign convention');
 	const axes = [frame([0, 0, 1]), frame([0.3, -0.5, 0.81], [0.2, 1, 0.4]), frame([-0.7, 0.1, -0.2], [0, 0, 1])];
 	for (const f of axes) {
 		check(near(dot(cross(f.e1, f.e2), f.k), 1, 1e-12) && near(dot(f.e1, f.k), 0, 1e-12), 'a frame is not right-handed');

@@ -13,8 +13,9 @@ depth: A
 In the scene of the locked safe, a camera stands 1.5 m above a concrete floor, and two steel safes stand 3.5 m in
 front of it. Between them there is only air, which we treat as empty space,[^air] so the gravitational potential there
 obeys Laplace's equation, $\nabla^2\field\Phi = 0$. What does this equation forbid? One consequence concerns the
-**least assuming picture** of an interior, the one a camera draws when it knows only the body's outline: it is built
-in proportion to the readings and treats every point inside alike and independently. That picture is densest and
+**least assuming picture** of an interior, the one a camera draws when it knows only the body's outline. Its value at
+every point is a sum of the readings, each multiplied by a fixed weight, and it treats every point inside alike and
+independently. That picture is densest and
 lightest on the surface, so it can never show a core.[^core]
 
 Four facts lead there: each value is the average of the values round it; so there is no peak and no pit in empty
@@ -81,11 +82,11 @@ We want the harmonic polynomials of degree two, because the quadratic part of th
 them. Let $T_{ij}$ be a symmetric table (section 1.5) and $q = T_{ij}x_ix_j$ the quadratic it makes. The product rule,
 with $\partial_k x_i = \delta_{ki}$, gives
 
-$$\partial_k q = T_{kj}x_j + T_{ik}x_i = 2T_{kj}x_j .$$
+$$\partial_k q = T_{kj}x_j + T_{ik}x_i = 2T_{kj}x_j ,$$
 
 the two terms being equal because $T$ is symmetric. Differentiating again with respect to $x_k$ and summing over $k$,
 
-$$\boxed{\;\nabla^2\bigl(T_{ij}x_ix_j\bigr) = 2T_{kj}\delta_{kj} = 2T_{kk} .\;}$$
+$$\boxed{\;\nabla^2\bigl(T_{ij}x_ix_j\bigr) = 2T_{kj}\delta_{kj} = 2T_{kk} ,\;}$$
 
 so the quadratic is harmonic exactly when its table is trace-free. Such a table holds five independent numbers
 ([section 1.5](/tutorial/newton/five-numbers/#in-empty-space-the-trace-vanishes-and-five-numbers-are-left)), so there
@@ -114,7 +115,7 @@ $x^2 - y^2$ and $2xy$, the patterns of
 [the shear of one mass](/tutorial/newton/complex-numbers/#the-shear-of-one-mass-is-a-square). The box shows why.
 
 ::: derivation
-### In the plane, a harmonic function is the real part of a function of $x + iy$
+### In the plane, the real and imaginary parts of a function of $x + iy$ are harmonic
 
 A place in the plane is one complex number, $\sym{complex-place}{w} = x + iy$ (section 1.5b). A function $f(w)$ has a
 **derivative** $f'(w)$ if $[f(w + \Delta) - f(w)]/\Delta$ tends to one complex number however the small complex step
@@ -263,7 +264,7 @@ $$\nabla\cdot(u\nabla v) = \nabla u\cdot\nabla v + u\,\nabla^2v .$$
 
 Integrating over $V$ and applying the divergence theorem to $u\nabla v$,
 
-$$\int_V\bigl(\nabla u\cdot\nabla v + u\,\nabla^2v\bigr)\,\dd V = \oint_{\partial V}u\,\nabla v\cdot\dd\vect A . \label{eq:green-first}$$
+$$\int_V\bigl(\nabla u\cdot\nabla v + u\,\nabla^2v\bigr)\,\dd V = \oint_{\partial V}u\,\nabla v\cdot\dd\vect A , \label{eq:green-first}$$
 
 which is **Green's first identity**. Written again with $u$ and $v$ exchanged and subtracted, the term
 $\nabla u\cdot\nabla v$, the same in both, cancels:
@@ -403,8 +404,11 @@ $D < R$.
 A point of the sphere is at the distance $r = \sqrt{D^2 + R^2 - 2DR\mu}$ from the origin, and a band $\dd\mu$ is the
 fraction $\tfrac12\dd\mu$ of the sphere, so the average is
 
-$$\frac12\int_{-1}^{1}\frac{\dd\mu}{\sqrt{D^2 + R^2 - 2DR\mu}}
-= \frac{1}{2DR}\Bigl[\sqrt{D^2 + R^2 - 2DR\mu}\Bigr]_{\mu=1}^{\mu=-1} = \frac{(D + R) - |D - R|}{2DR}.$$
+$$\begin{aligned}
+&\frac12\int_{-1}^{1}\frac{\dd\mu}{\sqrt{D^2 + R^2 - 2DR\mu}}\\
+&\quad= \frac{1}{2DR}\Bigl[\sqrt{D^2 + R^2 - 2DR\mu}\Bigr]_{\mu=1}^{\mu=-1}\\
+&\quad= \frac{(D + R) - |D - R|}{2DR}.
+\end{aligned}$$
 
 For $D > R$ this is $1/D$, the value at the centre. For $D < R$ it is $1/R$, independent of $D$: inside a uniform
 shell the potential is the same everywhere.
@@ -481,8 +485,8 @@ while $\int\field\psi\,\nabla^2 h\,\dd V = 0$. The surviving term is $\oint h\,\
 :::
 
 ::: deeper
-- Oliver Dimon Kellogg, *Foundations of Potential Theory* (Springer, 1929; Dover reprint), derives them from
-  Newton's potential.
+- Oliver Dimon Kellogg, *Foundations of Potential Theory* (Springer, 1929; Dover reprint), derives the
+  properties of harmonic functions from Newton's potential.
 :::
 
 ::: history
@@ -496,7 +500,7 @@ dates from 1842.
 [^air]: Air, of $1.2\unit{kg\,m^{-3}}$, adds $4\pi G\matter\rho = 1.0 \times 10^{-9}\unit{s^{-2}}$ to the trace of the
     tide, a ninth of the person's tide at a metre; it is uniform and known, so its share is removed like the floor's.
 
-[^core]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:same-outside)(b).
+[^core]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:same-outside)(b).
 
 [^letters]: We write $h$ and $g$ for harmonic functions; the vector $\vect g$ of section 1.2 is the field.
 
@@ -504,23 +508,24 @@ dates from 1842.
     give $\ell(\ell - 1)\,T_{kk\,i_3\cdots i_\ell}\,x_{i_3}\cdots x_{i_\ell}$, which vanishes for every $\vect x$
     exactly when the table's trace (two indices set equal and summed) is zero.
 
-[^spin]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+[^spin]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:hidden-spin), and Sec. IV, equation [](/paper/#eq:shear-zeros).
 
-[^split]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
-    [](/paper/#eq:split). For a body whose outside is connected, the field outside fixes $\matter\rho_h$ completely
-    [@Isakov1990].
+[^split]: For a body whose outside is connected, the field outside fixes $\matter\rho_h$ completely; the result is in
+    Victor Isakov's *Inverse Source Problems* [@Isakov1990]. Discussed in *The gravitational camera* (Mohsenvand 2026),
+    Sec. IV, as its equation [](/paper/#eq:split).
 
 [^flat]: A flat camera reads a piece of a surface: its tides give the potential and its slope along the normal, up to a
     constant and a uniform pull, and with these the same conclusion holds. We state it without proof.
 
-[^evanescent]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^evanescent]: Geophysicists have long used this fading to continue surveys of gravity toward their sources
+    [@Clarke1969; @Parker1973]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:evanescent).
 
-[^thermal]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^thermal]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:thermal-moment).
 
-[^ladder]: For quadratics $\nabla h\cdot\nabla g$ is a quadratic, so two Laplacians make it zero. First shown in *The
-    gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation [](/paper/#eq:ladder); section
+[^ladder]: For quadratics $\nabla h\cdot\nabla g$ is a quadratic, so two Laplacians make it zero. Section
     [13.3](/tutorial/what-a-field-keeps/ladder/#no-tide-reaches-beyond-the-rungs-below-its-degree-whatever-is-read)
-    derives it.
+    derives the general rule. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+    [](/paper/#eq:ladder).

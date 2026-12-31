@@ -127,12 +127,12 @@ fully and emits nothing. If the upper level held more than the lower, $P_u > P_l
 the matter would amplify a passing wave. Such an **inverted population** is how a **maser** works.[^maser]
 
 **Many levels.** A real body has very many pairs of levels $\hbar\omega$ apart, each with the same $e^{-x}$, so the
-whole body keeps the balance too. We state without proof that the summed $\kappa(P_l - P_u)$ is the
-absorption $\alpha = 16\pi G\,\mathrm{Re}\,\sym{dynamic-viscosity}{\matter\eta}(\omega)/c^3$ of section 7.8,[^alpha] as
-the many close lines of section 8.7 merge into the friction of section
-[4.4](/tutorial/response/viscosity/#viscosity-is-a-stress-that-answers-how-fast-a-shape-changes). Warm matter decides its own glow, and the radiation around it decides only how
-much the matter absorbs. So each material's glow is its absorption times $B_\omega$ at its own temperature (Figure
-[](/paper/#fig:materials)).
+whole body keeps the balance too. We state without proof that the summed $\kappa(P_l - P_u)$ is the absorption $\alpha
+= 16\pi G\,\mathrm{Re}\,\sym{dynamic-viscosity}{\matter\eta}(\omega)/c^3$ of section 7.8,[^alpha] as the many close
+lines of section 8.7 merge into the friction of section
+[4.4](/tutorial/response/viscosity/#viscosity-is-a-stress-that-answers-how-fast-a-shape-changes). The friction and the
+temperature of the matter fix its glow. The radiation around it affects only how much the matter absorbs. So each
+material's glow is its absorption times $B_\omega$ at its own temperature (Figure [](/paper/#fig:materials)).
 
 {{paper fig:materials}}
 
@@ -176,13 +176,14 @@ friction, which could be larger at one frequency. A line straight down crosses e
 once. With $\tau_k = \alpha_kL_k$ for its path $L_k$ through shell $k$, the boxed sum gives $7.8\times10^{-31}$ at
 30 THz and $1.4\times10^{-31}$ at 100 THz.
 
-**Water.** A metre of water in a room gives $1.7\times10^{-39}$ at the count's peak, $x = 1.594$ or 9.7 THz, where
-$\bar n = 0.255$ and the friction is $5.4\times10^{-5}$ Pa s (its everyday $10^{-3}$ Pa s belongs to slow flow, section
-4.4).
+**Water.** A metre of water in a room gives $3.9\times10^{-39}$ at the count's peak, $x = 1.594$ or 9.7 THz, where
+$\bar n = 0.255$ and the friction is $1.2\times10^{-4}$ Pa s (section 10.3; its everyday $10^{-3}$ Pa s belongs to
+slow flow, section 4.4).
 
-So each mode of the glow that a pixel receives holds $10^{-30}$ gravitons or fewer: near $10^{-30}$ for the Earth, and
-far fewer for a room's bodies. A glow of matter is a black body diluted by its optical depth, with about $10^{30}$
-times fewer quanta in each mode than in a closed box.
+So each mode of the glow that a pixel receives holds of the order of $10^{-30}$ gravitons or fewer across most of the
+band: near $10^{-30}$ for the Earth, and far fewer for a room's bodies. Below about 25 THz the Earth's modes hold
+more, $2.7\times10^{-30}$ at 10 THz, in proportion to $1/\omega$. A glow of matter is a black body diluted by its
+optical depth, with about $10^{30}$ times fewer quanta in each mode than in a closed box.
 
 ::: try {#detailed-balance}
 A slab of two-level matter at one frequency, with a ray passing through it from the left. The Slab slider sets its
@@ -418,8 +419,8 @@ $$\frac{C}{3N\kB} = \frac{3}{x_D^3}\int_0^{x_D}\frac{x^4e^x\,\dd x}{(e^x - 1)^2}
 while copper, whose Debye temperature is 343 K, holds 0.93 (Figure [](#fig:heat-capacity)). So most of diamond's modes
 are frozen, and its glow must keep the quantum occupations.
 
-![Look first at the left panel's dots: at room temperature copper's modes are nearly all awake and diamond's mostly
-frozen. On the right, a black hole's heat capacity is negative at every temperature. Curves
+![Look first at the left panel's dots: at room temperature copper's modes hold nearly their classical energy and
+most of diamond's hold almost none. On the right, a black hole's heat capacity is negative at every temperature. Curves
 exact.](tut-heat-capacity){#fig:heat-capacity}
 
 ## A balance is stable only if the heat capacity is positive
@@ -519,25 +520,27 @@ $B_\omega$.
   of a fluid.
 :::
 
-[^p]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, where Kirchhoff's law is used at the
+[^p]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, where Kirchhoff's law is used at the
     block's own temperature.
 
 [^golden]: This is Fermi's golden rule, stated here; the lines of section 8.7 carry the same squares.
 
-[^kirch]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
-    [](/paper/#eq:kirchhoff).
+[^kirch]: The law is Kirchhoff's (1860). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its
+    equation [](/paper/#eq:kirchhoff).
 
-[^alpha]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation [](/paper/#eq:alpha).
+[^alpha]: The result is Hawking's (1966) [@Hawking1966]. Discussed in *The gravitational camera* (Mohsenvand 2026),
+    Sec. VI, as its equation [](/paper/#eq:alpha).
 
 [^earth]: From the centre outward: 5500, 4500, 2800, 1700 and 700 K; frictions of 2.4, 1.6, 3.4, 2.5 and
     $2.0\times10^{-4}$ Pa s; and paths straight down of 2443, 4517, 4442, 1290 and 50 km. Each friction is
     $0.42\,\hbar\Delta\mu/\kB T$, with $\Delta\mu$ the stiffness that relaxes: the shear stiffness at the shell's
-    base, with two free electrons per atom added in the core. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, as its equation [](/paper/#eq:column).
+    base, with two free electrons per atom added in the core. The shells are those of *The gravitational camera*
+    (Mohsenvand 2026), Sec. IX, where the sum along the line is equation [](/paper/#eq:column).
 
 [^s]: From the section on entropy on, $s$ is an entropy per volume; the two never meet in one equation.
 
 [^maser]: An inverted population would need $e^{-x} > 1$, a negative temperature in Boltzmann's ratio. It can only be
     made by pumping energy in from outside.
 
-[^sky]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation
-    [](/paper/#eq:graviton-temperature).
+[^sky]: The argument is a standard one of cosmology [@KolbTurner1990]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:graviton-temperature).

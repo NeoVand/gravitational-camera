@@ -512,7 +512,7 @@ $1212$: the left side is $0 + 1\times1 = 1$, the right $P_{11}P_{22} + P_{12}P_{
   icosahedron's corners are one of degree five.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
     [*What one pixel sees of the sky*](/paper/#par:what-one-pixel-sees-of-the-sky), with the kernel
     [](/paper/#eq:pixel-kernel), the count [](/paper/#eq:sky-count) and Figure [](/paper/#fig:sky-count); the single
     pixel's curve is Figure [](/paper/#fig:array) of Sec. VII ([](/paper/#sec:no-lens)), and the information in a
@@ -532,6 +532,7 @@ $1212$: the left side is $0 + 1\times1 = 1$, the right $P_{11}P_{22} + P_{12}P_{
 [^even]: The even kernel gives 15 of the 25 numbers of $I$; degrees 1 and 3 come through $H$, in the cross terms of
     the tide and the magnetic part.
 
-[^wit]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as [](/paper/#eq:sky-witness).
+[^wit]: Giraud, Braun and Braun (2008) describe the same geometry for classical mixtures of spin states
+    [@GiraudBraunBraun2008]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as [](/paper/#eq:sky-witness).
 
 [^lisa]: LISA, moving on its orbit, sees the degrees one and three of $V$ but not the net $V$ [@Seto2006].

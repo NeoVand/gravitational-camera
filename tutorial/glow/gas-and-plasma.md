@@ -23,8 +23,8 @@ the stars. A plasma also glows, because its colliding particles send out gravita
 around a pixel set a floor on the tides it can read, and could the glow of the plasma between the stars drown out a
 star?
 
-So far the camera's pixels have been assumed to read any tide, so such a floor would be a new limit. The estimates
-here are new.[^own]
+So far the camera's pixels have been assumed to read any tide, so such a floor would be a new limit. The physics below
+is standard, and we apply it to the camera's pixel.[^own]
 
 ::: plain
 Air is made of molecules scattered at random. At each moment a little more air lies on one side of a pixel than on
@@ -33,7 +33,7 @@ pixel. In a room it is hundreds of billions of times smaller than the pull of a 
 
 The same molecules also strike the pixel's masses, and these blows matter far more. In air at ordinary pressure they
 are larger than the person's pull. They fall below the limit that quantum mechanics sets on two masses of a gram only
-in a vacuum near the best ever made.
+in an extreme vacuum, about three hundred trillion times thinner than the air of a room.
 
 A plasma sends out gravitational waves when its particles meet and deflect each other. Two particles must meet, so
 each cubic metre glows in proportion to the square of the density. The thin plasma between the stars glows so faintly
@@ -264,7 +264,7 @@ $$\Delta\ddot{\matter I}_{ij}\Delta\ddot{\matter I}_{ij} = 4m_e^2\bigl[2v^4 - 2(
 
 The third derivative is a short pulse whose time integral is $\Delta\ddot{\matter I}_{ij}$, so below the inverse
 duration of the collision its Fourier transform is $\Delta\ddot{\matter I}_{ij}$ itself. Section 7.7's energy
-$(G/5c^5)\int\dddot{\matter I}_{ij}\dddot{\matter I}_{ij}\,\dd t$, with Parseval's theorem as 10.3 uses it, then gives
+$(G/5c^5)\int\dddot{\matter I}_{ij}\dddot{\matter I}_{ij}\,\dd t$, with Parseval's theorem as section 10.3 uses it, then gives
 the energy sent per unit of angular frequency $\omega$:
 
 $$\frac{\dd E_{\rm gw}}{\dd\omega} = \frac{8Gm_e^2v^4\sin^2\chi}{5\pi c^5} .$$
@@ -274,7 +274,7 @@ the charge of a proton and $Z$ a whole number. An ion meets $\matter n_ev$ elect
 Rutherford's **cross-section**, the effective area that the ion presents for each angle of turn, sets how often it
 happens. The ion's electric pull turns an electron sharply when it passes within about
 $b_0 = Ze^2/4\pi\varepsilon_0m_ev^2$, with $\varepsilon_0$ the electric constant. Weighting $\sin^2\chi$ by the
-cross-section gives $8\pi b_0^2g$ (10.3 does the integral). The factor $g$ is a **Coulomb logarithm**, which counts the
+cross-section gives $8\pi b_0^2g$ (section 10.3 does the integral). The factor $g$ is a **Coulomb logarithm**, which counts the
 turns from sharp ones near $b_0$ to slight ones far away. We multiply the rate of meetings, this weighted sum and the
 spectrum, and use $b_0^2m_e^2v^4 = (Ze^2/4\pi\varepsilon_0)^2$, to find the power per unit volume and per unit of
 angular frequency:
@@ -308,11 +308,11 @@ glow grows as the square of the density because two particles must meet, and as 
 ions more often and reach higher frequencies.
 
 **A check on the Sun.** At the Sun's centre, with 10.3's density and temperature, the box gives
-$4.2\times10^{-17}\unit{W\,m^{-3}}$ with the electrons' own collisions, as 10.3 finds. 10.3 showed that the whole Sun
+$4.2\times10^{-17}\unit{W\,m^{-3}}$ with the electrons' own collisions, as section 10.3 finds. Section 10.3 showed that the whole Sun
 glows as if this central value filled a sphere of 0.12 solar radii, $2.2\times10^{24}\unit{m^3}$, which gives
-$9\times10^7$ W. Eddington's model of the Sun, with $X = 0.7$ throughout, gives $8.0\times10^7$ W.[^eddington] Steane
-found $76 \pm 20$ MW [@Steane2024] and García-Cely and Ringwald $1.3\times10^8$ W [@GarciaCelyRingwald2025]; we take
-$10^8$ W.
+$9\times10^7$ W. Eddington's model of the Sun, with $X = 0.7$ throughout, is cooler and half as dense at its centre,
+and gives $5\times10^7$ W.[^eddington] Steane found $76 \pm 20$ MW [@Steane2024] and García-Cely and Ringwald
+$1.3\times10^8$ W [@GarciaCelyRingwald2025]; we take $10^8$ W.
 
 **The plasmas of space**, in pure hydrogen with the electrons' own collisions included, glow:[^classical]
 
@@ -487,7 +487,7 @@ $9.34\times10^{-9}/5.3\times10^{-12} = 1800$ at $10^{-6}$ Pa, better than the gr
   slow mode and sound behind the Landau–Placzek ratio.
 :::
 
-[^own]: The paper compares its pixels with the instruments of today in Section II's
+[^own]: *The gravitational camera* (Mohsenvand 2026) compares its pixels with the instruments of today in Section II's
     [*What the premise asks*](/paper/#par:what-the-premise-asks) and does not treat the medium around them.
 
 [^point]: Reading the tide at one point is exact when the masses are much closer together than $a$, and it gives the
@@ -560,7 +560,9 @@ $9.34\times10^{-9}/5.3\times10^{-12} = 1800$ at $10^{-6}$ Pa, better than the gr
     $\mathrm{kg\,m^3\,s^{-3}}$; the product is $\mathrm{J\,m^{-3}\,s^{-1}}$.
 
 [^eddington]: Eddington's model is a polytrope of index 3. It is built in section
-    [12.1](/tutorial/sky/stars/#eddingtons-model-ties-the-pressure-to-the-density), and we use only its result here.
+    [12.1](/tutorial/sky/stars/#eddingtons-model-ties-the-pressure-to-the-density). Its centre has $\matter\rho_c =
+    7.6\times10^4\unit{kg\,m^{-3}}$ and $T_c = 1.2\times10^7$ K, for a mean mass of 0.61 to 0.62 proton masses per
+    particle, and the box is added over the whole model.
 
 [^classical]: Below about $10^5$ K, $\alpha c/v$ exceeds one: $b_0$ exceeds the electron's reduced wavelength
     $\hbar/m_ev$, and the classical treatment replaces Born's. The mean of $g$ then changes by a factor of order one

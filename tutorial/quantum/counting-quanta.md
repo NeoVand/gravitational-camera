@@ -24,7 +24,8 @@ can make it less than 1.
 
 Quantum mechanics also allows sources that make quanta in pairs. Two detectors that each catch one quantum of every
 pair click together more often than any two classical waves with the same bunching could. Inflation, if it happened,
-made gravitons in such pairs.
+made gravitons in such pairs. But the two gravitons of a pair fly apart in opposite directions, so a detector here can
+catch only one of them, and the pairing cannot be used.
 :::
 
 ## A steady source gives Poisson counts
@@ -315,10 +316,18 @@ $$\exp\bigl[\tfrac r2\bigl(c^2 - c^{\dagger2} + d^2 - d^{\dagger2}\bigr)\bigr] =
 
 the two-mode squeeze of the travelling waves, with $-r$ for $r$, which changes only the signs of the $c_n$. The
 quanta along $\vect k$ and $-\vect k$ are made together. Grishchuk and Sidorov (1990) carried this through for the
-gravitons of an expanding universe. Two counting pixels looking in opposite
-directions could then tell a sky born in inflation from one born hot, whose opposite directions are independent and give
-$g^{(2)}_{12} = 1$. With $M$ modes per pixel and window the excess shrinks to $1/M\bar n$ (the last problem below).
-Intensity interferometry of primordial gravitons has been proposed for this [@KannoSoda2019].
+gravitons of an expanding universe. In principle this distinguishes a sky born in inflation from one born hot, whose opposite directions are independent
+and give $g^{(2)}_{12} = 1$. With $M$ modes per pixel and window the excess over the classical bound shrinks to $1/M\bar n$
+(the last problem below).
+
+**Why no pixel can use the pairs.** The two quanta of a pair fly apart, so the partner of a graviton that arrives here is
+far away. In the language of waves, what ties the modes $\vect k$ and $-\vect k$ together is their common phase, which has
+turned as $e^{-2i\omega t}$ ever since the waves began to oscillate, a time $t$ of about the age of the universe. A record
+of length $T$ cannot separate frequencies closer than about $1/T$, and across such a band the phase differs by about $t/T$
+radians. In any record much shorter than $t$ it averages to nothing, and with it the excess. Allen, Flanagan and Papa found
+that an experiment able to see it would have to last about the age of the universe [@AllenFlanaganPapa2000]. Kanno and
+Soda propose a different sign of quantum origin, counts more regular than Poisson's, which could show if
+classical sources were at work during inflation [@KannoSoda2019].
 
 ::: try {#click-trains}
 Clicks from a steady, a thermal or a pair source, at a mean count per window that you set, as in Figure
@@ -349,8 +358,9 @@ $\bar n = 1/(e^{\hbar\omega/\kB T} - 1)$ of section 8.3 still holds. At 10 GHz, 
 at 100 GHz, $\bar n = 5.0\times10^{-3}$. Such a sky's pairs of clicks are common only at centimetre wavelengths.
 
 **The idea to keep: how quanta arrive together says what made them. A steady source gives independent clicks,
-$g^{(2)} = 1$; a hot one bunches them, $g^{(2)} = 2$; and pairs made together, as inflation would make gravitons,
-coincide in two directions by $2 + 1/\bar n$, more than any two classical waves with thermal statistics can.**
+$g^{(2)} = 1$; a hot one bunches them, $g^{(2)} = 2$; and in two modes filled in pairs the counts coincide by $2 +
+1/\bar n$, more than any two classical waves with thermal statistics can. Inflation would make gravitons in such pairs, but
+their partners fly apart, so no pixel can count both.**
 
 ::: problems
 ### Practice
@@ -378,8 +388,8 @@ $\bar n = (\omega_1 - \omega_2)^2/4\omega_1\omega_2 = (3 - 1)^2/12 = \tfrac13$, 
 
 ### Stretch
 
-**[8.5]** Show that the two-mode squeezed state is unchanged by $a^\dagger a - b^\dagger b$, the difference of the two
-counts, and say what this means for inflation's gravitons.
+**[8.5]** Show that $a^\dagger a - b^\dagger b$, the difference of the two counts, gives zero on the two-mode squeezed
+state, and say what this means for inflation's gravitons.
 
 ::: solution
 Every term $|n\rangle|n\rangle$ has equal counts, so $(a^\dagger a - b^\dagger b)|\Psi\rangle = 0$. In the box, this
@@ -425,7 +435,8 @@ beats by $1/M\bar n$.
 ::: deeper
 - R. Loudon, *The Quantum Theory of Light* (3rd ed., Oxford, 2000), chapters 3, 5 and 6.
 - L. P. Grishchuk and Y. V. Sidorov [@GrishchukSidorov1990] and S. Kanno and J. Soda [@KannoSoda2019]: squeezed
-  primordial gravitons, and how to detect them by their coincidences.
+  primordial gravitons, and signs of their quantum origin. Allen, Flanagan and Papa
+  [@AllenFlanaganPapa2000]: why the squeezing cannot be seen.
 :::
 
 [^n]: The count $n$ and its mean $\bar n$ are the $N$ and $\lambda$ of section 3.1; $n$ is not a refractive index.
@@ -438,11 +449,12 @@ beats by $1/M\bar n$.
 [^glauber]: R. J. Glauber, *Physical Review* 131, 2766 (1963). To check it, average the Poisson law over
     $\lambda = |\alpha|^2$, which is exponential with the mean $\bar n$: the integral gives the geometric law.
 
-[^pairs]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, which states that such pairs coincide
-    more than any two classical fields of thermal statistics allow.
+[^pairs]: A standard result of quantum optics (Loudon, *The Quantum Theory of Light*). Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. XI, which states that such pairs coincide more than any two classical fields of
+    thermal statistics allow.
 
-[^earth]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IX, in its simulated image of the Earth
+[^earth]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IX, in its simulated image of the Earth
     ([](/paper/#fig:earth-inverted)).
 
-[^background]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, as its equation
-    [](/paper/#eq:graviton-temperature).
+[^background]: The argument is given by Kolb and Turner (1990) [@KolbTurner1990]. Discussed in *The gravitational
+    camera* (Mohsenvand 2026), Sec. XI, as its equation [](/paper/#eq:graviton-temperature).

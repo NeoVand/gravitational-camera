@@ -503,7 +503,7 @@
 			<p class="fine">
 				The gravity side is an idealization: the mass of the known scene along each line of sight,
 				weighted by the inverse of its distance, blurred by the paper’s resolution law. It is what
-				an array as wide as the scene is deep would compute, with no noise and without the
+				an array much wider than the scene is deep would compute, with no noise and without the
 				arrangements of mass the camera cannot tell apart. “Outline” adds a faint copy of the shapes
 				in the ordinary picture so they can be matched to masses. “Tidal field” shows the field in
 				the room, of which the camera reads the value at its own place: the tensor at every point of
@@ -585,8 +585,8 @@
 			<Tex display math={'S(\\hat n) = \\int \\rho(r\\hat n)\\, \\frac{dr}{r} .'} />
 			<p>
 				The gravity side shows <Tex math={'S'} /> of the known scene, blurred by the law below: what an
-				array as wide as the scene is deep would compute, with no noise and without the arrangements of
-				mass it cannot tell apart. Nothing absorbs or scatters gravity, and mass has one sign, so nothing
+				array much wider than the scene is deep would compute, with no noise and without the arrangements
+				of mass it cannot tell apart. Nothing absorbs or scatters gravity, and mass has one sign, so nothing
 				in the room can hide anything else.
 			</p>
 			<h4>Why it is blurred</h4>

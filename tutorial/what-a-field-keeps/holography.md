@@ -13,24 +13,29 @@ depth: A
 Put a stone of radius $a$, in metres, at the centre of a glass sphere of radius $R_c = 3a$ whose surface is covered with
 cameras. In quantum gravity, everything inside a region of space can in principle be learnt at the region's boundary.
 What is left of the idea in ordinary, non-quantum physics? A camera that reads the field on a sphere of radius $R$ with
-detail down to a size $d$ gets about $(R/d)^2$ numbers, while the cells of size $d$ in the body number about $(R/d)^3$,
-and the $d$ that can be read shrinks only slowly as the instrument improves: three body radii away, at a
-signal-to-noise ratio of a million, the camera reads about 170 numbers, and pushing reaches about 270 cells.[^first]
+detail down to a size $d$ gets about $(R/d)^2$ numbers, while the cells of size $d$ in the body number about $(R/d)^3$.
+The $d$ that can be read shrinks only slowly as the instrument improves.[^first]
 
 A camera's **signal-to-noise ratio** $\SNR$ is its reading over its noise (3.8), and **pushing** is 13.1's protocol:
-masses held near the stone for an instant, then a weighing. At the ceiling that quantum mechanics sets,
-$\SNR = 10^{70}$, looking reads $2.2\times10^4$ numbers and pushing about $2.5\times10^5$ cells, each 0.026 of the
-radius across, each count at its own reading's $\SNR$. Pushing gains about twelve. This section derives these counts,
-and asks why gravity cannot decohere a ball and a shell.
+masses held near the stone for an instant, then a weighing. From three body radii, at a ratio of a million, looking reads about
+170 numbers of the stone's potential, and pushing reaches about 270 cells. At $\SNR = 10^{70}$, a rough estimate of the ceiling
+that quantum mechanics sets, looking reads $2.2\times10^4$ numbers and pushing about $2.5\times10^5$ cells, each 0.026 of the
+radius across. The first count of each pair uses the ratio at which the camera reads the static pull, and the second the ratio
+at which it reads the energy that a push leaves. When the two ratios are equal, pushing gains a factor of about twelve at
+$10^{70}$. For one and the same camera the second ratio is far smaller. With the tonne of section 13.1, a camera that looks at
+$10^6$ resolves no cell by pushing, and one that looks at $10^{70}$ gains a factor of about five. This section derives these
+counts, and asks why gravity cannot decohere a ball and a shell.
 
 ::: plain
 A hologram is a film from which a picture with depth can be rebuilt. The pull outside a stone equals the pull of a
 thin layer of mass on a sphere around it, so the layer is a hologram of the pull, and a poor one, because many
-different stones make the same layer. In Einstein's theory, watching for longer does not help.
+different stones make the same layer. In Einstein's theory a round motion inside shows nothing outside, however long the
+camera watches, and a cold body at rest shows nothing more with time either. A warm body does show more, because its parts
+move.
 
 A tide is the difference in the pull of gravity across a body. Brief tides followed by a weighing reach the inside,
 but each finer detail is fainter by a fixed factor. So the details grow only as the cube of the number of digits of
-the camera's precision, and quantum mechanics limits that precision by the region's area in Planck units. By the
+the camera's precision, and quantum mechanics is estimated to limit that precision by the region's area in Planck units. By the
 count derived here, ordinary matter shows at most about a million details, and a black hole shows seven numbers.
 
 A body in a superposition is in two states at once. A ball and a shell of one mass and energy pull alike outside, so
@@ -58,7 +63,8 @@ $\nabla^2\field\psi/4\pi G$, sweep to the same skin. The hologram loses exactly 
 
 **The count.** For a camera sphere of radius $R_c$ let $\Lambda = \ln(R_c/a)$, a pure number, 1.10 from three
 radii.[^Lambda] Section 2.3 found that the moments of degree $\sym{degree}{\ell}$, $2\ell + 1$ of them, reach the
-camera at most $e^{-\ell\Lambda}$ as strongly as the monopole. With the monopole read at $\sym{snr}{\SNR}$ and
+camera at most $e^{-\ell\Lambda}$ as strongly as the monopole, in the potential. (In the tide they are stronger by the factor
+$(\ell + 1)(\ell + 2)/2$, and a count made on the tide at $10^6$ runs to degree 17, not 12.) With the monopole read at $\sym{snr}{\SNR}$ and
 $L = \ln\SNR$, degree $\ell$ stands above the noise while $\ell\Lambda < L$. Summing $2\ell + 1$ up to
 $\lfloor L/\Lambda\rfloor$ gives a square:
 
@@ -152,7 +158,8 @@ stone of radius 10 cm that swings once a millisecond; the shapes are exact.](tut
 transform**, its transform in space and time on the light cone $|\vect k| = \omega/c$ of wavevector and frequency
 (Devaney and Wolf, 1973). A source $c^{-2}\ddot{\field\psi} - \nabla^2\field\psi$, with $\field\psi$ zero outside the
 body at all times, makes the retarded field $\field\psi$, zero outside. Such a **non-radiating source** is, when
-static, 2.5's confined Laplacian, and Bleistein and Cohen (1977) showed that these are the whole null space. The record is an area times a time, the source a volume times a time.
+static, 2.5's confined Laplacian, and Bleistein and Cohen (1977) showed that these are the whole null space. The record is a
+function on a surface and in time, and the source is a function in a volume and in time, so the record cannot fix the source.
 
 
 **What it means.** Acting, not time, removes the null space. For a classical body at rest, readings at any number of
@@ -164,7 +171,8 @@ without a push, at a cost of $(\omega a/c)^2$ per rung.[^passive]
 stability**, an error that falls only as one over the logarithm of the noise (13.2). A wave shorter than the body reads its transform at wavevectors $|\vect q| \le 2\omega/c$ with **Hölder stability**,
 an error that falls as a power of the noise, to about half a wavelength (Stefanov and Uhlmann, stated).
 
-![Look first at the left column: watching, with or without the speed of light, leaves a null space. The entries are
+![Look first at the left column: watching the field, with or without the speed of light, leaves a null space. A warm body is an
+exception, because its heat pushes its parts, and the size of its tremor holds the interior (section 4.2). The entries are
 stated results, sourced in the text.](tut-holo-table){#fig:holo-table}
 
 ## Pushing reads the volume, but only to a number of cells set by the logarithm
@@ -339,7 +347,7 @@ the tides are normalized, but $\kappa$ does not.
 | $10^{70}$ | $2.16\times10^4$ | $2.52\times10^5$ | 11.6 | 0.026 |
 
 Each count is at its own reading's $\SNR$: for $N_1$ the static pull's, for $N_2$ that of the energy the mass gains
-(section 13.6), which is far smaller. The next section's ceiling bounds both.
+(section 13.6), which is far smaller for one and the same camera. The ceiling below bounds both.
 
 The rung-by-rung count can be made by hand. Each rung $(\ell, j)$ gets the amplitude $W_j\beta_j$, its weight times its
 residual (with $\beta_j$ for the exponents $e_i = \ell + 2i + 1$), divided by that of the mass, and it counts $2\ell + 1$
@@ -376,9 +384,8 @@ proved logarithmic stability, and Mandache that no method beats a logarithm, up 
 $\sigma_k \approx \exp[-\Lambda(k/\kappa)^{1/3}] = \exp(-2.62\,k^{1/3})$, the form that Koch, Rüland and Salo proved
 for operators this smooth; the constant and the rate $n[\Lambda + h(p)]$ are derived here.
 
-**What it means.** The resolution sharpens as the logarithm of the sensitivity, and the cells resolved grow as its
-cube: two laws of three, since the cell size falls as $1/\ln\SNR$ and the cells grow as
-$(\ln\SNR)^3$, while the bits grow as $(\ln\SNR)^4$ (13.2). This is what remains
+**What it means.** The cell size falls as one over the logarithm of the sensitivity. The number of cells grows as the cube of
+that logarithm, and the number of bits as its fourth power (13.2). This is what remains
 without $\hbar$ of the **holography of information**, quantum gravity's argument that a region's boundary holds
 everything inside it: an operation from outside and a reading of the energy, which gives a density and a motion, not a
 state (13.6).
@@ -452,7 +459,7 @@ volume's worth of numbers, but each holds only a quarter of the bits.[^bits2]
 
 ## Quantum mechanics caps the sensitivity by the area of the region
 
-We want a ceiling on $\SNR$ that no measurement can pass. Section 8.6 found that a strength $\theta$ entering through an interaction $\theta V$ for a time $\tau$ obeys $\theta/\sigma_\theta \le 2\theta\sigma_V\tau/\hbar$, with
+We want an estimate of the largest $\SNR$ that a camera could have. Section 8.6 found that a strength $\theta$ entering through an interaction $\theta V$ for a time $\tau$ obeys $\theta/\sigma_\theta \le 2\theta\sigma_V\tau/\hbar$, with
 $\sigma_V$ the spread of $V$ in the camera's state. **A value confined between $V_{\min}$ and $V_{\max}$ has a spread
 of at most half the range**: its mean square distance from its own mean is no more than that from the midpoint, which
 is at most $\tfrac14(V_{\max} - V_{\min})^2$. So
@@ -482,6 +489,14 @@ radius one metre, $1.7\times10^{70}$ for three metres, and $8.1\times10^{120}$ f
 watching for the age of the universe. It is never reached, because equality needs the scene and the camera each on the
 edge of being a black hole, and together they would form a horizon. A person, 70 kg against the $2\times10^{27}$ kg
 that three metres allow, is far from it.
+
+**A lower ceiling.** These ceilings come from the energy of the camera, and for the person they are a rough estimate, not a
+proved bound. A reading also makes the scene recoil. If the energy that the recoil leaves may not exceed the scene's own rest
+energy, a person a metre away can be read at no more than $\SNR = 2.3\times10^{44}$, however long the exposure (section
+[8.6](/tutorial/quantum/quantum-limit/)). At that ratio looking reads 8649 numbers of a body from three of its radii, or
+$4.3\times10^5$ bits, and pairs of masses reach about $6.6\times10^4$ cells.[^recoil] The numbers at $10^{70}$ stand in this
+section as an illustration. For a camera that watches only for the time $2\ell_{\rm r}/c$, as in the box above, the two
+ceilings are of the same order.
 
 The ceiling bounds pushing too: a weighing reads the gained mass $\Delta E/c^2$, so its $\SNR$ is at most
 $\Delta E\,\tau/2\hbar$. Ng and Lloyd reached the same form by counting a region's operations (stated).
@@ -516,14 +531,14 @@ scale; at the two ceilings the cubes are too fine to draw. The curves are counte
 ([11.2](/tutorial/black-holes/spin/#a-hole-at-rest-shows-seven-numbers-and-nothing-of-what-fell-in)), so at most $7\log_2\SNR$ bits: about 1450 for 13.7's 0.905 K hole,
 read from a few horizon radii. Its **microstates**, the quantum states that share these numbers, number about $e^S$,
 and telling them apart "may require an accuracy that scales exponentially with $S$" (Raju, stated), where the ceiling
-allows about $S$. Whatever more the outside holds is of order $\hbar$ and leaves, if at all, by counting quanta, about a bit each
-([8.6](/tutorial/quantum/quantum-limit/#a-measurement-is-a-set-of-positive-tables-that-add-to-one-and-a-gravitons-click-carries-about-a-bit)).
+allows about $S$. Within the family of fields that Kerr found, the classical field outside holds nothing more than the seven
+numbers. Whether some other quantity outside holds more, and at what order in $\hbar$, is not settled here.
 
 Four arguments from quantum gravity say that the outside holds more (stated). Laddha, Prabhu, Raju and Shrivastava
 argued that whatever massless particles will carry out to infinity can be learnt there before they arrive, from
 correlations of the energy with the waves [@LaddhaEtAl2021]. Chowdhury, Papadoulaki and Raju gave a protocol by which
 observers near the boundary of a space with a negative cosmological constant find the state inside by simple
-operations there and a measurement of the energy [@ChowdhuryPapadoulakiRaju2021]. Donnelly and Giddings showed that the
+operations there and a measurement of the energy [@ChowdhuryPapadoulakiRaju2021]. Donnelly showed that the
 state of one particle can be rebuilt from the metric far away, through its momentum and its centre of energy
 [@Donnelly2018]. Calmet and co-authors found that quantum corrections to the field outside an ordinary body depend on
 its density profile, where the classical field does not [@CalmetEtAl2022]. The first two have no classical
@@ -555,7 +570,9 @@ outside is the same in both branches at every instant (2.5), and throughout a ro
 What can still differ outside are readings at two times, the tremor and the response to a tide. Heat
 and the zero point shake a ball and a shell unequally, so a reading that resolves the tremor would keep a record. For
 a cold body, or readings that do not resolve the tremor, the way by record is closed, save for tides
-from outside, which the branches answer differently, as dust answers a fast tide (4.5).
+from outside, which the branches answer differently, as dust answers a fast tide (4.5). Among these is the impulse that every
+quantum reading brings with it (section
+[R13b](/tutorial/what-a-field-keeps/reading-sections-xiv-and-xv/#the-table-row-by-row-the-stones-column-reads-the-interior-and-the-holes-returns-its-mass)).
 
 **A superposition that is not round** does leave a record by radiation, and an estimate shows how faint it is. Let the
 branches differ by a quadrupole $\Delta Q$, in $\mathrm{kg\,m^2}$, made and undone in a time $T$. By the quadrupole
@@ -584,7 +601,7 @@ E_G &= \frac{1}{8\pi G}\int|\field{\vect g}_1 - \field{\vect g}_2|^2\,\dd V\\
 \end{aligned}\;}$$
 
 in joules.[^dp] For a glass bead of radius 1 μm and density 2200 kg m⁻³, $\matter M = 9.2\times10^{-15}$ kg, $E_G = 5.7\times10^{-34}$
-J and $\hbar/E_G = 0.19$ s, a fifth of a second.[^density] The factor in front of $E_G$ is a convention, and conventions that differ by two move the time by two. A bead that only breathes, a ball of radius $R$ against one of $R + \delta$, has inside the difference
+J and $\hbar/E_G = 0.19$ s, a fifth of a second.[^density] The factor in front of $E_G$ is a convention, and changing it by two changes the time by two. A bead that only breathes, a ball of radius $R$ against one of $R + \delta$, has inside the difference
 $3G\matter M\delta r/R^4$ to first order in $\delta$, so $E_G = \tfrac{9}{10}(\delta/R)^2G\matter M^2/R$, and the
 time is longer by $R^2/9\delta^2$, $1.1\times10^5$ at $\delta/R = 10^{-3}$.
 
@@ -605,9 +622,9 @@ record of which one the body is, and what is B ÷ A for a quadrupolar kick? Then
 and read *Thermal tremor of the quadrupole*.
 :::
 
-**The idea to keep: looking at a body gives a hologram that loses the null space, and in Einstein's theory watching
-adds nothing; pushing reaches the inside, but its cells grow only as the cube of the logarithm of a sensitivity that
-quantum mechanics caps by the region's area. So ordinary matter is holographically sparse, a black hole shows seven
+**The idea to keep: looking at a body gives a hologram that loses the null space, and in Einstein's theory watching a cold body
+at rest adds nothing. Pushing reaches the inside, but its cells grow only as the cube of the logarithm of a sensitivity that
+quantum mechanics is estimated to cap by the region's area. So ordinary matter is holographically sparse, a black hole shows seven
 numbers, and a ball and a shell leave gravity no record yet differ in their Diósi–Penrose energy, so such a pair would
 tell an ending by record from one by collapse.**
 
@@ -696,6 +713,12 @@ times the ball and shell's $G\matter M^2/10R$.
   on Birkhoff, and [section
   22.10](https://neovand.github.io/general-relativity/chapter-22.html#22-10-the-information-question-without-assuming-quantum-mechanics)
   on horizons and information.
+- A. J. Devaney and E. Wolf, *Physical Review D* 8, 1044 (1973), and N. Bleistein and J. K. Cohen, *Journal of Mathematical
+  Physics* 18, 194 (1977): sources that do not radiate. P. Stefanov and G. Uhlmann, *Journal of Functional Analysis* 154, 330
+  (1998): stability of readings made with waves.
+- G. 't Hooft, "Dimensional reduction in quantum gravity" (1993), arXiv:gr-qc/9310026: the entropy of matter that has not
+  collapsed. S. Raju, "Lessons from the information paradox", *Physics Reports* 943 (2022), arXiv:2012.05770: the
+  accuracy that microstates need, quoted above.
 - R. Bousso et al., arXiv:1209.4641: the classical, non-gravitational limit. V. Wens, *NeuroImage* 270, 119953
   (2023). H. Koch, A. Rüland and M. Salo, arXiv:2012.01855: stability and singular values.
 - S. Boixo, S. T. Flammia, C. M. Caves and J. M. Geremia, *Physical Review Letters* 98, 090401 (2007): the bound.
@@ -703,7 +726,7 @@ times the ball and shell's $G\matter M^2/10R$.
   Letters* 88, 237901 (2002): operations in a region.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XV
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XV
     ([*Holography*](/paper/#sec:holography)), in plain words; the counts that follow are derived here.
 
 [^Lambda]: Not the cosmological constant; $a$ is not Kerr's $a$.
@@ -713,9 +736,12 @@ times the ball and shell's $G\matter M^2/10R$.
 [^birkhoff]: This reading of Birkhoff's theorem is derived here; its ingredients are the theorem and Newton's shell
     theorem.
 
-[^dec]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, *Limits on sensitivity*.
+[^dec]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, *Limits on sensitivity*.
 
-[^dp]: First shown in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:dp-energy).
+[^dp]: Discussed in *The gravitational camera* (Mohsenvand 2026), as its equation [](/paper/#eq:dp-energy).
+
+[^recoil]: Discussed in *The gravitational camera* (Mohsenvand 2026), in the section [*The energy cost of a
+    reading*](/paper/#sec:cost).
 
 [^bd]: L. Blanchet and T. Damour, *Annales de l'Institut Henri Poincaré A* 50, 377 (1989). For a body held by its own
     gravity, gravity's force adds the potential energy to the conservation identities, negligible for a stone.
@@ -728,7 +754,7 @@ times the ball and shell's $G\matter M^2/10R$.
     ball ringing at 12.6 kHz the first rung of degree two is $5\times10^{-11}$ of its moment, where a tide from three
     radii pays $\tfrac19$. This reading is derived here.
 
-[^own]: This count is derived here; its ingredients are the impulse formula of 13.6, 13.3's ladder, Cauchy's
+[^own]: This count is derived here; its ingredients are the impulse formula of section 13.6, 13.3's ladder, Cauchy's
     determinant, Wens's cut-off and Mandache's comparison of the data with the densities.
 
 [^single]: Each rung then pays its residual a second time, outside: the threshold is $n[\Lambda + 2h(p)]$,
@@ -742,7 +768,7 @@ times the ball and shell's $G\matter M^2/10R$.
 
 [^Rd]: A hundredth of the stone's radius, $d = 0.01a$, would need about $10^{182}$.
 
-[^bits2]: The counts for one mass at a time were first given in *The gravitational camera* (Mohsenvand 2026),
+[^bits2]: The counts for one mass at a time are discussed in *The gravitational camera* (Mohsenvand 2026),
     Sec. XIII, [*The bits of a second reading*](/paper/#par:the-bits-of-a-second-reading); the residual rule for
     bits and the counts for pairs are derived here.
 

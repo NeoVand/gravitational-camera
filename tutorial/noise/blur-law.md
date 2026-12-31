@@ -61,7 +61,8 @@ Each step ends in one boxed result, and the next step uses it.
 
 A last section reads the law on a satellite, on the eye, and on other kinds of sensor.
 
-The derivation rests on five assumptions. **The sources lie on one thin sheet** at a depth $z$ below the sensors. **The sensors fill a whole plane**, so that the array is at least as wide as the scene is deep.
+The derivation rests on five assumptions. **The sources lie on one thin sheet** at a depth $z$ below the sensors. **The sensors fill a whole plane**; an array at least
+twice as wide as the scene is deep comes close to this.
 **The noise is white**: it is independent from place to place and has the same strength in every ripple. **The prior is
 a sheet of independent point masses**, one in each patch of area $z^2$, which is our guess at the statistics of the
 scene before any data arrive. **The reconstruction is the best linear one**, the Wiener filter of section 3.5. The
@@ -102,7 +103,7 @@ signal, and $\SNR$ is a pure number.
 
 The patch of side $z$ is chosen because the bump that a point mass at depth $z$ makes in the readings is about $z$ wide,
 so the patch averages the noise over the area that the signal itself covers. A non-example is the peak over the noise of one sensor, which changes if the same array is built from more, smaller,
-noisier sensors: it describes the wiring and not the power to see. Another yardstick, such as a patch of side $2z$,
+noisier sensors: it depends on how finely the array is divided, not only on how well it can see. Another yardstick, such as a patch of side $2z$,
 would multiply $\SNR$ by a constant, which step 4 shows moves the cut-off only by its logarithm.[^yardstick]
 
 **The width of the bump.** At a horizontal distance $a$ from the point above the mass, a point at the height $h$ is a
@@ -266,7 +267,7 @@ in $q$. At $\SNR = 10^3$ this is 2.43, and at $10^{30}$ it is 2.23, while $q_c$ 
 against the cut-off, the edge becomes sharper and sharper: 23% of $q_c$ at $10^3$ and 3% at $10^{30}$.
 
 **The result.** The best reconstruction keeps the ripples up to the cut-off $q_c$, the larger root of $q_c e^{-q_c} =
-1/\pi\SNR$, and its edge there is about 2.4 wide in $q$ at every sensitivity.
+1/\pi\SNR$, and its edge there is 2.2 to 2.4 wide in $q$ at every sensitivity from $10^3$ up.
 
 ## Step 4: solving the cut-off needs a logarithm of a logarithm
 
@@ -393,7 +394,7 @@ u/u$ under a row, with $u = q_ca/z$.
 ::: gap
 This sketch skips three things.
 
-- **The soft edge of $H$.** The real filter falls over a width of about 2.4 in $q$. Rounding the edge makes the picture
+- **The soft edge of $H$.** The real filter falls over a width of 2.2 to 2.4 in $q$. Rounding the edge makes the picture
   slightly narrower: the exact width of step 7 is smaller than $4.43/q_c$ by close to $2/q_c^2$ of itself, 1.8% at
   $\SNR = 10^3$ and 3.3% at $\SNR = 100$.
 - **The low edge of $H$.** The filter also drops the coarsest ripples, below $q \approx 1/\pi\SNR$, which takes a very
@@ -492,11 +493,16 @@ camera would not keep the same ratio: by \eqref{eq:snr} it falls as $1/z^2$, so 
 the 0.87 of step 4, and sees nothing at all.
 
 A precise measurement is still possible through a wide blur. The law limits the picture of an unknown scene, not the
-precision with which a scene known to be simple can be measured. A single mass at one metre is placed to within about a
+precision with which a scene known to be simple can be measured. A single mass at one metre is placed to about a
 millimetre at $\SNR = 10^3$ (section 3.3), although its picture is 42 cm wide: the centre of a bump of known shape can
 be found to about its width divided by the signal-to-noise ratio, and the bump in the data is about $z$ wide (step 1),
 so $1\unit{m}/1000 = 1\unit{mm}$. The fact that mass is never negative also separates a few compact masses far more
 finely than the blur (section 3.9).
+
+**Other fields meet the same limit.** Geophysicists meet the same logarithmic limit when they continue a survey of
+gravity or magnetism downward, toward its sources [@Clarke1969; @Parker1973], and acousticians meet it in near-field
+holography [@MaynardWilliamsLee1985] (section
+[2.7](/tutorial/outside/evanescent/#the-same-fade-appears-for-every-field-that-obeys-laplaces-equation)).
 
 The rest of this section is a set of estimates, each with its inputs, its arithmetic and a comparison.
 
@@ -550,9 +556,11 @@ grows only as the logarithm of the time, so a mission twice as long would add $\
 $q_c = 15{,}230$, and then $\SNR = e^{q_c}/\pi q_c$, a number with 6610 digits. For comparison, the number of atoms in
 the observable universe is about $10^{80}$, a number with 81 digits.
 
-**The quantum ceiling.** No camera could watch a person with a ratio better than about $10^{70}$, even for the age of
-the universe.[^quantum] There $q_c = 167$ and the blur is $4.43/167 = 0.026$ radians, or 1.5°: every point of a face
-seen from a metre would still be a smudge about 2.6 cm wide, so no camera of this kind could draw a face.
+**The quantum ceiling.** On a rough estimate, no camera could watch a person with a ratio better than about $10^{70}$,
+even for the age of the universe.[^quantum] There $q_c = 167$ and the blur is $4.43/167 = 0.026$ radians, or 1.5°: every point of a face
+seen from a metre would still be a smudge about 2.6 cm wide, so no camera of this kind could draw a face. The recoil that
+a reading leaves in the person gives a lower ceiling, whatever the exposure: $2.3\times10^{44}$ at one metre, where the
+blur is 2.35° (section [8.6](/tutorial/quantum/quantum-limit/)).[^recoil]
 
 **Other gravitational sensors.** Nothing in the derivation used the fact that the sensors read a tide, except the factor
 $q$ in $q\,e^{-q}$. Sensors that compare clocks read the potential itself, whose kernel over a sheet goes as
@@ -594,10 +602,11 @@ The magnetic picture obeys the same cut-off equation and the same blur, $4.43/q_
 by about $v/c$. In the limit $v \to 0$ it vanishes, as it must. For the person walking at $1.4\unit{m\,s^{-1}}$,
 $\sqrt2\,v/c = 6.6\times10^{-9}$. A camera with $\SNR = 10^3$ on the person's tide has $\SNR_{\curv{\tB}} =
 6.6\times10^{-6}$, far below the 0.87 of step 4, and sees no magnetic picture; one begins only above $\SNR =
-1.3\times10^8$. At the quantum ceiling of $10^{70}$, $\SNR_{\curv{\tB}} = 6.6\times10^{61}$, $q_c = 148$ and the
-magnetic blur is 1.7°, against 1.5° for the tide: the logarithm forgives a factor of nearly $10^{-8}$ almost entirely.
+1.3\times10^8$. At the rough ceiling of $10^{70}$, $\SNR_{\curv{\tB}} = 6.6\times10^{61}$, $q_c = 148$ and the
+magnetic blur is 1.7°, against 1.5° for the tide: because of the logarithm, a ratio smaller by a factor of nearly
+$10^{-8}$ widens the blur only this much.
 
-**A small camera.** Everything so far assumed an array at least as wide as the scene is deep. A camera much smaller than
+**A small camera.** Everything so far assumed an array at least twice as wide as the scene is deep. A camera much smaller than
 its distance to the scene does worse; we state the result with a sketch. Seen from the camera, the field of a source at a
 distance $r$ splits into patterns over the sky of increasing degree $\ell$, as on the Earth above, and a pattern of
 degree $\ell$ has features about $\pi/\ell$ radians wide. Inside the camera, the tide of that pattern grows from the
@@ -609,12 +618,12 @@ camera sees degree $\ell$ only if $\SNR \gtrsim (2r/D)^{\ell-2}$, which gives[^h
 $$\ell_{\max} \approx 2 + \frac{\ln\SNR}{\ln(2r/D)}, \qquad \Delta\theta \approx \frac{\pi}{\ell_{\max}} .$$
 
 A camera ten centimetres across, looking at a lorry fifteen metres away with $\SNR = 10^6$, has $\ell_{\max} =
-2 + \ln(10^6)/\ln 300 = 4.4$ and a blur of $\pi/4.4 = 0.71$ radians, about 40°, against 14° for an array as wide as the
-lorry is far. The logarithm appears again, now of the ratio $2r/D$ as well as of $\SNR$.
+2 + \ln(10^6)/\ln 300 = 4.4$ and a blur of $\pi/4.4 = 0.71$ radians, about 40°, against about 14° for an array at least
+twice as wide as the lorry is far. The logarithm appears again, now of the ratio $2r/D$ as well as of $\SNR$.
 
 **Where the small camera meets the law.** Widening the camera lowers $\ln(2r/D)$, and so sharpens the picture, but
-only slowly. For the lorry at 15 m with $\SNR = 10^6$, a camera 1 m wide has $\ell_{\max} = 6.1$ and a blur of 30°;
-one 3 m wide has 8.0 and 22.5°; one 7.5 m wide, half as wide as the lorry is far, has 12.0 and 15°, close to the 14.2°
+only slowly. For the lorry at 15 m with $\SNR = 10^6$, the formula gives a camera 1 m wide $\ell_{\max} = 6.1$ and a blur
+of 30°; one 3 m wide 8.0 and 22.5°; one 7.5 m wide, half as wide as the lorry is far, 12.0 and 15°, close to the 14.2°
 of $4.43/q_c$. In the other direction, as $D \to 0$, $\ell_{\max} \to 2$: a single pixel sees only the quadrupole,
 however sensitive it is. The two laws meet where $\pi/\ell_{\max} = 4.43/q_c$. At high sensitivity the 2 in
 $\ell_{\max}$ and the $\ln\ln$ in $q_c$ are small beside $\ln\SNR$, so the condition reads $\pi\ln(2r/D)/\ln\SNR =
@@ -623,10 +632,19 @@ $\ell_{\max}$ and the $\ln\ln$ in $q_c$ are small beside $\ln\SNR$, so the condi
 $$\boxed{\;\ln\frac{2r}{D} = \frac{4.43}{\pi} = 1.41, \qquad D = 2e^{-1.41}\,r = 0.49\,r .\;}$$
 
 With the 2 kept and the exact $q_c$ of step 4, the crossing is at $D = 0.55\,r$ at $\SNR = 10^3$ and at $10^6$, and at
-$0.51\,r$ at $10^{30}$. Beyond the crossing the small-camera formula would promise more than a whole plane of sensors
-gives, which no camera can do, so there the law $4.43/q_c$ takes over and widening buys nothing more. The crossing is at
-about half the scene's depth at every sensitivity, a camera about as wide as the scene is deep to within the factor of
-two that the logarithms hardly feel.[^two-snrs]
+$0.51\,r$ at $10^{30}$.[^two-snrs] The crossing is the place where two rough laws meet, and not the width at which the blur
+stops shrinking. Beyond it the small-camera formula would promise more than a whole plane of sensors gives, which no
+camera can do, and near it the formula already promises too much. The exact picture of a point below the centre of a
+round array, with the noise density and the prior of this section, goes on sharpening until the array is about twice as
+wide as the scene is deep:
+
+| $\SNR$ | $D = 0.55\,r$ | $D = r$ | $D = 2r$ | $D = 4r$ | whole plane |
+|---:|---:|---:|---:|---:|---:|
+| $10^3$ | 34.1° | 27.5° | 24.5° | 24.0° | 24.0° |
+| $10^6$ | 19.3° | 16.9° | 14.6° | 14.2° | 14.1° |
+
+So the law $4.43/q_c$ holds for an array at least twice as wide as the scene is deep, and widening it further buys almost
+nothing.
 
 ::: try {#blur-law}
 The road of steps 2 to 7 at the sensitivity you choose. Panel (a) is the curve $q\,e^{-q}$ and the level $1/(\pi\SNR)$:
@@ -722,9 +740,9 @@ too, is about as wide in the data as it is deep.
 it?
 
 ::: solution
-It is narrower than the crossing at $0.55\,r$, so the small-camera law applies: $\ell_{\max} = 2 + \ln(10^3)/\ln(6.67)
+It is narrower than the crossing at $0.55\,r$, so the small-camera estimate applies: $\ell_{\max} = 2 + \ln(10^3)/\ln(6.67)
 = 2 + 6.91/1.90 = 5.64$, and the blur is $\pi/5.64 = 0.56$ radians, or 32°, against 24° for a whole plane of sensors.
-A camera about 55 cm wide would reach the plane's law.
+A camera about 2 m wide would come close to the plane's blur.
 :::
 
 ### Stretch
@@ -798,15 +816,19 @@ $2J_1(u)/u$, half its peak at $u = 2.2151$, so the blur is $4.43/q_c$. At $\SNR 
   branches and the series behind the iterated logarithm.
 :::
 
-[^law]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, with the table of step 7 as its Table
+[^law]: The logarithmic limit is known from geophysics and acoustics (*What the law means*, below). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, with the table of step 7 as its Table
     [](/paper/#tab:resolution).
 
-[^quantum]: The number $10^{70}$ comes from the quantum limit on measurement, which section 8.6 derives.
+[^quantum]: The number $10^{70}$ is an estimate, not a proved bound. It comes from the quantum limit on measurement, which
+    section 8.6 derives, and from the energy of the heaviest camera that is not a black hole.
 
-[^magnetic]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in its paragraph on
+[^recoil]: Discussed in *The gravitational camera* (Mohsenvand 2026), in its section
+    [*The energy cost of a reading*](/paper/#sec:cost).
+
+[^magnetic]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in its paragraph on
     [the magnetic picture](/paper/#par:the-magnetic-picture).
 
-[^bump]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in the caption of its
+[^bump]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, in the caption of its
     [figure of the near field's geometry](/paper/#fig:near-field-geometry).
 
 [^yardstick]: Doubling $\SNR$ moves $q_c$ at $\SNR = 10^3$ from 10.39 to 11.16, and the blur from 24.4° to 22.7°.
@@ -814,10 +836,13 @@ $2J_1(u)/u$, half its peak at $u = 2.2151$, so the blur is $4.43/q_c$. At $\SNR 
 [^goce-noise]: The two numbers are not of the same kind. GOCE's is the noise of one instrument, averaged over a second
     of time; ours is the noise of a square metre of sensors, averaged over that area.
 
-[^evanescent]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^evanescent]: Parker computed the field of a buried layer ripple by ripple in this way (1973) [@Parker1973]. Discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:evanescent), with the data equation as [](/paper/#eq:array-data).
 
-[^cutoff]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equations
+[^cutoff]: The filter is N. Wiener's (*Extrapolation, Interpolation, and Smoothing of Stationary Time Series*, 1949), and
+    Clarke designed filters of this kind for gravity surveys (1969) [@Clarke1969]. Discussed in
+    *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equations
     [](/paper/#eq:wiener) and [](/paper/#eq:cutoff), the second with the approximation of step 4.
 
 [^units-s]: Units: $T(\vect k)$ is in $\mathrm{m^2\,kg^{-1}\,s^{-2}}$ (that of $G$ times a wavenumber) and $S_\sigma$ in
@@ -830,7 +855,7 @@ $2J_1(u)/u$, half its peak at $u = 2.2151$, so the blur is $4.43/q_c$. At $\SNR 
 
 [^angle]: The exact angle is $2\arctan(w/2z)$. For the 24° blur it is 1.4% smaller than $w/z$.
 
-[^table]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its Table [](/paper/#tab:resolution); the column $4.43/q_c$ is added here.
+[^table]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its Table [](/paper/#tab:resolution); the column $4.43/q_c$ is added here.
 
 [^goce-flat]: The flat-sheet law is a fair estimate here because the height is 4% of the Earth's radius. On the sphere
     the fade is $\bigl(R/(R + z)\bigr)^{\ell+1}$ instead of $e^{-kz}$, which lowers the cut-off to 11.0 to 11.8 and the
@@ -845,5 +870,5 @@ $2J_1(u)/u$, half its peak at $u = 2.2151$, so the blur is $4.43/q_c$. At $\SNR 
     $\ln(2r/D)$ at the crossing by $\ln f/(\ell_{\max} - 2)$; a factor of four either way moves the crossing at $10^6$
     from $0.55\,r$ to between $0.48\,r$ and $0.62\,r$.
 
-[^handheld]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^handheld]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:handheld).

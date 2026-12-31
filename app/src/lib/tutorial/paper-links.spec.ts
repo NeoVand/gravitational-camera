@@ -62,6 +62,7 @@ describe('the production map', () => {
 	it('gives each anchor in the tutorial’s scope one note', () => {
 		// The checks and the new research sections and appendices have no companion chapters yet.
 		const paperOnly = new Set([
+			'sec:cost',
 			'sec:front-camera',
 			'sec:null-camera',
 			'sec:work-camera',

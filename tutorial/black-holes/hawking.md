@@ -317,8 +317,8 @@ $$\begin{aligned}
 \end{aligned}$$
 
 in square metres. When $\Gamma_\ell = 1$ up to $\ell + \tfrac12 = \omega b_c/c$ and 0 beyond, the sum is $\pi b_c^2$.
-Solved by numbers, $\sigma_{\rm abs}$ reaches the capture cross-section near $x = 1$ and then swings about it by a few
-per cent (Figure [](#fig:hawking-greybody)).
+Solved by numbers, $\sigma_{\rm abs}$ comes within about 7 per cent of the capture cross-section near $x = 1$ and then
+approaches it, swinging mostly below it by a few per cent (Figure [](#fig:hawking-greybody)).
 
 ![Look first at the left panel's $\ell = 2$ curve and its dashed partner, on logarithmic axes: long waves are absorbed
 as Page's $x^6$. On the right, the partial-wave sum climbs to the capture cross-section once the waves are shorter than
@@ -351,7 +351,7 @@ $$\frac{\dd\psi}{\dd r} = \frac{\phi}{1 - 2/r}, \qquad \frac{\dd\phi}{\dd r} = \
 four real equations for the real and imaginary parts. Any accurate method with an adjustable step will do, such as a
 Runge–Kutta method of eighth order held to a relative error of $10^{-10}$ per step.
 
-**The end.** We stop at $r_{\max} = 4000/x$, where the barrier is below a millionth of $x^2$, so that the wave is a
+**The end.** We stop at $r_{\max} = 4000/x$, where the barrier is below three millionths of $x^2$, so that the wave is a
 sum of one going in and one going out, $A_{\rm in}e^{-ixr_*} + A_{\rm out}e^{ixr_*}$. Its value and its derivative there
 give the two amplitudes,
 
@@ -407,8 +407,9 @@ little below the top, weighted by the steep $x^{-4}$, outweigh those reflected a
 section
 [13.7](/tutorial/what-a-field-keeps/thermometer/#a-holes-response-has-the-weight-of-a-shell-a-little-outside-its-horizon)
 turns these integrals into the weight of the hole's reply to a tide, $(5/32\pi)\times6.938\,\matter Mr_s^2 =
-0.345\,\matter Mr_s^2$, into the radii 1.02, 1.46, 1.61, 1.69 and $1.73\,r_s$ of the shells of the hole's mass that
-answer tides of degree 2 to 6 as the hole does, and into the Love number $(15/128\pi)\times36.13 = 1.35$ that a body
+0.345\,\matter Mr_s^2$, into the radii 1.02, 1.46, 1.61, 1.69 and $1.73\,r_s$ of shells of the hole's
+mass that have the hole's sums, counted one spherical degree at a time from 2 to 6 (each is an equality of two integrals
+and places nothing at that radius), and into the Love number $(15/128\pi)\times36.13 = 1.35$ that a body
 with the hole's absorption would have.
 
 ## A shadow stays pale while the sky's gravitons are long
@@ -432,7 +433,7 @@ beyond. **Results:**
 $$\boxed{\;D = 0.93,\ 0.54,\ 0.29 \quad\text{for}\quad \matter M = 10,\ 3,\ 2\ \matter M_{\rm eq}\;} .$$
 
 These are depths in energy. The depth reaches 0.99 at 27 times the equilibrium
-mass, and above about a hundred times, $10^{25}$ kg, the hole is black. At the equilibrium mass $D = 0$, and a lighter
+mass, so above about thirty times, $4\times10^{24}$ kg, the hole is black to one per cent. At the equilibrium mass $D = 0$, and a lighter
 hole has $D < 0$: it glows.
 
 **Why the shadow is pale.** The sky's energy peaks at $\hbar\omega = 2.82\,\kB T$, 53 GHz, where the gravitons are 5.6
@@ -517,7 +518,7 @@ own, as section 10.2's matter with an inverted population, a maser, amplifies a 
 
 **Numbers.** With the greatest gain of 91% for the mode $\ell = m = 2$ at section 11.2's spin $\chi = 0.998$
 (from Teukolsky's equation, stated), a hole of ten times the equilibrium mass returns
-$0.110 + 0.91\times1.128 = 1.14$ gravitons at $x = 0.92$, where $n_H = -1.018$ and the sky holds 0.11:
+$0.110 + 0.91\times1.130 = 1.14$ gravitons at $x = 0.92$, where $n_H = -1.020$ and the sky holds 0.11:
 ten times the sky.[^bright] At $\chi = 0.7$ the greatest gain is 0.27%, near $x \approx 0.37$, and there the mode is
 about 0.9% brighter, under one per cent.
 
@@ -616,13 +617,14 @@ $0.0236 - 0.055\times0.0231 = 0.0223$, 5.4% less than the sky.
   treatment.
 :::
 
-[^hawk]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XI](/paper/#sec:vistas), which gives the
-    hole's temperature, the bookkeeping and the depths, and [Sec. VII](/paper/#sec:no-lens), which discusses
-    the balance. Its equation [](/paper/#eq:hole-thermometer) has the same temperature.
+[^hawk]: S. W. Hawking (1974) found the glow and its temperature. Discussed in *The gravitational camera* (Mohsenvand
+    2026), [Sec. XI](/paper/#sec:vistas), which gives the hole's temperature, the bookkeeping and the depths, and
+    [Sec. VII](/paper/#sec:no-lens), which discusses the balance. Its equation [](/paper/#eq:hole-thermometer) has the
+    same temperature.
 
 [^S]: This $S$ is an entropy, not the tidal column $S(\hat n)$ or a spectrum, which always carries subscripts.
 
-[^shoot]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), whose equation
+[^shoot]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XIV](/paper/#sec:hole), whose equation
     [](/paper/#eq:hole-sum-rule) and Figure [](/paper/#fig:hole-response) use these integrals.
 
 [^Gamma]: Not section 4.1's damping rate $\Gamma$ nor section 7.1's Christoffel symbols.

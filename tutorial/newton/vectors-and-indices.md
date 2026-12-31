@@ -22,8 +22,8 @@ One short line gives all twelve drifts, and the drift of any other ball one coul
 $$\ddot\xi_i = -\curv{\tE}_{ij}\,\xi_j . \label{eq:push}$$
 
 The small letters $i$ and $j$ label directions. In relativity labels are written raised or lowered, and the
-difference matters (section 6.2); in space with axes at right angles it does not, so in Part I we write every label
-low.[^dev]
+difference matters (section 6.2); in space with axes at right angles it does not, so in these first sections we write
+every label low.[^dev]
 
 How can one short equation describe the push on every ball in every direction at once? The answer is index notation,
 with two small tables of numbers, the Kronecker delta and the Levi-Civita symbol. By the end we will also know how
@@ -251,7 +251,7 @@ last diagonal entry stays $1$, so
 
 $$\curv{\tE} = \frac{G\matter M}{r^3}\begin{pmatrix} -\tfrac12 & -\tfrac32 & 0\\ -\tfrac32 & -\tfrac12 & 0\\ 0 & 0 & 1\end{pmatrix}. \label{eq:north-east}$$
 
-The entry $\curv{\tE}_{12}$ is the push toward the east, per metre, of two balls apart along north. Here it is
+Minus the entry $\curv{\tE}_{12}$ is the push toward the east, per metre, of two balls apart along north. Here
 $\curv{\tE}_{12} = -\tfrac32 \times 4.67\times10^{-9}\unit{s^{-2}} = -7.0\times10^{-9}\unit{s^{-2}}$. Two balls one
 metre apart along north have $\xi_2 = 1\unit{m}$, and the term $-\curv{\tE}_{12}\,\xi_2$ of equation
 [](#eq:push) pushes the northern ball toward the east, relative to the southern one, by
@@ -372,6 +372,11 @@ so on, so the symbol is antisymmetric in each pair of its indices. Moving the in
 nothing, $\epsilon_{ijk} = \epsilon_{jki} = \epsilon_{kij}$. With the symbol, the cross product becomes
 
 $$\boxed{\;(\vect a\times\vect b)_i = \epsilon_{ijk}\,a_j\,b_k\;}.$$
+
+The cross product is defined by lengths, an angle and the right hand, so it is the same arrow in all axes turned from
+the first set, and the symbol has the same entries in all of them. An equation written with $\epsilon_{ijk}$ therefore
+holds in every orientation too. In axes that are the mirror image of the first set the symbol would change sign, so we
+always use right-handed axes.
 
 For $i = 1$ the sum over $j$ and $k$ has nine terms, but only two have three different indices: $\epsilon_{123}\,a_2b_3 + \epsilon_{132}\,a_3b_2 = a_2b_3 - a_3b_2$, as in the formula above.
 
@@ -619,12 +624,12 @@ and Levi-Civita set out the calculus of tensors in components in 1900, and the s
 Levi-Civita's name. Einstein dropped the summation sign in his 1916 paper on general relativity.
 :::
 
-[^dev]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
+[^dev]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
     [](/paper/#eq:deviation), where the labels are written raised, $\ddot\xi^i = -\mathcal E_{ij}\,\xi^j$.
 
 [^person]: Section [1.4](/tutorial/newton/tides/) derives this table from Newton's law; here we only read it.
 
-[^kernel]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+[^kernel]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:pixel-kernel).
 
 [^metre]: Balls a metre apart only state the entry, a push per metre; real balls must be much closer together than the
@@ -633,10 +638,10 @@ Levi-Civita's name. Einstein dropped the summation sign in his 1916 paper on gen
 [^turn]: The rule appears in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as $R^{\mathsf T}\mathcal W R$,
     with the opposite convention for $R$.
 
-[^magnetic]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, where the sign $\epsilon_{123} = +1$
+[^magnetic]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, where the sign $\epsilon_{123} = +1$
     is fixed beside the equation [](/paper/#eq:magnetic) of the magnetic part of the tide.
 
 [^generators]: Section 1.7 writes this rule as three tables built from $\epsilon$; with an imaginary angle they give
     the boost (section [6.1](/tutorial/relativity/lorentz/)).
 
-[^equator]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II.
+[^equator]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II.

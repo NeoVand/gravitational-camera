@@ -33,7 +33,7 @@ energy and leaves stronger than it came. This is superradiance.
 
 We want the field outside a spinning black hole, because a hole that forms from a turning star keeps its turning.
 The new quantity is the hole's **angular momentum** $\sym{hole-angular-momentum}{\matter J}$, section
-[1.6](/tutorial/newton/motion/#angular-momentum-stays-fixed-when-the-force-points-at-a-centre)'s quantity, which 7.5
+[1.6](/tutorial/newton/motion/#angular-momentum-stays-fixed-when-the-force-points-at-a-centre)'s quantity, which section 7.5
 wrote $\vect L$, in $\mathrm{kg\,m^2\,s^{-1}}$ and along the axis of turning.[^J] Dividing it by the mass and by $c$
 gives **Kerr's spin parameter**
 
@@ -129,7 +129,7 @@ $$\frac{G\matter M}{(r - ia\cos\vartheta)^3}\times(1, 1, -2)$$
 (stated; Kerr's field is section
 [9.4](/tutorial/one-point/petrov/#the-pattern-of-the-four-directions-is-the-fields-petrov-type)'s type D). We assume
 that **the pixel is far away**: $a \ll r$ for the expansion, and $r \gg G\matter M/c^2$ for the comparison, because
-Part 7's weak field is linear in $G$. The binomial rule $(1 - x)^{-3} \approx 1 + 3x$ for small $x$, with $x =
+The weak field of Part 7 is linear in $G$. The binomial rule $(1 - x)^{-3} \approx 1 + 3x$ for small $x$, with $x =
 ia\cos\vartheta/r$, gives
 
 $$\frac{G\matter M}{(r - ia\cos\vartheta)^3} \approx \frac{G\matter M}{r^3}\Bigl(1 + \frac{3ia\cos\vartheta}{r}\Bigr).$$
@@ -226,8 +226,9 @@ the hole gives at most
 
 $$7\log_2\SNR\ \text{bits},$$
 
-140 at $\SNR = 10^6$ and 1630 at $10^{70}$, whatever the hole's size. Here $10^{70}$ is the ceiling estimated for a
-camera watching a person for the age of the universe.[^bits] A stone read from three of its radii holds 1176 bits at
+140 at $\SNR = 10^6$ and 1630 at $10^{70}$, whatever the hole's size. Here $10^{70}$ is the ceiling that section
+[8.6](/tutorial/quantum/quantum-limit/#no-state-changes-faster-than-its-energy-spread-allows-and-that-caps-every-camera) estimates
+roughly for a camera watching a person for the age of the universe.[^bits] A stone read from three of its radii holds 1176 bits at
 $10^6$ ([section 3.8](/tutorial/noise/bits/#a-bodys-field-at-one-time-holds-about-1200-bits-from-three-radii-away)),
 8.4 times as much.
 
@@ -239,8 +240,9 @@ that the outside of an ordinary body cannot see one part of its density, but tha
 of ten solar masses with an iron core, and a cloud of gas of the same mass and angular momentum, in general have
 different moments of degree two and higher, so a camera can tell them apart. Each collapses to a hole whose moments are
 $\matter M(ia)^\ell$, the same for both, and then a camera cannot. The difference is not hidden in 2.5's sense: it was
-radiated in the ringdown or fell behind the horizon. Whatever more the outside of a hole holds must
-therefore be a quantum effect.
+radiated in the ringdown or fell behind the horizon. Within Kerr's family of
+fields, then, the classical outside of a settled hole holds nothing more than these numbers. Whether some other quantity
+measured outside, in a quantum theory of gravity, holds more is not settled here.
 
 ## The area of a horizon never shrinks, so spin holds energy that can be taken out
 
@@ -266,7 +268,7 @@ $\vartheta$ from 0 to $\pi$ and $\varphi$ from 0 to $2\pi$,
 $$\sym{horizon-area}{A} = 4\pi(r_+^2 + a^2) = 8\pi\,\frac{G\matter M}{c^2}\,r_+ ,$$
 
 in square metres, where the second form uses $r_+^2 + a^2 = r_sr_+$. For $a = 0$ it is $4\pi r_s^2$, the sphere of
-11.1.[^A]
+section 11.1.[^A]
 
 **The irreducible mass** $\sym{irreducible-mass}{\matter M_{\rm irr}}$ is defined by writing the area as that of a hole
 that does not spin, $A = 16\pi(G\matter M_{\rm irr}/c^2)^2$. Then $(G\matter M_{\rm irr}/c^2)^2 = \tfrac12(G\matter
@@ -327,7 +329,7 @@ at the 29% above.
 
 We want to know when a hole gives energy to a wave instead of absorbing it. We assume that **the wave is weak**, so
 that the hole changes by small amounts and settles to Kerr's field again, and that **the wave varies as $e^{-i\omega
-t + im\varphi}$**, with one angular frequency $\omega > 0$ . Here
+t + im\varphi}$**, with one angular frequency $\omega > 0$. Here
 $\sym{order}{m}$ is a whole number, section 2.2's order of a pattern. A crest, where $-\omega t + m\varphi$ is fixed,
 moves at $\dd\varphi/\dd t = \omega/m$, so for $m > 0$ the pattern turns toward increasing $\varphi$, in the sense of
 the hole, at the rate $\omega/m$. The hole does not change in time and is the same at every angle round its axis, so
@@ -369,9 +371,9 @@ superradiance draws on it.
 **Numbers.** For $m = 2$ the condition is $G\matter M\omega/c^3 < 2G\matter M\Omega_H/c^3$, twice the table's last row:
 $0.41$ at $\chi = 0.7$, $0.63$ at 0.9, $0.87$ at 0.99, $0.94$ at 0.998, and 1 at the greatest spin. For ten solar masses
 and $\chi = 0.7$ this is gravitational waves below 1320 Hz. The derivation gives the condition but not the size of the
-gain, which needs Teukolsky's equation. For the mode of degree and order two, $\ell = m = 2$, Teukolsky and Press [@TeukolskyPress1974] found the greatest
-gains: $0.27\%$ at $\chi = 0.7$, $6.4\%$ at 0.9, $56\%$ at 0.99,
-$91\%$ at 0.998 and $138\%$ at the greatest spin. A spinning hole can therefore look brighter than the sky
+gain, which needs Teukolsky's equation. For the mode of degree and order two, $\ell = m = 2$, Teukolsky and Press [@TeukolskyPress1974] found a greatest gain of
+$138\%$ at the greatest spin. Integrating the equation at smaller spins gives the greatest gains $0.27\%$ at $\chi =
+0.7$, $6.4\%$ at 0.9, $56\%$ at 0.99 and $91\%$ at 0.998. A spinning hole can therefore look brighter than the sky
 ([section 11.3](/tutorial/black-holes/hawking/#a-spinning-hole-can-be-brighter-than-any-sky)).
 
 **How the gains are found** (the method, stated). Teukolsky (1973) showed that a weak wave on Kerr's field separates,
@@ -515,16 +517,17 @@ gives 140; the stone gives 1176, 8.4 times as many.
 [^proofs]: Israel (1967) proved it for holes that do not spin; Carter (1971), Hawking (1972) and Robinson (1975) for
     spinning ones, each with further technical conditions (the GR course's section 17.7).
 
-[^hair]: First shown in *The gravitational camera* (Mohsenvand 2026): the saying and its Table [](/paper/#tab:hair), which
-    sets a stone against a hole, in [Sec. XII](/paper/#sec:hair); the gain in [Sec. VII](/paper/#sec:no-lens) and
-    [Sec. XI](/paper/#sec:vistas).
+[^hair]: J. A. Wheeler made the saying known about 1970, and S. A. Teukolsky and W. H. Press (1974) computed the gain
+    [@TeukolskyPress1974]. Discussed in *The gravitational camera* (Mohsenvand 2026): the saying and its Table
+    [](/paper/#tab:hair), which sets a stone against a hole, in [Sec. XII](/paper/#sec:hair); the gain in [Sec.
+    VII](/paper/#sec:no-lens) and [Sec. XI](/paper/#sec:vistas).
 
-[^bits]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair), as its equation
+[^bits]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. XII](/paper/#sec:hair), as its equation
     [](/paper/#eq:hair-bits); the ceiling $10^{70}$ is from [Sec. IV](/paper/#sec:near-field).
 
 [^J]: Not the invariant $J = \mathrm{tr}\,\curv{\mathcal W}^3$ of Part 9, nor the current column $\vect J$.
 
-[^chi]: In this section and 11.3 only, $\chi$ is the dimensionless spin, never 4.5's response $\chi(\omega)$. *The
+[^chi]: In this section and section 11.3 only, $\chi$ is the dimensionless spin, never 4.5's response $\chi(\omega)$. *The
     gravitational camera* (Mohsenvand 2026) writes the same spin as $a = 0.7\,GM/c^2$.
 
 [^r]: Kerr's $r$ is not quite 11.1's circumference radius, though the two agree far away and for $a = 0$.

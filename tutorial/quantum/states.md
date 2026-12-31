@@ -10,7 +10,7 @@ live: [two-paths]
 depth: A
 ---
 
-The locked safe of section [3.3](/tutorial/noise/measuring-a-number/) holds a bar of gold in one of two safes. Now
+In section [3.3](/tutorial/noise/measuring-a-number/) a bar of gold lies in one of two safes. Now
 imagine a bar that is in both safes at once, which is not the same as a bar in one safe that nobody has found yet. Hold
 a mass $\matter m$ behind a wall in such a state, in two places a distance $d$ apart, and aim a perfect camera at it.
 What is a superposition of two places, and why does a camera that learns the place end it?[^limits]
@@ -88,8 +88,8 @@ Multiplying every amplitude by the same factor $e^{i\alpha}$, with $\alpha$ an a
 bracket by a number of modulus one, so no probability changes: an **overall phase** has no effect, and
 $e^{i\alpha}|\psi\rangle$ is the same physical state as $|\psi\rangle$. A **relative phase**, a factor on one amplitude
 only, is different. The states $(1, 1)/\sqrt2$ and $(1, -1)/\sqrt2$ differ only by a sign, and the detectors on the
-paths cannot tell them apart. But the question "are you in $(|L\rangle + |R\rangle)/\sqrt2$?" gets
-yes every time from the first (the bracket is $\tfrac12(1 + 1) = 1$) and never from the second ($\tfrac12(1 - 1) =
+paths cannot tell them apart. But the question "are you in $(|L\rangle + |R\rangle)/\sqrt2$?" is
+answered yes every time by the first (the bracket is $\tfrac12(1 + 1) = 1$) and never by the second ($\tfrac12(1 - 1) =
 0$). The next section builds a device that sends them out of different exits.
 
 ## Amplitudes add, so two paths can cancel
@@ -321,8 +321,8 @@ term by the overlap of the records. When the records are carried by the **enviro
 touch the mass (air, light, the field itself), the overlaps of its many parts multiply and the product falls quickly to
 zero. This loss of interference is **decoherence**. A camera whose two readings differ by many times its noise makes
 records with almost no overlap. If each reading is a wave packet of the camera's pointer (the part whose position
-shows the reading) of standard deviation $\sigma$, two readings $\Delta$ apart overlap by $e^{-\Delta^2/8\sigma^2}$:
-0.88 when $\Delta = \sigma$ and 0.04 when $\Delta = 5\sigma$.[^gauss] So a camera's picture leaves the mass behaving
+shows the reading) of standard deviation $\sigma_x$, two readings $\Delta$ apart overlap by $e^{-\Delta^2/8\sigma_x^2}$:
+0.88 when $\Delta = \sigma_x$ and 0.04 when $\Delta = 5\sigma_x$.[^gauss] So a camera's picture leaves the mass behaving
 as if it were in one place: a perfect camera is a perfect source of decoherence.
 
 A puzzle remains. A camera that read the quadrupole before light from the recombination could reach it would learn
@@ -489,12 +489,13 @@ gram's radius, 2.3 mm, away, so at $d = 1\unit{\mu m}$ the change is $(2s/d + 1)
 
 [^centred]: For a separate body the change can be far larger (the last problem).
 
-[^limits]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
-    [*Limits on sensitivity*](/paper/#par:limits-on-sensitivity).
+[^limits]: The thought experiment is that of A. Mari, G. De Palma and V. Giovannetti (*Scientific Reports* 6, 22777,
+    2016) and of A. Belenchia and colleagues (2018) [@Belenchia2018]. Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Sec. IV, [*Limits on sensitivity*](/paper/#par:limits-on-sensitivity).
 
-[^gauss]: The packet $\psi(x) = (2\pi\sigma^2)^{-1/4}e^{-x^2/4\sigma^2}$ has $|\psi|^2$ a bell curve of standard
-    deviation $\sigma$. In $\int\psi(x)\,\psi(x - \Delta)\,\dd x$, completing the square leaves
-    $e^{-\Delta^2/8\sigma^2}$ times the integral of a bell curve, which is one.
+[^gauss]: The packet $\psi(x) = (2\pi\sigma_x^2)^{-1/4}e^{-x^2/4\sigma_x^2}$ has $|\psi|^2$ a bell curve of standard
+    deviation $\sigma_x$. In $\int\psi(x)\,\psi(x - \Delta)\,\dd x$, completing the square leaves
+    $e^{-\Delta^2/8\sigma_x^2}$ times the integral of a bell curve, which is one.
 
 [^slow]: This is for a quick recombination. For a slower one Danielson,
     Satishchandran and Wald find the camera's measurement to be the cause.

@@ -18,8 +18,9 @@ sort a scene, separate up to four waves and see a moving body where it is now, i
 ## No lens can be made, so the camera computes its pictures
 
 Curved glass focuses light because light is slower in glass than in air. Matter barely slows gravitational waves: steel slows a wave that vibrates a thousand times a second by about eight parts in $10^{14}$, so a
-steel lens a metre thick and two metres across would focus it some $6 \times 10^{12}\unit{m}$ away, as far as the orbit
-of Pluto.[^optics]
+steel lens a metre thick and two metres across would bend it towards a focus some $6 \times 10^{12}\unit{m}$ away, as far
+as the orbit of Pluto. This number only shows how weak the bending is: the wave is 300 km long, so a lens two metres
+across would not focus it at all.[^optics]
 
 A mass also bends passing waves by its gravity, and used in this way it is a **gravitational lens**. How strongly it
 bends them is set by its **compactness**: Newton's constant times its mass, divided by its radius and by the square of
@@ -29,9 +30,11 @@ inside it.[^hole]
 
 The camera needs no lens, because a pixel records the moment at which each crest arrives, while an ordinary camera's
 pixel records only the energy. A wave from one direction reaches the pixels at slightly different times. The camera
-shifts each pixel's record by its delay and adds the records, so that waves from that direction add in step and waves
-from elsewhere cancel. This method, **beamforming**, is how arrays of radio
-telescopes form images.[^beam] Its sharpness is that of any lens:
+shifts each pixel's record by its delay and adds the records, so that waves from that direction add in step and waves from elsewhere cancel. This method, **beamforming**, is how arrays of radio
+telescopes form images.[^beam] It works for waves strong enough to record. The thermal glow of section
+[0.3](/tutorial/evening/waves-and-heat/) is so faint that recording it at each pixel would bury the picture in quantum
+noise, and there the pixels would have to be joined before anything is detected. The sharpness of beamforming is that of
+any lens:
 
 $$\Delta\theta \approx \frac{\lambda}{D}.$$
 
@@ -87,7 +90,9 @@ tide of a room, about $10^{-8}\unit{s^{-2}}$ near a person, to one part in $10^8
 person to about $2\unit{m\,s^{-1}}$, the pace of a brisk walk. Roughly, the error is the speed of light times the
 relative noise, $3.00 \times 10^8\unit{m\,s^{-1}} \times 10^{-8} = 3\unit{m\,s^{-1}}$, which the full calculation
 refines to 2.[^speed] However the pixel moves, a room at rest gives invariants of a still room's form, so when they
-leave that form, something in the room moves or turns.[^light]
+leave that form, something in the room moves or turns. The converse fails: if the masses and their velocities all lie in
+one plane that contains the pixel, the invariants keep that form, and a pixel that takes the room to be at rest then
+reads a wrong velocity for itself.[^light]
 
 ::: try {#speedometer}
 Predict first: crossing a still room at 0.6 of the speed of light, will the pixel read its velocity correctly? Drag
@@ -132,7 +137,8 @@ $$\frac{|\curv{\tB}|}{|\curv{\tE}|} = 1 \quad\text{(wave)}, \qquad \frac{|\curv{
 Here $\curv{\tB}$ is the magnetic part, the twist, and $\curv{\tE}$ the tide, the stretch.[^ratio] So the twist tells a
 wave from the pull of nearby things. A rotor 3 m away, with a hundred times the changing tide of a wave like those LIGO
 detects, spoils only the stretch. The pixel reads the wave from its twist, which carries half its signal, and the
-uncertainty grows only by the square root of two, 1.41, however strong the rotor.[^price]
+uncertainty grows only by the square root of two, 1.41, however strong the rotor's pull, as long as the rotor's own small
+twist stays below the noise.[^price]
 
 ## The field shows a moving body where it is now
 
@@ -194,8 +200,8 @@ About 200 times more finely: to one part in $2 \times 10^{10}$.
 **[0.4]** What would a real lens add to the camera, if one could be made?
 
 ::: solution
-Only a quantum advantage: gathering the faintest waves before detection lets the camera form its picture from single
-counted gravitons instead of recording mostly noise.
+For waves strong enough to record, nothing. For the thermal glow it would gather the faint waves before detection, so that
+the camera could form its picture from single counted gravitons instead of recording mostly noise.
 :::
 :::
 
@@ -212,7 +218,7 @@ counted gravitons instead of recording mostly noise.
   counts the twenty numbers of curvature at a point, of which a pixel in empty space reads ten.
 :::
 
-[^sections]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens), with the
+[^sections]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VII](/paper/#sec:no-lens), with the
     work of one pixel in [Sec. VIII](/paper/#sec:one-pixel) and Table [](/paper/#tab:one-pixel).
 
 [^optics]: The slowing of a wave of angular frequency $\omega$ in a medium of density $\rho$ is the fraction
@@ -222,7 +228,7 @@ counted gravitons instead of recording mostly noise.
 [^hole]: Derived in sections 5.5 and 11.1.
 
 [^beam]: Section [5.3](/tutorial/waves/diffraction/#delaying-and-adding-the-records-of-many-pixels-points-the-array)
-    derives beamforming and its sharpness; first shown in *The gravitational camera* (Mohsenvand 2026) as its equation
+    derives beamforming and its sharpness. Discussed in *The gravitational camera* (Mohsenvand 2026) as its equation
     [](/paper/#eq:diffraction).
 
 [^onepixel]: Section 9.6 derives it; the caption of Figure [](/paper/#fig:array) of *The gravitational camera*
@@ -240,7 +246,8 @@ counted gravitons instead of recording mostly noise.
     [6.6](/tutorial/relativity/maxwell-complex/#a-moving-sensor-reads-the-field-turned-by-an-imaginary-angle), and for
     gravity in section 9.3.
 
-[^regroup]: Derived in sections 9.2 and 9.3. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
+[^regroup]: Derived in sections 9.2 and 9.3. The observer at rest in this frame is the principal observer of Costa,
+    Wylleman and Natário [@CostaWyllemanNatario2021; @WyllemanCostaNatario2021]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
     as its equation [](/paper/#eq:polar).
 
 [^round]: Shown in section 9.3.
@@ -258,8 +265,8 @@ counted gravitons instead of recording mostly noise.
 
 [^ratio]: Derived in sections
     [7.5](/tutorial/geometry/gravitomagnetism/#a-moving-mass-makes-a-magnetic-part-only-by-moving-across-the-line-of-sight)
-    and [7.6](/tutorial/geometry/gravitational-waves/#the-magnetic-part-of-a-wave-is-its-tide-turned-by-45). First
-    shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
+    and [7.6](/tutorial/geometry/gravitational-waves/#the-magnetic-part-of-a-wave-is-its-tide-turned-by-45). Discussed
+    in *The gravitational camera* (Mohsenvand 2026), Sec. VIII, as its equation
     [](/paper/#eq:magnetic-ratio).
 
 [^price]: Derived in section 9.7.

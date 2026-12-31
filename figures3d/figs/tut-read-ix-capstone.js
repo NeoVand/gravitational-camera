@@ -52,7 +52,7 @@ const COLOURS = [PAPER_SHELLS.crust, PAPER_SHELLS.upper, PAPER_SHELLS.lower, PAP
 const EARTH = SHELLS[0][1];
 const GRAZED = [[2, '63.5'], [3, '33.1'], [4, '11.05']];       // the shell whose top each line grazes, its angle
 const SUN_ANGLE = 40;
-const CAPTION = 'Look first at the bar: a lifetime\'s 35,800 gravitons, mostly from the lower mantle; its parts are the table\'s last column. The grazing lines place the boundaries whatever the frictions, and the line to the Sun\'s core passes between the kinks at 63° and 33°. Along the line at 33°, which grazes the core, a lifetime places the core\'s edge to 29 km, and the gravitons\' colour, their mean energy, steps by a factor of five to twelve. Sizes of the Sun and distances schematic; every number from the capstone.';
+const CAPTION = 'Look first at the bar: a lifetime\'s 35,800 gravitons, mostly from the lower mantle; its parts are the table\'s last column. The grazing lines place the boundaries whatever the frictions, and the line to the Sun\'s core passes between the kinks at 63° and 33°. Along the line at 33°, which grazes the core, a lifetime places the core\'s edge to 29 km. What the core emits has a mean energy five to twelve times the mantle\'s, so inside that line the gravitons\' colour, their mean energy, starts to rise. Sizes of the Sun and distances schematic; every number from the capstone.';
 
 // ---- the drawing (figure points, y down) ------------------------------------------------------------------------
 const R = 96;                     // the Earth's radius
@@ -126,7 +126,7 @@ export default async function () {
 	check(((2 * rc) / AU * 180 / Math.PI).toFixed(3) === '0.107' && ((3 * Ndot) / (8 * Math.PI ** 2 * rc ** 2)).toExponential(1) === '4.0e+5', 'the Sun\'s core');
 	says('$= 0.107°$ across'); says('N_{\\rm centre} = \\frac{3\\dot N}{8\\pi^2r_{\\rm c}^2} = 4.0\\times10^5');
 	says('places the top of the lower mantle to 5.2 km and the core\'s boundary to 28.9 km');
-	says('At 33° the colour steps by $0.91/0.172 = 5.3$ to $1.04/0.089 = 11.7$: a factor of five to twelve.');
+	says('So what the core emits has a mean energy $0.91/0.172 = 5.3$ to $1.04/0.089 = 11.7$ times the mantle\'s: a factor of five to twelve.');
 	check((0.91 / 0.172).toFixed(1) === '5.3' && (1.04 / 0.089).toFixed(1) === '11.7', 'the colour\'s step');
 	// the caption, once drawn, and the sentence that points to it
 	const drawn = flat.includes(`](${name}){#fig:read-ix-capstone}`);
@@ -200,7 +200,7 @@ export default async function () {
 	{
 		const a = angleLabels[1];
 		L.push(await onBase('\\text{core edge }{\\pm}29\\text{ km}', a.box.l, a.box.b + BASE_PITCH, 0, DIM));
-		L.push(await onBase('\\text{colour step }{\\times}5\\text{\u2013}12', a.box.l, a.box.b + 2 * BASE_PITCH, 0, DIM));
+		L.push(await onBase('\\text{core colour }{\\times}5\\text{\u2013}12', a.box.l, a.box.b + 2 * BASE_PITCH, 0, DIM));
 	}
 	// the ground, left of the dot, over the line; the Sun's core, right of its sign, its figures centred on the sign
 	L.push(await S.clear('\\text{ground }3.7\\times10^{-6}', pe[0] - GROUND.dx, pe[1] - GROUND.dy, 1, 1, [-0.6, -0.8]));

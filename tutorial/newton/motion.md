@@ -1,7 +1,7 @@
 ---
 id: '1.6'
 title: 'Motion: energy, momentum, rigid bodies, rotating frames'
-question: 'Two planets of the same mass and size pull alike on everything outside them: what does the way they turn reveal that their pull hides, and why must the pixel that reads it not turn?'
+question: 'Two planets of the same mass and size pull alike on everything outside them: what does the way they turn reveal that their pull hides, and why is the pixel that reads it held so that it does not turn?'
 part: '1'
 requires: ['1.1', '1.2', '1.3', '1.4', '1.5']
 paper: [sec:pixel, sec:near-field, eq:split, sec:one-pixel, sec:second-order]
@@ -17,8 +17,8 @@ is easier to set turning, and when it turns it carries less angular momentum.
 
 A pixel on the ground of the turning Earth reads this difference. A small part of the tide it measures depends on how
 the Earth's mass is spread from the centre outward, through one number that this section defines, and that number
-tells a planet with a core from one without.[^p-pixel] The pixel can read it only if it does not turn itself. The
-answer to our question needs the parts of Newton's mechanics that go beyond his law of gravity.
+tells a planet with a core from one without.[^p-pixel] A pixel that turned would add a false
+tide of its own to every reading. The answer to our question needs the parts of Newton's mechanics that go beyond his law of gravity.
 
 ::: plain
 Forces inside a body come in equal and opposite pairs, so they cannot move the body as a whole. A body that nothing
@@ -475,12 +475,14 @@ eigenvalues and traces. Last, press the Earth's rate and read the pseudo-tide in
 
 ## The pixel reads the tide in axes that gyroscopes hold still
 
-The Earth's own tide, 330 times the person's, is steady and known from the Earth, so section 1.4 subtracts it. The
-pseudo-tide is steady too, but it comes from the pixel's own turning, and a turning pixel could subtract it only by
-measuring that turning to two parts in a thousand, with a gyroscope. So a pixel needs gyroscopes either way: to
-measure its turning, or to hold its axes still, so that there is nothing to subtract and no Coriolis term. The camera
-takes the second way: it reads the tide in axes that gyroscopes hold fixed relative to the stars, because only there
-is the reading the tide of the masses alone.
+The Earth's own tide, 330 times the person's, is steady and known from the Earth, so section 1.4 subtracts it. A
+pixel fixed to the ground could subtract the pseudo-tide in the same way, because the rate and the axis of the Earth's
+turning are known far better than that needs. The camera holds its axes still with gyroscopes instead, for three
+reasons. In axes held fixed relative to the stars there is no Coriolis term, and the reading is the tide of the masses
+alone. A pixel carried by hand or in a vehicle works too, although its turning is not known beforehand. And a small
+turning that is left over hardly matters, because the pseudo-tide goes as its square: a leftover of 6 per cent of the
+Earth's rate gives $0.06^2 \times 5.3 \times 10^{-9} = 2 \times 10^{-11}\unit{s^{-2}}$, the noise of the best gradiometer in
+one second ([R1](/tutorial/newton/reading-section-ii/#what-the-premise-asks-existing-instruments-nearly-supply)).
 
 **The idea to keep: forces inside a body cancel in pairs, so only outside forces change its momentum and only outside
 torques its angular momentum. How a body turns holds $\int\matter\rho\,r^2\,\dd V$, a number its steady pull cannot
@@ -516,11 +518,13 @@ Smaller: $5.3 \times 10^{-9}\unit{s^{-2}}$ against $9.3 \times 10^{-9}\unit{s^{-
 Its trace is $-2\obs\Omega^2$, but the trace of a real tide is $4\pi G\matter\rho = 0$ in empty space.
 :::
 
-**[1.6]** The Earth's own tide is subtracted from every reading. Why does the camera not subtract the pseudo-tide too?
+**[1.6]** The Earth's own tide is subtracted from every reading. Why does the camera hold its pixels still instead of
+subtracting the pseudo-tide too?
 
 ::: solution
-It would need the pixel's own rate and axis of turning to about two parts in a thousand, which only a gyroscope
-measures. Gyroscopes are needed either way, so they hold the pixel's axes still.
+A pixel fixed to the ground could subtract it, because the Earth's turning is well known. A pixel carried by hand turns in
+a way that is not known beforehand. Axes held by gyroscopes serve both: they leave no Coriolis term, and a small leftover
+turning enters only as its square.
 :::
 
 **[1.6]** A round body of mass $\matter M$ and radius $R$ has a density that falls in a straight line from
@@ -539,7 +543,7 @@ the formula of this section, and how long would one turn take?
 
 ::: solution
 Its $(C - A)/C$ is $J_2/0.4 = 2.71 \times 10^{-3}$, so
-$\Omega_{\rm p} = (3 \times 0.9175/2 \times 7.292 \times 10^{-5}) \times 2.71 \times 10^{-3} \times 1.26 \times
+$\Omega_{\rm p} = [3 \times 0.9175/(2 \times 7.292 \times 10^{-5})] \times 2.71 \times 10^{-3} \times 1.26 \times
 10^{-13}\unit{s^{-1}} = 6.43 \times 10^{-12}\unit{s^{-1}}$, which is 41.9″ a year, one turn in 30,900 years. The
 observed 50.3″ a year is a fifth faster, because the real Earth's mass is gathered toward its centre, which makes $C$
 smaller for the same bulge.
@@ -572,8 +576,10 @@ $3\int_q^1x^2(1 - x)\,\dd x/(1 - q) = (\tfrac14 - q^3 + \tfrac34q^4)/(1 - q) = 0
 $5\int_q^1x^4(1 - x)\,\dd x/(1 - q) = (\tfrac16 - q^5 + \tfrac56q^6)/(1 - q) = 0.3089$, times $\Delta$. So
 
 $$\begin{aligned}
-0.1630\,\matter\rho_{\rm c} + 0.8370\,\matter\rho_{\rm t} &= 5513 - 0.3389 \times 2200 = 4767,\\
-0.0486\,\matter\rho_{\rm c} + 0.9514\,\matter\rho_{\rm t} &= 4558 - 0.3089 \times 2200 = 3878,
+0.1630\,\matter\rho_{\rm c} + 0.8370\,\matter\rho_{\rm t} &= 5513 - 0.3389 \times 2200\\
+&= 4767,\\
+0.0486\,\matter\rho_{\rm c} + 0.9514\,\matter\rho_{\rm t} &= 4558 - 0.3089 \times 2200\\
+&= 3878,
 \end{aligned}$$
 
 in $\mathrm{kg\,m^{-3}}$. Solving gives $\matter\rho_{\rm c} = 11{,}300$ and $\matter\rho_{\rm t} = 3500$, so the
@@ -627,13 +633,13 @@ skin $\tfrac23\matter mR^2 + \tfrac1{12}\matter mR^2 = 0.75\,\matter mR^2$.
   non-inertial frames.
 :::
 
-[^p-pixel]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), which writes
+[^p-pixel]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. II](/paper/#sec:pixel), which writes
     $C$ for this moment of inertia; [Sec. VIII](/paper/#sec:one-pixel) gives the numbers.
 
-[^p-core]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field); its
+[^p-core]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field); its
     [figure of the Earth's glow](/paper/#fig:earth-glow) draws the kink.
 
-[^p-split]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field), as its
+[^p-split]: The result is in Victor Isakov's *Inverse Source Problems* [@Isakov1990]. Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field), as its
     equation [](/paper/#eq:split).
 
 [^iers]: The values of $J_2$ and of $(C - A)/C$ are those of the IERS Conventions (Petit and Luzum 2010, IERS

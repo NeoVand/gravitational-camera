@@ -98,7 +98,7 @@ export async function chapter(check) {
 	// ---- Planck's law and the classical law
 	has('$$\\boxed{B_\\omega(T) = \\frac{\\hbar\\omega^3}{4\\pi^3c^2}\\,\\frac{1}{e^{\\hbar\\omega/\\kB T} - 1}} ,$$', 'Planck\'s law');
 	has('$$B_\\omega \\approx \\frac{\\omega^2\\kB T}{4\\pi^3c^2} ,$$', 'the Rayleigh-Jeans law');
-	has('the Rayleigh–Jeans law overstates the radiance by $e - 1$, or 72%', 'the 72%');
+	has('the Rayleigh–Jeans law overstates the radiance by the factor $e - 1 = 1.72$, or 72%', 'the 72%');
 	for (const T of TEMPS) for (const x of [0.01, 0.5, 1, 2.821, 7]) {
 		const f = thz(x, T);
 		const scale = (HBAR / (4 * Math.PI ** 3 * C * C)) * ((KB * T) / HBAR) ** 3;

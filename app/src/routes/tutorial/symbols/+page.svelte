@@ -39,7 +39,7 @@
 						{#if s.role !== 'none'}<span class="role q-{s.role}">{ROLE_INFO[s.role].name}</span
 							>{/if}
 					</p>
-					<p class="kind">{s.kind}</p>
+					<p class="kind">{@html s.kindHtml}</p>
 					<p class="meaning">{@html s.meaningHtml}</p>
 					<p class="where">
 						{#if s.defined.href}

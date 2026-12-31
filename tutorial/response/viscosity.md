@@ -19,8 +19,8 @@ one at the angular frequency $\omega$ of the wave, and for a liquid whose stress
 $$\mathrm{Re}\,\matter\eta(\omega) = \frac{\matter\eta_0}{1 + \omega^2\tau^2} ,$$
 
 where $\matter\eta_0$ is the viscosity we feel when we stir and $\tau$ is a time that belongs to the liquid. At a given
-stiffness, then, the more viscous liquid glows the less. How can that be? We define viscosity, build the model behind
-this formula, and apply it to a metal's electrons and to a solid's sound.[^letters][^p]
+stiffness, then, the more viscous liquid glows less. To see why, we define viscosity, build the model behind this
+formula, and apply it to a metal's electrons and to a solid's sound.[^letters][^p]
 
 ::: plain
 A liquid resists being stirred. The faster one layer slides over the next, the harder the liquid pushes back. This
@@ -417,8 +417,9 @@ vibrations of heat.
 \approx 0.8\unit{GPa}$, about one per cent of steel's rigidity. A vibration of heat near $\omega = \kB T/\hbar = 3.8
 \times 10^{13}\unit{s^{-1}}$ with $Q = 10$ lives $\tau = Q/\omega = 2.6 \times 10^{-13}\unit{s}$. Ultrasound at
 10 MHz has $\omega\tau = 1.6 \times 10^{-5}$, so its friction is $\Delta\matter\mu\,\tau = 2.0 \times
-10^{-4}\unit{Pa\,s}$, and by [](#eq:q-friction) it would ring for $Q = \matter\mu/\omega\,\mathrm{Re}\,
-\matter\eta_{\rm A} = 6 \times 10^6$ swings if nothing else damped it. Real steel damps ultrasound more, mostly
+10^{-4}\unit{Pa\,s}$, and by [](#eq:q-friction) it would have the quality factor $Q = \matter\mu/\omega\,\mathrm{Re}\,
+\matter\eta_{\rm A} = 6 \times 10^6$ if nothing else damped it, so its energy would fall by the factor $e$ in $Q/2\pi$,
+about a million swings. Real steel damps ultrasound more, mostly
 because its grains scatter the sound.
 
 **The tail.** At frequencies far above $1/\tau$ the friction falls as
@@ -502,8 +503,8 @@ $c_T$ with temperature).
 
 ### Stretch
 
-**[4.4]** Show that a sound wave damped only by Akhiezer's channel rings for $Q = \matter\mu(1 + \omega^2\tau^2)/
-(\Delta\matter\mu\,\omega\tau)$ swings, that this is smallest at $\omega\tau = 1$, and find the smallest value for
+**[4.4]** Show that a sound wave damped only by Akhiezer's channel has the quality factor $Q = \matter\mu(1 +
+\omega^2\tau^2)/(\Delta\matter\mu\,\omega\tau)$, that this is smallest at $\omega\tau = 1$, and find the smallest value for
 steel.
 
 ::: solution
@@ -584,13 +585,14 @@ solids that slowly give way, and applied it to a gas, whose stiffness against a 
 spring and the dashpot in series came later, as a way of drawing his law.
 :::
 
-[^p]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, as its equation
-    [](/paper/#eq:maxwell); its sum rule is [](/paper/#eq:friction-sum).
+[^p]: The law of relaxation is Maxwell's (1867), and the sum of the friction is that of Y. N. Srivastava, A. Widom and
+    G. Pizzella (2003) [@SrivastavaWidomPizzella2003]. Both are discussed in *The gravitational camera* (Mohsenvand 2026),
+    Sec. VI, as its equations [](/paper/#eq:maxwell) and [](/paper/#eq:friction-sum).
 
 [^p2]: The absorption coefficient is the paper's [](/paper/#eq:alpha), with the damping rate [](/paper/#eq:damped); its
     *Volume and surface emission* uses the link to the quality factor.
 
-[^akh]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VI, which gives the ratio of the pair
+[^akh]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VI, which gives the ratio of the pair
     band to this tail as about $\omega_D\tau\,(\omega/\omega_D)^4$ below the band's top.
 
 [^letters]: The viscosity $\matter\eta$ is not the rapidity or the metric $\eta_{\mu\nu}$ of Parts 6 and 7; the

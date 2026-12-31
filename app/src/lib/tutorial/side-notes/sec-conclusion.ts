@@ -8,7 +8,7 @@ export const section = 'sec:conclusion';
 
 export const notes: SideNote[] = [
 	{
-		anchor: 'p:nearly-all-of-the',
+		anchor: 'p:the-results-for-slow',
 		text:
 			'A pixel reads the tide, a symmetric table of five independent numbers, and its magnetic part, five more. ' +
 			'The ten regroup as four numbers on which every observer agrees, three angles that fix the field’s own axes, ' +

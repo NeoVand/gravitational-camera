@@ -284,8 +284,8 @@ pairs one upper with one lower, because only that sum is the same for every obse
 because only an index 0 changes sign when it moves. In an inertial frame with Cartesian axes (straight axes at right
 angles, marked in metres), the spatial block of the metric is $\field\eta_{ij} = \delta_{ij}$, so $a^i = a_i$: **a
 spatial index means the same up or down**, and two spatial indices may be summed both low, as Part 1 summed them. This
-holds in every inertial frame, because every such frame has the same table $\field\eta_{\mu\nu}$. It agrees with Part 1's
-turns too: the inverse of a turn $R$ is its transpose, so $(R^{-1})^{\mathsf T} = R$, and a lower index changes by $R$
+holds in every inertial frame, because every such frame has the same table $\field\eta_{\mu\nu}$. It agrees with the
+turns of Part 1 too: the inverse of a turn $R$ is its transpose, so $(R^{-1})^{\mathsf T} = R$, and a lower index changes by $R$
 itself, exactly as an upper one does.
 
 In curved spacetime the same holds in the local frame of a freely falling observer, one moved by gravity alone, because
@@ -515,9 +515,10 @@ stresses that no ray can see.
   conventions for indices, with the geometric picture of each object.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:tidal),
-    $\curv{\tE}_{ij} = c^2R_{0i0j}$ with signature $-{+}{+}{+}$; the raised separation $\xi^i$ is in [](/paper/#eq:deviation),
-    and the magnetic part in [](/paper/#eq:magnetic).
+[^first]: The definition of the tide is a standard one (Misner, Thorne and Wheeler, *Gravitation*). Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:tidal), $\curv{\tE}_{ij} =
+    c^2R_{0i0j}$ with signature $-{+}{+}{+}$; the raised separation $\xi^i$ is in [](/paper/#eq:deviation), and the
+    magnetic part in [](/paper/#eq:magnetic).
 
 [^eta]: The letter $\eta$ has several meanings. The Minkowski metric always carries its two indices, $\field\eta_{\mu\nu}$
     or $\field\eta^{\mu\nu}$, and the colour of fields, because it is the flat form of the metric through which gravity

@@ -13,8 +13,8 @@ The book derives its results by hand, and computes many of its numbers. Every de
 factor, and every computation in a line of code. What does it mean that a result of this book has been checked, and
 where is the check to be found?
 
-This appendix says what a check is, describes the program that produces and tests every number in the book, and lists
-where each result is checked.[^table]
+This appendix says what a check is, describes the program that produces and tests the main numbers of the book, and
+lists where each result is checked.[^table]
 
 ## A check compares two independent calculations of the same model
 
@@ -65,7 +65,7 @@ carries its own sampling error, and the book quotes it to the figures that sampl
 image of the locked safe at $\SNR = 10^4$ is $0.7$ kg, and sets of three thousand draws give 0.60 to 0.73 kg
 ([section A.1](/tutorial/appendices/numerical-methods/)).
 
-## Every number in the book is produced by a reference implementation and tested there
+## The main numbers are produced by a reference implementation and tested there
 
 The **reference implementation** is a Python package, `gravcam`, in the folder `reference/gravcam` of the book's
 repository, <https://github.com/NeoVand/gravitational-camera>, with its tests in `reference/tests`. It needs Python 3.11
@@ -79,9 +79,11 @@ safe, `bhmodes` a black hole's greybody factors. The rest are shared machinery: 
 (reading the scene files), `columns` (line integrals along rays through nested spheres and boxes), `camera` and `render`
 (a pinhole camera and its images), `curvature` (the curvature of a metric by finite differences, the independent route
 above), and the exporters described below. Each module opens with a description of what it computes and of its
-conventions. For a computed number that a section quotes, a function returns it and a test asserts it to the figures
-quoted: the false wave of 0.005, the threshold $\rho \approx 270$ and the crossing at $b = 0.29\,r$ of
-section A.1 are three such assertions.
+conventions. For most of the main computed numbers, a function returns the number and a test checks it, some to the figures
+quoted and some within a stated range. The false wave of 0.005, the threshold $\rho \approx 270$ and the crossing at
+$b = 0.29\,r$ of section A.1 are checked to the figures quoted, and the $\pm729$ kg of the same section to about 4 per
+cent. Many worked numbers of the book, such as the tide of a rod in section 2.3, were computed separately and have no
+test in the package.
 
 The tests are named by what they check, in full sentences: `test_any_near_field_costs_the_wave_exactly_sqrt2`,
 `test_a_rod_along_the_line_is_seen_nearer_by_L2_over_3r`, `test_a_shell_and_a_ball_agree_on_the_cone_and_differ_inside_it`.
@@ -103,7 +105,8 @@ a near-field image. Both read the same scene files as the reference.
 
 The bridge is a set of **fixtures**, files of reference numbers that the package exports: for each scene, rays with
 their line integrals, emissivities and tides; for the pixel, readings with their invariants, Petrov types, principal
-null directions and velocities; tables for the vistas of Part V and for the noise of a reconstruction. The fixtures
+null directions and velocities; tables for the sky and the black holes of sections 11.1 to 12.2 and for the noise of a
+reconstruction. The fixtures
 are built only from operations that the floating-point standard rounds exactly, in a fixed order, so they come out the
 same to the last bit on any machine, and a reference test confirms that the stored fixtures are what the exporter
 writes now. The web edition's own tests compare its code with the fixtures, and a test page runs the shaders on the
@@ -140,13 +143,13 @@ inside says what it checks.
 | Hair: the field at two times, the count of bits, a black hole's friction and tremor, an impulsive tide and a weighing, what gravity cannot decohere | [13.2](/tutorial/what-a-field-keeps/calderon/), [3.8](/tutorial/noise/bits/), [11.4](/tutorial/black-holes/under-tides/), [13.6](/tutorial/what-a-field-keeps/algebra-of-moments/), [13.8](/tutorial/what-a-field-keeps/holography/) | `hair`, `bhmodes` | `test_hair` |
 | The two readings as one transform; the reach of a tide of given degree; the flow; the brackets of the moments; an impulsive wave | [13.2](/tutorial/what-a-field-keeps/calderon/), [13.3](/tutorial/what-a-field-keeps/ladder/), [13.4](/tutorial/what-a-field-keeps/flows-inside/), [13.6](/tutorial/what-a-field-keeps/algebra-of-moments/), [13.5](/tutorial/what-a-field-keeps/impulsive-waves/) | `readings`, `spins` | `test_readings`, `test_spins` |
 | The weight of a black hole's response, tide by tide | [13.7](/tutorial/what-a-field-keeps/thermometer/) | `holeresponse`, `bhmodes` | `test_holeresponse` |
-| A mass that passes; the bits of a second reading; two bodies that no quadrupolar tide tells apart | [13.1](/tutorial/what-a-field-keeps/push-and-pass/), [13.2](/tutorial/what-a-field-keeps/calderon/), [13.3](/tutorial/what-a-field-keeps/ladder/) | `passing` | `test_passing` |
+| A mass that passes; the bits of a second reading; two bodies that no impulsive quadrupolar tide tells apart | [13.1](/tutorial/what-a-field-keeps/push-and-pass/), [13.2](/tutorial/what-a-field-keeps/calderon/), [13.3](/tutorial/what-a-field-keeps/ladder/) | `passing` | `test_passing` |
 | The geometry of the near field; the zeros of the shear above a layer; one spin of a reading | [3.9](/tutorial/noise/positivity/), [R9](/tutorial/one-point/reading-section-viii/) | `hyperbolic`, `shearzeros`, `spins` | `test_hyperbolic`, `test_shearzeros`, `test_spins` |
 | The web edition's images against the reference | [R10b](/tutorial/glow/reading-section-ix/), this appendix | `export_fixtures` | `test_fixtures`, and the web edition's own tests |
 
 **The idea to keep: a check shows that a formula agrees with an independent calculation of the same model, not that
-the model is right; exact results rest on arguments, and every number in the book is computed and tested in one
-program that a reader can run.**
+the model is right; exact results rest on arguments, and the main numbers of the book are computed and
+tested in one program that a reader can run.**
 
-[^table]: First set out in *The gravitational camera* (Mohsenvand 2026), [App. B](/paper/#app:checks), whose
-    Table [](/paper/#tab:checks) the table below rebuilds with the book's sections.
+[^table]: The table follows Table [](/paper/#tab:checks) of *The gravitational camera* (Mohsenvand 2026),
+    [App. B](/paper/#app:checks), with the book's sections.

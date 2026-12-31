@@ -226,8 +226,8 @@ four directions are roots, so they are all of them. (Bézout's theorem says the 
 **A number.** Take four waves from random directions with independent random complex waveforms, 300 readings, and
 complex Gaussian noise of $10^{-4}$ of the signal's root mean square on every component. Over 1,200 such records the
 median angle between a found direction and the true one is about $2\times10^{-5}$ rad, and about four records in five
-have all four directions within $10^{-4}$ rad. The worst reach $2\times10^{-3}$ rad, where two sources are a few
-degrees apart.
+have all four directions within $10^{-4}$ rad. The worst errors, where two sources are a few degrees apart, lie between
+$3\times10^{-3}$ and $10^{-2}$ rad.
 
 ## All three cases are Prony's problem, and counting gives the limit
 
@@ -378,7 +378,8 @@ A stretch of record of duration $\Delta t$ resolves frequencies about $1/\Delta 
 $\Delta t$ long and $1/\Delta t$ wide in frequency is a **time–frequency cell**. A pair of neutron stars at 100 Hz rises
 in frequency at the rate $\dot f = 17\unit{Hz\,s^{-1}}$,[^chirp] and it crosses one cell's width in one cell's time when
 $\dot f\,\Delta t = 1/\Delta t$, so the cells are $\Delta t = 1/\sqrt{\dot f} = 0.24\unit{s}$ long and $4.1\unit{Hz}$
-wide. Two images half a second apart differ by $7.3\unit{Hz}$, 1.8 cells, so they stay separate even when only half a
+wide. Two images half a second apart differ by $7.3\unit{Hz}$, 1.8 cells. (This is less than $17\times0.5 = 8.5$, because
+the later image is at an earlier stage, where the frequency rises more slowly.) So they stay separate even when only half a
 second out of step. In each cell the pixel reads one wave (Figure [](#fig:lens-cells)).
 
 One wave is placed to within $1/\rho$ radian at the signal-to-noise ratio $\rho$ of its cell, a number with no unit
@@ -399,14 +400,22 @@ $$\begin{aligned}\curv{\mathcal W} &= (\curv\alpha_1 + \curv\alpha_2)\,S + (\cur
 &\quad + (\curv\alpha_1 + \curv\alpha_2)\frac{\delta^2}{8}\,S'' + (\curv\alpha_2 - \curv\alpha_1)\frac{\delta^3}{48}\,S'''
 + \dots\end{aligned}$$
 
-The first two terms are one wave from a slightly shifted direction. The separation first shows in the third term, of
-order $\delta^2$, and the difference of the amplitudes, once the shift it imitates is fitted, only in the fourth, of
-order $\delta^3$. The change of $\curv{\mathcal W}$ with $\delta$ is therefore of size about $|\curv\alpha_1 +
-\curv\alpha_2|\,\delta|S''|/4$, so by the Cramér–Rao bound of section 3.3 the separation is read to a fraction of
-about $1/(\rho\delta^2)$ of itself, and the two amplitudes only to about $1/(\rho\delta^3)$ of their sum: the errors
-grow as powers of one over the separation. Two images an arcsecond apart, with $\delta$ of order $5\times10^{-6}$,
-would need $\rho$ of order $1/\delta^2$, about $4\times10^{10}$, against the $2\times10^5$ that suffices when they fall in
-separate cells.
+The first two terms are one wave from a slightly shifted direction, at the mean of the two directions weighted by the
+amplitudes. That shift, $\tfrac12\delta(\curv\alpha_2 - \curv\alpha_1)/(\curv\alpha_1 + \curv\alpha_2)$, also makes a part of
+the third term. What it leaves there is
+
+$$\tfrac12(\curv\alpha_1 + \curv\alpha_2)\,\kappa\,S'', \qquad \kappa = \frac{\curv\alpha_1\curv\alpha_2}{(\curv\alpha_1 +
+\curv\alpha_2)^2}\,\delta^2 .$$
+
+We call $\kappa$ (local), a pure number, the **spread** of the pair. It is the first sign that there are two waves, and it
+holds the separation and the ratio of the amplitudes together. The two come apart only in the fourth term, of order
+$\delta^3$. So, by the Cramér–Rao bound of section 3.3, one reading gives the spread to about $1/\rho$, which is a fraction
+of about $1/(\rho\delta^2)$ of $\delta^2$. This is enough to say that there are two waves. It gives the separation itself, as
+a fraction of itself, and the two amplitudes, as fractions of their sum, only to about $1/(\rho\delta^3)$, unless the two
+amplitudes are known to be equal.[^fisher] The errors grow as powers of one over the separation. Two images an arcsecond
+apart, with $\delta$ of order $5\times10^{-6}$, would need $\rho$ of order $1/\delta^2$, about $4\times10^{10}$, to be told
+from one image, and of order $1/\delta^3$, near $10^{16}$, for their separation to be read. When they fall in separate cells,
+$2\times10^5$ is enough.
 
 ![Look first at the bracket: two images of one chirp, half a second out of step, sit in different cells, so one pixel
 reads each as a single wave. Chirps exact for a neutron-star pair; the grid's cell size is the $4.1\unit{Hz}$ by
@@ -472,11 +481,13 @@ anticlockwise helicity $+2$ dominates. For 1, $\iota = 90°$: edge-on, turning n
 :::
 
 **[9.5]** Two images of one steady source overlap in frequency. If their separation falls from $10^{-4}$ to $10^{-5}$,
-by what factor must $\rho$ grow to read the separation to the same fraction, and the amplitudes to the same precision?
+by what factor must $\rho$ grow to tell the two images from one as surely as before, and by what factor to read their
+separation and their amplitudes to the same fractions?
 
 ::: solution
-The fractional error of the separation goes as $1/(\rho\delta^2)$, so $\rho$ must grow 100 times; the amplitudes' error
-goes as $1/(\rho\delta^3)$, so for them 1000 times.
+The spread, which tells two images from one, is read to a fraction of about $1/(\rho\delta^2)$ of $\delta^2$, so $\rho$ must
+grow 100 times. The errors of the separation and of the amplitudes go as $1/(\rho\delta^3)$, so for them $\rho$ must grow
+1000 times.
 :::
 
 **[9.5]** Two uncorrelated sources have the same circular fraction $\mu$. Show that any combination $\mathbf x =
@@ -516,11 +527,16 @@ table with rows $(y_0, y_1, y_2)$, $(y_1, y_2, y_3)$, $(y_2, y_3, y_4)$ is singu
   all six numbers of light.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. VIII,
     [*Separating waves at one point*](/paper/#par:separating-waves-at-one-point) and
     [*Lensed images at one point*](/paper/#par:lensed-images-at-one-point), with Figure [](/paper/#fig:voices), the
     pencil identity [](/paper/#eq:pencil), the two conics [](/paper/#eq:four-waves), the count [](/paper/#eq:wave-count)
     and the cells; the proof of the count is in Appendix C, [](/paper/#eq:proof-prony).
+
+[^fisher]: With the eight real unknowns of two waves, amplitudes in the ratio $1 : 0.5$ and independent noise on the ten
+    numbers, the inverse of the Fisher matrix gives $6.0/(\rho\delta^3)$ for the fractional error of the separation, with
+    $\delta$ here the angle between the waves in radians, at every $\delta$ from $10^{-2}$ to $10^{-4}$. If the amplitudes are
+    known to be equal, it is $3.3/(\rho\delta^2)$.
 
 [^triple-root]: That reading is section 9.4's type III. It sends $(-i, 1, 0)$ to zero, a null vector, and its quadratic
     is $2iz^2$.

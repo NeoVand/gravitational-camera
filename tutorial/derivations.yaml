@@ -42,7 +42,7 @@ equations:
   eq:cutoff: { chapter: '3.7', section: step-3-the-filter-keeps-a-ripple-while-it-stands-above-its-noise }
   eq:resolution: { chapter: '3.7', section: step-6-the-blur-is-the-width-of-the-picture-at-half-its-height }
   eq:handheld: { chapter: '2.3', section: round-the-camera-distant-matter-makes-a-sum-of-growing-harmonics }
-  eq:shear-zeros: { chapter: '1.5b', section: where-the-shear-vanishes-its-axes-make-half-a-turn-round-the-zero }
+  eq:shear-zeros: { chapter: '3.9', section: the-zeros-of-the-shear-survive-the-blur }
   eq:capacity-integral: { chapter: '3.8', section: a-picture-is-many-ripples-with-independent-noise-and-their-bits-add }
   eq:capacity: { chapter: '3.8', section: where-a-ripple-stands-well-above-its-noise-it-carries-log_2-s-bits }
   eq:hyperbolic: { chapter: '3.9', section: the-space-below-a-flat-camera-is-hyperbolic }
@@ -63,8 +63,8 @@ equations:
   eq:surface-glow: { chapter: '10.3', section: ordinary-bodies-glow-through-their-volume-not-their-surface }
   eq:volume-surface: { chapter: '10.3', section: ordinary-bodies-glow-through-their-volume-not-their-surface }
   # Section VII, a camera without a lens
-  eq:index: { chapter: '7.8', section: the-pull-of-matter-slows-a-wave-very-slightly-and-its-stiffness-reflects-almost-nothing }
-  eq:optics-bound: { chapter: 'R11', section: every-optical-constant-of-a-body-is-its-compactness-times-factors-below-one }
+  eq:index: { chapter: '7.8', section: the-pull-of-matter-slows-a-wave-very-slightly-and-a-face-of-matter-reflects-almost-nothing }
+  eq:optics-bound: { chapter: 'R11', section: every-optical-constant-of-a-body-is-set-by-its-compactness }
   eq:lens-compactness: { chapter: '5.5', section: matter-makes-no-useful-lens-or-mirror-and-gravity-focuses-well-only-when-it-is-very-compact }
   eq:beam: { chapter: 'R11', section: delaying-and-adding-the-records-is-the-cameras-lens }
   eq:diffraction: { chapter: '5.3', section: delaying-and-adding-the-records-of-many-pixels-points-the-array }
@@ -101,7 +101,7 @@ equations:
   eq:abel-inverse: { chapter: '5.6', section: the-transform-can-be-undone }
   eq:jN-friction: { chapter: '5.5', section: a-materials-brightness-is-its-friction-times-a-power-of-its-temperature }
   # Section XI, scenes
-  eq:multipole: { chapter: '7.7', section: one-solution-runs-from-newtons-pull-near-the-source-to-the-wave-far-away }
+  eq:multipole: { chapter: '7.7', section: one-solution-runs-from-newtons-pull-near-the-source-to-the-wave-far-away, stated: true }
   eq:memory: { chapter: '7.8', section: a-burst-that-carries-energy-away-leaves-the-strain-changed-for-good }
   eq:merger-memory: { chapter: '7.8', section: the-waves-own-energy-leaves-a-memory-too }
   eq:burst-memory: { chapter: '7.8', section: a-burst-that-carries-energy-away-leaves-the-strain-changed-for-good }
@@ -125,7 +125,7 @@ equations:
   eq:hidden-spin: { chapter: '13.4', section: octupolar-tides-read-the-hidden-swirl }
   eq:moment-bracket: { chapter: '13.6', section: to-order-1c²-the-moments-of-the-energy-do-not-commute }
   # Section XIV, a black hole under a tide
-  eq:horizon-friction: { chapter: '11.4', section: a-changing-tide-loses-energy-through-the-horizon }
+  eq:horizon-friction: { chapter: '11.4', section: a-changing-tide-loses-energy-through-the-horizon, stated: true }
   eq:hole-noise: { chapter: '11.4', section: the-friction-trembles-at-the-holes-temperature }
   eq:hole-thermometer: { chapter: '11.4', section: the-friction-trembles-at-the-holes-temperature }
   eq:hole-sum-rule: { chapter: '13.7', section: a-holes-response-has-the-weight-of-a-shell-a-little-outside-its-horizon }
@@ -133,7 +133,7 @@ equations:
   eq:dp-energy: { chapter: '13.8', section: gravity-cannot-decohere-a-ball-and-a-shell }
   # Appendix A, the numerical examples
   eq:jitter-bounds: { chapter: '8.7', section: the-static-jitter-lies-between-two-bounds }
-  # Appendix C, six short proofs
+  # Appendix C, seven short proofs
   eq:proof-stars: { chapter: '6.3', section: one-step-of-appendix-c-the-directions-of-a-moving-body-are-its-directions-at-rest-aberrated }
   eq:proof-midpoint: { chapter: '9.4', section: one-pixel-reads-the-whole-state-of-a-moving-body }
   eq:proof-prony: { chapter: '9.5', section: all-three-cases-are-pronys-problem-and-counting-gives-the-limit }

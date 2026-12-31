@@ -21,9 +21,10 @@ single graviton.
 Watching a free mass disturbs it. Two masses of a gram, read for a second, can at best resolve a tide 144,000 times
 weaker than that of a person a metre away, though cleverer readings beat even this.
 
-Nothing beats the speed at which a quantum state can change. A camera too heavy for its size would be a black hole, so
-no camera could see a person with a signal-to-noise ratio above about $10^{70}$. That picture would be blurred by 1.5°
-and would hold about 22 kilobytes.
+Nothing beats the speed at which a quantum state can change. A camera too heavy for its size would be a black hole. On a
+rough estimate, therefore, no camera could see a person with a signal-to-noise ratio above about $10^{70}$. That picture
+would be blurred by 1.5° and would hold about 22 kilobytes. A picture also kicks the person, and this sets a lower limit:
+from a metre away, about $2\times10^{44}$ and a blur of 2.35°, however long the camera watches.
 :::
 
 ## Two gram masses at the standard quantum limit resolve a tide 144,000 times below the person's
@@ -42,15 +43,16 @@ moved relative to each other by $\tfrac12\curv\tE\xi\tau^2$ (section 1.4), so wi
 smallest tide they resolve is $2\sigma_{\rm SQL}/\xi\tau^2 = 6.5\times10^{-14}\unit{s^{-2}}$
 ([8.6](/tutorial/quantum/quantum-limit/#two-gram-masses-read-for-a-second-resolve-a-tide-a-hundred-thousand-times-smaller-than-the-persons)).
 Their distance, with a spread from each, resolves $\sqrt2$ times more, $9.2\times10^{-14}\unit{s^{-2}}$.[^sqrt2] The
-person a metre away makes $9.34\times10^{-9}\unit{s^{-2}}$, 101,000 times more. With the one-mass estimate that
+person a metre away makes $9.34\times10^{-9}\unit{s^{-2}}$, 102,000 times more. With the one-mass estimate that
 section 8.6 carries, this pixel reads the person with a signal-to-noise ratio of $1.44\times10^5$ in one second. The
 best superconducting gradiometer, at $0.02$ eötvös (E) or $2\times10^{-11}\unit{s^{-2}}$ in a second, reaches 467
-(section 1.7), and the ideal pixel does 308 times better.[^premise]
+(section [R1](/tutorial/newton/reading-section-ii/#what-the-premise-asks-existing-instruments-nearly-supply)), and the ideal pixel does 308 times better.[^premise]
 
 The limit belongs to one way of reading: the first reading's kick spoils the second. A reading whose kick never
 disturbs the quantity read, a **quantum non-demolition measurement**, can beat it. In 2020 LIGO, using squeezed light, inferred a quantum noise 3 dB (half the power) below its standard quantum
 limit near 40 Hz ([8.6](/tutorial/quantum/quantum-limit/#the-standard-quantum-limit-belongs-to-one-way-of-reading-and-it-can-be-beaten)).
-The ceiling below rests instead on how fast any quantum state can change.
+The first ceiling below rests instead on how fast any quantum state can change, and the second on the kick that a picture
+gives the scene.
 
 ## The ball's tremor is classical, holds four hundred million quanta and needs no graviton
 
@@ -74,7 +76,7 @@ $\hbar\omega/P = 2.1\times10^{25}$ s, or $6.5\times10^{17}$ years, at the 15.1 k
 the ringing without receiving any of this radiation, because the near field is the Newtonian pull of the ball's present
 shape, so no quantum needs to arrive.
 
-## No camera's state can change fast enough to pass about $10^{70}$ on a person
+## On a rough estimate, no camera passes about $10^{70}$ on a person
 
 The ceiling is an estimate in three steps. First, a camera that fits within the distance $z$ to the scene without
 becoming a black hole has a mass below $zc^2/2G$ (section 11.1), with $z$ in metres, $c = 3.00\times10^8\unit{m\,s^{-1}}$
@@ -110,6 +112,19 @@ $9.81\unit{m\,s^{-2}}$. A camera that pulls no harder than the Earth weighs $1.3
 by the same factor to $1.7\times10^{55}$, where the blur is $1.91°$. Fifteen powers of ten widen the blur only from
 $1.5^\circ$ to $1.9^\circ$.
 
+**A lower ceiling, from the recoil.** The estimate counts only the camera's energy, but a picture also disturbs its scene.
+Readings that tell where a body is leave it with an uncertain momentum, and so with some energy of recoil. Section
+[8.6](/tutorial/quantum/quantum-limit/#a-picture-also-disturbs-its-scene-and-that-sets-a-lower-ceiling) derives the least
+of this energy for a wide flat array and a point mass $\matter M_s$ at rest at the depth $z$, whatever the camera is made
+of:
+
+$$\Delta E \ge \frac{15\pi}{64}\,\frac{\hbar^2\,\SNR^2}{\matter M_sz^2} .$$
+
+The time of the exposure does not enter, because many short pictures add their information and the energies they leave in
+the same proportion. A picture that leaves in the body no more than its rest energy $\matter M_sc^2$ therefore has $\SNR \le
+1.17\,\matter M_scz/\hbar$. For the person a metre away this is $2.3\times10^{44}$, where the blur is $2.35°$ and a
+patch holds $4.8\times10^4$ bits, about 6 kilobytes. The numbers at $10^{70}$ are upper bounds, which the recoil lowers.[^recoil]
+
 ## A camera that could read a quantum mass would end its superposition
 
 A **superposition of states** is a state whose amplitudes are shared between two places, so that both can interfere
@@ -120,7 +135,7 @@ first differ in their second moments. Section
 [8.1](/tutorial/quantum/states/#a-record-of-the-place-multiplies-the-interference-by-the-overlap-of-the-records) found
 the difference of the quadrupoles to be $\matter md^2(1 + \matter m/\matter M)$ for a recoiling body of mass $\matter M$
 whose centre is at the mass, such as a trap around it, so about $\matter md^2$. For a gram split by a micrometre,
-$\matter md^2 = 10^{-15}\unit{kg\,m^2}$, and 8.1 derived the difference of the two tides a metre away along the split,
+$\matter md^2 = 10^{-15}\unit{kg\,m^2}$, and section 8.1 derived the difference of the two tides a metre away along the split,
 $12G\matter md^2/r^5 = 8.0\times10^{-25}\unit{s^{-2}}$. That is $1.2\times10^{-11}$ of what the gram pixel resolves in
 a second.
 
@@ -159,8 +174,9 @@ $s = \hbar/2\kB T$, a time in seconds, the function $\sqrt x\coth(s\sqrt x)$ is 
 inequality** its average lies at or below its value at the mean, here at $\omega^2 = A/\chi_0$. Since $u\coth u \ge 1$
 for every $u > 0$, with $u = \hbar\omega/2\kB T$, the average also lies at or above $\kB T\chi_0$:
 
-$$\kB T\chi_0 \le \langle\delta\matter Q_h^2\rangle \le \frac{\hbar}{2}\sqrt{A\chi_0}\,\coth\!\Big(\frac{\hbar}{2\kB T}\sqrt{\frac{A}{\chi_0}}\Big).$$[^jitter]
+$$\kB T\chi_0 \le \langle\delta\matter Q_h^2\rangle \le \frac{\hbar}{2}\sqrt{A\chi_0}\,\coth\!\Big(\frac{\hbar}{2\kB T}\sqrt{\frac{A}{\chi_0}}\Big).$$
 
+This is the inequality of Falk and Bruch [@FalkBruch1969; @DysonLiebSimon1978], applied to a moment of a body.[^jitter]
 The upper bound is reached by a single undamped mode, whose weight sits at one frequency. For the steel ball as one
 mode at Lamb's 12.6 kHz and 300 K, $u = 1.0\times10^{-9}$, and the two bounds differ by $u\coth u - 1 \approx u^2/3 =
 3.4\times10^{-19}$ of the jitter ($4.9\times10^{-19}$ for the 15.1 kHz mode). At absolute zero the lower bound vanishes,
@@ -193,11 +209,11 @@ $(5/4\pi)\cos^8(\vartheta/2)$, and an empty mode never clicks, so it adds no noi
 
 Each click carries $\log_2 5 - 4/(5\ln2) = 1.168$ bits about the direction for a graviton, $\log_2 3 - 2/(3\ln2) =
 0.623$ for a photon and none for a scalar. Its **Fisher information**, section 3.3's measure of how sharply data fix a
-number, is 2 about each angle for a graviton, half of the 4 that 8.6 gives as the quantum Fisher information for one
+number, is 2 about each angle for a graviton, half of the 4 that section 8.6 gives as the quantum Fisher information for one
 angle alone. At one graviton a second, 1800 gravitons give 3600 per angle and an error of $1/\sqrt{3600}$ rad
 $= 0.95°$, a degree in half an hour.
 
-## Read ahead: coincidences tell a sky born hot from one born in inflation
+## Read ahead: coincidences tell a thermal sky from a coherent one
 
 The **second-order coherence** $\sym{second-order-coherence}{g^{(2)}}$ is the rate of coincident counts over that of
 independent arrivals
@@ -207,12 +223,17 @@ $0.905\unit K$ glow of section
 [12.2](/tutorial/sky/universe/#gravitons-parted-first-and-kept-a-colder-share-of-the-heat) at 10 GHz holds $\bar n =
 1.43$ gravitons per mode, so its pairs of clicks would be common.[^bunch]
 
-Inflation makes gravitons in pairs of opposite momentum, a two-mode squeezed state, made only of pairs, one quantum in
-each. Section
+Inflation makes gravitons in pairs, one quantum along each of two opposite directions. Their state is the two-mode
+squeezed state. Section
 [8.5](/tutorial/quantum/counting-quanta/#pairs-in-two-modes-coincide-more-than-thermal-classical-waves-can) showed that
 each mode of such a pair alone is thermal and that the two together give $\sym{cross-coherence}{g^{(2)}_{12}} = 2 +
-1/\bar n$: 5.68 at $\bar n = 0.27$, and 3 at $\bar n = 1$. Two classical beams with thermal statistics reach at most 2,
-by the Cauchy–Schwarz inequality, so a count above 2 cannot come from classical fields.
+1/\bar n$: 5.68 at $\bar n = 0.27$, and 3 at $\bar n = 1$. Two classical beams that each bunch by 2 reach at most 2,
+by the Cauchy–Schwarz inequality, so a count above 2 cannot come from two such fields. In principle this tells a sky born in
+inflation from one born hot, whose opposite directions are independent. In practice no pixel can use it. The two quanta of
+a pair fly apart, so the partner of a graviton that arrives here is far away, and a record would have to last about the age
+of the universe to show the tie between the two directions
+([8.5](/tutorial/quantum/counting-quanta/#pairs-in-two-modes-coincide-more-than-thermal-classical-waves-can);
+[@AllenFlanaganPapa2000]).
 
 ## The capstone: from two grams to the ceiling
 
@@ -226,9 +247,10 @@ calculation blurs by $16.0°$, against $26.0°$ for the gradiometer's 467
 $10^3$ s and averaged over the age of the universe, the pixel reaches $9.5\times10^{16}$, a blur of $5.8°$
 ([8.6's ladder](/tutorial/quantum/quantum-limit/#no-state-changes-faster-than-its-energy-spread-allows-and-that-caps-every-camera)).
 
-**(c) The ceiling.** No camera passes about $2.6\times10^{70}$
-([above](#no-cameras-state-can-change-fast-enough-to-pass-about-1070-on-a-person)). The ceiling grows in proportion to
-$\tau$, while the averaged pixel grows only as $\sqrt\tau$, so the longer both watch, the wider the gap.
+**(c) The ceilings.** On a rough estimate no camera passes about $2.6\times10^{70}$
+([above](#on-a-rough-estimate-no-camera-passes-about-1070-on-a-person)). That ceiling grows in proportion to
+$\tau$, while the averaged pixel grows only as $\sqrt\tau$, so the longer both watch, the wider the gap. The recoil of the
+person gives a lower ceiling, $2.3\times10^{44}$ and a blur of $2.35°$ from a metre away, which does not grow with the time.
 
 **(d) The steel ball.** Its thermal tremor makes $3.4\times10^{-25}\unit{s^{-2}}$ a metre away (section 4.3),
 $5.3\times10^{-12}$ of what the gram pixel resolves in a second.
@@ -258,8 +280,9 @@ fall together, and read the tide. Say how the factor becomes the $\tau^{3/2}$ gr
 
 **The idea to keep: quantum mechanics enters the near field in three places. It leaves every slow mode of a body
 classical, with hundreds of millions of quanta; it limits a pixel of two free grams to about $10^{-13}\,\mathrm{s^{-2}}$
-in a second, a limit that can be beaten; and through the speed at which any state can change it caps every camera's
-signal from a person near $10^{70}$, a blur of 1.5°.**
+in a second, a limit that can be beaten; and it caps every camera's signal from a person, on a rough estimate near $10^{70}$ by
+the speed at which any state can change, a blur of 1.5°, and near $2\times10^{44}$ from a metre away by the recoil of the
+person, a blur of 2.35°.**
 
 ::: problems
 ### Practice
@@ -276,16 +299,16 @@ $\sqrt{\xi^3/G\matter m} = 1.2\times10^3$ s and the person's tide parts them aft
 s, so they stay close for 17 s.
 :::
 
-**[R8]** Why does the ceiling not rest on the standard quantum limit?
+**[R8]** Why does the ceiling of $10^{70}$ not rest on the standard quantum limit?
 
 ::: solution
 The standard quantum limit belongs to one way of reading, and quantum non-demolition readings beat it. The ceiling rests
-on how fast any state can change, which no reading beats, for a scene read through a fixed coupling and a single task.
+on how fast any state can change, which no reading beats, for a scene read through a fixed coupling and a single task. With those assumptions it is a rough estimate.
 :::
 
 ### Stretch
 
-**[R8]** Combine 8.6 and 3.8: how many bits per patch would a picture of the person hold at the averaged pixel's
+**[R8]** Combine sections 8.6 and 3.8: how many bits per patch would a picture of the person hold at the averaged pixel's
 $9.5\times10^{16}$, against the ceiling's?
 
 ::: solution
@@ -312,6 +335,7 @@ is $1.6\times10^{-35}$ m, and $12G\matter md^2/r^5 = 8.0\times10^{-25}\unit{s^{-
 - Section IV's [plain words](/paper/#sec:near-field), [*What heat reveals*](/paper/#par:what-heat-reveals),
   [*What an applied tide reveals*](/paper/#par:what-an-applied-tide-reveals) and
   [*Limits on sensitivity*](/paper/#par:limits-on-sensitivity): the classical modes, the ceiling and the quantum scene.
+- [*The energy cost of a reading*](/paper/#sec:cost): the recoil of the scene and its lower ceiling.
 - Appendix A's [*The trembling lattice*](/paper/#par:the-trembling-lattice): the paper's equation
   [](/paper/#eq:jitter-bounds).
 - Sections VII, IX and XI, [*What a lens would add*](/paper/#par:what-a-lens-would-add),
@@ -326,28 +350,31 @@ is $1.6\times10^{-35}$ m, and $12G\matter md^2/r^5 = 8.0\times10^{-25}\unit{s^{-
   beat it.
 :::
 
-[^origin]: First shown in *The gravitational camera* (Mohsenvand 2026), Secs. II and IV and App. A.
+[^origin]: Discussed in *The gravitational camera* (Mohsenvand 2026), Secs. II and IV and App. A.
 
 [^sqrt2]: The distance between two free grams, each with its own spread, has $\sqrt2$ times the spread of one, as
     for one body of the reduced mass $\matter m/2$ (8.6).
 
-[^premise]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation
-    [](/paper/#eq:deviation).
+[^premise]: The acceleration of two free masses by a tide is geodesic deviation, a standard result (section 7.2).
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. II, as its equation [](/paper/#eq:deviation).
 
 [^lamb]: Rayleigh's bound for a guessed shape, 15 kHz, is 20% above Lamb's exact note (4.3).
 
 [^graviton]: The time per graviton grows as $\omega^{-3}$, so at Lamb's 12.6 kHz it is $1.1\times10^{18}$ years.
     Both are of order $10^{18}$.
 
-[^ceiling]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+[^ceiling]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV.
+
+[^recoil]: Discussed in *The gravitational camera* (Mohsenvand 2026), in the section
+    [*The energy cost of a reading*](/paper/#sec:cost).
 
 [^patch]: A patch is a square of the scene whose side is its distance from the camera. At $10^{70}$ exactly the
     integral gives $1.78\times10^5$ bits.
 
-[^jitter]: First shown in *The gravitational camera* (Mohsenvand 2026), App. A, as its equation
+[^jitter]: Discussed in *The gravitational camera* (Mohsenvand 2026), App. A, as its equation
     [](/paper/#eq:jitter-bounds).
 
-[^lens]: First shown in *The gravitational camera* (Mohsenvand 2026), Secs. VII and IX.
+[^lens]: Discussed in *The gravitational camera* (Mohsenvand 2026), Secs. VII and IX.
 
 [^bunch]: A thermal sky bunches by 2 within one mode and one coherence time; a pixel that collects many modes in a
-    window sees $g^{(2)}$ near 1 (8.5). First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI.
+    window sees $g^{(2)}$ near 1 (8.5). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI.

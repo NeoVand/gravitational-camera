@@ -572,8 +572,9 @@ they describe partly polarized light too. Henri Poincaré drew the fully polariz
 [^uneven]: The phase of $a\cos\omega t + ib\sin\omega t$ grows at the rate $ab\,\omega/(a^2\cos^2\omega t + b^2\sin^2\omega t)$,
     which is largest where the denominator, the square of the size, is smallest.
 
-[^quad]: The rotor's amplitudes below first appeared in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its
-    equations [](/paper/#eq:quadrupole) and [](/paper/#eq:rotor-amplitudes).
+[^quad]: The rotor's amplitudes derived below are a standard result (Maggiore, *Gravitational Waves*). They are
+    discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equations [](/paper/#eq:quadrupole) and
+    [](/paper/#eq:rotor-amplitudes).
 
 [^clock]: Starting the clock with the rod along $x$ instead puts a minus sign in front of both amplitudes, which is the
     same wave half a cycle later.
@@ -599,8 +600,9 @@ they describe partly polarized light too. Henri Poincaré drew the fully polariz
     fixed only up to a turn of 90°, which by [](#eq:stokes-turn) leaves $Q$ and $U$ unchanged: a stretch along one line
     and a squeeze along the line across it are the same pattern.
 
-[^circular]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
+[^circular]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation
     [](/paper/#eq:circular).
 
-[^power]: For the two 1 kg masses this is $4.6 \times 10^{-41}$ W, one graviton every fifteen years. First shown in
-    *The gravitational camera* (Mohsenvand 2026), Sec. V, as its equation [](/paper/#eq:dumbbell).
+[^power]: For the two 1 kg masses this is $4.6 \times 10^{-41}$ W, one graviton every fifteen years. The formula is a
+    standard result (Maggiore, *Gravitational Waves*). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec.
+    V, as its equation [](/paper/#eq:dumbbell).

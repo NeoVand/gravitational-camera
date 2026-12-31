@@ -213,16 +213,18 @@ the same velocity $\Delta\obs v$ from rest, the weight rises by the fraction
 $$\frac{\Delta E}{\matter Mc^2} = \frac{\tfrac12\matter M\Delta\obs v^2}{\matter Mc^2} = \frac12\Bigl(\frac{\Delta\obs
 v}{c}\Bigr)^2 .$$
 
-In the scene of section 1.7 a tonne passes a steel ball at $44\unit{km\,s^{-1}}$, one metre from its edge, and
-pulls the nearest part with $6.7\times10^{-8}\unit{m\,s^{-2}}$ for about $45\unit{\mu s}$. So $\Delta\obs v =
-3\times10^{-12}\unit{m\,s^{-1}}$, and the fraction is $\tfrac12(3\times10^{-12}/2.998\times10^8)^2 = 5.0\times10^{-41}$,
-five parts in $10^{41}$. Most of it is the recoil of the whole ball. The tide alone gives the edge
-$6.7\times10^{-13}\unit{m\,s^{-1}}$, and the share that depends on the inside, two fifths of
-$\tfrac12(6.7\times10^{-13}/2.998\times10^8)^2$, is $1.0\times10^{-42}$. The furnace's heat added $9\times10^{-12}$ of
+In the scene of section 1.7 a tonne passes a steel ball of radius 0.5 m at $44\unit{km\,s^{-1}}$, one metre from its
+edge and so 1.5 m from its centre. It pulls the nearest part with $6.7\times10^{-8}\unit{m\,s^{-2}}$ for about
+$45\unit{\mu s}$, which gives that part $3.0\times10^{-12}\unit{m\,s^{-1}}$. The centre, and with it the whole ball,
+recoils 1.5 times more slowly, at $\Delta\obs v = 2.02\times10^{-12}\unit{m\,s^{-1}}$, and the fraction for the recoil is
+$\tfrac12(2.02\times10^{-12}/2.998\times10^8)^2 = 2.3\times10^{-41}$. The tide adds
+$6.7\times10^{-13}\unit{m\,s^{-1}}$ at the edge, and the share that depends on the inside, two fifths of
+$\tfrac12(6.7\times10^{-13}/2.998\times10^8)^2$, is $1.0\times10^{-42}$. Together they are $2.4\times10^{-41}$, about two
+parts in $10^{41}$. The furnace's heat added $9\times10^{-12}$ of
 its mass, thirty orders of magnitude more.
 
-Only the weight has been read, the one number that Gauss's law carries to any distance, and everything the kick did
-inside enters it through the total energy alone.
+The weighing reads one number, the body's total energy. It does not say how the kick shared that energy among the
+parts.
 
 ## Light has no rest mass, but two beams of light have one
 
@@ -514,7 +516,7 @@ mc$. The two lumps move together along $-z$ at $\obs v = p_zc^2/E = -0.22c$. The
 - [Appendix C](/paper/#app:proofs), [*The energy given by an impulsive
   wave*](/paper/#par:the-energy-given-by-an-impulsive-wave).
 - [Section XI](/paper/#sec:vistas), [*An exploding star*](/paper/#par:an-exploding-star), and
-  [Section XVII](/paper/#sec:status).
+  [Open problems](/paper/#sec:status).
 :::
 
 ::: deeper
@@ -541,15 +543,20 @@ mc$. The two lumps move together along $-z$ at $\obs v = p_zc^2/E = -0.22c$. The
     [6.5](/tutorial/relativity/stress-energy/#the-stresses-of-a-body-at-rest-add-up-to-zero) shows that in a steady
     body at rest the pressures and tensions add up to zero.
 
-[^p-weigh]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, [*An impulsive tide and a weighing*](/paper/#par:an-impulsive-tide-and-a-weighing), and Appendix C.
+[^p-weigh]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, [*An impulsive tide and a
+    weighing*](/paper/#par:an-impulsive-tide-and-a-weighing), and Appendix C.
 
-[^p-push]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
+[^p-push]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, as its equation
     [](/paper/#eq:push).
 
-[^p-star]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*An exploding star*](/paper/#par:an-exploding-star).
+[^p-star]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XI, [*An exploding
+    star*](/paper/#par:an-exploding-star).
 
-[^p-shock]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, [*A mass that passes*](/paper/#par:a-mass-that-passes), as its equations
-    [](/paper/#eq:shock) and [](/paper/#eq:shock-even), and Appendix C, as [](/paper/#eq:proof-shock).
+[^p-shock]: The kick across the front is a known result [@Balasin1997; @Steinbauer1998]. Discussed in *The
+    gravitational camera* (Mohsenvand 2026), Sec. XIII, [*A mass that passes*](/paper/#par:a-mass-that-passes), as its
+    equations [](/paper/#eq:shock) and [](/paper/#eq:shock-even), and Appendix C, as [](/paper/#eq:proof-shock).
 
-[^p-mass]: First shown in *The gravitational camera* (Mohsenvand 2026), Appendix C, [*The energy given by an impulsive wave*](/paper/#par:the-energy-given-by-an-impulsive-wave), as its
-    equation [](/paper/#eq:proof-mass).
+[^p-mass]: With $q_a/Q$ as each particle's share, this is the standard light-cone form of the mass of a set of free
+    particles (Brodsky, Pauli and Pinsky, *Physics Reports* 301, 299, 1998). Discussed in *The gravitational camera*
+    (Mohsenvand 2026), Appendix C, [*The energy given by an impulsive
+    wave*](/paper/#par:the-energy-given-by-an-impulsive-wave), as its equation [](/paper/#eq:proof-mass).

@@ -342,7 +342,7 @@ $$\curv{s}(iy) = \frac{6G\matter M}{r^5}\Bigl(y^2 - \frac{d^2}{4}\Bigr),$$
 which is zero at $y = \pm d/2$ whatever the depth. A **zero** of a field is a point where it vanishes. These two
 zeros are exactly $d$ apart, so they measure the distance between two buried masses with no reconstruction. Solving
 $\curv{s}(w) = 0$ numerically over the whole plane gives only these two at the depths $d$ and $0.9d$, and four more,
-at $(\pm0.269d, \pm0.422d)$, at the depth $0.8d$. The extra zeros appear below the depth
+at $(\pm0.269d, \pm0.422d)$, at the depth $0.8d$. The extra zeros appear when the depth is less than
 $\tfrac{\sqrt3}{2}d = 0.866d$, for a reason found in the next section.[^p-zeros]
 
 The argument of a complex number is also called its **phase**. Walk once anticlockwise round a small circle about one
@@ -355,7 +355,7 @@ figure below colour each place by the phase of the shear, and all the colours me
 
 {{paper fig:buried-ruler}}
 
-## Below a depth of 0.87 times their separation, four more zeros appear
+## At depths less than 0.87 times the separation, four more zeros appear
 
 We want every zero of the pair's shear, and the depth at which their number changes. The shear vanishes where its
 two terms cancel, that is where
@@ -399,7 +399,7 @@ $0.2d$ they stand at $(\pm0.4997d, \pm0.017d)$. The threshold depends only on th
 masses and $G$ only multiply the shear.
 
 ::: derivation
-### Exactly four more zeros, and only below 0.866 d
+### Exactly four more zeros, and only at depths less than 0.866 d
 
 We write $X_1 = D_1^2/Z^2$ and $X_2 = D_2^2/Z^2$, which are pure numbers. Dividing $F$ by $Z^{-3}$, the two
 conditions on a zero become
@@ -677,14 +677,16 @@ of a plane came from Caspar Wessel (1799) and Jean-Robert Argand (1806), and bec
     that in a wave $\curv{\tB}_{ij} = \epsilon_{ipq}\hat k_p\curv{\tE}_{qj}$, which with $\hat k\times\vect m =
     -i\vect m$ gives equation [](#eq:plane-wave-W). Section 9.3 studies $\curv{\mathcal W}$.
 
-[^p-spin]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. III](/paper/#sec:regimes).
+[^p-spin]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. III](/paper/#sec:regimes).
 
-[^p-shear]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
+[^p-shear]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
 
-[^p-zeros]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^p-zeros]: For two equal masses the same equation places caustics of a double gravitational lens [@Bozza2000], and
+    zeros round which the axes of a shear make half a turn are known from maps of lensing [@VitelliJainKamien2009].
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:shear-zeros) and Fig. [](/paper/#fig:buried-ruler).
 
-[^p-rotor]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves).
+[^p-rotor]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. V](/paper/#sec:waves).
 
-[^p-W]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. VIII](/paper/#sec:one-pixel), as its
+[^p-W]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. VIII](/paper/#sec:one-pixel), as its
     equations [](/paper/#eq:W) and [](/paper/#eq:square).

@@ -207,7 +207,9 @@ prior's spectrum. A scene made of point masses carries somewhat less, as the two
 
 **Numbers.** The integral gives 37.9 bits at $\SNR = 10^3$, 201 bits at $10^6$, $1.55\times10^4$ at $10^{30}$ and
 $1.78\times10^5$ at $10^{70}$. A **kilobyte** is 1000 bytes of eight bits, 8000 bits, so the last is 22 kilobytes, a
-small thumbnail photograph. The figure below draws the integrand at the first two.
+small thumbnail photograph. The recoil that a reading leaves in the scene gives a lower ceiling than the rough $10^{70}$,
+$2.3\times10^{44}$ for a person a metre away (section [8.6](/tutorial/quantum/quantum-limit/)), and there the integral
+gives $4.8\times10^4$ bits.[^recoil] The figure below draws the integrand at the first two.
 
 ![The integrand $q\log_2(1 + s^2)$ at $\SNR = 10^3$ and $10^6$, with the approximation $2q\log_2s$ dashed beneath it.
 The two agree except near the cut-off, where the approximation falls to zero and the integrand, which equals $q_c$
@@ -362,8 +364,13 @@ L = \ln\SNR,\quad \Lambda = \ln\frac{R_c}{R}.$$
 
 **Numbers.** From three radii, $\Lambda = \ln3 = 1.099$. At $\SNR = 10^6$, $L = 13.82$ and $L/\Lambda = 12.6$, the degree
 12 of section 2.3, and $C_{\rm body} \approx 1051 + 125 = 1176$ bits; the direct sum over the 169 moments of degrees 0 to
-12 gives 1184. At $10^{70}$ it reads to degree 146, and $C_{\rm body} = 1.69\times10^6$ bits, 211 kilobytes. When $\Lambda
+12 gives 1184. At $10^{70}$ it reads to degree 146, and $C_{\rm body} = 1.69\times10^6$ bits, 211 kilobytes; at the
+$2.3\times10^{44}$ of the recoil it is $4.3\times10^5$ bits. When $\Lambda
 > L$ only the monopole stands above the noise, and the body gives $\log_2\SNR$ bits.
+
+**A camera that reads the tide.** These counts are for readings of the potential. The tide holds two more derivatives,
+which raise degree $\ell$ by $\tfrac12(\ell + 1)(\ell + 2)$ relative to the monopole. A camera that reads the monopole's
+tide at $\SNR = 10^6$ from three radii therefore reaches degree 17, which is 324 numbers and about 2600 bits.
 
 **A black hole has seven numbers.** A black hole at rest is fixed by its mass, the three components of its spin and the
 three of its position.[^nohair] Each is read at most at $\SNR$, so the hole gives at most $7\log_2\SNR$ bits: 140 at
@@ -403,8 +410,8 @@ A picture of 38 bits cannot be sharp, but a scene known to be simple can spend t
 [3.3](/tutorial/noise/measuring-a-number/#one-mass-a-metre-away-is-placed-to-a-millimetre) placed one mass a metre away to 1.3 mm in depth and 0.8 mm across at $\SNR =
 10^3$. If the mass was known beforehand only to within about a metre in each direction, its depth is one of $1000/1.3 =
 770$ cases, worth 9.6 bits, and each coordinate across is worth 10.3 bits. The position is worth about 30 bits, of the
-same size as the 38 bits of a patch. A blurred image and a precise measurement are compatible because they spend the
-same few bits differently.
+same size as the 38 bits of a patch. A blurred image and a precise measurement are compatible because both hold about the
+same number of bits: the image spreads them over many patterns, and the measurement uses them on a few numbers.
 
 **A picture made by counting gravitons is limited by their number.** Another camera records the thermal glow of the
 Earth's interior by counting **gravitons**, the quanta of gravitational waves (Part 10). Each graviton lands in one of
@@ -529,19 +536,23 @@ $1.685\times10^6/1628 = 1035$.
   the bound $\tfrac12\log_2(1 + s^2)$, in Theorem 17.
 :::
 
-[^bits]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which counts 38 bits per patch and 22
+[^bits]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which counts 38 bits per patch and 22
     kilobytes at $10^{70}$.
 
-[^capacity]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equations
+[^capacity]: The bound for each ripple is Shannon's (1948) [@Shannon1948]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equations
     [](/paper/#eq:capacity-integral) and [](/paper/#eq:capacity).
 
-[^body]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XII, as its equation
+[^recoil]: Discussed in *The gravitational camera* (Mohsenvand 2026), in its section
+    [*The energy cost of a reading*](/paper/#sec:cost).
+
+[^body]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XII, as its equation
     [](/paper/#eq:hair-bits).
 
-[^kt]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which reads the cube as this law
+[^kt]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which reads the cube as this law
     in its [count of bits](/paper/#par:the-information-in-a-near-field-image).
 
-[^entropy]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XII, in its paragraph on
+[^entropy]: The case of two concentric balls had been studied before Skiba and Zahariuta treated spheroids, as their
+    abstract says. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XII, in its paragraph on
     [the number of bits](/paper/#par:the-number-of-bits).
 
 [^H]: An entropy is always written here with its argument, as $H(x)$. The bare $H$ of section 3.5 is the Wiener weight.

@@ -131,7 +131,7 @@ async function numbers() {
 	const ceilHole = (M * C * 3 * rs) / HBAR, ceilMoon = (M * C * 3 * Rm) / HBAR, bitsMax = 7 * Math.log2(ceilHole);
 	const cell = Rm * Math.cbrt((4 * Math.PI) / (3 * CELLS));
 	check(sci(ceilHole, 1) === '2.3e62' && bitsMax.toFixed(0) === '1450' && sci(ceilMoon, 1) === '2.6e72' && Math.abs(cell / 1e3 - 55) < 1, `(g) ${ceilHole} ${bitsMax} ${ceilMoon} ${cell}`);
-	has('| (g) the most any camera could read | 1450 bits at $2.3\\times10^{62}$ | at most $2.8\\times10^5$ cells at $2.6\\times10^{72}$ | 8.6, 13.8 |', '(g)');
+	has('| (g) at the rough ceiling | 1450 bits at $2.3\\times10^{62}$ | at most $2.8\\times10^5$ cells at $2.6\\times10^{72}$ | 8.6, 13.8 |', '(g)');
 	has('There pairs of held masses could resolve at most $2.8\\times10^5$ cells, each 55 km across', '(g)\'s cells');
 	// the rows' names, the table's first column
 	const steps = [...text.matchAll(/^\| \(([a-g])\) ([^|]*?) \|/gm)].map((m) => `(${m[1]}) ${m[2]}`);
@@ -153,7 +153,7 @@ const ROWS = [
 	['(d) the sums'],
 	['(e) the tremor'],
 	['(f) a weighing|after the tide'],
-	['(g) the most any|camera could read']
+	['(g) at the rough|ceiling']
 ];
 
 /** A label's TeX: text, with any $...$ set in maths. */

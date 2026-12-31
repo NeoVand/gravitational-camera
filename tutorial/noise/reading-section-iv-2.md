@@ -20,8 +20,9 @@ Fine detail fades on its way to the camera faster than coarse detail, and the ca
 all. So the blur of the best picture of an unknown scene shrinks only with the number of digits of the sensitivity:
 24° at a signal-to-noise ratio of a thousand, 14° at a million.
 
-A blurred picture can still measure a simple scene precisely: one mass a metre away is placed to a millimetre. The
-safes' readings show which safe holds the gold, and because mass is never negative they also weigh it.
+A blurred picture can still measure a simple scene precisely: one mass a metre away is placed to about a millimetre. The
+safes' readings show which safe holds the gold. Because mass is never negative, and the distance of the safes is known,
+they also weigh it.
 :::
 
 ## The best picture of a point is the pattern of a round pupil
@@ -73,18 +74,20 @@ ratio has: from $10^6$ to $10^{60}$ the cut-off moves only from 18 to 144. The e
 
 {{paper fig:resolution-law}}
 
-For an array at least as wide as the scene is deep, the blur is a fixed angle, independent of distance and of the
+For an array at least twice as wide as the scene is deep, the blur is a fixed angle, independent of distance and of the
 array's size. Only the product $kz$ enters, and the space below a flat camera has the geometry that makes this exact
 ([section 3.9](/tutorial/noise/positivity/#the-space-below-a-flat-camera-is-hyperbolic)).
 
-The gravity satellite GOCE tests the law: at $z = 254\unit{km}$ its map runs out of signal between spherical harmonic
+The law can be read off the gravity satellite GOCE: at $z = 254\unit{km}$ its map runs out of signal between spherical harmonic
 degrees $\ell = 280$ and $300$.[^goce] A pattern of **degree** $\ell$ on a sphere of radius $R = 6371\unit{km}$
 has crests about $2\pi R/\ell$ apart, so on the ground $k = \ell/R$ (section 2.2), and
 
 $$\begin{gathered}q_c = \frac{\ell z}{R} = \frac{280 \times 254}{6371} = 11.16\\ \text{to}\quad \frac{300 \times 254}{6371} = 11.96 .\end{gathered}$$
 
 Reading the cut-off equation backwards, $\SNR = e^{q_c}/\pi q_c$ is 2010 to 4160, and $4.43/q_c$ is 22.7° to 21.2°. On the
-ground the blur is $4.43\,z/q_c$, 101 to 94 km.
+ground the blur is $4.43\,z/q_c$, 101 to 94 km. An estimate that does not use the
+map, from the noise of the instrument and a rule of thumb for the Earth's field, puts the end of the signal at degree 245
+to 262 ([section 3.7](/tutorial/noise/blur-law/#what-the-law-means)).
 
 The filter keeps the noise out at a price. For a row of line masses at $10^6$ the blur is $3.79/17.84 = 0.212$ of the
 depth, and the picture dips to $-0.211$ of its peak beside each mass; between masses half a depth apart the dips add
@@ -136,23 +139,24 @@ $\SNR = 10^3$, $\mathcal R = 767$, and at one metre
 $$\frac{0.632 \times 1\unit{m}}{767} = 0.82\unit{mm}, \qquad \frac{1\unit{m}}{767} = 1.3\unit{mm}, \qquad
 \frac{2.24}{767} = 0.29\% .$$
 
-The mass is placed to within a millimetre while its image is 24° wide: precision depends on how fast the predicted
+The mass is placed to about a millimetre while its image is 24° wide: precision depends on how fast the predicted
 readings change when the mass moves, in units of the noise, and every one of the many readings moves a little, while
 the blur limits the picture of a scene that might hold anything.
 
-Two equal masses, by contrast, can be told from one only when they are farther apart than about
-$z/\sqrt{\mathcal R}$, because the difference they make grows as the square of their separation. The pair and a single
+Two equal masses, by contrast, can be told from one, at one noise standard deviation, only when they are farther apart than
+about $1.7\,z/\sqrt{\mathcal R}$, because the difference they make grows as the square of their separation. The pair and a single
 mass at its centre first differ in their quadrupole (sections [3.3](/tutorial/noise/measuring-a-number/#two-masses-are-hard-to-tell-from-one)
-and 2.3). At 1 m and $10^3$ the scale is $1\unit{m}/\sqrt{767} = 3.6\unit{cm}$, an order of magnitude only: there the
-two scenes predict readings 0.34 noise standard deviations apart. A test that errs one time in six needs them 2 apart,
+and 2.3). At 1 m and $10^3$ this is 6.2 cm. At $z/\sqrt{\mathcal R} = 1\unit{m}/\sqrt{767} = 3.6\unit{cm}$ the
+two scenes predict readings only 0.34 noise standard deviations apart. A test that errs one time in six needs them 2 apart,
 since the best rule errs 16% of the time when the noise carries the readings one standard deviation, halfway across.
 That takes 8.8 cm
 ([section 3.9](/tutorial/noise/positivity/#positivity-resolves-as-a-power-of-the-sensitivity-not-its-logarithm)).
 
 ## The safe is found quickly, but a cautious image cannot weigh it
 
-The steel safes, 1560 kg each, weigh ten times the gold. Along the camera's row the safes' largest reading is
-$6.4\times10^{-9}\unit{s^{-2}}$ and the gold's own $6.5\times10^{-10}\unit{s^{-2}}$ (section 1.4). With the empty room
+The two steel safes, 1560 kg each, together weigh ten times the gold. Along the camera's row the largest reading of the
+safes with the gold inside is $6.4\times10^{-9}\unit{s^{-2}}$, and the gold's own part is at most
+$6.5\times10^{-10}\unit{s^{-2}}$ (section 1.4). With the empty room
 and the safes subtracted, the scene is the bar of $0.3 \times 0.14 \times 0.4\unit{m}$ of gold,
 $19{,}300\unit{kg\,m^{-3}} \times 0.0168\unit{m^3} = 324\unit{kg}$.[^code] The array is $11\times11$ pixels $b = 10\unit{cm}$ apart, each reading five components of the tide, so it records 605
 numbers, each with noise $\sigma_n$. Each pixel stands for an area $b^2$, so the average over a patch of side $z$ has the noise $\sigma_nb/z$;
@@ -184,8 +188,11 @@ $$\begin{gathered}\ell_{\max} = 2 + \frac{\ln 10^3}{\ln 7} = 2 + \frac{6.91}{1.9
 or 1.98 m at 3.5 m, wider than the 1.4 m of floor between the safes. The second is that most of the uncertainty lies in
 fine patterns of mass that the data do not reach: those that move mass between neighbouring cells. Through them 177 kg
 of noise is let in and 707 kg of the prior's doubt is left behind, $\sqrt{177^2 + 707^2} = 729\unit{kg}$ (section 3.5).
-A uniform layer, by contrast, is among the best-measured patterns there (section 3.4). The posterior's spread depends on the array and the noise, never on the readings: it is $\pm489$ kg at $10^6$, and
-$\pm352$ kg for an array six metres across (section 3.5).
+A uniform layer, by contrast, is among the best-measured patterns there (section 3.4). The posterior's spread depends on the
+array, on the noise and above all on the prior, never on the readings. It is 729 kg because each cell was allowed 324 kg
+either way; with 100 kg either way it would be 241 kg, since the patterns that the data do not reach keep the spread that
+the prior gives them. With the prior of 324 kg it falls to $\pm489$ kg at $10^6$, and to $\pm352$ kg at the same ratio for
+an array six metres across (section 3.5).
 
 ::: derivation
 ### The worked inversion, as data
@@ -230,7 +237,7 @@ safe, and its separation grows from 797 to 23,600, thirty times, because its nea
 bar.[^turned] Appendix [A.1](/tutorial/appendices/numerical-methods/) derives these three and checks each by hand.
 :::
 
-## Positivity alone weighs the gold to $315 \pm 20$ kg
+## Positivity, with the depth known, weighs the gold to $315 \pm 20$ kg
 
 The Gaussian image lacks one fact: mass is never negative, so it allows plus five hundred kilograms of gold with minus
 five hundred spread round it. Neighbouring cells of $+500$ and $-500$ kg would move the readings by $D = 35$, which the
@@ -239,18 +246,20 @@ twelve cells, $-903$ kg spread thinly over 111 cells round it, and $+394$ kg ove
 only $D = 0.17$, and no linear image can forbid it
 ([section 3.9](/tutorial/noise/positivity/#a-linear-image-cannot-use-the-sign-of-mass)).
 
-**Non-negative least squares** finds the scene with the smallest misfit among those with no negative mass, and uses no
-prior ([section 3.9](/tutorial/noise/positivity/#non-negative-least-squares-keeps-only-the-masses-the-data-need)). It
-puts $315 \pm 20$ kg in the right safe and $0.3 \pm 2.0$ kg in the left (the mean and the spread over three thousand draws of the noise, made as
+**Non-negative least squares** finds the scene with the smallest misfit among those with no negative mass. It uses no
+prior on the size of the masses, and it is told, like the Gaussian image, that the mass lies in the plane of the safes ([section 3.9](/tutorial/noise/positivity/#non-negative-least-squares-keeps-only-the-masses-the-data-need)). It
+puts $315 \pm 20$ kg in the right safe and $0.35 \pm 1.9$ kg in the left (the mean and the spread over three thousand draws of the noise, made as
 [section 3.9](/tutorial/noise/positivity/#non-negative-least-squares-keeps-only-the-masses-the-data-need) describes). At $10^4$ the right safe
-holds $327.6 \pm 0.7$ kg; the small excess of 3.3 kg comes mostly from the bar's centre falling between grid points.
+holds $327.6 \pm 0.7$ kg; the small excess of 3.3 kg comes mostly from the bar's centre falling between grid points. The
+known depth matters: with five planes of cells, from 3.3 to 3.7 m, in place of the one at 3.5 m, the right safe holds
+$247 \pm 36$ kg at $10^3$ (a thousand draws, section 3.9).
 
 A scene made of a few compact masses is resolved down to separations that shrink as a power of the sensitivity, not its
 logarithm: among positive scenes, a small measured spread of mass forces the mass to lie near one point, so the
 separation that decides one mass or two scales as $z/\sqrt{\mathcal R}$
 ([section 3.9](/tutorial/noise/positivity/#positivity-resolves-as-a-power-of-the-sensitivity-not-its-logarithm)).
-Drawing the two apart improves more slowly, about as the cube root of the sensitivity, from $0.14\,z$ at $10^3$ to
-$0.016\,z$ at $10^6$. This is the mathematics of super-resolution of positive sources [@MorgenshternCandes2016], who
+Drawing the two apart improves more slowly, about as the cube root of the sensitivity: half the draws of the noise show two
+peaks at $0.14\,z$ at $10^3$ and at $0.016\,z$ at $10^6$. This is the mathematics of super-resolution of positive sources [@MorgenshternCandes2016], who
 proved that positive point sources on a fine grid are recovered stably by a positive fit as long as not too many crowd
 together, and of sparse ones [@Donoho1992]. The logarithmic law is the limit for a scene crowded with mass; the
 electrostatic analogue, whose charges have two signs, lacks this prior.
@@ -274,10 +283,10 @@ $\mathrm{kg\,m^{-2}}$ (a bare $\sigma$, not the noise $\sigma_n$), $\matter M$ i
 and $\sym{complex-quadrupole}{\matter Q_c}$ its **complex quadrupole**, in $\mathrm{kg\,m^2}$, with an error of order
 $(R/z)^2$ for a layer of width $R$ ([section 3.9](/tutorial/noise/positivity/#the-zeros-of-the-shear-survive-the-blur)).
 For the pair, $\matter Q_c = \matter md^2/2$ and $\matter M = 2\matter m$, so the zeros are $\pm i\,d/2$, exact. Noise
-places each to within about $z^2/2\mathcal Rd$, so the zeros separate two masses once $d$ exceeds about
-$z/\sqrt{2\mathcal R}$: 2.6 cm at 1 m and $10^3$.[^ruler]
+places each to within about $z^2/2\mathcal Rd$, so the two zeros stand clear of the midpoint between them once $d$ exceeds
+about $z/\sqrt{\mathcal R}$: 3.6 cm at 1 m and $10^3$.[^ruler]
 
-## Physics outside Part 3 caps the sensitivity near $10^{70}$
+## On a rough estimate, physics outside Part 3 caps the sensitivity near $10^{70}$
 
 A camera that fits within the distance $z$ to the scene without becoming a black hole has a mass below $zc^2/2G$, since
 a body of mass $M$ becomes a black hole when it fits inside its Schwarzschild radius $2GM/c^2$ (section 11.1). Its
@@ -299,6 +308,9 @@ The estimate is generous. A camera of mass $zc^2/2G$ three metres away has $3 \t
 $1.5\times10^{15}$ times $9.81\unit{m\,s^{-2}}$. A camera that pulls no harder than the Earth weighs
 $9.81 \times 9/G = 1.3\times10^{12}$ kg, and the ceiling falls with it to $1.7\times10^{55}$, where the blur is 1.91°:
 fifteen powers of ten widen the blur by only a quarter.
+
+The recoil that a reading leaves in the scene gives a lower ceiling, whatever the exposure: $2.3\times10^{44}$ for a person
+a metre away, where the blur is 2.35° ([section 8.6](/tutorial/quantum/quantum-limit/)).[^recoil]
 
 A mass $m$ behind a wall may be in a superposition of two places a distance $d$ apart, a state that holds both places
 at once (section 8.1). The two branches differ in their quadrupole by about $md^2$, because the centre of mass cannot
@@ -326,7 +338,8 @@ at $10^3$, 2.9% low, and 751 against 754 at $10^{10}$, 0.36% low.
 
 The patterns that survive the noise are the ripples with $q < q_c$, and there are $q_c^2/4\pi$ of them per area $z^2$:
 8.6 at $10^3$. Each carries on average $(q_c/3 - \tfrac12)/\ln2 = 4.3$ bits: about nine patterns of four bits each.[^mirror] The capacity is 200.9 bits at $10^6$ and $1.55\times10^4$ at $10^{30}$. At the
-ceiling of $10^{70}$ it is $1.78\times10^5$ bits, 22.3 kilobytes, spread over 2230 patterns of 79.8 bits. With
+rough ceiling of $10^{70}$ it is $1.78\times10^5$ bits, 22.3 kilobytes, spread over 2230 patterns of 79.8 bits, and at the
+lower ceiling of $2.3\times10^{44}$ it is $4.8\times10^4$ bits. With
 $q_c \approx \ln\SNR$ the information grows, eventually, as $(\ln\SNR)^3/12\pi\ln2$, because there are $q_c^2$
 patterns of $q_c$ bits; the approach is slow, 1.60 against 1.78 times $10^5$ bits at $10^{70}$.
 
@@ -357,12 +370,12 @@ the tidal metric of a sphere of sensors round the scene weighs a step in depth b
 across counts $5/2$ times as much
 ([section 3.9](/tutorial/noise/positivity/#inside-a-sphere-of-sensors-the-precision-of-a-place-has-the-geometry-of-poincares-ball)
 derives it and its counterpart for sensors of the pull). The
-flat array of section 3.9 has the same ratio of weights in its Fisher metric (section 3.3). The near field is where everyday things are visible, and it can never be
-sharp. Sharp images need waves.
+flat array of section 3.9 has the same ratio of weights in its Fisher metric (section 3.3). The near field shows everyday things, but its blur shrinks
+only with the logarithm of the sensitivity; a sharp image needs waves (Part 5).
 
 ## The capstone: imaging the locked safe from start to finish
 
-We follow the safe from the first readings to the limit of what any camera could see.
+We follow the safe from the first readings to a rough limit on what any camera could see.
 
 ![The locked safe in six panels. (a) The gold's own reading $\curv{\tE}_{xx}$ along a row of pixels, in
 $10^{-10}\unit{s^{-2}}$, against the noise of one reading at $\SNR = 10^3$ (the narrow band, $\pm0.35$) and 10 ($\pm35$,
@@ -370,10 +383,10 @@ wider than the chart, so its tint fills it); below, the two safes' scores $t$ at
 deviations apart, coloured as in section 3.3 (orange for the gold in the left safe, blue for the right), with the
 18.3% beyond the midline shaded. (b) The scene from above: the orange wedge is this array's blur, 32.4°; the grey
 lines bound the 24.0° blur of a wide array. (c) The whitened gains, largest first: 17 of the 231 stand above the noise
-(blue line); the smallest 113 are below what double precision resolves and are not drawn. (d) The Cramér–Rao ellipse of a
+(blue line); the smallest 113 fall below a cautious tolerance of double precision and are not drawn. (d) The Cramér–Rao ellipse of a
 point of gold, 25 kg by 9.1 cm; below, the mass the positive image finds in the right safe over 3000 draws, mean 315 kg
 (orange), true 324 kg (dashed). (e) The 38 bits of a patch: one for the safe (dark), four for the mass (orange). (f) The
-bar's face, 30 cm by 14 cm, drawn at the quantum ceiling by a wide array (left, blur 9 cm) and by this array (right,
+bar's face, 30 cm by 14 cm, drawn at the rough quantum ceiling by a wide array (left, blur 9 cm) and by this array (right,
 13 cm), with the true outline in a hairline. The wide array's blur has a ring below zero 8 to 14 cm from its centre,
 which takes most from the middle of the bar, so its image of the even bar is brightest about 8 cm either side of the
 middle: the two lobes are one bar.](tut-read-iv2-capstone){#fig:read-iv2-capstone}
@@ -391,8 +404,9 @@ the share of wrong choices, or cut it by more? Write a percentage down, then set
 the count settles. Compare the count with the predicted $P(Z > D/2)$ beside it.
 :::
 
-**(b) See the blur.** Finding the gold is not drawing it. At $10^3$ an array as wide as the scene is deep would blur
-every point by 24.0°, 1.47 m at 3.5 m, and this small camera by 32.4°, 1.98 m. Either is wider than the 1.4 m between
+**(b) See the blur.** Finding the gold is not drawing it. At $10^3$ a very wide array would blur
+every point by 24.0°, 1.47 m at 3.5 m (one twice as wide as the scene is deep comes within half a degree of this), and this
+small camera by 32.4°, 1.98 m. Either is wider than the 1.4 m between
 the safes, and far wider than the bar, which spans 4.4° from the array's centre.
 
 ::: derivation
@@ -429,8 +443,8 @@ transform of $H(q) = s^2/(1 + s^2)$, with $q = kz$ (section
 [3.7](/tutorial/noise/blur-law/#step-5-the-picture-of-a-point-is-the-pattern-of-a-round-opening)). At $\SNR = 10^{20}$
 the cut-off is $q_c = 51.13$ and the blur $4.43/q_c = 0.0866$ rad, or $4.96°$. Panel (d) convolves the picture of $S$,
 drawn against the two angles across the view, with this pattern as a function of angle, scaled so that the total of $S$
-is unchanged. For a scene at one depth this is the image that the Wiener filter of an array as wide as the scene is deep
-would give; for the safes and the room, whose parts lie at several depths, it shows what such an array could resolve,
+is unchanged. For a scene at one depth this is the image that the Wiener filter of an array much wider than the scene
+is deep would give; for the safes and the room, whose parts lie at several depths, it shows what such an array could resolve,
 not a reconstruction from simulated readings. The gold, 4.4° wide, still stands out through the steel.
 
 **The tide on a sphere.** Panel (e) draws the tide of the safes and the gold on the sphere about the camera that passes
@@ -460,16 +474,17 @@ because noise that would push a cell below zero is cut off while noise that push
 How good is $\pm20$ kg? If the gold were known to be one point, the Cramér–Rao bounds for this array at $10^3$ would be
 2.9 cm and 3.5 cm across, 9.1 cm in depth and $\pm25$ kg (sections 3.3 and 3.4). Depth and mass are almost confused,
 because a farther, heavier bar reads nearly the same; with the depth known, the mass bound falls to $\pm2.2$ kg. The
-positive image's 20 kg lies between the two. The endless plane's formulas would give 2.9 mm, 4.6 mm and 0.29% at this
+positive image is confined to the plane of the safes, so $\pm2.2$ kg is the bound to compare: the image, which is not told
+that the gold is one point, spreads nine times wider. The endless plane's formulas would give 2.9 mm, 4.6 mm and 0.29% at this
 depth, ten times better or more: that is the cost of a small camera.
 
 **(e) Count the bits.** The plane of the safes, 5 m by 2.5 m at 3.5 m, is about one patch of area
 $z^2 = 12.25\unit{m^2}$, so a wide array's data carry about 38 bits about it; this array's own 231 patterns carry
-39.[^bits] The answer "the right safe, $315 \pm 20$ kg" uses about one bit for the safe and $\log_2(324/20) = 4.0$ bits
+39 under the same prior.[^bits] The answer "the right safe, $315 \pm 20$ kg" uses about one bit for the safe and $\log_2(324/20) = 4.0$ bits
 for the mass: five of the thirty-eight.
 
-**(f) Reach the quantum ceiling.** For the gold itself, 324 kg watched for the age of the universe, the ceiling is
-$1.2\times10^{71}$. An array as wide as the scene is deep would then blur by 1.49°, 9 cm at 3.5 m, and this one by
+**(f) Reach the quantum ceiling.** For the gold itself, 324 kg watched for the age of the universe, the rough estimate
+of the ceiling is $1.2\times10^{71}$. A very wide array would then blur by 1.49°, 9 cm at 3.5 m, and this one by
 $\pi/86.1 = 2.09°$, 13 cm. Either would draw the bar as a blurred block, with no stamp on its face, though each patch
 would hold $1.9\times10^5$ bits.
 
@@ -481,7 +496,7 @@ the camera spends those bits on a few numbers and mass is never negative.**
 ### Practice
 
 **[3.7]** Rerun the sensitivity ceiling for a ball of 1 kg watched for one year. Find the ceiling $\matter M_sc^2\tau/\hbar$,
-the cut-off $q_c$ and the blur of an array as wide as the scene is deep.
+the cut-off $q_c$ and the blur of a very wide array.
 
 ::: solution
 A year is $3.156\times10^7$ s, so the ceiling is $1 \times (3.00\times10^8)^2 \times 3.156\times10^7/1.055\times10^{-34}
@@ -559,21 +574,25 @@ and $\pi/5.55 = 32.4°$, 1.98 m at 3.5 m.
 - Robert L. Parker, *Geophysical Inverse Theory* (Princeton, 1994), on non-uniqueness, regularization and positivity.
 :::
 
-[^iv]: First shown in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
+[^iv]: Discussed in *The gravitational camera* (Mohsenvand 2026), [Sec. IV](/paper/#sec:near-field).
 
 [^goce]: GOCE flew for four years from 2009, three of them at 254 km, and was then lowered to 224 km, where the same degrees
-    give a blur of 24° to 26°. First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+    give a blur of 24° to 26°. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*A flown gradiometer*](/paper/#par:a-flown-gradiometer).
 
 [^code]: The array, the bar and the noise follow Appendix A of *The gravitational camera* (Mohsenvand 2026),
     [*The worked inversion*](/paper/#par:the-worked-inversion).
 
-[^turned]: First shown in *The gravitational camera* (Mohsenvand 2026), App. A,
+[^turned]: Discussed in *The gravitational camera* (Mohsenvand 2026), App. A,
     [*The worked inversion*](/paper/#par:the-worked-inversion).
 
-[^ruler]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
+[^ruler]: For two equal masses the quadratic is the one that places the secondary critical curves of a double lens
+    [@Bozza2000]. Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV,
     [*The zeros of the shear*](/paper/#par:the-zeros-of-the-shear), as its equation [](/paper/#eq:shear-zeros), with
     Fig. [](/paper/#fig:buried-ruler) drawing the zeros as a buried ruler.
+
+[^recoil]: Discussed in *The gravitational camera* (Mohsenvand 2026), in its section
+    [*The energy cost of a reading*](/paper/#sec:cost).
 
 [^cap]: The integral and its closed form are equations [](/paper/#eq:capacity-integral) and [](/paper/#eq:capacity) of
     *The gravitational camera* (Mohsenvand 2026), Sec. IV.
@@ -581,5 +600,6 @@ and $\pi/5.55 = 32.4°$, 1.98 m at 3.5 m.
 [^mirror]: Each real number carries $\tfrac12\log_2(1 + s^2) \approx \log_2s$ bits, and $q_c^2/4\pi$ counts real
     numbers. A ripple and its mirror together carry $2\log_2s$, and there are half as many such pairs (section 3.8).
 
-[^bits]: The 39 bits are $\sum\tfrac12\log_2(1 + s_i^2)$ over the whitened gains $s_i$ of section 3.4; a finite patch is
-    not an endless sheet, so 39 and 38 agree in size only.
+[^bits]: The 39 bits are $\sum\tfrac12\log_2(1 + s_i^2)$ over the whitened gains $s_i$, with the prior of the blur law, one
+    mass of 324 kg per area $z^2$, which is 23 kg for each cell of 25 cm. With the 324 kg in each cell of section 3.4 the
+    sum is 90 bits. A finite patch is not an endless sheet, so 39 and 38 agree in size only.

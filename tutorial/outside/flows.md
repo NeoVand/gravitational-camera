@@ -1,9 +1,9 @@
 ---
 id: '2.8'
 title: 'Flows of mass: continuity, currents, toroidal and poloidal flows'
-question: 'Rolls of convection can churn inside a star or a planet''s core without making any magnetic part of the tide outside it, however fast they run, while a swirl about the axis always shows. Why?'
+question: 'Rolls of convection can churn inside a star or a planet''s core without making any magnetic part of the tide outside it, however fast they run, while a swirl about the axis shows unless its moments cancel. Why?'
 part: '2'
-requires: ['1.1', '1.3', '1.5', '1.6', '2.1', '2.2', '2.4', '2.5']
+requires: ['1.1', '1.3', '1.5', '1.6', '1.7', '2.1', '2.2', '2.4', '2.5']
 paper: [sec:near-field, eq:magnetic-point, eq:current-column, fig:silent-flows, tab:null, sec:second-order, eq:flow-bracket, eq:hidden-spin, fig:hidden-flow]
 figures: [fig:silent-flows]
 live: [hidden-flow]
@@ -16,12 +16,13 @@ the tide, $\curv{\tB}_{ij}$, is the second table of tides, in $\mathrm{s^{-2}}$,
 how gyroscopes at nearby points turn relative to one another (section 1.5's
 [ten numbers](/tutorial/newton/five-numbers/#a-pixel-that-also-reads-the-twist-records-ten-numbers)). Every confined
 flow that is the same all round an axis and turns in its meridian planes is silent outside, however fast it runs,
-while a swirl about the axis always shows.[^first]
+while a swirl about the axis shows unless its moments cancel, as they do when inner and outer layers turn opposite
+ways by the right amounts.[^first]
 
 {{paper fig:silent-flows}}
 
 The shading spans four decades, down to $10^{-4}$ of the swirl's largest value, and the rolls stay below the lightest
-shade. Why can rolls run unseen while a swirl always shows? The answer is a second null space, the twin of the density's
+shade. Why can rolls never be seen, while a swirl usually can? The answer is a second null space, the twin of the density's
 in section 2.5.
 
 ::: plain
@@ -32,7 +33,7 @@ is the same all round an axis, a steady flow has a swirl, which carries matter r
 up, across, down and back in the planes that contain the axis. The rolls leave the potential outside with no turning at
 all, so they are invisible however fast they run, while the swirl carries angular momentum, and that shows. Even a
 swirl can hide: a ball turning one way inside a shell turning the other way shows nothing outside when their
-amounts of turning are equal.
+angular momenta are equal and opposite.
 :::
 
 ## A flow of mass is a mass flux, and mass is conserved
@@ -382,8 +383,8 @@ $\partial_q\partial_j(1/|\vect x - \vect y|) = (3X_qX_j - X^2\delta_{qj})/X^5$, 
 times the cube's volume; $\curv{\tB}$ follows by the curl and the symmetric sum. The profile's smoothness at the
 surface makes this simple sum accurate. Over the figure's square of the meridian plane, $4R$ on a side, at every point
 farther than $1.1R$ from the centre, the sum for the swirl agrees with the exact spin dipole to 3 parts in $10^7$. The sum for the rolls is at most
-$5.0 \times 10^{-5}$ of the swirl's largest value, on the equator at $1.1R$, and there it shrinks about fourteen times
-when the cubes are halved in side. So what remains of the rolls is the error of the sum, and their field outside is zero.
+$5.0 \times 10^{-5}$ of the swirl's largest value, on the equator at $1.1R$, where it is about fourteen times
+smaller than with cubes of twice the side. So what remains of the rolls is the error of the sum, and their field outside is zero.
 
 **Two scenes.** Take a ball of uniform density at rest, and the same ball with rolls running inside it. A uniform density with $\nabla\cdot\matter{\vect J} = 0$ has $\nabla\cdot\vect v = 0$, so the matter moves without
 crowding: the density at every point is the same in both scenes at every instant, and so is $\curv{\tE}$ outside. The
@@ -593,12 +594,12 @@ $2a^7/R^7 = 2^{-2/5} = 0.758$, so the factor is $0.242$, and $\tfrac{32}{35} \ti
   split of a field with no divergence into a toroidal and a poloidal part, and when the two scalar functions are unique.
 :::
 
-[^first]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:silent-flows).
+[^first]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, Fig. [](/paper/#fig:silent-flows).
 
-[^mp]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equations [](/paper/#eq:magnetic-point) and
+[^mp]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, equations [](/paper/#eq:magnetic-point) and
     [](/paper/#eq:current-column).
 
-[^hs]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, equation [](/paper/#eq:hidden-spin).
+[^hs]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. XIII, equation [](/paper/#eq:hidden-spin).
 
 [^tab]: *The gravitational camera* (Mohsenvand 2026), Table [](/paper/#tab:null).
 

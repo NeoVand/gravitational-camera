@@ -19,8 +19,9 @@ inside falls with the box, so no instrument inside can detect that pull, or the 
 can measure?[^scene]
 
 The answer is the tide, the difference in gravity between nearby points, and it is what one pixel of the gravitational
-camera records. A person swaying beside the mirrors of LIGO, the observatory that detects gravitational waves, makes a
-tidal signal far larger than the waves themselves, a disturbance that LIGO must keep out and that the camera records.
+camera records. A person swaying beside a mirror of LIGO, the observatory that detects gravitational waves, moves the
+mirror far more than the waves do, though too slowly for LIGO to notice. The pull of nearby things, which LIGO must
+avoid, is what the camera records.
 
 ![A person of 70 kg stands with their centre of mass (the quartered mark, at the height of the hips) 1 m from the
 centre of a ring of twelve small free balls. The person's tide stretches the ring along the line to the person and
@@ -37,8 +38,8 @@ the nearest ball is pulled a little harder than the farthest, so the ring is str
 The balls at the two sides are both pulled toward the centre of the mass, so they move slightly toward each other,
 and the ring is squeezed across that line.
 
-This difference in gravity between nearby places is called the **tide**. Falling cannot remove it, so it is what
-every detector of gravity measures. It is a table of numbers with three rows and three columns, one for each
+This difference in gravity between nearby places is called the **tide**. Falling cannot remove it, so it is what a
+freely falling detector measures. It is a table of numbers with three rows and three columns, one for each
 direction in space, and it weakens with the cube of the distance. Beside a single mass the stretch along the line is
 exactly as large as the two squeezes across it put together.
 :::
@@ -337,7 +338,7 @@ apparent tide that comes from the motion of the frame and not from any mass. Tur
 $5.3 \times 10^{-9}\unit{s^{-2}}$, more than half the person's tide, so the camera's pixels hold their axes still with
 gyroscopes.[^rotation]
 
-## A swaying person makes the signal that LIGO must keep out
+## A swaying person strains a detector far more than a gravitational wave does {#a-swaying-person-makes-the-signal-that-ligo-must-keep-out}
 
 Suppose now that the person sways toward the ring and away from it, by 5 cm, once a second. The tide then changes in
 time, and an instrument that compares lengths can see the change. **LIGO**, the Laser Interferometer
@@ -386,12 +387,15 @@ of the two strains, is
 
 $$\frac{\delta\curv{\tE}_{xx} - \delta\curv{\tE}_{yy}}{\omega^2} = \frac{1.5 \times 1.40 \times 10^{-9}}{39.5} = 5.3 \times 10^{-11}.$$
 
-This is about fifty billion times the $10^{-21}$ of the waves that LIGO detects.[^conventions] The real LIGO, whose
-long arms let the person pull on only the nearest mirror, would read less, but still millions of times the strain of
-its waves.[^long-arms] Both signals are changes of the tidal tensor read as changes in the lengths of the arms, and
-LIGO's one number cannot tell a lorry driving past from a distant collision of black holes, so
-people and vehicles are kept away from its mirrors [@ThorneWinstein1999]. The disturbance that LIGO must keep out is
-the signal that the camera records.
+This is about fifty billion times the $10^{-21}$ of the waves that LIGO detects.[^conventions] In the real LIGO,
+whose arms are so long that the person pulls on only the nearest mirror, the strain is smaller, but still millions of
+times that of the waves.[^long-arms] LIGO does not record it, because it listens only above about 10 Hz, and the sway is
+slower. The sudden jerks at the start and the end of each footstep do reach that range, up to about 25 Hz, and this is
+why people are kept some 10 m, and vehicles some 30 m, from its mirrors [@ThorneWinstein1999].
+
+The person's tide and the tide of a wave are both changes of the tidal tensor, read as changes in the lengths of the
+arms. So one reading of LIGO's one number, at one instant, cannot tell a lorry driving past from a distant collision of
+black holes. The pull that LIGO must avoid is the signal that the camera records.
 
 ::: try {#tidal-ring}
 The figure opens with a mass of 70 kg one metre from a ring of twelve free balls, and above the ring it asks you for
@@ -401,7 +405,8 @@ for a single mass the ratio of stretch to squeeze stays at $-2 : 1$ wherever you
 :::
 
 **The idea to keep: gravity at one point can be cancelled by falling, but its difference between nearby points cannot.
-That difference, $\curv{\tE}_{ij} = \partial_i\partial_j\field\Phi$, is what every detector of gravity measures.**
+That difference, $\curv{\tE}_{ij} = \partial_i\partial_j\field\Phi$, is what a freely falling
+detector of gravity measures.**
 
 ::: problems
 ### Practice
@@ -570,7 +575,7 @@ alike to a few parts in a billion.
 
 [^eotvos]: The roman E of the unit, named after Loránd Eötvös (see the history box), is not the tensor $\curv{\tE}$.
 
-[^brightness]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^brightness]: Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:tidal-brightness).
 
 [^sources]: Mean densities, radii and distances from NASA's planetary fact sheets. The Sun's distance is the
@@ -588,7 +593,7 @@ alike to a few parts in a billion.
 [^exact]: The exact change is 13.6 per cent for a step back and 16.6 per cent for a step forward.
 
 [^conventions]: One arm alone changes by $3.55 \times 10^{-11}$. Counted as the strain $h$ of a gravitational wave,
-    which changes each arm by $h/2$, the sway gives $h = 7.1 \times 10^{-11}$ (the last problem). First shown in *The
+    which changes each arm by $h/2$, the sway gives $h = 7.1 \times 10^{-11}$ (the last problem). Discussed in *The
     gravitational camera* (Mohsenvand 2026), Sec. II.
 
 [^long-arms]: A person 1 m beyond an end mirror pulls on that mirror alone, with

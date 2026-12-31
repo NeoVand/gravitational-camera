@@ -374,6 +374,11 @@ export const plainLinks: PlainLink[] = [
 	},
 
 	// Section XVI
+	{ section: 'sec:cost', phrase: 'an imaginary microscope', chapter: '8.6' },
+	{ section: 'sec:cost', phrase: 'the camera takes the same picture of both', chapter: '13.1' },
+	{ section: 'sec:cost', phrase: 'pictures of many identical copies of the body', chapter: '8.1' },
+
+	// Section XVII
 	{
 		section: 'sec:front-camera',
 		phrase: 'How much energy does it leave behind?',
@@ -387,7 +392,7 @@ export const plainLinks: PlainLink[] = [
 		anchor: 'no-distribution-of-positive-mass-has-the-holes-first-three-sums'
 	},
 
-	// Section XVII
+	// Section XVIII
 	{ section: 'sec:null-camera', phrase: 'a very short gravitational wave', chapter: '13.5' },
 	{
 		section: 'sec:null-camera',
@@ -402,7 +407,7 @@ export const plainLinks: PlainLink[] = [
 		anchor: 'clocks-higher-up-run-faster-clocks-read-the-potential'
 	},
 
-	// Section XVIII
+	// Section XIX
 	{ section: 'sec:work-camera', phrase: 'time to get back', chapter: '5.2' },
 	{
 		section: 'sec:work-camera',
@@ -411,20 +416,20 @@ export const plainLinks: PlainLink[] = [
 		anchor: 'a-changing-tide-loses-energy-through-the-horizon'
 	},
 
-	// Section XIX
+	// Section XX
 	{ section: 'sec:camera-record', phrase: 'how large the black hole is', chapter: '11.1' },
 	{ section: 'sec:camera-record', phrase: 'the least work for a short push', chapter: '4.5' },
 
-	// Section XX
+	// Section XXI
 	{ section: 'sec:camera-thermal', phrase: 'a quantum system', chapter: '8.1' },
 	{ section: 'sec:camera-thermal', phrase: 'a horizon area', chapter: '11.3' },
 	{ section: 'sec:camera-thermal', phrase: 'fluctuations of the shear', chapter: '8.7' },
 
-	// Section XXI
+	// Section XXII
 	{ section: 'sec:wave-camera', phrase: 'the law of the wave', chapter: '5.1' },
 	{ section: 'sec:wave-camera', phrase: 'a sheet that can vibrate', chapter: '4.3' },
 
-	// Section XXII
+	// Section XXIII
 	{
 		section: 'sec:camera-limits',
 		phrase: 'the area of a black hole',
@@ -438,7 +443,7 @@ export const plainLinks: PlainLink[] = [
 		anchor: 'a-changing-tide-loses-energy-through-the-horizon'
 	},
 
-	// Section XXIII
+	// Section XXIV
 	{ section: 'sec:camera-stability', phrase: 'disturbances in a black hole', chapter: '11.4' },
 	{
 		section: 'sec:camera-stability',

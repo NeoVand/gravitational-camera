@@ -155,7 +155,7 @@ export async function chapter(check) {
 	check((1 + LOW.a * 0.002 + LOW.b * 0.002 ** 2).toFixed(3) === '1.013' && Math.abs(LOW.a / (2 * Math.PI) - 1) < 0.01, `the low end: ${LOW.a}, ${LOW.b}`);
 
 	// ---- the response, in units of M r_s^2 (GM/c^3)^2, in SI for an arbitrary mass and frequency
-	has('$$\\boxed{\\;\\mathrm{Im}\\,\\chi(\\omega) = \\frac{5c^5\\,\\Gamma_2(\\omega)}{16\\,G\\omega^5}\\;} ,$$', 'Im chi');
+	has('$$\\boxed{\\;\\mathrm{Im}\\,\\chi(\\omega) = \\frac{5c^5\\,\\Gamma_2(\\omega)}{16\\,G\\omega^5}\\;} .$$', 'Im chi');
 	has('$$\\boxed{\\;\\mathrm{Im}\\,\\chi = \\nu\\omega\\;} .$$', 'the friction law');
 	has('$G\\matter M\\omega/c^3 \\approx 0.5$ it falls as $\\omega^{-5}$', 'the fall');
 	{

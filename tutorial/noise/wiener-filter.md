@@ -230,7 +230,8 @@ place the gold are shrunk toward zero.
 The 729 kg is 177 kg of noise that the guess lets in and 707 kg of the prior's doubt about the weak patterns, added as
 independent squares: $\sqrt{177^2 + 707^2} = 729\unit{kg}$. The sharp cut of section
 [3.4](/tutorial/noise/symmetric-matrices/#every-linear-camera-is-a-set-of-patterns-gains-and-blind-spots), which keeps the 17 strongest patterns whole, gives about 746 kg, so the
-smooth weight does a little better.
+smooth weight does a little better. The 729 kg depends above all on the prior, which is a choice. With 100 kg allowed in
+each cell in place of 324 kg, the same data and the same noise leave 241 kg; with 1000 kg they leave 2130 kg.
 
 ## Independent ripples can be filtered one at a time
 
@@ -366,7 +367,8 @@ We want to know what a linear estimate cannot do.
 must draw negative mass. The Gaussian prior allows it too: a cell may hold plus five hundred kilograms of gold with
 minus five hundred spread round it, and that is where the $\pm730$ kg hides. Requiring positive mass makes the rule
 non-linear, and for the safe it pays: the positive image puts $315 \pm 20$ kg in the right-hand safe (the mean and
-spread over the noise), where the Wiener filter puts 228 kg on average, with the posterior's spread of 729 kg. The
+spread over the noise), where the Wiener filter puts $228 \pm 177$ kg over the same noise, with a posterior 729 kg wide.
+Both are told that the mass lies in the plane of the safes. The
 prior of point masses is not Gaussian, so the best linear guess is not the best guess. Section 3.9 treats positivity.
 
 **The guess is built from the camera's own kernels.** We go back to [](#eq:posterior) and move the matrix inverse to
@@ -485,7 +487,10 @@ because $Q\,\sigma_x^2I\,Q^{\mathsf T} = \sigma_x^2I$ for any rotation $Q$. So t
 $(x_1 \pm x_2)/\sqrt2$, are independent, each with the variance $\sigma_x^2$. Then $s_\pm^2 = \sigma_x^2/\sigma_n^2(1
 \pm \gamma)$: $2/3$ for the sum and 2 for the difference, kept with $H_+ = 0.4$ and $H_- = 2/3$. Turning back,
 
-$$\hat x_1 = \tfrac12\bigl[0.4\,(y_1 + y_2) + \tfrac23(y_1 - y_2)\bigr] = 0.533\,y_1 - 0.133\,y_2 ,$$
+$$\begin{aligned}
+\hat x_1 &= \tfrac12\bigl[0.4\,(y_1 + y_2) + \tfrac23(y_1 - y_2)\bigr]\\
+&= 0.533\,y_1 - 0.133\,y_2 ,
+\end{aligned}$$
 
 and $\hat x_2$ with $y_1$ and $y_2$ exchanged. The difference, which the shared noise spares, is kept more, as in the
 gradiometer of section 3.1.
@@ -523,10 +528,12 @@ then falls, so the equation has one root below $q = 1$ and one above. At $\SNR =
   mean as a weighted sum of kernels.
 :::
 
-[^wiener]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
+[^wiener]: The filter is N. Wiener's (*Extrapolation, Interpolation, and Smoothing of Stationary Time Series*, 1949).
+    Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, as its equation
     [](/paper/#eq:wiener), with the cut-off of its equation [](/paper/#eq:cutoff).
 
-[^core]: First shown in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which also gives the positive image of
+[^core]: In geodesy, F. Sansò, R. Barzaghi and C. C. Tscherning studied the Earth's density of least squared size, which
+    is harmonic (*Geophysical Journal of the Royal Astronomical Society* 87, 123, 1986). Discussed in *The gravitational camera* (Mohsenvand 2026), Sec. IV, which also gives the positive image of
     the safe.
 
 [^from-blur-law]: Section 3.7 puts the prior of randomly placed point masses into $s^2 = T^2S_\sigma/N_0$; this
