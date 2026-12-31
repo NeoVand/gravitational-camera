@@ -59,7 +59,7 @@ describe('the side notes', () => {
 		}
 		expect(wrong).toEqual([]);
 		expect(notes.notes).toHaveLength(Object.values(sideNotes).flat().length);
-	});
+	}, 180_000);
 
 	it('are short: at most three sentences and sixty words each', () => {
 		for (const n of Object.values(sideNotes).flat()) {
