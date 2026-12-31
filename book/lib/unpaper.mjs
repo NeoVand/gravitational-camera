@@ -1,5 +1,5 @@
 // The book stands on its own: nothing in it names the research paper the tutorial serves. The tutorial's Markdown
-// does, for the site (a side note "First shown in The gravitational camera (Mohsenvand 2026), Sec. IV, as its
+// does, for the site (a side note "Discussed in The gravitational camera (Mohsenvand 2026), Sec. IV, as its
 // equation (12)", a link to a paragraph of the paper, "the paper's Figure 23"). This pass removes, from a section's
 // pandoc tree, every sentence that names the paper or points into it, in the text, the notes, the captions, the tables,
 // the exercises and the further reading. A note left empty goes with its mark, a paragraph left empty goes, and every
@@ -12,7 +12,7 @@
 // book numbers as its own).
 
 const ABBREV = /^(?:Sec|Secs|Fig|Figs|Eq|Eqs|App|Ref|Refs|al|e\.g|i\.e|cf|vs|Ch|Phys|Rev|Lett|Vol|vol|p|pp|No|no|Dr|Mr|Mrs|St|Proc|Astrophys|Class|Quantum|Grav|Nucl|Math|Ann|Nat|J|Am|Soc|Lond|Ser|ed|eds|approx|ca|Jr)\.$/;
-const ROMAN = /^\(?(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV|XV|XVI)(?:[,.;:)]*|–[IVX]+[,.;:)]*)$/;
+const ROMAN = /^\(?(?:X{0,2}(?:IX|IV|V?I{1,3}|V)|X{1,2})(?:[,.;:)]*|–[IVX]+[,.;:)]*)$/;
 
 const text = (inl) => {
 	let s = '';

@@ -9,7 +9,7 @@
 //   --jobs N             parallel pandoc and figure jobs (default 4)
 //   --no-pdf             convert only, do not run LaTeX
 //   --no-cover           leave out the cover (book/cover/cover.pdf, trimmed of its bleed), which is otherwise page one
-//   --runs N             at most N LuaLaTeX runs (default 4)
+//   --runs N             at most N LuaLaTeX runs (default 7; it stops as soon as the layout settles)
 //
 // Reads tutorial/book.yaml (parts → chapters → sections), tutorial/parts.yaml (each section's file),
 // tutorial/glossary.yaml (index), paper/main.aux and the paper's .tex (numbers, figures, equations),
@@ -33,7 +33,7 @@ const flag = (name) => args.includes(`--${name}`);
 const JOBS = Number(opt('jobs', 4));
 const COLOUR = opt('colour', 'two');
 const FONT = opt('font', 'lm');
-const RUNS = Number(opt('runs', 4));
+const RUNS = Number(opt('runs', 7));
 const ONLY = opt('parts', '')
 	.split(',')
 	.map((s) => s.trim())
@@ -59,6 +59,24 @@ const appendices = !ONLY.length || ONLY.includes('A') ? allAppendices : [];
 const allSections = new Set([...front, ...book.parts.flatMap((p) => p.chapters.flatMap((c) => c.sections.map((s) => String(s.id)))), ...allAppendices]);
 const sections = [...front, ...parts.flatMap((p) => p.chapters.flatMap((c) => c.sections.map((s) => String(s.id)))), ...appendices];
 const included = new Set(sections);
+// each part of the site is a run of whole chapters of the book: part id → its first and last chapter
+const partSpans = new Map();
+{
+	const sitePart = new Map(catalogue.parts.flatMap((p) => p.chapters.map((c) => [String(c.id), String(p.id)])));
+	let k = 0;
+	for (const p of parts) {
+		if (p.id === 'Prologue') continue;
+		for (const ch of p.chapters) {
+			k++;
+			const of = new Set(ch.sections.map((s) => sitePart.get(String(s.id))));
+			if (of.size > 1) throw new Error(`tutorial/book.yaml: chapter "${ch.title}" mixes the site's parts ${[...of].join(', ')}`);
+			const [t] = of;
+			const span = partSpans.get(t);
+			if (span && span[1] !== k - 1) throw new Error(`tutorial/book.yaml: the site's part ${t} is not one run of chapters`);
+			partSpans.set(t, span ? [span[0], k] : [k, k]);
+		}
+	}
+}
 for (const id of sections) if (!entries.has(id)) throw new Error(`tutorial/book.yaml: section ${id} is not in tutorial/parts.yaml`);
 
 // ---- pass 1: every file as pandoc's tree (cached by content) ---------------------------------------------------------
@@ -219,6 +237,9 @@ const paperFigureHome = (fig) => paperFigs.get(fig)?.find((e) => included.has(e.
 const figureScales = existsSync(path.join(BOOK, 'figure-scales.yaml')) ? (readYaml(path.join(BOOK, 'figure-scales.yaml')) ?? {}) : {};
 const converted = new Map();
 const counts = { exercises: 0, figures: 0 };
+// every tutorial number turned into the book's by its form alone, and every one left to another work, for reading over
+const numbersRead = [];
+const words = (xs) => xs.map((x) => (x.t === 'Str' ? x.c : x.t === 'Space' || x.t === 'SoftBreak' ? ' ' : x.t === 'RawInline' ? (/\\ref\*?\{sec:/.test(x.c[1]) ? '¤' : '') : '·')).join('');
 await pool(sections, JOBS, async (id) => {
 	const r = convertSection({
 		id,
@@ -242,6 +263,8 @@ await pool(sections, JOBS, async (id) => {
 		figurePdf: (name) => figurePdfs.get(name),
 		figureReferenced: (fid) => referencedFigures.has(fid),
 		glossary: termsBySection.get(id) ?? [],
+		partSpan: (t) => partSpans.get(t),
+		numberLog: (rule, out, k) => numbersRead.push(`${id}\t${rule}\t${words(out.slice(Math.max(0, k - 10), k))}⟦${out[k].c}⟧${words(out.slice(k + 1, k + 7))}`),
 		warn
 	});
 	counts.exercises += r.counts.exercises;
@@ -262,6 +285,8 @@ await pool(sections, JOBS, async (id) => {
 	}
 	converted.set(id, { ...out, titleText: r.titleText, firstDrawing: r.firstDrawing });
 });
+writeFileSync(path.join(BUILD, 'numbers.txt'), numbersRead.sort().join('\n') + '\n');
+log(`section numbers: ${numbersRead.filter((l) => !l.includes('\tleft')).length} read by their form, ${numbersRead.filter((l) => l.includes('\tleft')).length} left to other works (book/build/numbers.txt)`);
 log(`converted ${converted.size} sections: ${counts.figures} figures, ${counts.exercises} exercises`);
 
 /**
@@ -482,32 +507,45 @@ const lualatex = async (k) => {
 	const t = performance.now();
 	const r = await sh('lualatex', ['-interaction=nonstopmode', '-file-line-error', 'main.tex']);
 	log(`lualatex run ${k}: ${((performance.now() - t) / 1000).toFixed(0)} s${r.err ? ' (with errors)' : ''}`);
+	// a failed run leaves its log beside the last one's: the next run writes over main.log
+	if (r.err) copyFileSync(path.join(texDir, 'main.log'), path.join(BUILD, `failed-run-${k}.log`));
+	failed = Boolean(r.err);
 	return readFileSync(path.join(texDir, 'main.log'), 'latin1');
 };
+let failed = false;
+// LaTeX asks for another run while a page number, a label or a citation still moves
+const unsettled = (l) => /Rerun to get|Label\(s\) may have changed|Please rerun/.test(l);
 let texlog = await lualatex(1);
 const b = await sh('biber', ['--quiet', 'main']);
 if (b.err) warn(`biber: ${(b.stdout + b.stderr).split('\n').filter((l) => /ERROR|WARN/.test(l)).slice(0, 5).join(' | ')}`);
-const mi = await sh('makeindex', ['-q', '-s', path.join(BOOK, 'tex', 'gcbook.ist'), 'main.idx']);
-if (mi.err) warn(`makeindex: ${mi.stderr}`);
 for (let k = 2; k <= RUNS; k++) {
+	// the index is made again before every run, from the page numbers of the run before
+	const mi = await sh('makeindex', ['-q', '-s', path.join(BOOK, 'tex', 'gcbook.ist'), 'main.idx']);
+	if (mi.err) warn(`makeindex: ${mi.stderr}`);
 	texlog = await lualatex(k);
-	if (k >= 3 && !/Rerun to get|Label\(s\) may have changed|Please rerun|rerunfilecheck/.test(texlog)) break;
-	if (k === 2) await sh('makeindex', ['-q', '-s', path.join(BOOK, 'tex', 'gcbook.ist'), 'main.idx']);
+	if (k >= 3 && !failed && !unsettled(texlog)) break;
 }
 
 const errors = [...texlog.matchAll(/^(?:\S+:\d+: |! )(.*)$/gm)].map((m) => m[1]);
 const missing = [...new Set([...texlog.matchAll(/Missing character: There is no (.+?) \(U\+([0-9A-F]+)\)/g)].map((m) => `${m[1]} U+${m[2]}`))];
 const undefinedRefs = [...new Set([...texlog.matchAll(/Reference `([^']+)' on page \d+ undefined/g)].map((m) => m[1]))];
 const undefinedCites = [...new Set([...texlog.matchAll(/Citation '([^']+)' on page \d+ undefined/g)].map((m) => m[1]))];
+if (failed) warn(`lualatex: the last run failed (book/build/failed-run-*.log); the PDF is not to be used`);
+if (unsettled(texlog)) warn(`lualatex: page numbers still moved in the last run; build again, or with --runs ${RUNS + 3}`);
 const overfull = (texlog.match(/^Overfull \\hbox/gm) ?? []).length;
 const pdf = path.join(texDir, 'main.pdf');
 const name = ONLY.length ? `subset-${ONLY.join('-')}.pdf` : 'the-gravitational-camera.pdf';
 ensureDir(OUT);
 let pages = '?';
+let damaged = false;
 if (existsSync(pdf)) {
 	copyFileSync(pdf, path.join(OUT, name));
 	const info = await sh('pdfinfo', [pdf]);
 	pages = info.stdout.match(/Pages:\s+(\d+)/)?.[1] ?? '?';
+	// read the whole file once: a drawing damaged as it was written shows as a syntax error (30 Dec 2026, Figure 0.2)
+	const read = await sh('pdftotext', [pdf, '/dev/null']);
+	damaged = /Syntax Error/.test(read.stderr);
+	if (damaged) warn('the PDF has damaged pages (pdftotext reports syntax errors); build again');
 }
 report();
 console.log(`\nLaTeX: ${errors.length} errors, ${undefinedRefs.length} undefined references, ${undefinedCites.length} undefined citations, ${missing.length} missing glyphs, ${overfull} overfull lines`);
@@ -516,4 +554,4 @@ if (undefinedRefs.length) console.log(`  undefined: ${undefinedRefs.slice(0, 15)
 if (undefinedCites.length) console.log(`  uncited: ${undefinedCites.slice(0, 15).join(', ')}`);
 if (missing.length) console.log(`  missing glyphs: ${missing.slice(0, 20).join(', ')}`);
 log(`book/out/${name}: ${pages} pages`);
-process.exit(errors.length ? 1 : 0);
+process.exit(errors.length || failed || damaged ? 1 : 0);

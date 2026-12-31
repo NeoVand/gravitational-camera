@@ -23,6 +23,8 @@ import { plain, words, texEscape } from './util.mjs';
 import { paperInText, paperPlace } from './paper.mjs';
 
 const Str = (c) => ({ t: 'Str', c });
+/** A space, or a line's end in the source. */
+const isGap = (n) => n?.t === 'Space' || n?.t === 'SoftBreak';
 const Raw = (c) => ({ t: 'RawInline', c: ['latex', c] });
 const RawB = (c) => ({ t: 'RawBlock', c: ['latex', c] });
 const Plain = (c) => ({ t: 'Plain', c });
@@ -228,7 +230,8 @@ export function convertSection(ctx) {
 				? `\\hyperref[${label}]{\\ref*{${secLabel(tid)}}}`
 				: `\\ref{${secLabel(tid)}}`;
 		if (!text.length) return { out: [Str(front ? '' : 'section '), Raw(ref)], numbered: true };
-		const numbered = numberize(mapped, tid, ref);
+		// the link's own words, its number still the tutorial's: "section 1.4" becomes "section 2.2" and needs no pointer
+		const numbered = numberize(withNumbers(false, () => inlines(text)), tid, ref);
 		if (numbered) return { out: numbered, numbered: true };
 		const target = label ?? secLabel(tid);
 		const xref = front ? `\\gcxrefp{${texEscape(words(text))}}{${target}}` : `\\gcxref{${texEscape(words(text))}}{${target}}`;
@@ -369,13 +372,13 @@ export function convertSection(ctx) {
 		for (const n of list ?? []) {
 			if (n.t === 'Link' && String(n.c[2][0]).startsWith('/tutorial/')) {
 				const r = tutorialLink(n.c[1], n.c[2][0]);
-				if (r.numbered && out.length >= 2 && out[out.length - 1].t === 'Space' && out[out.length - 2].t === 'Str') {
+				if (r.numbered && out.length >= 2 && isGap(out[out.length - 1]) && out[out.length - 2].t === 'Str') {
 					const w = out[out.length - 2].c.match(/^(\W*)([cC])hapter(s?)$/);
 					if (w) {
 						out[out.length - 2] = Str(`${w[1]}${w[2] === 'C' ? 'S' : 's'}ection${w[3]}`);
 						// "reading chapter R4" → "section 12.1"
 						const r2 = out[out.length - 4];
-						if (out.length >= 4 && out[out.length - 3].t === 'Space' && r2?.t === 'Str' && /^(\W*)[rR]eading$/.test(r2.c)) {
+						if (out.length >= 4 && isGap(out[out.length - 3]) && r2?.t === 'Str' && /^(\W*)[rR]eading$/.test(r2.c)) {
 							const cap = /^\W*R/.test(r2.c);
 							const lead = r2.c.match(/^(\W*)/)[1];
 							out.splice(out.length - 4, 2);
@@ -391,7 +394,7 @@ export function convertSection(ctx) {
 			if (Array.isArray(r)) out.push(...r);
 			else out.push(r);
 		}
-		return st.numbers ? plainNumbers(out) : out;
+		return st.numbers ? siteParts(bareNumbers(plainNumbers(out))) : out;
 	}
 	const withNumbers = (on, fn) => {
 		const saved = st.numbers;
@@ -404,12 +407,25 @@ export function convertSection(ctx) {
 	};
 
 	/**
-	 * "section 4.5", "sections 4.5 and 4.6", "chapters 13.1–13.3", "section R9b" written as plain text: each tutorial
-	 * number becomes the book's (\ref to the section), and "chapter" becomes "section" (or "appendix").
+	 * "section 4.5", "sections 4.5 and 4.6", "chapters 13.1–13.3", "section R9b", "section 4.5's" written as plain text:
+	 * each tutorial number becomes the book's (\ref to the section), and "chapter" becomes "section" (or "appendix").
+	 * The words may be apart by a line's end of the source.
 	 */
 	const ID = String.raw`(?:R\d+b?|\d+\.\d+b?|A\.\d+)`;
-	const TOKEN = new RegExp(`^(\\(?)(${ID})(?:[–-](${ID}))?([,;:)]*\\.?[,;:)]*)$`);
+	const TOKEN = new RegExp(`^(\\(?)(${ID})(?:[–-](${ID}))?((?:['’]s)?[,;:)?!”’]*\\.?[,;:)”’]*)$`);
 	const WORD = /^(\W*)([Ss]ection|[Cc]hapter|[Aa]ppendix|[Aa]ppendices)(s?)$/;
+	/** Is the "section" at out[i] another work's: "the GR course's section 18.5", "Jackson, *Classical Electrodynamics* (Wiley, 1999), sections 1.8"? */
+	const WORKS = "(?:course|lectures?|Jackson|Wald|Carroll|Misner|MTW|Wheeler|Weinberg|Landau|Lifshitz|Griffiths|Schroeter|Feynman|Thorne|Blandford|Sakurai|Napolitano|Zee|Schutz|Maggiore|Will|Kittel|Reif|Goldstein|Arfken|Born|Wolf|Hecht|Goodman|Kay|Cover|Thomas|Shannon)";
+	const anothers = (out, i) => {
+		const near = out.slice(Math.max(0, i - 24), i);
+		const before = near.map((x) => (x.t === 'Str' ? x.c : isGap(x) ? ' ' : x.t === 'Emph' ? `*${plain(x.c)}*` : '§')).join('').trimEnd();
+		// the name, or the title, or the year in the brackets of a reference, right before the word
+		if (new RegExp(`(?:^|[^\\w])(?<!of )${WORKS}(?:['’]s)?,?$`).test(before)) return true;
+		if (/\*[^*]+\*,?$/.test(before) && new RegExp(`${WORKS}\\b[^.;]*$`).test(before.replace(/\*[^*]+\*,?$/, ''))) return true;
+		if (/\*[^*]+\*[^*;]*\b(?:1[89]|20)\d\d\)?,?$/.test(before)) return true;
+		const after = out.slice(i + 3, i + 8).filter((x) => x.t === 'Str').map((x) => x.c).join(' ');
+		return new RegExp(`^(?:of|in)\\s+(?:the\\s+GR\\s+)?${WORKS}\\b`).test(after);
+	};
 	const refFor = (tid) => {
 		if (!ctx.knownId(tid)) {
 			warn(`plain-text number "${tid}" is not a tutorial id`);
@@ -426,15 +442,11 @@ export function convertSection(ctx) {
 	function plainNumbers(out) {
 		for (let i = 0; i + 2 < out.length; i++) {
 			const w = out[i].t === 'Str' && out[i].c.match(WORD);
-			if (!w || out[i + 1].t !== 'Space' || out[i + 2].t !== 'Str' || !TOKEN.test(out[i + 2].c)) continue;
-			// another book's or course's section ("the GR course's section 18.5", "Jackson's section 2.5"): left alone
-			const near = out.slice(Math.max(0, i - 14), i);
-			const before = near.filter((x) => x.t === 'Str').map((x) => x.c).join(' ');
-			// a citation of a book just before: its title in italics, or its publisher and year
-			if (near.some((x) => x.t === 'Emph') || /\b(1[89]|20)\d\d\)|edition|Press|Wiley|Springer|Dover|Freeman|Addison|Pergamon/.test(before)) continue;
-			if (/course|lecture|[’']s$|\b(Jackson|Wald|Carroll|Misner|MTW|Weinberg|Landau|Griffiths|Feynman|Thorne|Blandford|Sakurai|Zee|Schutz|Maggiore|Poisson|Will|Kittel|Reif|Goldstein|Arfken|Born|Wolf|Hecht|Goodman|Kay|Cover|Shannon)\b/.test(before)) continue;
-			const after = out.slice(i + 3, i + 8).filter((x) => x.t === 'Str').map((x) => x.c).join(' ');
-			if (/^(?:of|in)\s+(?:the\s+)?(?:GR|course|[A-Z][a-z]+['’]?s?\b(?!.*section))/.test(after) && !/^of (?:the|this|a|an) /.test(after)) continue;
+			if (!w || !isGap(out[i + 1]) || out[i + 2].t !== 'Str' || !TOKEN.test(out[i + 2].c)) continue;
+			if (anothers(out, i)) {
+				ctx.numberLog?.('left: another work', out, i + 2);
+				continue;
+			}
 			const tokens = [];
 			let j = i + 2;
 			for (;;) {
@@ -443,9 +455,10 @@ export function convertSection(ctx) {
 				if (/\)/.test(m[4])) break;
 				// a list goes on only to numbers that are the tutorial's ("section 3.7, 10.4 at…" is a list of one)
 				const isId = (x) => x?.t === 'Str' && TOKEN.test(x.c) && ctx.knownId(x.c.match(TOKEN)[2]);
-				if (/,/.test(m[4]) && out[j + 1]?.t === 'Space' && isId(out[j + 2])) j += 2;
-				else if (!m[4] && out[j + 1]?.t === 'Space' && out[j + 2]?.t === 'Str' && /^(and|or|to)$/.test(out[j + 2].c) &&
-					out[j + 3]?.t === 'Space' && isId(out[j + 4])) j += 4;
+				if (/,/.test(m[4]) && isGap(out[j + 1]) && isId(out[j + 2])) j += 2;
+				// "3.1, 3.2 and 3.3", "3.1, 3.2, and 3.3", "3.1 to 3.3"
+				else if (/^,?$/.test(m[4]) && isGap(out[j + 1]) && out[j + 2]?.t === 'Str' && /^(and|or|to)$/.test(out[j + 2].c) &&
+					isGap(out[j + 3]) && isId(out[j + 4])) j += 4;
 				else break;
 			}
 			let mapped = 0;
@@ -465,7 +478,7 @@ export function convertSection(ctx) {
 				const word = appendix ? (plural ? 'appendices' : 'appendix') : `section${plural ? 's' : ''}`;
 				out[i] = Str(`${w[1]}${cap ? word[0].toUpperCase() + word.slice(1) : word}`);
 				// "reading chapter R4" → "section 14.1"
-				if (i >= 2 && out[i - 1].t === 'Space' && out[i - 2].t === 'Str' && /^(\W*)[rR]eading$/.test(out[i - 2].c)) {
+				if (i >= 2 && isGap(out[i - 1]) && out[i - 2].t === 'Str' && /^(\W*)[rR]eading$/.test(out[i - 2].c)) {
 					const lead = out[i - 2].c.match(/^(\W*)/)[1];
 					const capR = /^\W*R/.test(out[i - 2].c);
 					out.splice(i - 2, 2);
@@ -473,6 +486,104 @@ export function convertSection(ctx) {
 					out[i] = Str(`${lead}${capR ? word[0].toUpperCase() + word.slice(1) : word}${plural && !appendix ? '' : ''}`);
 				}
 			}
+		}
+		return out;
+	}
+
+	/**
+	 * A tutorial number without the word "section", where only a section can be meant: "10.3's", "(4.6)", "(2.2, 3.8)",
+	 * "(R3)", and one that goes on a list from a link ("sections [2.6](…) and 2.7"). A bare number elsewhere may be a
+	 * measurement and is left: the tutorial writes "section 10.3" there.
+	 */
+	const LEAD = "[(“‘\\[]*";
+	const POSSESSIVE = new RegExp(`^(${LEAD})(${ID})(['’]s\\W*)$`);
+	const READING = new RegExp(`^(${LEAD})(R\\d+b?)(\\W*)$`);
+	const OPEN = new RegExp(`^(\\()(${ID})([,)][^\\w]*)?$`);
+	const NEXT = new RegExp(`^()(${ID})([,)][^\\w]*)?$`);
+	const LAST = new RegExp(`^()(${ID})([,;:.)]*)$`);
+	function bareNumbers(out) {
+		const put = (k, m, rule) => {
+			const ref = refFor(m[2]);
+			if (ref === undefined) return 0;
+			ctx.numberLog?.(rule, out, k);
+			const parts = [m[1] && Str(m[1]), Raw(ref), m[3] && Str(m[3])].filter(Boolean);
+			out.splice(k, 1, ...parts);
+			return parts.length - 1;
+		};
+		for (let i = 0; i < out.length; i++) {
+			if (out[i].t !== 'Str') continue;
+			// left to another work by plainNumbers
+			if (i >= 2 && isGap(out[i - 1]) && out[i - 2].t === 'Str' && WORD.test(out[i - 2].c)) continue;
+			let m = out[i].c.match(POSSESSIVE) ?? out[i].c.match(READING);
+			if (m && ctx.knownId(m[2])) {
+				i += put(i, m, 'possessive or reading');
+				continue;
+			}
+			// all the way from "(" to ")", tutorial numbers only
+			m = out[i].c.match(OPEN);
+			if (m && ctx.knownId(m[2])) {
+				const run = [[i, m]];
+				let j = i;
+				let closed = /\)/.test(m[3] ?? '');
+				while (!closed && isGap(out[j + 1]) && out[j + 2]?.t === 'Str') {
+					j += 2;
+					if (/^(?:and|or|to)$/.test(out[j].c)) continue;
+					const t = out[j].c.match(NEXT);
+					if (!t || !ctx.knownId(t[2])) break;
+					run.push([j, t]);
+					closed = /\)/.test(t[3] ?? '');
+				}
+				if (closed) {
+					for (const [k, t] of run.reverse()) i += put(k, t, 'brackets');
+					continue;
+				}
+			}
+			// "sections [2.6](/tutorial/…) and 2.7": the link is a \\ref already
+			m = out[i].c.match(LAST);
+			if (m && ctx.knownId(m[2]) && i >= 4 && isGap(out[i - 1]) && out[i - 2].t === 'Str' && /^(?:and|or|to)$/.test(out[i - 2].c) && isGap(out[i - 3])) {
+				const p = out[i - 4].t === 'Str' && out[i - 4].c === ',' ? out[i - 5] : out[i - 4];
+				if (p?.t === 'RawInline' && /\\ref\*?\{/.test(p.c[1])) i += put(i, m, 'list');
+			}
+		}
+		return out;
+	}
+
+	/**
+	 * "Part 7", "Parts 5 to 10": the parts of the site, which the book does not have (its own are I to VI). Each is a run
+	 * of whole chapters of the book: "chapters 20–24", and a verb that "Part 7" governs goes into the plural.
+	 */
+	const PLURAL = { is: 'are', does: 'do', has: 'have', derives: 'derive', builds: 'build', gives: 'give', writes: 'write', weighs: 'weigh', introduces: 'introduce', computes: 'compute', shows: 'show', finds: 'find', measures: 'measure' };
+	function siteParts(out) {
+		const NUMBER = /^(\d{1,2})((?:['’]s)?[,;:)]*[.?]?[,;:)”’]*)$/;
+		const said = (n) => (n ? plain([n]).trim() : '');
+		for (let i = 0; i + 2 < out.length; i++) {
+			const w = out[i].t === 'Str' && out[i].c.match(/^([(“‘]*)(Parts?)$/);
+			let m = w && isGap(out[i + 1]) && out[i + 2].t === 'Str' && out[i + 2].c.match(NUMBER);
+			if (!m || !ctx.partSpan(m[1])) continue;
+			let p = i - 1;
+			while (isGap(out[p]) || out[p]?.t === 'RawInline') p--;
+			const prev = said(out[p]);
+			if (/Physics,$/.test(prev)) continue; // Landau and Lifshitz, *Statistical Physics, Part 2*
+			// "Parts 2 and 7", "Parts 5 to 10"
+			let j = i + 2;
+			const spans = [ctx.partSpan(m[1])];
+			if (w[2] === 'Parts' && !m[2] && isGap(out[j + 1]) && /^(?:and|to)$/.test(out[j + 2]?.c) && isGap(out[j + 3])) {
+				const m2 = out[j + 4]?.t === 'Str' && out[j + 4].c.match(NUMBER);
+				if (m2 && ctx.partSpan(m2[1])) {
+					if (out[j + 2].c === 'to') spans[0] = [spans[0][0], ctx.partSpan(m2[1])[1]];
+					else spans.push(ctx.partSpan(m2[1]));
+					m = m2;
+					j += 4;
+				}
+			}
+			const chapter = (k) => `\\ref{ch:${k}}`;
+			const many = spans.length > 1 || spans[0][0] !== spans[0][1];
+			const first = !prev || /[.?!][”’)]*$/.test(prev);
+			ctx.numberLog?.('part', out, i + 2);
+			const list = spans.map(([a, b]) => (a === b ? chapter(a) : `${chapter(a)}–${chapter(b)}`)).join(' and ');
+			const verb = many && isGap(out[j + 1]) && !m[2] && !/^(?:of|in|from|to|through|with|outside|against|by)$/i.test(prev) && PLURAL[out[j + 2]?.c?.replace(/\W+$/, '')];
+			if (verb) out[j + 2] = Str(verb + out[j + 2].c.match(/\W*$/)[0]);
+			out.splice(i, j - i + 1, Str(`${w[1]}${first && !w[1] ? 'C' : 'c'}hapter${many ? 's' : ''}`), { t: 'Space' }, Raw(list), ...(m[2] ? [Str(m[2])] : []));
 		}
 		return out;
 	}
@@ -764,14 +875,37 @@ export function convertSection(ctx) {
 			// if it is wider; one of sentences keeps pandoc's proportional columns, which wrap
 			const natural = longestCell(n) <= 48;
 			const specs = natural ? specs0.map(([align]) => [align, { t: 'ColWidthDefault' }]) : specs0;
+			// a column headed "Section", "Chapter" or "Derived in" holds the tutorial's numbers and nothing else to count
+			const headed = head[1].flatMap((r) => r[1].map((c, k) => (/^(?:Sections?|Chapters?|Derived in)$/.test(plain(c[4].flatMap((x) => x.c ?? [])).trim()) ? k : -1))).filter((k) => k >= 0);
+			const numbered = (r) => [
+				r[0],
+				r[1].map((c, k) => {
+					if (!headed.includes(k)) return c;
+					const cell = c[4].map((x) =>
+						x.t !== 'Plain' && x.t !== 'Para'
+							? x
+							: {
+									t: x.t,
+									c: x.c.flatMap((y) => {
+										if (y.t !== 'Str') return [y];
+										if (/^Chapters?$/.test(y.c)) return [Str(y.c.replace('Chapter', 'Section'))];
+										const m = y.c.match(LAST);
+										const ref = m && ctx.knownId(m[2]) ? refFor(m[2]) : undefined;
+										return ref ? [Raw(ref), m[3] && Str(m[3])].filter(Boolean) : [y];
+									})
+								}
+					);
+					return [c[0], c[1], c[2], c[3], cell];
+				})
+			];
 			return {
 				t: 'Table',
 				c: [
 					attr,
 					[caption[0], blocks(caption[1])],
 					specs,
-					[head[0], head[1].map(row)],
-					bodies.map((b) => [b[0], b[1], b[2].map(row), b[3].map(row)]),
+					[head[0], head[1].map(row).map(numbered)],
+					bodies.map((b) => [b[0], b[1], b[2].map(row).map(numbered), b[3].map(row).map(numbered)]),
 					[foot[0], foot[1].map(row)]
 				]
 			};

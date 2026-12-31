@@ -436,7 +436,8 @@
 \newcommand\solutionsfor[2]{\par\addvspace{2ex}\noindent{\small\itshape #1\enspace #2}\par\nobreak\vspace{0.4ex}}
 % the solutions at the back: two columns of small type
 \RequirePackage{multicol}
-\newenvironment{gcsolutions}{\footnotesize\setlength\columnsep{6mm}\begin{multicols}{2}\raggedcolumns}{\end{multicols}}
+% multicol sets a small \emergencystretch of its own; the solutions' narrow columns, full of formulas, need more
+\newenvironment{gcsolutions}{\def\setemergencystretch##1##2{\emergencystretch 4em}\footnotesize\setlength\columnsep{6mm}\begin{multicols}{2}\raggedcolumns}{\end{multicols}}
 \newenvironment{solution}[1]
   {\par\addvspace{0.5\baselineskip}\phantomsection\label{sol:#1}%
    \noindent\hyperref[#1]{\textbf{\ref{#1}}}\enspace\ignorespaces}
